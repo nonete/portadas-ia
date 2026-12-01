@@ -1,11 +1,11 @@
 name: Actualizar portadas
 
 on:
-  schedule:
-    # GitHub usa hora UTC. Madrid va 1 hora por delante en invierno y 2 en verano,
-    # así que se lanza en las dos posibilidades y actualizar.py decide si toca.
-    # Resultado: una vez al día, a las 14:00 hora de Madrid.
-    - cron: "3 12,13 * * *"
+  # ACTUALIZACIÓN AUTOMÁTICA DESACTIVADA (1 dic 2026, a petición del usuario).
+  # Para volver a activarla, quitar los # de estas tres líneas:
+  # schedule:
+  #   # Hora UTC: 14:00 de Madrid en invierno y en verano (actualizar.py decide si toca).
+  #   - cron: "3 12,13 * * *"
   # Permite lanzarlo a mano desde la pestaña Actions de GitHub.
   workflow_dispatch:
     inputs:
