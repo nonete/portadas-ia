@@ -1,7 +1,7 @@
 """
 Portadas IA · la web
 --------------------
-Esta página solo ENSEÑA los datos. No llama a los periódicos ni a ChatGPT:
+Esta página solo ENSEÑA los datos. No llama a los periódicos ni a Claude:
 de eso se encarga actualizar.py, que GitHub ejecuta a las 14:00
 y deja el resultado en datos/<país>/ (datos/es, datos/fr…).
 El selector de arriba decide de qué carpeta se lee.
@@ -298,7 +298,7 @@ html(
     '<div class="cabecera">'
     "<h1>📰 Portadas IA</h1>"
     f"<p>El día en cinco portadas {escape(portadas_de)}. "
-    "ChatGPT las resume, mide su populismo y su sesgo, toma el pulso a la "
+    "Claude las resume, mide su populismo y su sesgo, toma el pulso a la "
     "crispación con Crispito y te cuenta cómo lo ven cinco ideologías.</p>"
     f"{chips}</div>"
 )
@@ -380,7 +380,7 @@ if opiniones:
             '<div class="opinion">'
             f'<img src="{imagen_incrustada("caricaturas/" + elegida["id"] + ".png")}" alt="">'
             f'<div><div class="quien">{escape(elegida["nombre"])} opina</div>'
-            '<div class="aviso">Personaje inventado · texto escrito por ChatGPT</div></div>'
+            '<div class="aviso">Personaje inventado · texto escrito por Claude</div></div>'
             "</div>"
             f"{parrafos}"
             "</div>"

@@ -6,7 +6,7 @@ Este programa NO es la web. Lo ejecuta GitHub automáticamente (ver
 
 Pasos que sigue:
   1. Descargar los titulares de portada de cada periódico (por RSS).
-  2. Pedir a ChatGPT, con LangChain, el resumen, el populismo y el sesgo de
+  2. Pedir a Claude, con LangChain, el resumen, el populismo y el sesgo de
      cada portada, el nivel de crispación del conjunto y la opinión de
      cinco personajes de distintas ideologías.
   3. Guardar todo en datos/<país>/ (datos/es, datos/fr…):
@@ -31,7 +31,7 @@ import requests
 from bs4 import BeautifulSoup
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
-from langchain_openai import ChatOpenAI
+from modelo_claude import ClaudeCode, etiqueta_del_modelo, nombre_del_modelo, resumen_de_uso
 from pydantic import BaseModel, Field
 
 import prompts
@@ -323,7 +323,7 @@ PAISES = {
 }
 
 # Los cinco personajes de "¿Quién quieres que te dé la opinión?".
-# La descripción de cada uno (su "perfil", lo que se le dice a ChatGPT para
+# La descripción de cada uno (su "perfil", lo que se le dice a Claude para
 # que escriba como ellos) está en config/, con el nombre perfil_<id>.
 OPINADORES = [
     {"id": "comunista", "nombre": "Un comunista"},
@@ -335,7 +335,7 @@ OPINADORES = [
 
 # Idiomas a los que se traducen los textos de la IA (además del español, que
 # es en el que se escriben). La clave es la carpeta de la web (/en/, /de/…) y
-# el valor, el nombre del idioma que se le dice a ChatGPT. Tienen que ser los
+# el valor, el nombre del idioma que se le dice a Claude. Tienen que ser los
 # mismos idiomas que IDIOMAS de web/textos.py.
 IDIOMAS_TRADUCCION = {
     "de": "alemán",
@@ -348,7 +348,7 @@ IDIOMAS_TRADUCCION = {
 DIAS_HISTORIAL_POR_TRADUCIR = 40   # como mucho, comentarios de días pasados por llamada
 
 HORAS = [14]                # horas (de Madrid) a las que se actualiza
-MAX_TITULARES = 12              # noticias de cada portada que se envían a ChatGPT
+MAX_TITULARES = 12              # noticias de cada portada que se envían a Claude
 MADRID = ZoneInfo("Europe/Madrid")
 
 CARPETA = Path(__file__).parent / "datos"
@@ -485,7 +485,7 @@ def leer_portadas(periodicos: dict) -> dict[str, list[dict]]:
 # ----------------------------------------------------------------------
 
 class Analisis(BaseModel):
-    """Lo que le pedimos a ChatGPT para cada portada, con forma fija."""
+    """Lo que le pedimos a Claude para cada portada, con forma fija."""
 
     resumen: str = Field(
         description="Resumen de la portada en 4 o 5 viñetas cortas en Markdown, "
@@ -506,7 +506,7 @@ class Analisis(BaseModel):
 
 
 class AnalisisGeneral(BaseModel):
-    """Lo que le pedimos a ChatGPT sobre el conjunto de las portadas."""
+    """Lo que le pedimos a Claude sobre el conjunto de las portadas."""
 
     temas: str = Field(
         description="Párrafo breve (máximo 90 palabras) con los temas que más se "
@@ -525,11 +525,11 @@ class AnalisisGeneral(BaseModel):
     )
 
 
-# Los prompts (las instrucciones para ChatGPT) están en config/ y se pueden
+# Los prompts (las instrucciones para Claude) están en config/ y se pueden
 # cambiar desde la página de configuración de la web. Ver prompts.py.
 TEXTOS = prompts.cargar()
 
-# Cada prompt tiene dos mensajes: "system" (cómo debe comportarse ChatGPT)
+# Cada prompt tiene dos mensajes: "system" (cómo debe comportarse Claude)
 # y "human" (lo que le pedimos, con las noticias).
 PROMPT_PERIODICO = ChatPromptTemplate.from_messages(
     [("system", TEXTOS["periodico_sistema"]), ("human", TEXTOS["periodico_usuario"])]
@@ -559,11 +559,10 @@ def analizar(
     portadas: dict[str, list[dict]], nombre_modelo: str, pais: str
 ) -> tuple[dict, dict, list]:
     """Devuelve (análisis general, {periódico: análisis}, opiniones)."""
-    clave = leer_secreto("OPENAI_API_KEY")
-    modelo = ChatOpenAI(api_key=clave, model=nombre_modelo)
+    modelo = ClaudeCode(model=nombre_modelo)
 
     # Una "cadena" de LangChain: prompt -> modelo -> resultado.
-    # with_structured_output obliga a ChatGPT a responder con una forma fija
+    # with_structured_output obliga a Claude a responder con una forma fija
     # (los campos de Analisis y AnalisisGeneral) en lugar de con texto libre.
     cadena_periodico = PROMPT_PERIODICO | modelo.with_structured_output(Analisis)
     cadena_general = PROMPT_GENERAL | modelo.with_structured_output(AnalisisGeneral)
@@ -662,7 +661,9 @@ def actualizar_pais(codigo: str, ahora: datetime, turno: int, forzar: bool) -> N
         print(f"{pais['nombre']}: la actualización de las {turno}:00 ya está hecha.")
         return
 
-    nombre_modelo = leer_secreto("OPENAI_MODEL")
+    nombre_modelo = nombre_del_modelo()
+    if nombre_modelo is None:
+        raise RuntimeError("falta el Secret CLAUDE_CODE_OAUTH_TOKEN (el token de tu suscripción de Claude)")
 
     print(f"{pais['nombre']}: leyendo portadas…")
     portadas = leer_portadas(pais["periodicos"])
@@ -678,7 +679,7 @@ def actualizar_pais(codigo: str, ahora: datetime, turno: int, forzar: bool) -> N
             "fecha": fecha,
             "turno": turno,
             "generado": ahora.strftime("%d/%m/%Y %H:%M"),
-            "modelo": nombre_modelo,
+            "modelo": etiqueta_del_modelo(nombre_modelo),
             "general": general,
             "opiniones": opiniones,
             "periodicos": [
@@ -711,7 +712,7 @@ class PeriodicoTraducido(BaseModel):
 
 
 class Traduccion(BaseModel):
-    """La respuesta de ChatGPT al traducir un país a un idioma. Las listas
+    """La respuesta de Claude al traducir un país a un idioma. Las listas
     llevan los mismos elementos, y en el mismo orden, que las que se le envían."""
 
     temas: str = Field(description="Los temas del día, traducidos.")
@@ -788,7 +789,7 @@ def traducir_pais(codigo: str) -> list[str]:
         })
 
     print(f"{nombre_pais}: traduciendo a {', '.join(pendientes)}…")
-    modelo = ChatOpenAI(api_key=leer_secreto("OPENAI_API_KEY"), model=leer_secreto("OPENAI_MODEL"))
+    modelo = ClaudeCode(model=nombre_del_modelo() or "sonnet")
     cadena = PROMPT_TRADUCCION | modelo.with_structured_output(Traduccion)
     # return_exceptions=True: si un idioma falla, los demás se guardan igual.
     respuestas = cadena.batch(peticiones, return_exceptions=True)
@@ -799,7 +800,7 @@ def traducir_pais(codigo: str) -> list[str]:
             print(f"  {idioma}: ERROR: {respuesta}")
             fallos.append(idioma)
             continue
-        # Si ChatGPT devuelve listas de otro tamaño no se puede saber qué texto
+        # Si Claude devuelve listas de otro tamaño no se puede saber qué texto
         # es de quién: esa traducción se descarta.
         if (len(respuesta.periodicos) != len(con_analisis) or len(respuesta.opiniones) != len(opiniones)
                 or len(respuesta.historial) != len(fechas_pedidas[idioma])):
@@ -866,6 +867,7 @@ def main() -> None:
             print(f"{PAISES[codigo]['nombre']}: ERROR al traducir: {error}")
             fallos.append(f"{PAISES[codigo]['nombre']} (traducción)")
 
+    print(resumen_de_uso())
     if fallos:
         sys.exit("Ha fallado la actualización de: " + ", ".join(fallos))
 

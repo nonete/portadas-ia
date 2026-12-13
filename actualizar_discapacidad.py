@@ -14,10 +14,10 @@ Pasos que sigue:
           hablan de discapacidad (ver PALABRAS_CLAVE).
   2. Filtrar: fuera los medios que no son españoles, las webs de instituciones
      y los sorteos de la ONCE. Si el titular no deja claro que la noticia va
-     de discapacidad, se le pregunta a ChatGPT.
+     de discapacidad, se le pregunta a Claude.
   3. Juntarlas con las que ya había guardadas, quitar repetidas y las de hace
      más de un año.
-  4. Pedir a ChatGPT, con LangChain, un resumen de qué se está hablando sobre
+  4. Pedir a Claude, con LangChain, un resumen de qué se está hablando sobre
      discapacidad en España.
   5. Guardar todo en datos/discapacidad/ultimo.json, que es lo que enseña la web.
 """
@@ -34,7 +34,7 @@ from urllib.parse import parse_qs, quote_plus, urlparse
 import feedparser
 import requests
 from langchain_core.prompts import ChatPromptTemplate
-from langchain_openai import ChatOpenAI
+from modelo_claude import ClaudeCode, etiqueta_del_modelo, nombre_del_modelo, resumen_de_uso
 from pydantic import BaseModel, Field
 
 # Reutilizamos las piezas que ya existen en actualizar.py.
@@ -45,7 +45,6 @@ from actualizar import (
     TEXTOS,
     guardar_json,
     leer_json,
-    leer_secreto,
     limpiar_html,
     turno_actual,
 )
@@ -55,7 +54,7 @@ from actualizar import (
 # ----------------------------------------------------------------------
 
 ARCHIVO = CARPETA / "discapacidad" / "ultimo.json"
-# Titulares que ChatGPT ya ha descartado, para no volver a preguntarle por ellos.
+# Titulares que Claude ya ha descartado, para no volver a preguntarle por ellos.
 ARCHIVO_DESCARTADAS = CARPETA / "discapacidad" / "descartadas.json"
 MAX_DESCARTADAS = 3000
 
@@ -160,7 +159,7 @@ DOMINIOS_ESPECIALIZADOS = {
 
 # Palabras que indican que una noticia habla de discapacidad (sin distinguir
 # mayúsculas ni tildes). Si están en el titular, la noticia se acepta. Si no,
-# decide ChatGPT (ver filtrar_con_ia).
+# decide Claude (ver filtrar_con_ia).
 PALABRAS_CLAVE = re.compile(
     r"discapacidad|discapacitad|diversidad funcional|movilidad reducida|"
     r"silla de ruedas|sillas de ruedas|accesib|lengua de signos|braille|"
@@ -231,7 +230,7 @@ MEDIOS_ES_OTRA_TERMINACION = {
 
 # Cuántas noticias se guardan como máximo de cada periodo.
 MAXIMO_POR_PERIODO = {"hoy": 80, "semanas": 120, "mes": 120, "anio": 300}
-# Cuántos titulares de cada periodo se le pasan a ChatGPT para el resumen.
+# Cuántos titulares de cada periodo se le pasan a Claude para el resumen.
 PARA_RESUMEN = {"hoy": 60, "semanas": 70, "mes": 40}
 
 GOOGLE = "https://news.google.com/rss/search?q={consulta}&hl=es&gl=ES&ceid=ES:es"
@@ -467,7 +466,7 @@ def buscar_en_rss() -> list[dict]:
 # ----------------------------------------------------------------------
 
 class Seleccion(BaseModel):
-    """Respuesta de ChatGPT al filtro: los números de los titulares válidos."""
+    """Respuesta de Claude al filtro: los números de los titulares válidos."""
 
     numeros: list[int] = Field(
         description="Números de los titulares que SÍ tratan sobre discapacidad."
@@ -484,8 +483,8 @@ TITULARES_POR_PREGUNTA = 80
 
 
 def filtrar_con_ia(dudosas: list[dict], nombre_modelo: str) -> list[dict]:
-    """Pregunta a ChatGPT cuáles de las noticias dudosas van de discapacidad."""
-    modelo = ChatOpenAI(api_key=leer_secreto("OPENAI_API_KEY"), model=nombre_modelo)
+    """Pregunta a Claude cuáles de las noticias dudosas van de discapacidad."""
+    modelo = ClaudeCode(model=nombre_modelo)
     cadena = PROMPT_FILTRO | modelo.with_structured_output(Seleccion)
 
     # Se pregunta por tandas de 80 titulares, numerados desde el 1.
@@ -516,7 +515,7 @@ def filtrar(nuevas: list[dict], anterior: list[dict], nombre_modelo: str | None)
 
     - Las de medios especializados y las que llevan una palabra clave en el
       titular se aceptan directamente.
-    - Las demás son "dudosas": decide ChatGPT. Las que descarta se apuntan en
+    - Las demás son "dudosas": decide Claude. Las que descarta se apuntan en
       descartadas.json para no preguntarle otra vez por ellas.
     """
     ya_guardadas = {clave_titulo(noticia["titulo"]) for noticia in anterior}
@@ -547,11 +546,11 @@ def filtrar(nuevas: list[dict], anterior: list[dict], nombre_modelo: str | None)
                 if clave not in claves_rescatadas
             ]
             guardar_json(ARCHIVO_DESCARTADAS, descartadas[-MAX_DESCARTADAS:])
-            print(f"  Filtro: ChatGPT rescata {len(rescatadas)} de las dudosas")
+            print(f"  Filtro: Claude rescata {len(rescatadas)} de las dudosas")
             aceptadas += rescatadas
         except Exception as error:
-            # Sin ChatGPT nos quedamos solo con las claras.
-            print(f"  Filtro: ChatGPT no ha respondido ({error}); se descartan las dudosas")
+            # Sin Claude nos quedamos solo con las claras.
+            print(f"  Filtro: Claude no ha respondido ({error}); se descartan las dudosas")
     return aceptadas
 
 
@@ -594,7 +593,7 @@ class Tema(BaseModel):
 
 
 class ResumenDiscapacidad(BaseModel):
-    """Lo que le pedimos a ChatGPT, con forma fija."""
+    """Lo que le pedimos a Claude, con forma fija."""
 
     resumen: str = Field(
         description="Entre 110 y 160 palabras, en dos párrafos separados por un salto "
@@ -642,7 +641,7 @@ def resumir(noticias: list[dict], ahora: datetime, nombre_modelo: str) -> dict:
         raise RuntimeError("no hay noticias del último mes que resumir")
     titulares = "\n\n".join(partes)
 
-    modelo = ChatOpenAI(api_key=leer_secreto("OPENAI_API_KEY"), model=nombre_modelo)
+    modelo = ClaudeCode(model=nombre_modelo)
     cadena = PROMPT_RESUMEN | modelo.with_structured_output(ResumenDiscapacidad)
     resultado = cadena.invoke({"hoy": f"{ahora:%d/%m/%Y}", "titulares": titulares})
     return resultado.model_dump()
@@ -668,11 +667,8 @@ def main() -> None:
         print(f"Discapacidad: la actualización de las {turno}:00 ya está hecha.")
         return
 
-    # Sin las claves de OpenAI se guardan las noticias claras, sin filtro de IA ni resumen nuevo.
-    try:
-        nombre_modelo = leer_secreto("OPENAI_MODEL")
-    except KeyError:
-        nombre_modelo = None
+    # Sin el token de Claude se guardan las noticias claras, sin filtro de IA ni resumen nuevo.
+    nombre_modelo = nombre_del_modelo()
 
     print("Discapacidad: buscando noticias…")
     encontradas = buscar_en_google(ahora) + buscar_en_bing() + buscar_en_rss()
@@ -693,9 +689,9 @@ def main() -> None:
     resumen, modelo, error_resumen = anterior.get("resumen"), anterior.get("modelo", ""), None
     try:
         if nombre_modelo is None:
-            raise RuntimeError("falta el Secret OPENAI_MODEL")
+            raise RuntimeError("falta el Secret CLAUDE_CODE_OAUTH_TOKEN")
         print(f"Discapacidad: resumiendo con {nombre_modelo}…")
-        resumen, modelo = resumir(noticias, ahora, nombre_modelo), nombre_modelo
+        resumen, modelo = resumir(noticias, ahora, nombre_modelo), etiqueta_del_modelo(nombre_modelo)
     except Exception as error:
         error_resumen = error
 
@@ -712,6 +708,7 @@ def main() -> None:
         },
     )
     print("Discapacidad: guardado.")
+    print(resumen_de_uso())
     if error_resumen:
         sys.exit(f"Discapacidad: no se ha podido hacer el resumen ({error_resumen}).")
 

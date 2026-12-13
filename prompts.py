@@ -1,5 +1,5 @@
 """
-Portadas IA · los prompts (las instrucciones que se le dan a ChatGPT)
+Portadas IA · los prompts (las instrucciones que se le dan a Claude)
 --------------------------------------------------------------------
 Los prompts ya no están escritos dentro de actualizar.py. Están en dos
 archivos de la carpeta config/:

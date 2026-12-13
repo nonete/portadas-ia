@@ -83,7 +83,7 @@ def mostrar(proxima: str) -> None:
         '<div class="cabecera">'
         "<h1>♿ Discapacidad en la prensa</h1>"
         "<p>Lo que publican los medios españoles sobre discapacidad: hoy, en las "
-        "últimas semanas, en el último mes y en el último año. ChatGPT resume de "
+        "últimas semanas, en el último mes y en el último año. Claude resume de "
         "qué se está hablando.</p>"
         f"{chips}</div>"
     )
