@@ -2,7 +2,8 @@
 Portadas IA · el "robot" que actualiza los datos
 ------------------------------------------------
 Este programa NO es la web. Lo ejecuta GitHub automáticamente (ver
-.github/workflows/actualizar.yml) a las 14:00.
+.github/workflows/actualizar.yml): cada país, a las 8:00 y a las 14:00
+de su hora local (ver horarios.py).
 
 Pasos que sigue:
   1. Descargar los titulares de portada de cada periódico (por RSS).
@@ -24,13 +25,13 @@ import os
 import sys
 from datetime import datetime
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 import feedparser
 import requests
 from bs4 import BeautifulSoup
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
+from horarios import MADRID, hora_local, pendientes as paises_pendientes, turno_actual
 from modelo_claude import ClaudeCode, etiqueta_del_modelo, nombre_del_modelo, resumen_de_uso
 from pydantic import BaseModel, Field
 
@@ -345,11 +346,12 @@ IDIOMAS_TRADUCCION = {
     "zh": "chino simplificado",
     "ru": "ruso",
 }
+# Se traduce con un modelo más ligero para gastar menos cuota de la suscripción.
+# Se puede cambiar con la variable de GitHub CLAUDE_MODEL_TRADUCCION.
+MODELO_TRADUCCION = "haiku"
 DIAS_HISTORIAL_POR_TRADUCIR = 40   # como mucho, comentarios de días pasados por llamada
 
-HORAS = [14]                # horas (de Madrid) a las que se actualiza
 MAX_TITULARES = 12              # noticias de cada portada que se envían a Claude
-MADRID = ZoneInfo("Europe/Madrid")
 
 CARPETA = Path(__file__).parent / "datos"
 
@@ -388,16 +390,6 @@ def leer_secreto(nombre: str) -> str:
     """Lee un Secret y le quita espacios, saltos de línea y comillas sobrantes,
     que se cuelan con facilidad al copiar y pegar."""
     return os.environ[nombre].strip().strip("\"'").strip()
-
-
-def turno_actual(ahora: datetime) -> int | None:
-    """Devuelve la última hora de actualización ya cumplida hoy (14).
-
-    Antes de las 14:00 devuelve None: todavía no toca.
-    GitHub puede arrancar con retraso, por eso no exigimos la hora exacta.
-    """
-    cumplidas = [hora for hora in HORAS if hora <= ahora.hour]
-    return cumplidas[-1] if cumplidas else None
 
 
 # ----------------------------------------------------------------------
@@ -620,7 +612,7 @@ def archivar_dia(codigo: str, ultimo: dict) -> None:
 
     La web estática crea con ella una página fija por día (por ejemplo
     /francia/2026-11-12/). Se sobrescribe en cada lectura, así que al acabar el
-    día queda la última (la de las 14:00, salvo que se lance otra a mano). Se omiten las opiniones de los
+    día queda la última (la de las 14:00 locales, salvo que se lance otra a mano). Se omiten las opiniones de los
     personajes para que los archivos pesen menos.
     """
     dia = {clave: valor for clave, valor in ultimo.items() if clave != "opiniones"}
@@ -650,10 +642,18 @@ def apuntar_en_historial(codigo: str, fecha: str, turno: int, general: dict) -> 
     guardar_json(archivo_historial(codigo), historial)
 
 
-def actualizar_pais(codigo: str, ahora: datetime, turno: int, forzar: bool) -> None:
-    """Lee, analiza y guarda las portadas de un país."""
+def actualizar_pais(codigo: str, forzar: bool) -> None:
+    """Lee, analiza y guarda las portadas de un país.
+
+    La fecha y el turno son los del país (a las 8:00 de China en Madrid es de
+    noche); "generado" se guarda siempre en hora de Madrid."""
     pais = PAISES[codigo]
-    fecha = ahora.strftime("%Y-%m-%d")
+    ahora = datetime.now(MADRID)
+    local = hora_local(codigo, ahora)
+    fecha = local.strftime("%Y-%m-%d")
+    # Lanzada a mano antes de las 8:00 locales: se apunta como turno 0, para
+    # que la de las 8:00 se haga igualmente.
+    turno = turno_actual(local) or 0
 
     ultimo = leer_json(archivo_ultimo(codigo), {})
     ya_hecho = ultimo.get("fecha") == fecha and ultimo.get("turno") == turno
@@ -789,7 +789,7 @@ def traducir_pais(codigo: str) -> list[str]:
         })
 
     print(f"{nombre_pais}: traduciendo a {', '.join(pendientes)}…")
-    modelo = ClaudeCode(model=nombre_del_modelo() or "sonnet")
+    modelo = ClaudeCode(model=os.environ.get("CLAUDE_MODEL_TRADUCCION", "").strip() or MODELO_TRADUCCION)
     cadena = PROMPT_TRADUCCION | modelo.with_structured_output(Traduccion)
     # return_exceptions=True: si un idioma falla, los demás se guardan igual.
     respuestas = cadena.batch(peticiones, return_exceptions=True)
@@ -830,16 +830,8 @@ def traducir_pais(codigo: str) -> list[str]:
 
 def main() -> None:
     ahora = datetime.now(MADRID)
-    turno = turno_actual(ahora)
     forzar = os.environ.get("FORZAR") == "1"   # ejecución manual desde GitHub
-
-    if forzar and turno is None:
-        # Lanzada a mano antes de las 14:00: se apunta como turno 0, para que
-        # la automática de las 14:00 se haga igualmente.
-        turno = 0
-    if turno is None:
-        print("Todavía no son las 14:00 en Madrid: no toca actualizar.")
-        return
+    faltan = paises_pendientes(ahora)
 
     # PAIS: si se lanza a mano para un solo país (por ejemplo "br"), solo se
     # hace ese. Vacío = todos.
@@ -852,8 +844,10 @@ def main() -> None:
     for codigo in PAISES:
         if solo and codigo != solo:
             continue
+        if not forzar and codigo not in faltan:
+            continue
         try:
-            actualizar_pais(codigo, ahora, turno, forzar)
+            actualizar_pais(codigo, forzar)
         except Exception as error:
             print(f"{PAISES[codigo]['nombre']}: ERROR: {error}")
             fallos.append(PAISES[codigo]["nombre"])

@@ -41,12 +41,12 @@ if (pestanas.length > 0) elegir(pestanas[0], false);
 
 const proxima = document.getElementById("proxima");
 if (proxima && window.HORAS_LECTURA) {
-  // La hora que es ahora mismo en Madrid, esté donde esté quien mira la web.
-  const horaMadrid = Number(
-    new Intl.DateTimeFormat("es-ES", { timeZone: "Europe/Madrid", hour: "numeric", hourCycle: "h23" })
+  // La hora que es ahora mismo en el país de la página, esté donde esté quien mira la web.
+  const horaPais = Number(
+    new Intl.DateTimeFormat("es-ES", { timeZone: window.ZONA_LECTURA || "Europe/Madrid", hour: "numeric", hourCycle: "h23" })
       .format(new Date())
   );
-  const siguiente = window.HORAS_LECTURA.find(function (hora) { return hora > horaMadrid; });
+  const siguiente = window.HORAS_LECTURA.find(function (hora) { return hora > horaPais; });
   // Los textos vienen escritos en el idioma de la página (web/textos.py).
   const textos = window.TEXTOS_LECTURA || { hoy: "Hoy a las {hora}:00", manana: "Mañana a las {hora}:00" };
   proxima.textContent = siguiente

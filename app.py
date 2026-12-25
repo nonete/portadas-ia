@@ -2,7 +2,7 @@
 Portadas IA · la web
 --------------------
 Esta página solo ENSEÑA los datos. No llama a los periódicos ni a Claude:
-de eso se encarga actualizar.py, que GitHub ejecuta a las 14:00
+de eso se encarga actualizar.py, que GitHub ejecuta a las 8:00 y a las 14:00 de cada país
 y deja el resultado en datos/<país>/ (datos/es, datos/fr…).
 El selector de arriba decide de qué carpeta se lee.
 
@@ -12,16 +12,15 @@ Los colores generales (fondo claro, color principal…) están en
 
 import base64
 import json
-from datetime import datetime, timedelta
+from datetime import datetime
 from html import escape
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 import streamlit as st
 
 import seccion_discapacidad
+from horarios import HORAS_DISCAPACIDAD, MADRID, hora_local, proxima_lectura
 
-HORAS = [14]                # las mismas que en actualizar.py
 CARPETA = Path(__file__).parent / "datos"
 
 # Crispito, la mascota. Sus GIF se crean con crear_crispito.py.
@@ -176,14 +175,19 @@ def leer_json(pais: str, nombre: str, por_defecto):
     return por_defecto
 
 
-def proxima_actualizacion() -> str:
-    """Texto con la siguiente hora de actualización."""
-    ahora = datetime.now(ZoneInfo("Europe/Madrid"))
-    for hora in HORAS:
-        if ahora.hour < hora:
-            return f"hoy a las {hora}:00"
-    manana = ahora + timedelta(days=1)
-    return f"mañana ({manana.strftime('%d/%m')}) a las {HORAS[0]}:00"
+def proxima_actualizacion(codigo: str) -> str:
+    """Texto con la siguiente hora de lectura de un país, en su hora local."""
+    ahora = datetime.now(MADRID)
+    proxima = proxima_lectura(codigo, ahora)
+    hoy = proxima.date() == hora_local(codigo, ahora).date()
+    dia = "hoy" if hoy else f"mañana ({proxima.strftime('%d/%m')})"
+    return f"{dia} a las {proxima.hour}:00" + ("" if codigo == "es" else " (hora local)")
+
+
+def proxima_discapacidad() -> str:
+    """La sección Discapacidad se actualiza una vez al día, en hora de Madrid."""
+    ahora, hora = datetime.now(MADRID), HORAS_DISCAPACIDAD[0]
+    return f"hoy a las {hora}:00" if ahora.hour < hora else f"mañana a las {hora}:00"
 
 
 def color_nivel(valor: int) -> str:
@@ -256,7 +260,7 @@ st.query_params["seccion"] = seccion
 if seccion == "discapacidad":
     # Toda la sección está en seccion_discapacidad.py. st.stop() hace que no
     # se pinte nada de lo que viene después (las portadas).
-    seccion_discapacidad.mostrar(proxima_actualizacion())
+    seccion_discapacidad.mostrar(proxima_discapacidad())
     st.stop()
 
 # --- Selector de país --------------------------------------------------
@@ -288,8 +292,8 @@ if ultimo:
     portadas_de = f"de {nombre_pais}: " + ", ".join(nombres[:-1]) + f" y {nombres[-1]}"
     chips = (
         '<div class="chips">'
-        f'<span class="chip">🕒 Actualizado el {escape(ultimo["generado"])}</span>'
-        f'<span class="chip">⏭️ Próxima: {proxima_actualizacion()}</span>'
+        f'<span class="chip">🕒 Actualizado el {escape(ultimo["generado"])} (Madrid)</span>'
+        f'<span class="chip">⏭️ Próxima: {proxima_actualizacion(pais)}</span>'
         f'<span class="chip">🤖 {escape(ultimo["modelo"])}</span>'
         "</div>"
     )
@@ -306,7 +310,7 @@ html(
 if ultimo is None:
     st.info(
         f"Todavía no hay datos de {nombre_pais}. La primera actualización automática será "
-        f"{proxima_actualizacion()}."
+        f"{proxima_actualizacion(pais)}."
     )
     st.stop()
 

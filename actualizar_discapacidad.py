@@ -2,7 +2,7 @@
 Portadas IA · el "robot" de la sección Discapacidad
 ---------------------------------------------------
 Lo ejecuta GitHub justo después de actualizar.py (ver
-.github/workflows/actualizar.yml), a las 14:00.
+.github/workflows/actualizar.yml), una vez al día, a las 14:00 de Madrid.
 
 Pasos que sigue:
   1. Buscar noticias sobre discapacidad en la prensa española. Usa tres vías,
@@ -41,13 +41,12 @@ from pydantic import BaseModel, Field
 from actualizar import (
     CABECERAS,
     CARPETA,
-    MADRID,
     TEXTOS,
     guardar_json,
     leer_json,
     limpiar_html,
-    turno_actual,
 )
+from horarios import HORAS_DISCAPACIDAD, MADRID, turno_actual
 
 # ----------------------------------------------------------------------
 # CONFIGURACIÓN
@@ -653,7 +652,7 @@ def resumir(noticias: list[dict], ahora: datetime, nombre_modelo: str) -> dict:
 
 def main() -> None:
     ahora = datetime.now(MADRID)
-    turno = turno_actual(ahora)
+    turno = turno_actual(ahora, HORAS_DISCAPACIDAD)
     forzar = os.environ.get("FORZAR") == "1"
     if forzar and turno is None:
         turno = 0

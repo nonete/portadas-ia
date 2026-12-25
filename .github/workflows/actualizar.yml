@@ -2,10 +2,11 @@ name: Actualizar portadas
 
 on:
   schedule:
-    # GitHub usa hora UTC. Madrid va 1 hora por delante en invierno y 2 en verano,
-    # así que se lanza en las dos posibilidades y actualizar.py decide si toca.
-    # Resultado: una vez al día, a las 14:00 hora de Madrid.
-    - cron: "3 12,13 * * *"
+    # Cada país se lee a las 8:00 y a las 14:00 de su hora local (horarios.py).
+    # El reloj puntual es el Worker de Cloudflare (web/worker/index.js), que lanza
+    # este workflow a su hora. Este horario de GitHub es la reserva: suele llegar
+    # con horas de retraso, y si no hay nada pendiente termina en segundos.
+    - cron: "17 * * * *"
   # Permite lanzarlo a mano desde la pestaña Actions de GitHub.
   workflow_dispatch:
     inputs:
@@ -26,13 +27,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # ¿Hay algún país pendiente? Si no, no se instala ni se gasta nada.
+  comprobar:
+    runs-on: ubuntu-latest
+    outputs:
+      toca: ${{ steps.mirar.outputs.toca }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: mirar
+        run: python3 horarios.py
+
   actualizar:
+    needs: comprobar
+    if: needs.comprobar.outputs.toca == 'si' || (github.event_name == 'workflow_dispatch' && inputs.forzar)
     runs-on: ubuntu-latest
     # Las lecturas con Claude van de tres en tres para no gastar de golpe la
     # cuota de la suscripción, así que tardan más que con una clave de pago.
     timeout-minutes: 150
     steps:
+      # ref: main → si la ejecución ha esperado en cola, usa los datos más recientes.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -55,6 +73,8 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           # Opcional: variable de GitHub CLAUDE_MODEL (sonnet, opus, haiku…). Por defecto, sonnet.
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          # Opcional: modelo para las traducciones. Por defecto, haiku.
+          CLAUDE_MODEL_TRADUCCION: ${{ vars.CLAUDE_MODEL_TRADUCCION }}
           FORZAR: ${{ github.event_name == 'workflow_dispatch' && inputs.forzar && '1' || '0' }}
           PAIS: ${{ inputs.pais }}
         run: python actualizar.py
@@ -91,6 +111,6 @@ jobs:
   # always(): se publica aunque algún país haya fallado.
   publicar:
     needs: actualizar
-    if: always()
+    if: always() && needs.actualizar.result != 'skipped'
     uses: ./.github/workflows/publicar-web.yml
     secrets: inherit

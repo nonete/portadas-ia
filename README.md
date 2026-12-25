@@ -41,7 +41,7 @@ Hay dos piezas:
 
 | Archivo | Qué hace | Quién lo ejecuta |
 |---|---|---|
-| `actualizar.py` | Lee las portadas, las analiza con Claude y guarda el resultado en `datos/<país>/` | GitHub Actions, a las 14:00 (hora de Madrid) |
+| `actualizar.py` | Lee las portadas, las analiza con Claude y guarda el resultado en `datos/<país>/` | GitHub Actions, a las 8:00 y a las 14:00 de cada país (`horarios.py`) |
 | `app.py` | Enseña lo que hay en `datos/<país>/`, según el selector | Streamlit Community Cloud |
 | `crear_crispito.py` y `crear_caricaturas.py` | Dibujan la mascota y las caricaturas (carpetas `crispito/` y `caricaturas/`) | Tú, solo si quieres cambiar los dibujos |
 
@@ -50,7 +50,7 @@ En `datos/` hay una carpeta por país (`datos/es`, `datos/fr`) con dos archivos:
 - `ultimo.json`: la última actualización (lo que se ve en la web).
 - `historial.json`: un registro por día con el nivel de crispación. Cada día se añade uno.
 
-La web no llama a Claude: solo lee esos archivos. Así el consumo es fijo (una actualización al día) y el historial no se pierde.
+La web no llama a Claude: solo lee esos archivos. Así el consumo es fijo (dos actualizaciones al día por país) y el historial no se pierde.
 
 ## Secrets necesarios (en GitHub)
 

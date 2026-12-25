@@ -15,7 +15,8 @@
     CLAVE_CONFIGURACION   → la clave para entrar (solo si PEDIR_CLAVE es "si")
     GITHUB_TOKEN_CONFIG   → un token de GitHub para guardar los prompts y
                             lanzar la actualización. Sin él la página se ve,
-                            pero no puede guardar ni actualizar.
+                            pero no puede guardar ni actualizar. También lo usa
+                            el reloj que lanza las lecturas a su hora.
 
   Los prompts cambiados se guardan en config/prompts.json del repositorio,
   así queda un historial de cada cambio.
@@ -27,6 +28,14 @@ import ORIGINALES from "../../config/prompts_originales.json";
 const ARCHIVO = "config/prompts.json";
 const WORKFLOW = "actualizar.yml";
 
+// El reloj: cada país se lee a las 8:00 y a las 14:00 de su hora local.
+// Copia de HORAS y ZONAS de horarios.py: si cambian allí, hay que cambiarlas aquí.
+const HORAS = [8, 14];
+const ZONAS = [
+  "Europe/Madrid", "Europe/Paris", "America/New_York", "Europe/London", "Europe/Berlin",
+  "Europe/Rome", "Europe/Moscow", "Asia/Shanghai", "America/Sao_Paulo", "Africa/Cairo",
+];
+
 // Cabeceras de todas las respuestas: que ningún buscador la guarde ni la indexe.
 const PRIVADO = {
   "X-Robots-Tag": "noindex, nofollow, noarchive",
@@ -34,6 +43,27 @@ const PRIVADO = {
 };
 
 export default {
+  // Cloudflare lo ejecuta cada hora en punto (triggers.crons de wrangler.jsonc).
+  // Si en algún país son las 8 o las 14, lanza "Actualizar portadas"; también una
+  // hora después, por si la primera falló. El workflow decide qué países faltan.
+  async scheduled(evento, env) {
+    if (!env.GITHUB_TOKEN_CONFIG) {
+      console.log("Falta el secreto GITHUB_TOKEN_CONFIG: no se lanza nada.");
+      return;
+    }
+    const toca = ZONAS.some((zona) => {
+      const hora = Number(new Intl.DateTimeFormat("en-GB", { timeZone: zona, hour: "numeric", hourCycle: "h23" })
+        .format(new Date(evento.scheduledTime)));
+      return HORAS.includes(hora) || HORAS.includes(hora - 1);
+    });
+    if (!toca) return;
+    const respuesta = await github(env, `/actions/workflows/${WORKFLOW}/dispatches`, {
+      method: "POST",
+      body: JSON.stringify({ ref: env.RAMA, inputs: { forzar: "false", pais: "" } }),
+    });
+    if (!respuesta.ok) throw new Error(`GitHub ha respondido ${respuesta.status} al lanzar la lectura.`);
+  },
+
   async fetch(request, env) {
     const url = new URL(request.url);
     const ruta = url.pathname.replace(/\/+$/, "");

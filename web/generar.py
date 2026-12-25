@@ -47,7 +47,9 @@ from email.utils import format_datetime
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
-from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+from horarios import HORAS, MADRID, ZONAS, hora_local          # las horas de lectura
 
 import textos                                # los textos fijos de la web, en cada idioma
 
@@ -167,7 +169,6 @@ PAISES = {
     },
 }
 
-HORAS = [14]                             # las mismas que en actualizar.py
 DIAS_GRAFICO = 30                            # días que caben en el gráfico
 
 # Con --vista-previa los enlaces entre páginas acaban en "index.html".
@@ -204,7 +205,7 @@ def enumerar(elementos: list) -> str:
 
 
 def lista_horas() -> str:
-    """'14:00' (o '8:00 y 18:00' si hubiera varias horas)"""
+    """'8:00 y 14:00'"""
     return enumerar([f"{hora}:00" for hora in HORAS])
 
 
@@ -500,7 +501,8 @@ def bloque_crispacion(codigo: str, ultimo: dict, historial: list, raiz: str, arc
         cambio = f'<p class="cambio">{cambio}</p>'
 
     cabeceras = enumerar([periodico["nombre"] for periodico in ultimo["periodicos"]])
-    momento = datetime.strptime(ultimo["generado"], "%d/%m/%Y %H:%M")
+    # "generado" está en hora de Madrid; se enseña en la hora local del país.
+    momento = hora_local(codigo, datetime.strptime(ultimo["generado"], "%d/%m/%Y %H:%M").replace(tzinfo=MADRID))
     fecha_dia = datetime.strptime(ultimo["fecha"], "%Y-%m-%d")
     if archivo:                              # las páginas de archivo solo existen en español
         h1 = f"Portadas de {pais} del {fecha_dia.day} de {textos.MESES['es'][fecha_dia.month - 1]} de {fecha_dia.year}"
@@ -508,7 +510,7 @@ def bloque_crispacion(codigo: str, ultimo: dict, historial: list, raiz: str, arc
     else:
         h1 = t("titular")
         proxima = (f'''<div><dt>{t("proxima")}</dt>
-        <dd id="proxima">{t("a_las", horas=lista_horas())}</dd></div>''')
+        <dd id="proxima">{t("a_las", horas=lista_horas())} {t("hora_local")}</dd></div>''')
 
     linea_estado = t("estado_crispito", estado=f"<b>{escape(estados[estado])}</b>", numero=estado)
 
@@ -524,7 +526,7 @@ def bloque_crispacion(codigo: str, ultimo: dict, historial: list, raiz: str, arc
 
     <dl class="ficha">
       <div><dt>{t("actualizado")}</dt>
-        <dd><time datetime="{momento.isoformat()}">{escape(ultimo["generado"])}</time></dd></div>
+        <dd><time datetime="{momento.isoformat()}">{momento.strftime("%d/%m/%Y %H:%M")}</time> {t("hora_local")}</dd></div>
       {proxima}
       <div><dt>{t("modelo")}</dt><dd>{escape(ultimo["modelo"])}</dd></div>
     </dl>
@@ -839,7 +841,7 @@ def pagina(codigo: str, dia: str = "") -> str:
                 + bloque_opiniones(ultimo, raiz)
                 + bloque_historial(historial, codigo, raiz)
             )
-        modificado = datetime.strptime(ultimo["generado"], "%d/%m/%Y %H:%M").isoformat()
+        modificado = datetime.strptime(ultimo["generado"], "%d/%m/%Y %H:%M").replace(tzinfo=MADRID).isoformat()
     else:
         fecha = datetime.now()
         nota = 0
@@ -899,7 +901,7 @@ def pagina(codigo: str, dia: str = "") -> str:
     menu_secciones = "".join(f'<a href="#{ancla}">{texto}</a>' for ancla, texto in secciones)
 
     horario = t("horario", horas=lista_horas())
-    textos_js = json.dumps({"hoy": t("hoy_a_las"), "manana": t("manana_a_las")}, ensure_ascii=False)
+    textos_js = json.dumps({"hoy": f'{t("hoy_a_las")} {t("hora_local")}', "manana": f'{t("manana_a_las")} {t("hora_local")}'}, ensure_ascii=False)
 
     return f"""<!DOCTYPE html>
 <html lang="{idioma_html}">
@@ -945,7 +947,7 @@ def pagina(codigo: str, dia: str = "") -> str:
 
 {pie(raiz, horario)}
 
-<script>window.HORAS_LECTURA = {json.dumps(HORAS)}; window.TEXTOS_LECTURA = {textos_js};</script>
+<script>window.HORAS_LECTURA = {json.dumps(HORAS)}; window.ZONA_LECTURA = "{ZONAS[codigo]}"; window.TEXTOS_LECTURA = {textos_js};</script>
 <script src="{raiz}web.js" defer></script>
 </body>
 </html>
@@ -1055,7 +1057,7 @@ def escribir_rss(cuantas: int = 40) -> None:
     for codigo in PAISES:
         for dia in dias_archivados(codigo)[-7:]:
             datos = json.loads((DATOS / codigo / "dias" / f"{dia}.json").read_text(encoding="utf-8"))
-            momento = datetime.strptime(datos["generado"], "%d/%m/%Y %H:%M").replace(tzinfo=ZoneInfo("Europe/Madrid"))
+            momento = datetime.strptime(datos["generado"], "%d/%m/%Y %H:%M").replace(tzinfo=MADRID)
             entradas.append((momento, codigo, dia, datos))
     entradas.sort(key=lambda entrada: entrada[0], reverse=True)
     elementos = ""
@@ -1077,6 +1079,8 @@ def escribir_rss(cuantas: int = 40) -> None:
 
 def comprobar_textos() -> None:
     """Avisa pronto si a web/textos.py le falta algo (por ejemplo, tras añadir un país)."""
+    if set(PAISES) != set(ZONAS):
+        sys.exit("horarios.py y web/generar.py no tienen los mismos países.")
     for codigo, datos in PAISES.items():
         if textos.PAISES["es"].get(codigo) != (datos["nombre"], datos["carpeta"]):
             sys.exit(f"web/textos.py: el país '{codigo}' no coincide con PAISES de web/generar.py.")

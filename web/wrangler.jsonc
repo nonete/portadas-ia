@@ -18,6 +18,9 @@
     "run_worker_first": ["/configuracion", "/configuracion/*", "/api/*"]
   },
 
+  // El reloj de las lecturas: cada hora en punto (función scheduled de worker/index.js).
+  "triggers": { "crons": ["0 * * * *"] },
+
   // Datos que el programa necesita y que no son secretos.
   "vars": {
     "REPO": "nonete/portadas-ia",
