@@ -46,6 +46,28 @@ _ERRORES_SIN_REINTENTO = (
     "credit balance", "subscription", "invalid x-api-key", "401",
 )
 
+
+
+def _limpiar_token() -> None:
+    """Quita espacios, saltos de línea y comillas del token.
+
+    Al copiarlo desde un terminal (sobre todo en el móvil) es fácil que se cuele
+    un salto de línea en medio, y entonces Claude lo rechaza. Si aun así no tiene
+    la forma esperada, avisa en el registro sin enseñar nada del token.
+    """
+    token = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN", "")
+    limpio = "".join(token.split()).strip("\"'")
+    if limpio != token:
+        os.environ["CLAUDE_CODE_OAUTH_TOKEN"] = limpio
+        print("Aviso: el token de Claude tenía espacios, saltos de línea o comillas; se han quitado.")
+    if limpio and not limpio.startswith("sk-ant-oat"):
+        print("Aviso: el token de Claude no empieza por 'sk-ant-oat': puede que se haya guardado otro texto.")
+    elif limpio and len(limpio) < 100:
+        print("Aviso: el token de Claude parece incompleto: es más corto de lo normal.")
+
+
+_limpiar_token()
+
 # Cuentas, para enseñarlas al final de la lectura.
 _USO = {"llamadas": 0, "reintentos": 0, "tokens_entrada": 0, "tokens_salida": 0}
 _BLOQUEO_USO = threading.Lock()
