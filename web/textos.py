@@ -169,6 +169,7 @@ def fecha_larga(fecha, idioma: str) -> str:
 T = {}
 
 T["es"] = {
+    "compartir": "Compartir",
     # Cabecera y datos para buscadores
     "lema": "La prensa del día, leída y medida por una inteligencia artificial",
     "saltar": "Saltar al contenido",
@@ -181,7 +182,7 @@ T["es"] = {
     "sec_opiniones": "Opiniones",
     "sec_historico": "Día a día",
     "sitio_descripcion": "Las portadas de la prensa de cada país, leídas y medidas por una inteligencia artificial.",
-    "titulo_hoy": "Portadas de hoy en {pais}: crispación {nota}/100 y populismo en la prensa | Portadas IA",
+    "titulo_hoy": "Portadas de los periódicos de hoy en {pais}: crispación {nota}/100 | Portadas IA",
     "titulo_sin_datos": "Portadas IA · {pais}",
     "descripcion_sin_datos": "Las portadas de la prensa de {pais}, resumidas y medidas por una IA.",
     "sin_datos": "Todavía no hay datos de {pais}",
@@ -251,6 +252,7 @@ T["es"] = {
 }
 
 T["en"] = {
+    "compartir": "Share",
     "lema": "The day’s press, read and measured by an artificial intelligence",
     "saltar": "Skip to content",
     "aria_paises": "Countries",
@@ -326,6 +328,7 @@ T["en"] = {
 }
 
 T["de"] = {
+    "compartir": "Teilen",
     "lema": "Die Presse des Tages, gelesen und vermessen von einer künstlichen Intelligenz",
     "saltar": "Zum Inhalt springen",
     "aria_paises": "Länder",
@@ -401,6 +404,7 @@ T["de"] = {
 }
 
 T["pt"] = {
+    "compartir": "Compartilhar",
     "lema": "A imprensa do dia, lida e medida por uma inteligência artificial",
     "saltar": "Ir para o conteúdo",
     "aria_paises": "Países",
@@ -476,6 +480,7 @@ T["pt"] = {
 }
 
 T["fr"] = {
+    "compartir": "Partager",
     "lema": "La presse du jour, lue et mesurée par une intelligence artificielle",
     "saltar": "Aller au contenu",
     "aria_paises": "Pays",
@@ -551,6 +556,7 @@ T["fr"] = {
 }
 
 T["zh"] = {
+    "compartir": "分享",
     "lema": "由人工智能阅读并衡量的每日报刊",
     "saltar": "跳到正文",
     "aria_paises": "国家",
@@ -626,6 +632,7 @@ T["zh"] = {
 }
 
 T["ru"] = {
+    "compartir": "Поделиться",
     "lema": "Пресса дня, прочитанная и измеренная искусственным интеллектом",
     "saltar": "Перейти к содержанию",
     "aria_paises": "Страны",

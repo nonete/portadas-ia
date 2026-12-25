@@ -256,3 +256,9 @@ tbody td:last-child { min-width: 240px; color: var(--tinta-2); }
 
 /* ---------- Páginas por día: día anterior / siguiente ---------- */
 .dias-vecinos { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 24px 0 0; font-size: .9rem; font-weight: 600; }
+
+/* ---------- Compartir ---------- */
+.compartir { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 32px 0; font-size: .9rem; }
+.compartir span { font-weight: 700; margin-right: 4px; }
+.compartir a { padding: 7px 14px; border: 1px solid var(--regla); border-radius: 999px; background: var(--hoja); text-decoration: none; font-weight: 600; }
+.compartir a:hover { border-color: var(--acento); }

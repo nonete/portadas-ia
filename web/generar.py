@@ -43,8 +43,11 @@ import math
 import shutil
 import sys
 from datetime import datetime
+from email.utils import format_datetime
 from html import escape
 from pathlib import Path
+from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 import textos                                # los textos fijos de la web, en cada idioma
 
@@ -66,6 +69,11 @@ SITIO = Path(__file__).parent / "sitio"      # aquí se escribe la web
 # dirección canónica de cada página, sitemap.xml y robots.txt.
 # Si se deja vacía ("") esas tres cosas no se generan.
 URL_BASE = "https://portadas-ia.com"
+
+# Clave de IndexNow, el sistema con el que se avisa a Bing y otros buscadores de
+# que hay páginas nuevas (web/avisar_buscadores.py). No es secreta: tiene que
+# estar publicada en la web, en /<clave>.txt, para demostrar que la web es nuestra.
+CLAVE_INDEXNOW = "c33f7f64d8940ca74814eb5882f238de"
 
 # Los países. 'carpeta' es dónde se guarda su página dentro de web/sitio/
 # ("" = la portada). La clave tiene que coincidir con la carpeta de datos/.
@@ -447,6 +455,25 @@ def pie(raiz: str, hora_texto: str) -> str:
 </footer>"""
 
 
+def compartir(titulo: str, camino: str) -> str:
+    """Enlaces para compartir la página. Son enlaces normales: no cargan nada de
+    las redes ni siguen a quien visita la web. utm_source dice de dónde llega cada visita."""
+    if not URL_BASE:
+        return ""
+    texto = titulo.removesuffix(" | Portadas IA")
+    redes = [("WhatsApp", "whatsapp", "https://wa.me/?text={texto}%20{url}"),
+             ("Telegram", "telegram", "https://t.me/share/url?url={url}&text={texto}"),
+             ("X", "x", "https://x.com/intent/post?text={texto}&url={url}"),
+             ("Bluesky", "bluesky", "https://bsky.app/intent/compose?text={texto}%20{url}"),
+             ("Facebook", "facebook", "https://www.facebook.com/sharer/sharer.php?u={url}")]
+    enlaces = ""
+    for nombre, fuente, plantilla in redes:
+        url = quote(f"{direccion(camino)}?utm_source={fuente}&utm_medium=compartir", safe="")
+        destino = plantilla.format(texto=quote(texto, safe=""), url=url)
+        enlaces += f'<a href="{escape(destino)}" target="_blank" rel="noopener nofollow">{nombre}</a>'
+    return f'<nav class="compartir" aria-label="{t("compartir")}"><span>{t("compartir")}</span>{enlaces}</nav>'
+
+
 # ----------------------------------------------------------------------
 # LOS TROZOS DE LA PÁGINA
 # ----------------------------------------------------------------------
@@ -790,7 +817,9 @@ def pagina(codigo: str, dia: str = "") -> str:
     if ultimo:
         fecha = datetime.strptime(ultimo["fecha"], "%Y-%m-%d")
         nota = a_numero(ultimo["general"]["crispacion"])
-        descripcion = recortar(ultimo["general"]["temas"], 155)
+        # Empieza por los periódicos: es lo que la gente escribe en el buscador.
+        cabeceras = ", ".join(periodico["nombre"] for periodico in ultimo["periodicos"])
+        descripcion = recortar(f'{cabeceras}. {ultimo["general"]["temas"]}', 155)
         if dia:
             titulo = (f"Portadas de {pais} del {fecha.day} de {textos.MESES['es'][fecha.month - 1]} de {fecha.year}: "
                       f"crispación {nota}/100 | Portadas IA")
@@ -886,7 +915,9 @@ def pagina(codigo: str, dia: str = "") -> str:
 <meta property="og:locale" content="{textos.IDIOMAS[IDIOMA]["locale"]}">
 <meta name="twitter:card" content="summary_large_image">
 {extras}
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23142a5c'/%3E%3Cpath d='M8 10h16M8 16h16M8 22h10' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="{raiz}favicon.ico" sizes="48x48">
+<link rel="icon" href="{raiz}favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Portadas IA" href="{raiz}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Public+Sans:wght@400;600;700&display=swap">
@@ -909,6 +940,7 @@ def pagina(codigo: str, dia: str = "") -> str:
 
 <main id="contenido" class="ancho">
 {cuerpo}
+{compartir(titulo, camino) if ultimo else ""}
 </main>
 
 {pie(raiz, horario)}
@@ -959,7 +991,8 @@ def pagina_metodologia() -> str:
 <meta property="og:description" content="{escape(m["descripcion"])}">
 <meta property="og:locale" content="{textos.IDIOMAS[IDIOMA]["locale"]}">
 <meta name="twitter:card" content="summary_large_image">
-{canonical}{imagen}<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Public+Sans:wght@400;600;700&display=swap">
+{canonical}{imagen}<link rel="icon" href="{raiz}favicon.ico" sizes="48x48">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Public+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="{raiz}estilos.css">
 </head>
 <body>
@@ -1000,6 +1033,47 @@ def pagina_metodologia() -> str:
 # ----------------------------------------------------------------------
 # PROGRAMA PRINCIPAL
 # ----------------------------------------------------------------------
+
+def escribir_iconos() -> None:
+    """El icono de la web (favicon). Google lo enseña al lado de cada resultado."""
+    (SITIO / "favicon.svg").write_text(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#142a5c"/>'
+        '<path d="M8 10h16M8 16h16M8 22h10" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>', encoding="utf-8")
+    if Image is None:
+        return
+    icono = Image.new("RGBA", (192, 192))
+    pincel = ImageDraw.Draw(icono)
+    pincel.rounded_rectangle([0, 0, 191, 191], 36, fill="#142a5c")
+    for y, x1 in ((60, 144), (96, 144), (132, 108)):
+        pincel.rounded_rectangle([39, y - 9, x1 + 9, y + 9], 9, fill="#ffffff")
+    icono.save(SITIO / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
+
+
+def escribir_rss(cuantas: int = 40) -> None:
+    """feed.xml: las últimas lecturas de todos los países, para lectores de noticias."""
+    entradas = []
+    for codigo in PAISES:
+        for dia in dias_archivados(codigo)[-7:]:
+            datos = json.loads((DATOS / codigo / "dias" / f"{dia}.json").read_text(encoding="utf-8"))
+            momento = datetime.strptime(datos["generado"], "%d/%m/%Y %H:%M").replace(tzinfo=ZoneInfo("Europe/Madrid"))
+            entradas.append((momento, codigo, dia, datos))
+    entradas.sort(key=lambda entrada: entrada[0], reverse=True)
+    elementos = ""
+    for momento, codigo, dia, datos in entradas[:cuantas]:
+        url = direccion(camino_dia(codigo, dia))
+        fecha = datetime.strptime(dia, "%Y-%m-%d")
+        titulo = (f"Portadas de {PAISES[codigo]['nombre']} del {fecha.day} de {textos.MESES['es'][fecha.month - 1]}: "
+                  f"crispación {a_numero(datos['general']['crispacion'])}/100")
+        elementos += (f"<item><title>{escape(titulo)}</title><link>{url}?utm_source=rss</link>"
+                      f'<guid isPermaLink="false">{url}</guid><pubDate>{format_datetime(momento)}</pubDate>'
+                      f"<description>{escape(datos['general']['temas'])}</description></item>")
+    (SITIO / "feed.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+        f"<title>Portadas IA</title><link>{URL_BASE}/</link>"
+        f"<description>{escape(textos.T['es']['sitio_descripcion'])}</description><language>es</language>"
+        f'<atom:link href="{URL_BASE}/feed.xml" rel="self" type="application/rss+xml"/>{elementos}</channel></rss>',
+        encoding="utf-8")
+
 
 def comprobar_textos() -> None:
     """Avisa pronto si a web/textos.py le falta algo (por ejemplo, tras añadir un país)."""
@@ -1078,8 +1152,12 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    escribir_iconos()
+
     # 5. Archivos para los buscadores (solo cuando la web tenga dirección).
     if URL_BASE:
+        escribir_rss()
+        (SITIO / f"{CLAVE_INDEXNOW}.txt").write_text(CLAVE_INDEXNOW, encoding="utf-8")
         (SITIO / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>'
             f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{direcciones}</urlset>',

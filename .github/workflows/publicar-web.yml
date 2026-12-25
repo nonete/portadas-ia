@@ -55,6 +55,11 @@ jobs:
           wranglerVersion: "4"
           command: deploy
 
+      # Avisa a Bing y a otros buscadores de las páginas que han cambiado hoy.
+      - name: Avisar a los buscadores (IndexNow)
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != ''
+        run: python web/avisar_buscadores.py
+
       # Copia a Cloudflare los secretos de la página de configuración.
       - name: Guardar en Cloudflare las claves de la página de configuración
         if: env.CLOUDFLARE_API_TOKEN != '' && (env.CLAVE_CONFIGURACION != '' || env.GITHUB_TOKEN_CONFIG != '')
