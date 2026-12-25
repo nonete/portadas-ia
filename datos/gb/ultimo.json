@@ -1,39 +1,39 @@
 {
   "pais": "Reino Unido",
-  "fecha": "2026-11-26",
+  "fecha": "2026-12-25",
   "turno": 14,
-  "generado": "26/11/2026 21:54",
-  "modelo": "gpt-6.1-terra",
+  "generado": "25/12/2026 23:02",
+  "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Se repiten las noticias sobre delitos, muertes e investigaciones policiales, así como el enfrentamiento de Donald Trump con un periodista del New York Times. También aparecen asuntos políticos, laborales y económicos, junto a contenidos de entretenimiento y vida cotidiana. The Independent es el único que destaca la aprobación de una constelación de satélites de SpaceX para centros de datos en el espacio.",
-    "crispacion": 52,
-    "motivo_crispacion": "La crispación es moderada por la rebelión de diputados laboristas sobre Rosebank, el debate en torno al Brexit y la huelga del metro de Londres. También generan tensión los choques entre policías y aficionados por una pancarta de apoyo a Palestina, así como los ataques verbales de Trump contra un periodista. Las investigaciones por violencia y el presunto incidente antisemita reflejan preocupación social. Noticias deportivas, culturales y de consumo equilibran parcialmente el conjunto."
+    "temas": "Los asuntos más compartidos son los sucesos y delitos (The Telegraph y Daily Mail), el Gobierno de Andy Burnham (The Independent y Daily Mail), la Navidad, con recetas en The Independent y polémicas religiosas en Daily Mail, y los debates sobre identidad y «cultura woke» (The Telegraph y Daily Mail). Solo The Independent destaca el derribo de un supuesto misil ruso sobre Finlandia y la respuesta de la OTAN y Reino Unido.",
+    "crispacion": 56,
+    "motivo_crispacion": "La tensión es media. Pesan las supuestas divisiones laboristas entre aliados de Louise Haigh y el primer ministro Burnham, la investigación antiterrorista por un ataque antisemita presuntamente vinculado a Irán, el incidente con Rusia sobre Finlandia y las polémicas religiosas e identitarias, sobre todo en Daily Mail. También abundan los sucesos violentos, aunque no siempre implican enfrentamiento social. Compensan las noticias de deporte, famosos, cocina, juegos y premios, además del obituario de Esther Rantzen."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Veo en la huelga del metro de Londres algo más que una jornada difícil para quienes viajan: la demostración de que el transporte depende del trabajo colectivo. La incomodidad de los usuarios importa, pero enfrentarla a los derechos de los trabajadores solo beneficia a quienes prefieren un servicio sin voz laboral. Defiendo un transporte público bien financiado y gestionado democráticamente.\n\nTambién leo que millones de propietarios afrontan una subida media de 100 libras mensuales en sus hipotecas. Para la clase trabajadora, la vivienda no debería ser una fuente de incertidumbre ni un negocio sometido a la rentabilidad del capital. Necesitamos vivienda pública y propiedad colectiva, no solo alivios temporales. Y si el Gobierno quiere proteger la democracia de las donaciones opacas, debe ir más lejos: limitar el poder del dinero sobre las decisiones que afectan a todos."
+      "texto": "Amanece Navidad y las portadas retratan un sistema. En Mánchester, según el Daily Mail, multan con 150 libras a una anciana porque se le cayó un pañuelo cuando iba a dar cambio a una persona sin techo. En Bromyard, una urbanización de viviendas de 475.000 libras lleva años a medio hacer y los vecinos piden derribarla. Gente en la calle y casas pudriéndose: eso ocurre cuando la vivienda es negocio antes que derecho. Hace falta parque público, construido y gestionado para quien lo necesita.\n\nEl Gobierno anuncia mano dura contra las donaciones extranjeras mediante sociedades pantalla. Bien, pero el dinero del gran capital no corrompe menos por llevar pasaporte británico.\n\nY mientras la OTAN promete reforzar el Este y se teme una intervención estadounidense en Cuba, recordemos quién paga las escaladas: la clase trabajadora, con su bolsillo y sus hijos. Paz, soberanía y pan."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "La huelga del metro de Londres me recuerda que quienes mantienen en marcha una ciudad tienen capacidad para detenerse y reclamar. Las molestias son reales, pero también lo es la dependencia cotidiana de un trabajo que merece ser organizado por quienes lo realizan, no solo por autoridades y directivos.\n\nLos ministros prometen endurecer las normas sobre donaciones políticas extranjeras y empresas pantalla. Limitar esa influencia puede ser necesario, pero no confundamos democracia con el reparto del poder entre partidos mejor vigilados. Yo quiero decisiones tomadas desde abajo, en asambleas abiertas y con responsabilidades revocables.\n\nAnte la subida de las hipotecas, tampoco espero que una élite financiera resuelva por nosotros la inseguridad de la vivienda. Prefiero asociaciones de vecinos, cooperativas y redes de apoyo mutuo: formas de defender juntos la libertad de cada cual sin entregar nuestro destino a una nueva jerarquía."
+      "texto": "Hoy, Navidad, la portada que mejor retrata al poder cabe en un pañuelo: a una mujer de 79 años le ponen una multa de 150 libras porque se le cayó uno mientras intentaba dar unas monedas a una persona sin techo. El gesto de apoyo mutuo acaba sancionado, y la calle sigue siendo el dormitorio de alguien.\n\nMientras, en el partido gobernante se discute quién trabaja y quién descansa, y los ministros anuncian mano dura contra el dinero extranjero en la política. ¿Y el dinero de casa? El problema es que exista un mando tan rentable de comprar. Y ante un presunto misil ruso sobre Finlandia, la OTAN promete reforzarse: los Estados compiten en armas y los pueblos ponen el miedo y la factura.\n\nNo esperemos salvadores. Asambleas, cajas comunes, comedores vecinales: lo que podemos decidir y cuidar entre iguales, no lo deleguemos."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "La subida media de 100 libras mensuales en las hipotecas recuerda que las decisiones económicas se pagan en los hogares. Yo no respondería con más gasto público y más impuestos, sino dejando a las familias más dinero propio y confiando en la competencia para ampliar sus opciones. Un Estado limitado debe gastar con prudencia, no prometer que puede eliminar todo riesgo.\n\nTambién apoyo que se endurezcan las reglas contra la influencia política extranjera a través de empresas pantalla. La transparencia protege la democracia sin exigir que el Gobierno controle las opiniones de los ciudadanos. Y ante el incendio de vehículos frente a una sinagoga, investigado como un incidente de odio antisemita, la prioridad es proteger a las personas y perseguir a los responsables conforme a la ley. La libertad individual exige tanto responsabilidad personal como seguridad jurídica."
+      "texto": "Hoy, día de Navidad, la prensa británica recuerda cuánto le cuesta al poder dejarnos en paz. Según el Daily Mail, una mujer de 79 años ha sido multada con 150 libras porque se le cayó un pañuelo al intentar dar cambio a una persona sin hogar. La norma que no distingue entre un descuido y una guarrería deja de servir al ciudadano y empieza a cobrarle peaje.\n\nEl mismo diario cuenta que el SNP propone limitar los villancicos en colegios públicos no confesionales. Un Estado neutral no necesita ser un Estado mudo: basta con que nadie esté obligado a cantar. Que decidan las familias.\n\nY el Gobierno anuncia mano dura con las donaciones políticas extranjeras. Proteger la democracia de sociedades pantalla es legítimo, pero exijo reglas claras y precisas, que no conviertan la participación de ciudadanos y empresas honradas en una carrera de obstáculos. Libertad también es responsabilidad, empezando por la de quien legisla."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Hoy veo un país que necesita recuperar el control de sus prioridades. La inmigración neta ha descendido hasta 77.000 personas, pero no debemos confundir una bajada con una política suficiente. Defiendo límites estrictos y decididos por los británicos, no por intereses económicos que tratan las fronteras como un inconveniente.\n\nTambién celebro que se quiera restringir la influencia de las donaciones extranjeras y las sociedades pantalla: nuestra democracia no debería estar a la venta. Pero desconfiaré de los ministros hasta que conviertan el anuncio en reglas eficaces.\n\nLa investigación por el incendio de vehículos ante una sinagoga recuerda que la seguridad de nuestras comunidades debe ser innegociable. Y mientras millones de propietarios afrontan mayores pagos hipotecarios, las élites harían bien en escuchar a las familias que sostienen el país. Soberanía, seguridad y responsabilidad con los nuestros no son consignas extremas: son deberes de gobierno."
+      "texto": "Hoy, Navidad, leo que el SNP propone sustituir las asambleas religiosas por «reflexión silenciosa» en los colegios no confesionales, y que los villancicos podrían acabar prohibidos. En Stroud retiran de la torre del reloj una figura con 250 años de historia. Y un predicador de Rotherham tacha de «estúpido» el cristianismo. Una nación que se avergüenza de lo suyo no puede extrañarse de que otros lo desprecien.\n\nMientras, arden cuatro vehículos ante una sinagoga y la policía antiterrorista investiga si Irán está detrás. Si se confirma, hablamos de una agresión extranjera en nuestras calles. Los ministros prometen frenar el dinero foráneo en política: bien, pero la soberanía exige también fronteras firmes, expulsiones que se cumplan y mano dura contra quien amenaza a nuestros vecinos. Eso sí, a una anciana de 79 años le cae una multa de 150 libras por un pañuelo. Implacables, siempre, con el fácil."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Me parece acertado endurecer las reglas sobre las donaciones políticas extranjeras y las sociedades pantalla. La democracia necesita partidos libres para competir, pero también normas transparentes que permitan saber quién intenta influir en ellos. Quiero una reforma aplicable y supervisada por instituciones independientes, no una herramienta para desacreditar a los adversarios.\n\nTambién me preocupa el aumento de las cuotas hipotecarias que señala el Banco de Inglaterra. No creo que la respuesta sea ignorar las restricciones económicas ni prometer ayudas indiscriminadas. Prefiero apoyo focalizado para los hogares más vulnerables y medidas graduales que amplíen la oferta de vivienda. Un mercado que funcione necesita competencia, pero también reglas y una red de protección cuando las familias afrontan dificultades. Ese equilibrio no produce titulares fáciles; a mi juicio, sí ofrece una política más responsable."
+      "texto": "Hoy me preocupa la fragilidad de lo que damos por sentado. La policía antiterrorista investiga un posible ataque incendiario respaldado por Irán junto a una sinagoga de Londres. Habrá que esperar a las pruebas sobre su autoría, pero ninguna comunidad debería vivir con miedo. En Finlandia, el derribo de un presunto misil ruso recuerda que la seguridad europea se defiende con aliados, firmeza y cabeza fría.\n\nPor eso celebro que el Gobierno anuncie más control sobre las donaciones políticas extranjeras y las sociedades pantalla. La democracia necesita reglas claras, iguales para todos los partidos y con capacidad real de hacerlas cumplir. Sobre el Brexit, un aviso: revertirlo exigiría algo más que las advertencias de un encuestador. Acercarse a Europa, sí, paso a paso y construyendo un consenso duradero.\n\nY despidamos a Esther Rantzen, impulsora de Childline: las mejores instituciones son las que protegen a quien más lo necesita."
     }
   ],
   "periodicos": [
@@ -47,6 +47,11 @@
       "nombre": "The Telegraph",
       "web": "https://www.telegraph.co.uk",
       "noticias": [
+        {
+          "titulo": "Hunt for arsonists after man dies following London house fire",
+          "entradilla": "Mark Hurley was not the intended target of the blaze in Hornchurch, police say",
+          "enlace": "https://www.telegraph.co.uk/news/2026/12/01/hunt-for-arsonists-london-house-fire/"
+        },
         {
           "titulo": "Esther Rantzen dies aged 86",
           "entradilla": "Dame Esther, best known for presenting the BBC show That’s Life! and launching the charity Childline, had been suffering from lung cancer",
@@ -101,18 +106,13 @@
           "titulo": "Driver who hit grandfather dragged him further into the road then fled",
           "entradilla": "Victim begged James Denning Price to call ambulance but was instead pulled into oncoming traffic",
           "enlace": "https://www.telegraph.co.uk/news/2025/11/11/driver-who-hit-grandfather-dragged-him-further-into-road/"
-        },
-        {
-          "titulo": "Teenagers arrested after nursery cyber attack",
-          "entradilla": "Cyber hackers allegedly used names and pictures of around 8,000 children from Kido nursery chain",
-          "enlace": "https://www.telegraph.co.uk/news/2025/10/08/two-arrested-after-nursery-cyber-attack-kido/"
         }
       ],
       "analisis": {
-        "resumen": "- Muere Esther Rantzen a los 86 años tras padecer cáncer de pulmón.\n- Varias noticias destacan muertes y agresiones, incluida la de una niña de tres años y un apuñalamiento en un parque.\n- La policía investiga un ataque incendiario contra vehículos ante una sinagoga y un ciberataque a una cadena de guarderías.\n- Los ministros anunciarán medidas para endurecer las normas sobre donaciones políticas extranjeras.\n- La portada aborda riesgos para 2026 y una polémica sobre una versión «antirracista» de la bandera británica; también promociona premios y un juego de palabras.",
-        "populismo": 48,
-        "motivo_populismo": "Aunque muchos titulares son descriptivos, expresiones como «nunca adivinarás qué pasó después» y «la izquierda woke ha empezado a devorarse a sí misma» recurren al sensacionalismo y la descalificación, mientras que la referencia a una pandemia peor que la Covid enfatiza un riesgo alarmante.",
-        "sesgo": "La selección da mucho espacio a sucesos violentos, seguridad y amenazas. En la noticia sobre la bandera, la redacción adopta un enfoque abiertamente crítico hacia la llamada «izquierda woke»."
+        "resumen": "- **Sucesos violentos:** un muerto en un incendio en Londres que la policía investiga como provocado; una niña de 3 años hallada muerta en Surrey (un hombre detenido por sospecha de asesinato); un muerto y un menor en estado crítico por un apuñalamiento en Northampton; y un conductor que arrastró a un anciano y huyó.\n- **Terrorismo y antisemitismo:** la policía antiterrorista investiga un «atentado incendiario respaldado por Irán», entre comillas, con cuatro vehículos quemados frente a una sinagoga de Londres.\n- **Cultura y famosos:** muere Esther Rantzen a los 86 años y una estrella de *Strictly* es arrestada, según el titular, por sospecha de violación.\n- **Política y opinión:** el Gobierno anunciará restricciones a las donaciones políticas extranjeras, y una pieza critica a la «izquierda *woke*» a raíz de una versión «antirracista» de la bandera británica.\n- **Otros:** posibles riesgos en 2026 (gripe aviar, armas nucleares, asteroides) y autopromoción de *The Telegraph* (nominaciones a premios y un nuevo juego de palabras).",
+        "populismo": 32,
+        "motivo_populismo": "La mayoría de los titulares son informativos y atribuyen los datos a la policía, pero suben el tono frases como «The woke Left has started to eat itself» (descalificación y enfrentamiento), el gancho «You'll never guess what happened next», el alarmismo de «Bird-flu, nukes and asteroids» y el peso de los sucesos violentos.",
+        "sesgo": "Se aprecia un enfoque crítico hacia la izquierda, explícito sobre todo en la pieza de la bandera, que usa «woke Left» como etiqueta despectiva y presenta una conclusión valorativa; el resto de la selección, centrada en sucesos, seguridad y cultura, muestra poca carga ideológica en su redacción."
       }
     },
     {
@@ -120,71 +120,71 @@
       "web": "https://www.independent.co.uk",
       "noticias": [
         {
-          "titulo": "What is the DWP Christmas Bonus? Who is eligible for the payment and when will it arrive?",
-          "entradilla": "Not all benefit claimants will be eligible for the one-off payment",
-          "enlace": "https://www.independent.co.uk/news/uk/home-news/dwp-christmas-bonus-pip-10-pound-payment-b3092117.html"
+          "titulo": "D’Andre Swift equals Bears record as Chicago downs Packers and secures playoff place",
+          "entradilla": "The Bears are now in the playoffs and will battle with the Detroit Lions and Minnesota Vikings for the NFC North division title",
+          "enlace": "https://www.independent.co.uk/sport/nfl/bears-packers-nfl-netflix-d-andre-swift-record-caleb-williams-b3108489.html"
         },
         {
-          "titulo": "Besiktas vs Hapoel Beer-Sheva: Europa League match suspended after police clashes over Palestine banner",
-          "entradilla": "The game, being played on neutral ground in Batumi, Georgia, was halted in the 26th minute and restarted 30 minutes later",
-          "enlace": "https://www.independent.co.uk/sport/football/besiktas-hapoel-beer-sheva-suspended-palestine-banner-b3092448.html"
+          "titulo": "Burnham must reverse Brexit if he wants to remain as PM, top pollster warns",
+          "entradilla": "Exclusive: Professor Sir John Curtice talks to The Independent ’s political editor David Maddox about what to expect in 2027 as he dismisses an early election – and suggests two party leaders could lose their jobs",
+          "enlace": "https://www.independent.co.uk/news/uk/politics/burnham-brexit-curtice-polling-2027-eu-labour-b3105707.html"
         },
         {
-          "titulo": "Great Britain overcome Germany to make first Davis Cup semi-final since 2019",
-          "entradilla": "Patten and Skupski, who will team up together in 2027, won the crucial doubles rubber after Arthur Fery was beaten by Alexander Zverev",
-          "enlace": "https://www.independent.co.uk/sport/tennis/davis-cup-gb-germany-zverev-fery-patten-skupski-b3092271.html"
+          "titulo": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
+          "entradilla": "Nato Secretary-General Mark Rutte criticised Moscow for ‘yet another dangerous incident’",
+          "enlace": "https://www.independent.co.uk/news/world/europe/russia-ukraine-christmas-ceasefire-attack-violations-b3108445.html"
         },
         {
-          "titulo": "Ukraine-Russia war latest: Trump tells Putin to end military aggression in Europe to ‘stop the bloodbath’",
-          "entradilla": "President Trump embraced Putin as a ‘friend’ at a trilateral summit in China, causing concern in Europe",
-          "enlace": "https://www.independent.co.uk/news/world/europe/russia-ukraine-war-live-putin-drones-nuclear-weapons-casualties-b3091880.html"
+          "titulo": "Cop learns kidnapped child she rescued from predator 30 years ago is son’s new partner",
+          "entradilla": "‘I always thought of him over the years,’ says the retired officer who rescued the boy in 1999",
+          "enlace": "https://www.independent.co.uk/news/world/americas/police-rescue-partner-new-york-stephen-johnson-b3108439.html"
         },
         {
-          "titulo": "Andy Burnham faces rebellion on Rosebank as nearly 100 Labour MPs warn against approving",
-          "entradilla": "The decision threatens to become a major political problem for Andy Burnham",
-          "enlace": "https://www.independent.co.uk/news/uk/politics/rosebank-andy-burnham-miatta-fahnbulleh-energy-climate-change-b3092433.html"
+          "titulo": "Ukraine-Russia war latest: UK condemns Kremlin’s ‘reckless actions’ after suspected Russian missile downed over Finland",
+          "entradilla": "Ed Miliband said Britain’s support for Finland and Ukraine will not waver after the airspace violation",
+          "enlace": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html"
         },
         {
-          "titulo": "Boxing chiefs to assess Fury before Joshua fight following schizophrenia comments",
-          "entradilla": "The British Boxing Board of Control said it was ‘fairly confident’ Fury would be cleared to fight",
-          "enlace": "https://www.independent.co.uk/sport/boxing/tyson-fury-schizophrenia-anthony-joshua-fight-b3092441.html"
+          "titulo": "Millie Bobby Brown, 22, gives rare insight into motherhood in Christmas post with her 2 kids",
+          "entradilla": "‘Stranger Things’ star adopted a second child in September with her husband Jake Bongiovi",
+          "enlace": "https://www.independent.co.uk/life-style/millie-bobby-brown-kids-jake-bongiovi-christmas-post-b3108484.html"
         },
         {
-          "titulo": "The top photos of the day by AP's photojournalists",
-          "entradilla": "From front page news to powerful moments you may have missed, this gallery showcases today's top photos, chosen by Associated Press photo editors.",
-          "enlace": "https://www.independent.co.uk/news/associated-press-b3092447.html"
-        },
-        {
-          "titulo": "SpaceX gets approval to deploy 1 million satellites for data centers in space",
-          "entradilla": "The FCC said it was approving SpaceX’s Starmind constellation to help meet rapidly growing demand for AI computing",
-          "enlace": "https://www.independent.co.uk/tech/elon-musk-spacex-data-centre-satellites-b3092444.html"
-        },
-        {
-          "titulo": "I’m finding the best Black Friday deals LIVE – 60+ savings on Asos, iPads and more",
-          "entradilla": "Consider this your ultimate guide to shopping the Black Friday sales",
-          "enlace": "https://www.independent.co.uk/extras/indybest/black-friday/best-black-friday-deals-live-2026-b3091431.html"
-        },
-        {
-          "titulo": "Besiktas vs Hapoel Europa League game interrupted after police clashes over Palestine banner",
-          "entradilla": "The Europa League game between Besiktas and Israel’s Hapoel Beer-Sheva has been suspended for around 30 minutes as police clashed with fans of the Turkish club after they displayed a banner in support of Palestinians",
-          "enlace": "https://www.independent.co.uk/news/besiktas-europa-league-palestine-israel-georgia-b3092445.html"
-        },
-        {
-          "titulo": "Bad round, Mr. President? Trump thanks ‘murderers, drug dealers’ and 2% of Somali-Americans in golf course rage post",
-          "entradilla": "A sleep-deprived Trump rage-posted during his holiday golf outing from Mar-a-Lago after staying up into the wee hours ranting about a New York Times reporter",
-          "enlace": "https://www.independent.co.uk/news/world/americas/us-politics/trump-thanksgiving-journalist-attack-truth-social-b3092020.html"
-        },
-        {
-          "titulo": "Veteran TV anchor makes shock announcement in emotional social media post",
+          "titulo": "Chevy Chase’s wife gives health update after he dropped out of event",
           "entradilla": "",
-          "enlace": "https://www.independent.co.uk/bulletin/culture/tony-aiello-cbs-retirement-new-york-channel-2-b3092440.html"
+          "enlace": "https://www.independent.co.uk/bulletin/news/chevy-chase-heart-health-wife-b3108479.html"
+        },
+        {
+          "titulo": "Pakistan closes Al Jazeera’s Islamabad bureau over regulatory issues",
+          "entradilla": "Pakistan has stopped Al Jazeera from operating its office in the country, citing regulatory issues",
+          "enlace": "https://www.independent.co.uk/news/al-jazeera-pakistan-islamabad-qatar-english-b3108481.html"
+        },
+        {
+          "titulo": "Visa executive working at FIFA World Cup says hotel won't pay for losing $100,000 in jewelry",
+          "entradilla": "A top FIFA executive’s wife who works for Visa Inc. has sued the Marriott hotel chain, saying it refused to return $100,000 in family heirlooms after claiming they were lost during renovations",
+          "enlace": "https://www.independent.co.uk/news/fifa-new-york-florida-massachusetts-b3108480.html"
+        },
+        {
+          "titulo": "Eight secrets to making the best sandwich out of your Christmas leftovers",
+          "entradilla": "Food experts share their secrets to a great Boxing Day sarnie",
+          "enlace": "https://www.independent.co.uk/life-style/food-and-drink/christmas-leftovers-recipes-sandwich-ideas-b3108475.html"
+        },
+        {
+          "titulo": "Three easy recipes to help use up your Christmas leftovers",
+          "entradilla": "Here’s what to do if you can’t bear the idea of repeating your Christmas lunch for days",
+          "enlace": "https://www.independent.co.uk/life-style/food-and-drink/christmas-leftovers-easy-recipes-turkey-b3108474.html"
+        },
+        {
+          "titulo": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+          "entradilla": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
+          "enlace": "https://www.independent.co.uk/news/cuba-trinidad-and-tobago-trinidad-havana-donald-trump-b3108473.html"
         }
       ],
       "analisis": {
-        "resumen": "- Una guía explica quién puede recibir el bono navideño del DWP y cuándo llegará.\n- Trump pide a Putin que termine la agresión militar en Europa; otra noticia recoge un mensaje airado del presidente publicado durante una jornada de golf.\n- Casi 100 diputados laboristas advierten contra la aprobación de Rosebank, en una posible rebelión frente a Andy Burnham.\n- Un partido de la Europa League se reanudó tras choques policiales por una pancarta sobre Palestina; Gran Bretaña alcanzó las semifinales de la Copa Davis y se evaluará a Fury antes de su combate con Joshua.\n- SpaceX obtiene autorización para desplegar satélites; la portada también incluye ofertas de Black Friday, una galería fotográfica y el anuncio de un presentador de televisión.",
-        "populismo": 43,
-        "motivo_populismo": "Aunque predominan los titulares informativos, aparecen expresiones emocionalmente cargadas o sensacionalistas como «stop the bloodbath», «rage post», «rebellion» y «shock announcement», además del tono burlón de «Bad round, Mr. President?».",
-        "sesgo": "La selección combina información de servicio, política, deporte y consumo, con atención a conflictos y controversias. La redacción sobre el mensaje de Trump adopta un tono especialmente crítico y burlón, mientras que otros asuntos se presentan de forma más descriptiva."
+        "resumen": "- **Guerra y seguridad:** la OTAN promete reforzar sus defensas orientales tras el derribo sobre Finlandia de un supuesto misil ruso; el Reino Unido condena las acciones «temerarias» del Kremlin.\n- **Política británica:** el encuestador John Curtice advierte de que Burnham debe revertir el Brexit si quiere seguir como primer ministro, y descarta elecciones anticipadas.\n- **Internacional:** Pakistán cierra la oficina de Al Jazeera en Islamabad, y Trinidad y Tobago retira diplomáticos de Cuba por temor a una intervención militar de EE. UU.\n- **Sociedad, famosos y deporte:** una policía descubre que el niño que rescató hace 30 años es pareja de su hijo; hay noticias sobre Millie Bobby Brown y Chevy Chase, un pleito por joyas perdidas en un hotel y la clasificación de los Chicago Bears.\n- **Navidad:** consejos y recetas para aprovechar las sobras.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayoritariamente informativo y atribuye las afirmaciones a sus fuentes, con solo algunos rasgos llamativos como «must reverse Brexit», «from predator» o «Eight secrets», sin apelaciones al pueblo frente a las élites ni enfrentamiento «nosotros contra ellos».",
+        "sesgo": "No se aprecia un sesgo político claro: se combinan información internacional, política, entretenimiento y estilo de vida. El titular sobre el Brexit, presentado como exclusiva, destaca la opinión de un experto en términos tajantes, pero por sí solo no basta para deducir una línea editorial."
       }
     },
     {
@@ -192,144 +192,78 @@
       "web": "https://www.dailymail.co.uk",
       "noticias": [
         {
-          "titulo": "Tom Hardy appears happy to be back on the set of MobLand after months of speculation surrounding his future on the show",
-          "entradilla": "Tom Hardy looked delighted to be back on the set of MobLand following months of uncertainty over whether he would return to the gangster drama.",
-          "enlace": "https://www.dailymail.com/tvshowbiz/article-16323849/Tom-Hardy-appears-happy-set-MobLand-months-speculation-surrounding-future-show.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Is Harry here to stay? Duke of Sussex switches his country of residence from US to UK months after shock return with family",
+          "entradilla": "The Duke of Sussex, 42, has updated his personal details for eco-friendly travel firm Travalyst, lodged with the government's official register of businesses, Companies House.",
+          "enlace": "https://www.dailymail.com/news/article-16390567/Harry-switches-country-origin-US-UK.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "'The only regret is that I lived and they didn't': Tragic father recalls waking up from four-week coma and learning his girlfriend and two children were killed in fire sparked by e-bike explosion",
-          "entradilla": "Scott Peden, 30, from Cambridge, lost his partner Gemma, 31, and their children Lilly, eight, and Oliver, four, during a blaze caused by an e-bike battery he had bought online.",
-          "enlace": "https://www.dailymail.com/news/article-16323875/regret-father-coma-girlfriend-children-killed-fire-e-bike.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Well-rested Andy Burnham 'living his best life watching Everton' while Louise Haigh 'does the hard yards', say allies of PM's deputy in explosive claims that threaten a rift in Labour",
+          "entradilla": "Allies of Louise Haigh, the First Secretary of State, have swiped at the Prime Minister for 'sleeping eight hours a night' and enjoying football matches while in office.",
+          "enlace": "https://www.dailymail.com/news/article-16390733/Well-rested-Andy-Burnham-living-best-life-watching-Everton-Louise-Haigh-does-hard-yards-claim-allies-PMs-deputy-latest-Labour-psychodrama.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "Husband who admitted drugging and raping his wife over 20 years told jurors he feels 'guilt and shame for the pain I've caused'",
-          "entradilla": "A husband who drugged and raped his wife today told jurors he feels 'guilt and shame for the pain I've caused'.",
-          "enlace": "https://www.dailymail.com/news/article-16323781/Husband-admitted-drugging-raping-wife-20-years-told-jurors-feels-guilt-shame-pain-Ive-caused.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Grandmother, 79, is fined £150 for littering after tissue falls out of her pocket as she tries to give change to rough sleeper",
+          "entradilla": "Margaret Little, 79, said she was 'full of a cold' when she went into Manchester city centre earlier this month to exchange a purchase, so she had a pocket stuffed with tissues.",
+          "enlace": "https://www.dailymail.com/news/article-16390967/Grandmother-fined-littering-tissue-pocket-change-rough-sleeper.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "'Tiger mum' accused of stealing £5m from top sixth-form college 'went on jewellery shopping spree when she learned her husband was having an affair'",
-          "entradilla": "Self-styled 'Tiger Mum' Yasmin Sarwar, 45, and her then-husband Nadeem, 50, set up Cardiff Sixth Form College as a charity before allegedly using it as a 'piggy bank' to fund their 'lavish lifestyle'.",
-          "enlace": "https://www.dailymail.com/news/article-16324289/Tiger-mum-stole-5m-Britains-sixth-form-college-hyper-focused-work-deal-finances-court-hears.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "The ultimate Hollywood cowboy who never used ten words when one would do - and kept his last bullet to take a shot at woke, liberal America",
+          "entradilla": "If any anecdote epitomised Clint Eastwood's un-PC approach, it was his response to Marlon Brando's decision to appoint an activist to turn down his Oscar at the 1973 Academy Awards.",
+          "enlace": "https://www.dailymail.com/news/article-16390435/Death-Hollywood-colossus-Clint-Eastwood-winner-four-Oscars-father-eight-children-six-different-women-passes-aged-96.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "Bank of England reveals cost of the mortgage shock for 6.5M homeowners",
-          "entradilla": "Homeowners face an average hike to their monthly payments of £100 - costing them £1,200 per year, but some will pay much more.",
-          "enlace": "https://www.dailymail.com/money/markets/article-16323965/Mortgage-shock-looms-6-5m-borrowers-Bank-England-warns-100-month-hit-fixed-deals-end.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Cambridge University's chancellor and vice-chancellor must BOTH quit over saga, students demand",
+          "entradilla": "Lord Smith of Finsbury has been asked to step down as chencellor by the University Council, led by the vice-chancellor, following allegations of misconduct.",
+          "enlace": "https://www.dailymail.com/news/article-16389645/Cambridge-Universitys-chancellor-vice-chancellor-quit-students.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "Spruce up Christmas with a real tree: Alan Titchmarsh says using artificial ones is bad for the environment",
-          "entradilla": "It can be an annual dilemma: whether to choose a fake or a real Christmas tree. But anyone concerned about environmental issues should choose a real one, says Alan Titchmarsh.",
-          "enlace": "https://www.dailymail.com/news/article-16324217/Spruce-Christmas-real-tree-Alan-Titchmarsh-says-using-artificial-ones-bad-environment.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Ex-Armed Forces Minister Al Carns reveals all his military medals have been stolen in home burglary as he urges thieves to 'hand them back'",
+          "entradilla": "Former Armed Forces Minister and Royal Marines Commando Al Carns revealed on social media this his military medals have been stolen in a home burglary.",
+          "enlace": "https://www.dailymail.com/news/article-16391163/Al-Carns-reveals-military-medals-stolen-home-burglary.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "Channel 4 brings Huw Edwards back to television screens: Disgraced presenter features in documentary after conviction for possessing child pornography",
-          "entradilla": "The broadcaster has revealed a one-off special which follows the disgraced newsreader in the aftermath of his trial and fall from grace and appears to give him a platform.",
-          "enlace": "https://www.dailymail.com/tvshowbiz/article-16324107/Channel-4-brings-Huw-Edwards-television-screens-Disgraced-presenter-features-documentary-conviction-possessing-child-pornography.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Moment masseur who sexually assaulted 17 women before he was snared by his own Strava runs away from one of his victims after attacking her on night-time walk",
+          "entradilla": "Steven Cafferky, 42, had been out on a 42-mile walk through Blackpool and Lytham to celebrate his 42nd birthday in the early hours of January 12.",
+          "enlace": "https://www.dailymail.com/news/article-16390465/predator-masseur-caught-stalking-woman-Strava.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "Seething Trump in Thanksgiving meltdown as he launches 1am tirade at 'lowlife' New York Times reporter",
-          "entradilla": "Donald Trump started Thanksgiving Day by melting down in the middle of the night at a New York Times reporter he called a 'lowlife'.",
-          "enlace": "https://www.dailymail.com/news/article-16324365/Trump-Thanksgiving-meltdown-rages-lowlife-New-York-Times-reporter-1am-rant.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Pupils could be banned from singing Christmas carols under SNP plans to curb 'worship' in non-religious state schools",
+          "entradilla": "The Scottish National Party (SNP) is proposing to ban Christian songs praising Jesus and replace assemblies with 'acts of silent reflection or mindfulness', which are more 'inclusive'.",
+          "enlace": "https://www.dailymail.com/news/article-16390601/Schoolchildren-threat-Christmas-carol-ban-curb-worship-Scottish.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "Net migration hits lowest level for three decades as changes made by Tories kick in",
-          "entradilla": "The number of people arriving in Britain minus the number leaving was estimated at 77,000 in the year to June 2026, according to the Office for National Statistics.",
-          "enlace": "https://www.dailymail.com/news/article-16323847/Net-migration-hits-lowest-level-outside-Covid-pandemic-1997-245-000-Brits-leave-UK.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Mother of Henry Nowak's killer loses initial bid to challenge deportation to India after being freed from prison under Labour's early release scheme",
+          "entradilla": "Kiran Kaur, 53, still has further opportunities to appeal against the Home Office's plan to remove her on January 9, it is understood.",
+          "enlace": "https://www.dailymail.com/news/article-16391073/Mother-Henry-Nowaks-killer-loses-initial-bid-challenge-deportation-India-freed-prison-Labours-early-release-scheme.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "What's the healthiest pizza? Experts reveal the surprising fibre-boost in a slice of Domino's - and whether posh sourdough is any better than a greasy Pizza Hut pie",
-          "entradilla": "Here, experts analyse the nutrition of a simple margherita pizzas from the UK's most loved chains - and reveal the choices with surprisingly few calories",
-          "enlace": "https://www.dailymail.com/health/article-16318223/healthiest-pizza-sourdough-franca-manca.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Furious residents demand half-built luxury estate of unfinished £475,000 homes be bulldozed after being left to rot for 16 years",
+          "entradilla": "The troubled Blossom Way estate in Bromyard, Herefordshire, has been plagued by delays since planning permission was first granted 20 years ago.",
+          "enlace": "https://www.dailymail.com/news/article-16390573/residents-demand-luxury-estate-unfinished-homes-bulldozed.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "The chicest accessory is your plus one! Dua Lipa and Callum Turner and Kate and William crowned best dressed couples of the year by Vogue",
-          "entradilla": "The Prince and Princess of Wales and Dua Lipa and Callum Turner have something very stylish in common.",
-          "enlace": "https://www.dailymail.com/news/royals/article-16324011/The-chicest-accessory-plus-one-Dua-Lipa-Callum-Turner-Kate-William-crowned-best-dressed-couples-year-Vogue.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "The imam who stole Christmas: Preacher at Rotherham mosque tells followers advent calendars, festive jumpers and even saying 'Merry Christmas' are banned, as he mocks Jesus and calls Christianity 'stupid'",
+          "entradilla": "Rashed al-Madani told followers at a Rotherham mosque that engaging in Christmas activites was forbidden, and even wishing someone 'Happy New Year' is prohibited under Islam.",
+          "enlace": "https://www.dailymail.com/news/article-16388517/The-imam-stole-Christmas-Preacher-Rotherham-mosque-tells-followers-advent-calendars-festive-jumpers-saying-Merry-Christmas-banned-mocks-Jesus-calls-Christianity-stupid.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         },
         {
-          "titulo": "This one disturbing detail revealed in court made me suspect that Sonia Exelby's murderer Dwain Hall had killed before, JACK HARDY tells CAROLINE CHEETHAM in subscriber-only Crime Desk QA",
-          "entradilla": "Hardy spent weeks in Florida and Ohio interviewing people close to sadist killer Dwain Hall, and sat through every day of his murder trial in Marion County.",
-          "enlace": "https://www.dailymail.com/crime-desk/article-16324413/sonia-exelby-murderer-dwain-hall-killed-jack-hardy-crime-desk.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+          "titulo": "Historic Black Boy figure to be moved from town's clock tower after 250 years and placed inside so it is 'no longer on public display'",
+          "entradilla": "A historic statue of a black boy is set to be removed from a clock tower in Stroud, Gloucestershire, after 250 years amid concerns the figure is 'traumatic for people of colour'.",
+          "enlace": "https://www.dailymail.com/news/article-16390899/Historic-Black-Boy-figure-clock-tower-250-years.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
         }
       ],
       "analisis": {
-        "resumen": "- Un padre relata la muerte de su pareja y sus dos hijos en un incendio causado por la batería de una bicicleta eléctrica; otro hombre declara ante un jurado tras admitir que drogó y violó a su esposa.\n- Una mujer está acusada de sustraer cinco millones de libras de una institución educativa; otra noticia aborda un juicio por asesinato.\n- El Banco de Inglaterra calcula una subida media de 100 libras mensuales en las hipotecas; la migración neta cae a 77.000 personas.\n- La portada destaca un ataque verbal de Donald Trump contra un periodista y el regreso de Huw Edwards a televisión en un documental.\n- Incluye noticias sobre Tom Hardy, parejas mejor vestidas, nutrición de pizzas y árboles de Navidad.",
-        "populismo": 60,
-        "motivo_populismo": "Abundan expresiones sensacionalistas y descalificadoras, como «trágico», «detalle perturbador», «desacreditado» y «arrebato furioso», aunque hay pocas apelaciones explícitas al pueblo contra las élites.",
-        "sesgo": "La selección favorece los sucesos violentos, la vida privada y el espectáculo, con una redacción a menudo emocional. En política, atribuye la caída de la migración a cambios de los conservadores y presenta la reacción de Trump en términos despectivos."
+        "resumen": "- **Royals y celebridades:** el duque de Sussex cambia su país de residencia de EE. UU. a Reino Unido en un registro oficial de empresas; además, se publica una semblanza de Clint Eastwood centrada en su postura contra la América «woke» y progresista.\n- **Política:** aliados de Louise Haigh critican al primer ministro, Andy Burnham, lo que según el titular amenaza con dividir al laborismo; el exministro Al Carns denuncia el robo de sus medallas militares.\n- **Religión y tradiciones:** un plan del SNP podría vetar los villancicos en escuelas no religiosas, un imán de Rotherham rechaza las celebraciones navideñas y una figura histórica de un niño negro será retirada de la vista pública en Stroud.\n- **Sucesos y justicia:** un masajista que agredió sexualmente a 17 mujeres y el proceso de deportación de la madre del asesino de Henry Nowak, excarcelada anticipadamente.\n- **Sociedad:** multa de 150 libras a una anciana por un pañuelo caído, vecinos que piden demoler una urbanización inacabada y estudiantes de Cambridge que exigen la dimisión de sus dos máximos responsables.",
+        "populismo": 58,
+        "motivo_populismo": "Abundan las expresiones emocionales y de confrontación («The imam who stole Christmas», «explosive claims», «Furious residents», «left to rot», «woke, liberal America») y los agravios contra autoridades o instituciones, aunque varios titulares son básicamente informativos y apenas hay apelaciones explícitas al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque conservador y crítico con el laborismo, el SNP y las posturas consideradas «woke», con insistencia en amenazas a las tradiciones cristianas y británicas (villancicos, Navidad, una figura histórica). La selección y la redacción favorecen la indignación, por ejemplo al destacar a un imán concreto o vincular una deportación al plan de excarcelación «laborista»."
       }
     },
     {
       "nombre": "Daily Mirror",
       "web": "https://www.mirror.co.uk",
-      "noticias": [
-        {
-          "titulo": "I’m A Celebrity LIVE: Dec speaks out on AJ and Mariella race row with controversial take",
-          "entradilla": "It’s been dramatic in the jungle so far, with feuds and rows aplenty! Follow along for all the reaction from the ground in Australia with Associate Editor Tom Bryant and our team of I’m A Celeb at home",
-          "enlace": "https://www.mirror.co.uk/tv/tv-news/im-a-celebrity-2026-tonight-37914775"
-        },
-        {
-          "titulo": "Tube strikes live: London Underground commuters face difficult rush hour with all lines impacted",
-          "entradilla": "Tube strikes are impacting people on the London Underground following action by members of the Rail, Maritime and Transport union (RMT) - but TfL says more drivers are working than expected",
-          "enlace": "https://www.mirror.co.uk/news/uk-news/tube-strikes-today-tfl-underground-37916359"
-        },
-        {
-          "titulo": "Tommy Robinson's ex-wife Jenna Lennon, avoids jail after failing to provide records for £400k loan",
-          "entradilla": "Jenna Lennon, 41, who was married to Tommy Robinson, has been spared a prison sentence after she pleaded guilty to one charge of failing to deliver records for her company Hope & Pride",
-          "enlace": "https://www.mirror.co.uk/news/uk-news/tommy-robinson-ex-jail-loan-37920291"
-        },
-        {
-          "titulo": "Nigel Farage's 'insurance policy' admission exposes Reform election panic",
-          "entradilla": "Nigel Farage, accused this week of misreading the mood of the nation as he launched a campaign to defend Brexit, insisted Keep Britain Out isn't about right-wing warfare",
-          "enlace": "https://www.mirror.co.uk/news/politics/sense-check-mirror-farage-reform-37919064"
-        },
-        {
-          "titulo": "20 things that ruin group holidays - and how to fix them",
-          "entradilla": "Rows over who pays for what, washing-up duties and what activities to do are among the biggest causes of friction on group holidays - but a few ground rules can help keep the peace.",
-          "enlace": "https://www.mirror.co.uk/news/uk-news/20-things-ruin-group-holidays-37918444"
-        },
-        {
-          "titulo": "UK's 30 favourite smells ranked – from freshly baked bread to petrol",
-          "entradilla": "Discover which smells satisfy Brits the most - and some of the more divisive choices.",
-          "enlace": "https://www.mirror.co.uk/news/weird-news/uks-30-favourite-smells-ranked-37918381"
-        },
-        {
-          "titulo": "Strongman brothers haul 13-tonne truck through London street in latest stunt",
-          "entradilla": "Britain's strongest brothers Tom and Luke Stoltman dragged a 13-tonne Currys delivery lorry through a street near Wembley Stadium",
-          "enlace": "https://www.mirror.co.uk/news/uk-news/strongman-brothers-haul-13-tonne-37918315"
-        },
-        {
-          "titulo": "Mother ‘utterly broken’ after son, 21, dies after being found injured in hospital car park",
-          "entradilla": "Reece Massie, 21, died after he was discovered in the early hours of Sunday in a hospital car park. A 25-year-old man has been arrested and charged in connection with his death",
-          "enlace": "https://www.mirror.co.uk/news/uk-news/man-dies-car-park-dundee-37920224"
-        },
-        {
-          "titulo": "One in five Brits change winter diet to boost vitamin D",
-          "entradilla": "Brits are turning to eggs, oily fish and fortified cereals to boost their vitamin D levels during the winter months, when sunlight is in short supply.",
-          "enlace": "https://www.mirror.co.uk/news/health/one-five-brits-change-winter-37918234"
-        },
-        {
-          "titulo": "Biggest job hunting mistakes revealed - and number 5 will shock you",
-          "entradilla": "More than two thirds of adults say a mistake has cost them a job opportunity – here are the top job hunting mistakes to avoid",
-          "enlace": "https://www.mirror.co.uk/news/uk-news/biggest-job-hunting-mistakes-revealed-37918490"
-        },
-        {
-          "titulo": "Princess Kate discovers the healing power of art as she tries her hand at charcoal drawing",
-          "entradilla": "Catherine, the Princess of Wales, was pictured at the Hugo Burge Foundation, near Greenlaw in Berwickshire where, during her solo visit, she took part in an artistic workshop",
-          "enlace": "https://www.mirror.co.uk/news/royals/kate-middleton-art-class-scotland-37920158"
-        },
-        {
-          "titulo": "More than 130 children involved in 'unprecedented' court cases linked to UK religious sect",
-          "entradilla": "The family courts are dealing with more than 60 cases linked to the children, who are connected to the Ahmadi Religion of Peace and Light (AROPL) which were raided by police in April",
-          "enlace": "https://www.mirror.co.uk/news/uk-news/ahmadi-religion-peace-and-light-37918991"
-        }
-      ],
-      "analisis": {
-        "resumen": "- El programa «I’m A Celebrity» centra la atención por sus discusiones y la polémica racial entre dos participantes.\n- Las huelgas del metro de Londres afectan a todas las líneas durante la hora punta.\n- Jenna Lennon evita la cárcel tras admitir que no entregó documentación de su empresa.\n- La portada aborda las declaraciones de Nigel Farage y más de 60 casos judiciales relacionados con niños vinculados a una secta religiosa.\n- También destacan un fallecimiento investigado, la visita artística de la princesa Kate y noticias de estilo de vida y curiosidades.",
-        "populismo": 35,
-        "motivo_populismo": "Hay lenguaje emocional y sensacionalista, como «pánico electoral», «totalmente destrozada» y «el número 5 te sorprenderá», aunque apenas se recurre al enfrentamiento entre pueblo y élites.",
-        "sesgo": "La selección combina entretenimiento y sucesos con política, dando prioridad a conflictos y asuntos de interés humano. En política, el titular sobre Farage presenta sus declaraciones desde un enfoque crítico."
-      }
+      "noticias": [],
+      "analisis": null
     }
   ]
 }

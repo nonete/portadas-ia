@@ -1,39 +1,39 @@
 {
   "pais": "Egipto",
-  "fecha": "2026-11-25",
+  "fecha": "2026-12-25",
   "turno": 14,
-  "generado": "25/11/2026 22:02",
-  "modelo": "gpt-6.1-terra",
+  "generado": "25/12/2026 23:02",
+  "modelo": "Claude Sonnet",
   "general": {
-    "temas": "El incendio de la carretera de Al Warraq domina las portadas de Youm7, Akhbar El-Yom y Al-Shorouk, con noticias sobre las víctimas, la atención sanitaria y la investigación de sus causas. También se repite el desmentido del Ministerio de Transporte sobre una posible causa del fuego. Solo Mada Masr destaca la detención de periodistas y el cierre de su propio medio.",
-    "crispacion": 42,
-    "motivo_crispacion": "La tensión política se concentra en Mada Masr, con la detención de periodistas, el cierre del medio y el desacuerdo de la oposición con la autorización parlamentaria para apoyar militarmente a Arabia Saudí. También aparece el conflicto en los territorios palestinos, que afecta a los agricultores. El incendio de Al Warraq genera alarma y motivó una investigación, aunque su cobertura se centra en las víctimas y la respuesta institucional. Otras noticias informativas y de entretenimiento moderan la crispación del conjunto."
+    "temas": "Se repiten el duelo por Mohamed Mounir (Youm7, Akhbar El-Yom y Mada Masr), el fútbol, sobre todo Al Ahly y Zamalek, el programa de transformación económica (Akhbar El-Yom, Al-Shorouk y Mada Masr), la entrevista al papa Tawadros II (Youm7 y Al-Shorouk), Sudán (Youm7 y Akhbar El-Yom) y la condena de los ataques contra Kuwait (Akhbar El-Yom y Al-Shorouk). Solo Mada Masr destaca el posible recorte del peso del pan subvencionado.",
+    "crispacion": 35,
+    "motivo_crispacion": "La tensión interna es moderada y procede sobre todo de Mada Masr, que cuestiona al Gobierno por los datos de pobreza y el posible recorte del pan subvencionado, con advertencias de los panaderos sobre el malestar social. Se suman las exigencias de plazos para el plan económico y los recuerdos de 2013. En el exterior preocupan Kuwait, Ormuz, Sudán y Gaza. Compensan el clima el duelo por Mounir, el fútbol, la cultura y numerosas noticias de servicios."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "El incendio de la carretera de Al Warraq exige mucho más que condolencias. Pienso en las familias de las víctimas y en quienes siguen heridos: necesitan atención y apoyo sostenidos. Celebro que los hospitales universitarios hayan elevado su preparación, pero la sanidad pública debe contar siempre con los recursos necesarios, no solo en las emergencias. La investigación anunciada debe esclarecer las causas sin anticipar conclusiones.\n\nTambién me preocupa el cierre de Mada Masr y la detención de su directora. Una prensa libre permite a la clase trabajadora conocer y discutir las decisiones que afectan a su vida.\n\nDesde una perspectiva de clase, defiendo que la seguridad, la salud y la información no se subordinen al beneficio del gran capital. Necesitamos servicios públicos fuertes y propiedad colectiva de los recursos esenciales, bajo control democrático."
+      "texto": "Mientras las portadas se llenan de fichajes y programas de televisión, lo decisivo está en el pan. Según Mada Masr, el Ministerio de Suministro ensaya reducir la hogaza subvencionada de 90 a 70 gramos, al mismo precio, aunque también se ha publicado que el ministerio asegura que peso y precio se mantienen. Que lo aclare, porque veinte gramos menos serían un recorte directo en la mesa obrera. La austeridad casi nunca se presenta con su nombre: se llama ajuste, eficiencia o transformación.\n\nY se nos habla de un programa de transformación económica cuyos frutos, como advierte Lamis El Hadidi, no pueden hacerse esperar hasta 2030. Productividad, inversión, exportación: bien, pero ¿para quién? Sin salarios dignos, pan garantizado, sanidad pública fuerte y control de los trabajadores sobre la riqueza que producen, el crecimiento engorda al capital y deja a la mayoría haciendo cola. El pan es un derecho."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "El incendio de Al Warraq deja muerte, heridas y familias que necesitan apoyo. Me uno a su dolor y espero una investigación rigurosa: no sabemos aún qué causó el desastre. La atención médica y las ayudas son necesarias, pero no deberían depender de la magnanimidad de quienes gobiernan. Defiendo que vecinos, trabajadores sanitarios y afectados puedan organizarse y participar en las decisiones que afectan a sus vidas.\n\nTambién me preocupa la detención de la directora de Mada Masr y la orden de cierre del medio. Una prensa sometida a licencias y castigos difícilmente puede vigilar al poder. La libertad de informar nos pertenece a todos, no la conceden los gobiernos. Y el aval parlamentario al apoyo militar a Arabia Saudí me recuerda que los partidos y las jerarquías pueden concentrar decisiones enormes lejos de quienes soportarán sus consecuencias. Prefiero la autogestión y el apoyo mutuo a cualquier obediencia impuesta."
+      "texto": "El Ministerio de Abastecimiento asegura que el pan subvencionado mantiene su peso y su precio. A la vez, según Mada Masr, estudia rebajarlo de 90 a 70 gramos. El precio seguiría igual; el hambre, no. Y mientras, un programa de transformación económica invita a mirar a 2030. El Estado siempre pide paciencia a quien menos puede esperar, y decide sobre su mesa sin sentarse en ella.\n\n¿La alternativa? No es otro ministro ni otro partido. Es que panaderos y vecinos gestionen juntos el pan, con las cuentas abiertas y voz para quien lo come. ¿Utopía? Al-Masry Al-Youm recuerda hoy a la doctora Moamena Kamel, su labor voluntaria ante la falta de sangre y su aporte para llevar suero de rehidratación a cientos de miles de niños. Ahí hay una pista: la solidaridad organizada sostiene vidas. Merece mandar, no solo remendar."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "El incendio de Al Warraq exige, ante todo, solidaridad con las víctimas y atención a los heridos. También exige una investigación independiente: no sabemos aún qué lo causó y sería irresponsable atribuir culpas antes de conocer los hechos. Un Estado limitado no es un Estado indiferente; debe cumplir bien sus funciones esenciales y rendir cuentas por ellas.\n\nMe preocupa, además, el cierre ordenado de Mada Masr y la detención de su directora tras una condena relacionada con la falta de licencia. La libertad de prensa no debería depender de un permiso que pueda silenciar a un medio. Para mí, una sociedad libre necesita ciudadanos informados, empresas que puedan competir y personas responsables de sus decisiones. Impuestos bajos y reglas claras dejan más recursos en manos de quienes trabajan, ahorran e invierten, sin renunciar a la justicia ni a la seguridad."
+      "texto": "Hoy me quedo con el pan. Según Mada Masr, el Ministerio de Suministro estudia reducir la hogaza subvencionada de 90 a 70 gramos, mientras la cartera asegura que peso y precio se mantienen. Como liberal, quiero menos gasto público, pero con transparencia: encoger el pan sería un recorte disfrazado. Mejor dar ayuda directa en dinero a quien la necesita, dejar competir a las panaderías y que cada familia decida qué comprar. Tratar al ciudadano como adulto empieza por decirle la verdad.\n\nLo mismo vale para el programa de transformación económica. Aumentar la productividad, la inversión y las exportaciones suena bien, pero exige plazos verificables y, sobre todo, un Estado que estorbe menos al que emprende. Y suscribo la idea del editor Ibrahim El-Moallem: sin libertades no hay renacimiento cultural. Añado que tampoco prosperidad duradera. La creatividad, como el comercio, florece cuando no hace falta pedir permiso."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "La tragedia de Al Warraq exige algo más que condolencias. Pienso en las familias de los fallecidos y en los heridos: proteger a los egipcios es la primera obligación del Estado. Quiero una investigación rigurosa, sin anticipar causas, y responsabilidades claras si se demuestra negligencia. La seguridad nacional empieza también en nuestras carreteras y hospitales.\n\nMe inquieta, además, la autorización parlamentaria para apoyar militarmente a Arabia Saudí. Respetar a un país aliado no significa entregar un cheque en blanco: cualquier intervención debe servir a los intereses de Egipto y estar sometida a control. La soberanía no se declama; se ejerce. Por eso tampoco celebro el cierre de Mada Masr: un Estado fuerte puede exigir el cumplimiento de la ley sin temer el escrutinio. Nuestra nación necesita instituciones responsables, familias protegidas y una prensa capaz de hacer preguntas, no élites que pidan confianza sin rendir cuentas."
+      "texto": "Leo la prensa egipcia y confirmo que una nación empieza por sus fronteras y su mesa. Sudán y Etiopía llevan su crisis fronteriza al Consejo de Seguridad, la Liga Árabe teme que la guerra sudanesa se vuelva regional, Kuwait sufre ataques y hay petroleros ardiendo junto a Ormuz. Quien todavía crea que el control de fronteras y un ejército fuerte son obsesiones de nostálgicos no está mirando el mapa. Los comunicados de condena no protegen a nadie.\n\nPero la soberanía también se amasa. Según Mada Masr, el Ministerio de Suministro estudia reducir el pan subvencionado de 90 a 70 gramos, mientras se anuncia que su peso se mantiene. Que las élites aclaren qué pretenden. Y que recuerden algo elemental: un pueblo que despide en masa a su cantor en Asuán conserva alma e identidad. No le racionen además el pan."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "La tragedia de Al Warraq exige algo más que condolencias. Celebro la movilización de hospitales y equipos de asistencia, pero creo que el Estado también debe garantizar una investigación rigurosa y pública. No conocemos aún las causas, y sería irresponsable adelantarlas. Cuando se esclarezcan, habrá que corregir las fallas que se detecten, con medidas realistas y evaluables, y acompañar a las familias afectadas.\n\nTambién me preocupa el cierre ordenado de Mada Masr y la detención de su directora tras la sentencia por operar sin licencia. Una democracia necesita reglas para los medios, pero también garantías efectivas para la defensa y una prensa capaz de fiscalizar al poder. Espero que los recursos judiciales permitan examinar el caso con todas las garantías. La seguridad y las libertades no compiten: unas instituciones confiables deben proteger ambas."
+      "texto": "Como demócrata de centro, quiero que el programa de transformación económica de Egipto salga bien: producir, invertir y exportar más es imprescindible. Pero un horizonte sin etapas verificables pide demasiada fe. Lamis el-Hadidi acierta al reclamar plazos: no se puede decir al ciudadano que espere hasta 2030 para notar la mejora. Y el pan importa. Según Mada Masr, se estudia reducir la hogaza subvencionada de 90 a 70 gramos, mientras el Ministerio de Abastecimiento asegura que peso y precio se mantienen. Toca aclararlo sin ambigüedades. Reformar los subsidios puede ser razonable; hacerlo sin transparencia ni compensación, no.\n\nLa confianza se construye publicando datos a tiempo, escuchando a panaderos y consumidores y rindiendo cuentas. También con libertades: Ibrahim al-Moallem recuerda que sin ellas no hay renacimiento cultural. Yo añadiría que tampoco hay consenso duradero."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://www.almasryalyoum.com",
       "noticias": [
         {
-          "titulo": "«لماذا توليتم المسؤولية؟».. رسائل نارية من نادر السيد إلى مجلس الزمالك",
-          "entradilla": "أشاد نادر السيد نجم الكرة المصرية السابق، بلاعبي الفريق الأول للكرة بنادي الزمالك، مؤكدًا أنهم يقدمون كل ما لديهم من أجل الجمهور، ويتحملون المسؤولية رغم الظروف الصعبة التي يمر بها...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419710"
+          "titulo": "ليفربول يستقر على صفقات يناير",
+          "entradilla": "أفادت تقارير صحفية أن نادي ليفربول الإنجليزي، استقر على الصفقات التي يستهدف التعاقد معها خلال فترة الإنتقالات الشتوية القادمة.ووفقاً لما ذكرته صحيفة \"ميرور\" البريطانية، فإن المدرب...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448195"
         },
         {
-          "titulo": "«رفض نزوله التدريب»… إبراهيم فايق يكشف غضب وائل جمعة ضد نجم الأهلي",
-          "entradilla": "كشف الإعلامي إبراهيم فايق، عن انفعال وغضب وائل جمعة مدير الكرة بالنادي الأهلي، اتجاه اللاعبين بعد الخسارة أمام بيراميدز بهدفين دون رد في الدوري الممتاز.وقال إبراهيم فايق في برنامجه...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419709"
+          "titulo": "«واجهت أزمة نقص الدم وأسهمت في توفير محلول الجفاف لمئات الآلاف من الأطفال».. حكاية الدكتورة مؤمنة كامل مع العمل التطوعي",
+          "entradilla": "حين كانت الدكتورة مؤمنة كامل تتولى مسؤولية بنك الدم بكلية الطب، واجهت واحدة من أصعب الأزمات التي قد تواجه طبيبًا، إذ عانى البنك نقصًا حادًا في مخزونه من مختلف فصائل الدم، ما حال دو...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448194"
         },
         {
-          "titulo": "عبد الله مجدي الهواري: والدي راجل برنس وعمل نفسه بنفسه.. وعايز أخرج من قوقعة الحج والحاجة",
-          "entradilla": "تحدث عبد الله مجدي الهواري، عن علاقته بوالديه، معربا عن اعتزازه الشديد بهما، ومؤكدا حرصه على دعمهما والوقوف بجانبهما دائما، إلى جانب رغبته في التركيز على عمله ومستقبله.وقال عبد الل...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419708"
+          "titulo": "بسبب أولوية المرور.. كشف ملابسات فيديو لمشاجرة بين 6 طلاب أمام مدرسة في المنوفية",
+          "entradilla": "كشفت أجهزة وزارة الداخلية ملابسات مقطع فيديو جرى تداوله عبر مواقع التواصل الاجتماعي، وثق مشاجرة عنيفة بين عدد من الطلاب أمام إحدى المدارس بمحافظة المنوفية، ظهر خلالها المشاركون وهم...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448193"
         },
         {
-          "titulo": "تبدأ يوم خميس إجازة 3 أيام متواصلة.. موعد أول عطلة رسمية للموظفين والطلاب في مصر",
-          "entradilla": "تبدأ يوم خميس إجازة 3 أيام متواصلة خلال موعد أول عطلة رسمية للموظفين والطلاب، حيث يترقب الموظفون والطلاب في مصر موعد أول إجازة رسمية خلال العام الجديد 2027، بالتزامن مع اقتراب بداي...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419707"
+          "titulo": "«خبراء الضرائب»: قانون المحاسبة والمراجعة «منتهي الصلاحية»",
+          "entradilla": "رحبت جمعية خبراء الضرائب المصرية بدعوة الدكتور حسين عيسى، نائب رئيس مجلس الوزراء للشؤون الاقتصادية، إلى إصدار قانون مستقل ينظم مهنة المحاسبة والمراجعة.أكدت الجمعية أن تطوير المهنة...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448192"
         },
         {
-          "titulo": "زاد الأئمة والخطباء.. وزارة الأوقاف تعلن موضوع خطبة الجمعة القادمة 27 نوفمبر 2026 عن التسامح pdf",
-          "entradilla": "أعلنت وزارة الأوقاف المصرية موضوع خطبة الجمعة القادمة، الموافق 27 نوفمبر 2026، تحت عنوان «التسامح.. ركيزة بناء وصمام أمان»، وذلك ضمن الإصدار الـ 82 من سلسلة زاد الأئمة والخطباء، ال...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419706"
+          "titulo": "نائب وزير الصحة يتفقد منشآت صحية بكفر الشيخ ويوجه بمعالجة أوجه القصور وتحسين جودة الخدمات",
+          "entradilla": "أجرى الدكتور عمرو قنديل، نائب وزير الصحة والسكان، زيارة لمحافظة كفر الشيخ، تفقد خلالها مستشفى دسوق العام، وعيادة دسوق الشاملة للتأمين الصحي، ووحدة طب الأسرة بأبيوقا التابعة لإدارة...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448191"
         },
         {
-          "titulo": "ما أقرب إجازة للطلاب في السعودية؟ مواعيد الدراسة والعطلات في 1448",
-          "entradilla": "يتصدر التقويم الدراسي 1448 في السعودية اهتمامات الطلاب وأولياء الأمور، بالتزامن مع استمرار العام الدراسي 1448-1449 هـ، ورغبة الأسر في معرفة مواعيد الإجازات المقبلة، وموعد العودة إل...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419705"
+          "titulo": "«المواصفات والجودة» توقع بروتوكولا لتوسيع نطاق الخدمات والاختبارات المعملية",
+          "entradilla": "وقعت الهيئة المصرية العامة للمواصفات والجودة بروتوكول تعاون مع شركة سيراج «Siraj Industries – Lightship Testing Laboratory»، بهدف توسيع نطاق الخدمات والاختبارات المعملية وتعظيم الا...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448190"
         },
         {
-          "titulo": "عيار 21 الآن بعد الانخفاض الكبير..سعر الذهب اليوم بالصاغة.والجنيه يخسر 960 جنيهًا خلال يوم واحد",
-          "entradilla": "تصدر سعر الذهب اليوم بالصاغة اهتمامات المواطنين والمقبلين على الشراء والادخار، بعد أن سجلت الأسعار انخفاضًا كبيرًا، حيث شهد تراجعًا ملحوظًا في سعر جرام الذهب عيار 21 الأكثر تداولًا...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419704"
+          "titulo": "ضبط عامل تحرش بفتاة في أحد شوارع طنطا",
+          "entradilla": "كشفت الأجهزة الأمنية ملابسات مقطع فيديو متداول على مواقع التواصل الاجتماعي، تضمن شكوى فتاة من تعرضها للتحرش على يد أحد الأشخاص أثناء سيرها بأحد شوارع محافظة الغربية، قبل أن يفر هار...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448189"
         },
         {
-          "titulo": "حج القرعة 2027.. موعد سداد الرسوم وآخر مهلة للفائزين قبل إلغاء الفرصة",
-          "entradilla": "بدأ العد التنازلي لسداد باقي تكاليف حج القرعة لموسم 1448هـ – 2027م، بعدما أعلنت وزارة الداخلية المصرية بدء تحصيل المبالغ المستحقة من الفائزين اعتبارًا من الأربعاء 25 نوفمبر 2026، م...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419703"
+          "titulo": "الحكومة الإندونيسية تُحذر من الهجمات السيبرانية خلال عطلة عيد الميلاد ورأس السنة الجديدة",
+          "entradilla": "حثت وزارة الاتصالات والشؤون الرقمية في إندونيسيا، مزودي الأنظمة الإلكترونية، ومشغلي شبكات الهاتف المحمول، والجهات المعنية بقطاع تكنولوجيا المعلومات والاتصالات، على توخي اليقظة ضد ت...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448188"
         },
         {
-          "titulo": "4 أبراج تنتظرها تغييرات إيجابية اليوم الأربعاء 25 نوفمبر 2026.. هل برجك بينها؟",
-          "entradilla": "تتصدر توقعات الأبراج وقراءة حظك اليوم اهتمامات الكثيرين مع بداية يوم جديد، خاصة مع البحث عن أبرز المفاجآت والتغيرات التي قد تحملها الساعات المقبلة على الصعيدين العاطفي والمهني.وتشي...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419702"
+          "titulo": "تحديث جديد لتوليد المحتوى الصوتي عالي الدقة لـ «ChatGPT» و«Codex» (تفاصيل)",
+          "entradilla": "في خطوة تعيد رسم خريطة أدوات الإنتاج الإعلامي والإبداعي المدعومة بالذكاء الاصطناعي، أعلنت شركة OpenAI رسميا عن إتاحة قدرات جديدة لتوليد المحتوى الصوتي عالي الدقة بتقنية «ستير...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448187"
         },
         {
-          "titulo": "مفاجأة في قطاع الكهرباء.. إجراء جديد يكشف عن مرحلة مختلفة في مستقبل الطاقة بمصر",
-          "entradilla": "تتصدر سرقات التيار الكهربائي ملفات وزارة الكهرباء والطاقة المتجددة، في ظل خسائر مالية تقدر بنحو 30 مليار جنيه، وسط تحركات لمواجهة المخالفات من خلال تطوير منظومة قياس الاستهلاك وتعد...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419701"
+          "titulo": "جامعة القاهرة تحصد جائزة استدامة الشراكات مع الصناعة لعام 2026 على مستوى إفريقيا",
+          "entradilla": "أعلنت مؤسسة «Global Research Partnerships» البريطانية فوز جامعة القاهرة بجائزة استدامة الشراكات مع الصناعة (Sustained Industry Partnerships Award) لعام 2026، ضمن النسخة الإفريقية ل...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448186"
         },
         {
-          "titulo": "خطأ في الرصد وتعادل بين مرشحين.. النتيجة النهائية لانتخابات المكتب التنفيذي للوفد بعد إعادة الفرز",
-          "entradilla": "انتهت لجنة إعادة فرز الأصوات في انتخابات المكتب التنفيذي لحزب الوفد من أعمالها منذ دقائق، وأكد المستشار ثروت الخرباوي، رئيس اللجنة، أن عملية إعادة الفرز استمرت لأكثر من 7 ساعات متو...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419700"
+          "titulo": "إغلاق مقاه مخالفة بمنطقة النزهة بعد شكاوى من إشغال الطريق وتجاوز مواعيد الغلق",
+          "entradilla": "حسمت الأجهزة المعنية بالقاهرة الشكاوى المتداولة بشأن انتشار عدد من المقاهي المخالفة بمنطقة النزهة، وما تسببه من إشغال للطريق وعدم الالتزام بمواعيد الغلق المقررة، بعدما تبين أن الصو...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448185"
         },
         {
-          "titulo": "«من غير منظفات دهون».. طريقة تنظيف حوامل البوتاجاز الزهر بسهولة والتخلص من الدهون المتراكمة",
-          "entradilla": "تُعد حوامل البوتاجاز الزهر من أكثر الأجزاء التي تتراكم عليها الدهون وبقايا الطعام نتيجة الاستخدام اليومي، ومع تعرضها للحرارة المتكررة تصبح البقع صعبة الإزالة، خاصة إذا تُركت لفترات...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4419699"
+          "titulo": "شهادات بنك مصر 2026.. تفاصيل شهادة الادخار الثلاثية ذات العائد المتغير بنسبة تصل لـ 20.50% سنويا",
+          "entradilla": "تصدرت شهادات بنك مصر محركات البحث، بعد إعلان البنك طرح شهادة ادخار ثلاثية جديدة ذات عائد متغير يصل إلى 20.50% سنويا، مع إتاحة اختيار دورية صرف العائد بين الصرف الشهري واليومي، في خ...",
+          "enlace": "https://www.almasryalyoum.com/news/details/4448184"
         }
       ],
       "analisis": {
-        "resumen": "- El fútbol destaca con críticas a la directiva del Zamalek y tensiones en el Al Ahly tras una derrota.\n- Se consultan las próximas vacaciones oficiales en Egipto y el calendario escolar saudí.\n- El precio del oro cae y se anuncian medidas frente al robo de electricidad.\n- Se informa sobre el pago de la peregrinación de 2027, el sermón del viernes sobre la tolerancia y el recuento electoral del partido Wafd.\n- La portada incluye una entrevista familiar, horóscopos y consejos de limpieza.",
-        "populismo": 25,
-        "motivo_populismo": "Expresiones como «mensajes incendiarios» y «sorpresa en el sector eléctrico» aportan sensacionalismo, aunque no se aprecia una apelación al pueblo contra las élites.",
-        "sesgo": "La selección prioriza el deporte, los servicios y los contenidos de interés cotidiano, con algunos titulares llamativos. No se aprecia una orientación política clara."
+        "resumen": "- **Sucesos y orden público:** pelea entre 6 estudiantes en Menufia por la prioridad de paso, detención de un trabajador por acosar a una joven en Tanta y cierre de cafés infractores en El Nozha tras quejas.\n- **Economía y finanzas:** nuevo certificado de ahorro del Banco Misr con rendimiento variable de hasta el 20,50 % anual, y expertos fiscales que consideran caducada la ley de contabilidad y auditoría.\n- **Instituciones, salud y universidad:** visita del viceministro de Salud a centros de Kafr el Sheij, acuerdo del organismo de normalización para ampliar pruebas de laboratorio, premio a la Universidad de El Cairo y perfil del voluntariado de la doctora Momena Kamel.\n- **Tecnología e internacional:** Indonesia alerta de posibles ciberataques en Navidad y Año Nuevo, y OpenAI anuncia nuevas funciones de generación de audio.\n- **Deporte:** el Liverpool habría decidido sus objetivos para el mercado de enero, según el diario británico Mirror.",
+        "populismo": 8,
+        "motivo_populismo": "Los titulares son mayormente informativos, sin discurso de pueblo contra élites ni descalificaciones, y solo hay leves toques llamativos como «مشاجرة» (pelea), «(تفاصيل)» (detalles), «منتهي الصلاحية» (ley «caducada», en una cita) o «تعيد رسم خريطة» (redibuja el mapa) en la entradilla sobre OpenAI.",
+        "sesgo": "No se aprecia un sesgo político claro; sí una ligera tendencia a presentar de forma favorable la actuación de las autoridades e instituciones (policía que esclarece vídeos, administración que resuelve quejas, inspecciones que ordenan corregir fallos, acuerdos y premios), sin voces críticas con ellas en esta muestra."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.youm7.com",
       "noticias": [
         {
-          "titulo": "وزير الصحة لإكسترا نيوز: 4 حالات حرجة بحروق تصل لـ80% في حادث الوراق",
-          "entradilla": "أعلن الدكتور خالد عبد الغفار، وزير الصحة والسكان، ارتفاع حصيلة ضحايا حادث الطريق الدائري بمنطقة الوراق في محافظة الجيزة إلى 30 حالة وفاة، بالإضافة إلى 16 مصابا بإصابات متفاوتة.\n\n المصدر:اليوم السابع وزير الصحة لإكسترا نيوز: 4 حالات حرجة بحروق تصل لـ80% في حادث الوراق",
-          "enlace": "https://www.youm7.com/story/2026/11/25/وزير-الصحة-لإكسترا-نيوز-4-حالات-حرجة-بحروق-تصل-لـ80/7632732"
+          "titulo": "آلاف الأسوانيين يودعون محمد منير في عزاء شعبي مهيب أمام المحافظة.. صور",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/آلاف-الأسوانيين-يودعون-محمد-منير-في-عزاء-شعبي-مهيب-أمام/7668853"
         },
         {
-          "titulo": "رئيس جامعة القاهرة يوجه بتوفير الرعاية الطبية لمصابي حريق الوراق",
-          "entradilla": "تابع الدكتور محمد سامي عبد الصادق، رئيس جامعة القاهرة، الحالة الصحية لمصابي حادث حريق دائري الوراق، الذين استقبلتهم مستشفيات قصر العيني، موجهًا الدكتور حسام صلاح، عميد كلية طب قصر العيني المصدر:اليوم السابع رئيس جامعة القاهرة يوجه بتوفير الرعاية الطبية لمصابي حريق الوراق",
-          "enlace": "https://www.youm7.com/story/2026/11/25/رئيس-جامعة-القاهرة-يوجه-بتوفير-الرعاية-الطبية-لمصابي-حريق-الوراق/7632709"
+          "titulo": "البابا تواضروس الثانى: لم أوجه الكنائس للنزول فى 30 يونيو.. وكان إحساس الشعب نفسه",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/البابا-تواضروس-الثانى-لم-أوجه-الكنائس-للنزول-فى-30-يونيو/7668859"
         },
         {
-          "titulo": "حريق الوراق.. وزير التعليم العالى يوجه برفع الاستعداد بالمستشفيات الجامعية",
-          "entradilla": "في ضوء تداعيات حادث الوراق، وجّه الدكتور عبدالعزيز قنصوة، وزير التعليم العالي والبحث العلمي، والقائم بعمل وزير الثقافة برفع درجة الاستعداد القصوى بأقسام الطوارئ.. المصدر:اليوم السابع حريق الوراق.. وزير التعليم العالى يوجه برفع الاستعداد بالمستشفيات الجامعية",
-          "enlace": "https://www.youm7.com/story/2026/11/25/حريق-الوراق-وزير-التعليم-العالى-يوجه-برفع-الاستعداد-بالمستشفيات-الجامعية/7632690"
+          "titulo": "الحلقة الثالثة عشر من برنامج دولة التلاوة بمشاركة كبار القراء.. بث مباشر",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/الحلقة-الثالثة-عشر-من-برنامج-دولة-التلاوة-بمشاركة-كبار-القراء/7661464"
         },
         {
-          "titulo": "متحدث الوزراء: توجيه بفتح تحقيق فى ملابسات حادث الوراق للوقوف على أسبابه",
-          "entradilla": "أعرب المستشار محمد عادل، المتحدث الرسمي باسم مجلس الوزراء، نيابة عن الدكتور مصطفى مدبولي رئيس المجلس، عن انضمام الحكومة للتعازي التي قدمها فخامة الرئيس عبد الفتاح السيسي لأسر ضحايا الحادث\n\n المصدر:اليوم السابع متحدث الوزراء: توجيه بفتح تحقيق فى ملابسات حادث الوراق للوقوف على أسبابه",
-          "enlace": "https://www.youm7.com/story/2026/11/25/متحدث-الوزراء-توجيه-بفتح-تحقيق-فى-ملابسات-حادث-الوراق-للوقوف/7632677"
+          "titulo": "مجلس الأمن يعقد جلسة طارئة الإثنين لبحث أزمة الحدود السودانية الإثيوبية",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/مجلس-الأمن-يعقد-جلسة-طارئة-الإثنين-لبحث-أزمة-الحدود-السودانية/7668818"
         },
         {
-          "titulo": "السيدة انتصار السيسي تُعزّى أسر ضحايا حادث الطريق الدائرى فى الوراق",
-          "entradilla": "تقدمت السيدة انتصار السيسي، حرم فخامة الرئيس عبد الفتاح السيسي، رئيس جمهورية مصر العربية بخالص التعازي والمواساة إلى أسر ضحايا حادث الطريق الدائري بمنطقة الوراق.. المصدر:اليوم السابع السيدة انتصار السيسي تُعزّى أسر ضحايا حادث الطريق الدائرى فى الوراق",
-          "enlace": "https://www.youm7.com/story/2026/11/25/السيدة-انتصار-السيسي-تُعزّى-أسر-ضحايا-حادث-الطريق-الدائرى-فى/7632686"
+          "titulo": "البابا تواضروس الثاني: الزى الأسود مأخوذ من طمى النيل ويرمز لموت الراهب عن العالم",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/البابا-تواضروس-الثاني-الزى-الأسود-مأخوذ-من-طمى-النيل-ويرمز/7668813"
         },
         {
-          "titulo": "وزارة التضامن: تحريك فرق الإغاثة وتقديم مساعدات فورية لأسر ضحايا حادث الوراق",
-          "entradilla": "قدّم الدكتور أحمد عبد الرحمن، رئيس الإدارة المركزية للحماية الاجتماعية بوزارة التضامن الاجتماعي، خالص التعازي للشعب المصري ولأسر ضحايا حادث الوراق، متمنيًا الشفاء العاجل للمصابين المصدر:اليوم السابع وزارة التضامن: تحريك فرق الإغاثة وتقديم مساعدات فورية لأسر ضحايا حادث الوراق",
-          "enlace": "https://www.youm7.com/story/2026/11/25/وزارة-التضامن-تحريك-فرق-الإغاثة-وتقديم-مساعدات-فورية-لأسر-ضحايا/7632681"
+          "titulo": "البابا تواضروس الثاني: بدأت خدمة الكنيسة فى الثانية الثانوية.. وعملت 10سنين قبل الدير",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/البابا-تواضروس-الثاني-بدأت-خدمة-الكنيسة-فى-الثانية-الثانوية-وعملت/7668799"
         },
         {
-          "titulo": "«النقل» تنفى صدور تصريحات بشأن أسباب حريق الوراق: تخضع لتحقيقات النيابة",
-          "entradilla": "​تنفي وزارة النقل ما تم تداوله عبر عدد من المواقع الإلكترونية وصفحات التواصل الاجتماعي تحت عنوان \"وزارة النقل: كابل كهربائي سقط على السيارات قبل الاحتراق.. المصدر:اليوم السابع «النقل» تنفى صدور تصريحات بشأن أسباب حريق الوراق: تخضع لتحقيقات النيابة",
-          "enlace": "https://www.youm7.com/story/2026/11/25/«النقل»-تنفى-صدور-تصريحات-بشأن-أسباب-حريق-الوراق-تخضع-لتحقيقات/7632678"
+          "titulo": "الأهلى بين هدية الزمالك وخطر بيراميدز.. قراءة فى حسابات الصدارة",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/الأهلى-بين-هدية-الزمالك-وخطر-بيراميدز-قراءة-فى-حسابات-الصدارة/7668784"
         },
         {
-          "titulo": "وزير الصحة يتابع مصابي حريق الوراق ميدانيًا.. 30 وفاة و19 مصابًا في حصر أولي",
-          "entradilla": "وجّه الدكتور خالد عبدالغفار، وزير الصحة والسكان، برفع درجة الاستعداد بالغرفة المركزية للأزمات بديوان عام الوزارة، لمتابعة التداعيات الصحية لحادث الحريق الذي اندلع أعلى نفق عشرة بحي الوراق المصدر:اليوم السابع وزير الصحة يتابع مصابي حريق الوراق ميدانيًا.. 30 وفاة و19 مصابًا في حصر أولي",
-          "enlace": "https://www.youm7.com/story/2026/11/25/وزير-الصحة-يتابع-مصابي-حريق-الوراق-ميدانيًا-30-وفاة-و19/7632662"
+          "titulo": "جبل أبو الهوا في أسوان يتزين بصور الكينج محمد منير بالتزامن مع العزاء الشعبي.. فيديو",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/جبل-أبو-الهوا-في-أسوان-يتزين-بصور-الكينج-محمد-منير/7668764"
         },
         {
-          "titulo": "حادث الوراق.. لحظة انفجار سيارة المواد البترولية أعلى الطريق الدائرى",
-          "entradilla": "تداول فيديو بموقع التواصل للحظة انفجار  سيارة نقل محملة لمواد بترولية بالطريق الدائرى نطاق منطقة الوراق، وانتقل رجال الحماية المدنية إلى مكان البلاغ وتم السيطرة علي الحريق المصدر:اليوم السابع حادث الوراق.. لحظة انفجار سيارة المواد البترولية أعلى الطريق الدائرى",
-          "enlace": "https://www.youm7.com/story/2026/11/25/حادث-الوراق-لحظة-انفجار-سيارة-المواد-البترولية-أعلى-الطريق-الدائرى/7632630"
+          "titulo": "إنبي يوافق على انتقال أحمد كالوشا إلى الأهلى بشرط",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/إنبي-يوافق-على-انتقال-أحمد-كالوشا-إلى-الأهلى-بشرط/7668747"
         },
         {
-          "titulo": "البابا تواضروس: نعزى أسر ضحايا حادث طريق الوراق ونصلى لشفاء المصابين",
-          "entradilla": "تقدمت الكنيسة القبطية الأرثوذكسية، بخالص التعزية والمواساة إلى أسر ضحايا حادث الطريق الدائرى بمنطقة الوراق في محافظة الجيزة. المصدر:اليوم السابع البابا تواضروس: نعزى أسر ضحايا حادث طريق الوراق ونصلى لشفاء المصابين",
-          "enlace": "https://www.youm7.com/story/2026/11/25/البابا-تواضروس-نعزى-أسر-ضحايا-حادث-طريق-الوراق-ونصلى-لشفاء/7632638"
+          "titulo": "مسلسل الشارع.. أحمد العوضى يروج لمسلسله الجديد سلطان الديب قبل رمضان",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/25/مسلسل-الشارع-أحمد-العوضى-يروج-لمسلسله-الجديد-سلطان-الديب-قبل/7668771"
         },
         {
-          "titulo": "النيابة: أخذ عينات DNA من جثامين لم يتم التعرف على هوياتهم بحادث الوراق",
-          "entradilla": "أمرت النيابة العامة بأخذ عينات DNA من جثامين المتوفين الذين لم يتم التعرف على هوياتهم، لإجراء المضاهاة اللازمة المصدر:اليوم السابع النيابة: أخذ عينات DNA من جثامين لم يتم التعرف على هوياتهم بحادث الوراق",
-          "enlace": "https://www.youm7.com/story/2026/11/25/النيابة-أخذ-عينات-DNA-من-جثامين-لم-يتم-التعرف-على/7632621"
+          "titulo": "وفقا لآخر تحديث لسعر الذهب المحلى سجل سعر جرام الذهب عيار 14 في تعاملات اليوم السبت 26  ديسمبر سعر 3743 جنيهًا",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/26/سعر-الذهب-عيار-14-اليوم-السبت-26-ديسمبر-يصل-إلى/7668634"
         },
         {
-          "titulo": "رئيس الوزراء يؤجل زيارته لـ بنى سويف لمتابعة تداعيات حادث حريق دائرى الوراق",
-          "entradilla": "كشفت مصادر مطلعة لـ \"اليوم السابع\" عن تأجيل الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، زيارته لمحافظة بني سويف التي كان مقرر لها غدا الخميس، وذلك بسبب حادث حريق دائري الوراق. المصدر:اليوم السابع رئيس الوزراء يؤجل زيارته لـ بنى سويف لمتابعة تداعيات حادث حريق دائرى الوراق",
-          "enlace": "https://www.youm7.com/story/2026/11/25/رئيس-الوزراء-يؤجل-زيارته-لـ-بنى-سويف-لمتابعة-تداعيات-حادث/7632625"
+          "titulo": "بعث فخامة الرئيس عبد الفتاح السيسي رئيس الجمهورية ببرقية تهنئة إلى حضرة صاحب الجلالة الملك حمد بن عيسى آل خليفة، ملك مملكة البحرين والأمير سلمان بن حمد آل خليفة",
+          "entradilla": "",
+          "enlace": "https://www.youm7.com/story/2026/12/26/فخامة-الرئيس-السيسي-يهنئ-البحرين-بذكرى-العيد-الوطنى-وليبيا-بذكرى/7668901"
         }
       ],
       "analisis": {
-        "resumen": "- El incendio en la carretera de circunvalación de Al Warraq deja 30 fallecidos; los balances citan 16 y 19 heridos.\n- Cuatro personas están en estado crítico, con quemaduras de hasta el 80 %; las autoridades refuerzan la atención hospitalaria.\n- Se ordena investigar las causas y tomar muestras de ADN para identificar a las víctimas; Transporte niega haber atribuido el incendio a un cable eléctrico.\n- Se anuncian ayudas a las familias y se recogen condolencias de autoridades y de la Iglesia copta.\n- Se difunde un vídeo de la explosión de un vehículo con productos petrolíferos y el primer ministro aplaza una visita para seguir el caso.",
-        "populismo": 10,
-        "motivo_populismo": "Los titulares son mayormente informativos y no enfrentan a grupos, aunque destacan detalles impactantes como las quemaduras y el momento de la explosión.",
-        "sesgo": "La selección muestra un enfoque institucional: predominan las declaraciones y actuaciones de autoridades, mientras no se recogen testimonios directos de víctimas o familiares."
+        "resumen": "- **Mohamed Mounir:** miles de habitantes de Asuán lo despiden en un duelo popular ante la sede de la gobernación, y el monte Abu al-Hawa se adorna con sus imágenes.\n- **Papa Teodoro II:** afirma que no pidió a las iglesias salir a la calle el 30 de junio y que ese era el sentir del pueblo. También habla de su servicio en la Iglesia y del simbolismo del hábito negro.\n- **Actualidad oficial e internacional:** el Consejo de Seguridad celebrará el lunes una sesión urgente sobre la crisis fronteriza entre Sudán y Etiopía, y el presidente Al Sisi envía un telegrama de felicitación a Baréin.\n- **Deportes:** las cuentas del liderato para Al Ahly, con Zamalek y Pyramids, y el visto bueno condicionado de ENPPI al traspaso de Ahmed Kalosha a Al Ahly.\n- **Cultura y servicios:** el programa religioso «Dawlet El Telawa», la promoción de una serie de Ahmed El Awady para Ramadán y el precio del oro de 14 quilates (3.743 libras el gramo).",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo, con algunos toques emotivos o enaltecedores («duelo popular majestuoso», «el King», «el sentir del pueblo» en boca del Papa), sin alarmismo, descalificaciones ni enfrentamiento entre pueblo y élites.",
+        "sesgo": "Se aprecia un enfoque favorable o deferente hacia las instituciones, visible en el lenguaje protocolario sobre la presidencia y la monarquía bareiní y en el espacio dado a la voz del Papa, incluida su referencia al 30 de junio como expresión del sentir popular. En el resto predominan el homenaje cultural, la religión, el deporte y el entretenimiento, sin críticas ni voces discrepantes en estos titulares."
       }
     },
     {
@@ -186,71 +186,61 @@
       "web": "https://akhbarelyom.com",
       "noticias": [
         {
-          "titulo": "محمد صلاح يقدم التعازي لأسر ضحايا حريق الوراق",
+          "titulo": "موعد مباريات اليوم السبت 26 ديسمبر 2026| إنفوجراف",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913934/1/محمد-صلاح-يقدم-التعازي-لأسر-ضحايا-حريق-ا"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928793/1/موعد-مباريات-اليوم-السبت-26-ديسمبر-2026-"
         },
         {
-          "titulo": "مدبولي يوجه بتحقيق فوري للوقوف على أسباب حريق الوراق",
+          "titulo": "مقابل مليون دولار| عملاق إنجليزي يستهدف مواجهة الأهلي والزمالك في يناير",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913924/1/مدبولي-يوجه-بتحقيق-فوري-للوقوف-على-أسباب"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928789/1/مقابل-مليون-دولار-عملاق-إنجليزي-يستهدف-م"
         },
         {
-          "titulo": "حريق الوراق| لحظة بلحظة بالفيديو.. النقل تنفي سقوط كابل كهرباء على السيارات",
+          "titulo": "البرنامج الوطني للتحول الاقتصادي.. القطاعات المستهدفة لزيادة الإنتاجية وتحفيز الاستثمار والتصدير",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913764/1/حريق-الوراق-لحظة-بلحظة-بالفيديو-النقل-تن"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928788/1/البرنامج-الوطني-للتحول-الاقتصادي-القطاعا"
         },
         {
-          "titulo": "حريق الوراق| أسماء المصابين في الحادث الأليم",
+          "titulo": "فحوصات طبية لثنائي دفاع الزمالك لحسم المشاركة أمام بيراميدز",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913921/1/حريق-الوراق-أسماء-المصابين-في-الحادث-الأ"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928785/1/فحوصات-طبية-لثنائي-دفاع-الزمالك-لحسم-الم"
         },
         {
-          "titulo": "من بداية الحادث.. 15 صورة ترصد تفاصيل حريق الوراق",
+          "titulo": "مصر تدين الاعتداءات التي استهدفت دولة الكويت الشقيقة",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913914/1/من-بداية-الحادث-15-صورة-ترصد-تفاصيل-حريق"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928783/1/مصر-تدين-الاعتداءات-التي-استهدفت-دولة-ال"
         },
         {
-          "titulo": "حشرة في الفصل وكابوس في البيت.. أمهات يروين تفاصيل أزمة البق بالمدارس",
+          "titulo": "شاهد| بث مباشر عزاء محمد منير ومحافظ أسوان وأسرة الراحل يستقبلون المعزين",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913684/1/حشرة-في-الفصل-وكابوس-في-البيت-أمهات-يروي"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928655/1/شاهد-بث-مباشر-عزاء-محمد-منير-ومحافظ-أسوا"
         },
         {
-          "titulo": "من قلب حقول الإسماعيلية.. جولة تكشف أسرار زراعة وحصاد «الكلمنتينة»",
+          "titulo": "في اليوم الدولي للتأهب للأوبئة 2026.. الأمم المتحدة تدعو لتعزيز جاهزية الأنظمة الصحية",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913662/1/من-قلب-حقول-الإسماعيلية-جولة-تكشف-أسرار-"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928678/1/في-اليوم-الدولي-للتأهب-للأوبئة-2026-الأم"
         },
         {
-          "titulo": "نفق وأسوار.. شواهد جديدة تثير التساؤلات حول أسرار الإسكندرية القديمة",
+          "titulo": "تحذيرات صحية من إيطاليا والصين.. عودة كورونا وظهور إصابات بفيروس ميرس",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913640/1/نفق-وأسوار-شواهد-جديدة-تثير-التساؤلات-حو"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928661/1/تحذيرات-صحية-من-إيطاليا-والصين-عودة-كورو"
         },
         {
-          "titulo": "باستثمارات 20 مليون دولار.. تفاصيل إطلاق الإنتاج المحلي لسيارة شيفروليه «جروڤ» بحضور رئيس الوزراء",
+          "titulo": "الداخلية تكشف ملابسات التعدي على طفل بالضرب في الدقهلية",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913435/1/باستثمارات-20-مليون-دولار-تفاصيل-إطلاق-ا"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928689/1/الداخلية-تكشف-ملابسات-التعدي-على-طفل-بال"
         },
         {
-          "titulo": "حريق الوراق| رفع درجة الاستعداد القصوى بالمستشفيات الجامعية",
+          "titulo": "الجامعة العربية تحذر من انزلاق الحرب في السودان إلى صراع إقليمي",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913915/1/حريق-الوراق-رفع-درجة-الاستعداد-القصوى-با"
-        },
-        {
-          "titulo": "مستشفى الشيخ زايد التخصصي تستقبل 7 ضحايا في حادث الوراق| خاص",
-          "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4913926/1/مستشفى-الشيخ-زايد-التخصصي-تستقبل-7-ضحايا"
-        },
-        {
-          "titulo": "روبوت «شيك» يقتحم الريد كاربت في ختام مهرجان القاهرة السينمائي| شاهد",
-          "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/VideoDisplay/4910064/1/روبوت-شيك-يقتحم-الريد-كاربت-في-ختام-مهرج"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4928780/1/الجامعة-العربية-تحذر-من-انزلاق-الحرب-في-"
         }
       ],
       "analisis": {
-        "resumen": "- El incendio de Al Warraq domina la portada: se informa sobre las víctimas, las condolencias de Mohamed Salah y la atención hospitalaria.\n- El primer ministro ordena una investigación inmediata; el Ministerio de Transporte niega que un cable eléctrico cayera sobre los coches.\n- Varias madres relatan la crisis de chinches en las escuelas.\n- Se presentan reportajes sobre el cultivo de clementinas en Ismailía y nuevos indicios sobre la Alejandría antigua.\n- También destacan el lanzamiento de la producción local del Chevrolet Groove y la aparición de un robot en el Festival de Cine de El Cairo.",
-        "populismo": 20,
-        "motivo_populismo": "Predomina la información, aunque expresiones como «pesadilla en casa», «incidente doloroso» y «secretos» aportan carga emocional y cierto sensacionalismo.",
-        "sesgo": "La selección prioriza ampliamente el incendio y la respuesta de las autoridades y los hospitales. Algunos titulares buscan atraer la atención mediante dramatización y misterio."
+        "resumen": "- **Fútbol:** horarios de los partidos del sábado 26 de diciembre, interés de un «gigante inglés» por enfrentarse a Al Ahly y Zamalek en enero a cambio de un millón de dólares, y pruebas médicas a dos defensas del Zamalek antes del partido contra Pyramids.\n- **Internacional:** Egipto condena los ataques contra Kuwait y la Liga Árabe advierte de que la guerra en Sudán puede derivar en un conflicto regional.\n- **Salud:** la ONU pide reforzar los sistemas sanitarios ante epidemias, y hay alertas desde Italia y China por el regreso del coronavirus y casos de MERS.\n- **Economía:** programa nacional de transformación económica para impulsar la productividad, la inversión y las exportaciones.\n- **Sociedad y sucesos:** retransmisión en directo del duelo por Mohamed Mounir y aclaración del Ministerio del Interior sobre la agresión a un niño en Daqahliya.",
+        "populismo": 12,
+        "motivo_populismo": "Predomina un tono informativo, sin enfrentamiento entre pueblo y élites ni descalificaciones; solo hay ganchos moderados como «مقابل مليون دولار» y «عملاق إنجليزي», el «شاهد| بث مباشر» de un duelo y la alerta sobre «عودة كورونا».",
+        "sesgo": "No se aprecia un sesgo político claro, aunque los temas oficiales (programa económico, condena de Egipto, Ministerio del Interior) se presentan desde la perspectiva institucional, sin voces críticas en los titulares. En la selección destacan el fútbol, en especial Al Ahly y Zamalek, y algunos contenidos pensados para atraer clics."
       }
     },
     {
@@ -258,71 +248,71 @@
       "web": "https://www.shorouknews.com",
       "noticias": [
         {
-          "titulo": "عاجل.. الصحة: الحصيلة النهائية لحادث حريق الوراق 31 وفاة و21 مصابا",
+          "titulo": "البابا تواضروس الثاني: لم أوجه الكنائس للنزول في 30 يونيو.. كان إحساس الشعب نفسه",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=00e30e1c-27eb-4b0e-aaa9-19d4d004de43"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=98e5a442-4714-4aef-9e2d-18aa50349a1e"
         },
         {
-          "titulo": "سائق ونش يروي لـ الشروق تفاصيل نجاته من حريق دائري الوراق: الطريق تحول لكتلة من اللهب",
+          "titulo": "أحمد كريمة: الغناء ليس حراما.. والأصل في الفن أنه مباح وفق الأخلاقيات والضوابط",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=d6cc5ffb-1598-496f-a552-4ca0c6b1a13e"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=14ee61a1-6fd8-41f9-8a1e-bcb7cc830eb2"
         },
         {
-          "titulo": "وزارة النقل تنفي صحة تصريحات منسوبة لها بشأن سقوط كابل كهربائي قبل حريق الدائري",
+          "titulo": "البابا تواضروس الثاني يستذكر كواليس 3 يوليو 2013: هليكوبتر من برج العرب نقلتني للاجتماع",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=877fd942-ce9a-4d57-84d8-e3716781a940"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=5bf3d7df-4210-4f8d-88ad-d572e02a8054"
         },
         {
-          "titulo": "شاهد عيان بحريق دائري الوراق: الضحايا لم يتمكنوا من الخروج وتفحموا داخل السيارات",
+          "titulo": "الزمالك يسابق الزمن لتجهيز الثلاثي المصاب قبل مواجهة بيراميدز",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=94d3e161-192d-4899-9faa-975aa9e92fb4"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=e451d538-cdd6-4b8f-814a-39b1e3d01470"
         },
         {
-          "titulo": "وكيل حقوق الإنسان بالنواب يتقدم ببيان عاجل لرئيس الوزراء بشأن حادث الطريق الدائري بالوراق",
+          "titulo": "إبراهيم المعلم:لا نهضة ثقافية بلا حريات.. والعالم العربى بلا مشروع ثقافى",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=f343fa26-77eb-41a8-b96c-1c7e5c271be4"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=58ec4ff5-a46a-4b28-b66e-ae1c14f530f9"
         },
         {
-          "titulo": "صدام حفتر ينعى ضحايا حادث الوراق: حفظ الله مصر وشعبها",
+          "titulo": "كيف استفادت أمريكا من أزمة مضيق هرمز؟ قفزة في صادرات النفط والغاز والوقود",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=527e4d30-2d5d-433d-9331-f3c47d1a424e"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=cd11d1ce-c19a-42cb-816e-71557c13e547"
         },
         {
-          "titulo": "السيدة انتصار السيسي تتابع حادث الطريق الدائري وتوجه فرق الهلال الأحمر بتقديم الدعم للمصابين وأسر الضحايا",
+          "titulo": "الأرصاد: طقس الغد معتدل نهارا بارد ليلا على أغلب الأنحاء.. العظمى بالقاهرة 21",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=d0b02d34-e519-4411-9def-c5c518b9a4ac"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=8cba646f-b64a-4483-a62d-48c49a42ea05"
         },
         {
-          "titulo": "الأمن يعيد حركة السير بالطريق الدائري بعد رفع حطام حادث حريق الوراق",
+          "titulo": "كتائب حزب الله العراقية تعلن استهداف قاعدة أمريكية بالكويت",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=bfca0de9-cb2f-4dd1-b90b-74f2ce46e294"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=2c4f3736-4a21-42c1-8ccb-b6c007305f6d"
         },
         {
-          "titulo": "النيابة العامة: تفحم 27 مركبة في حريق دائري الوراق ووفاة 30 شخصا وإصابة 25",
+          "titulo": "لميس الحديدي تطالب بتوقيتات لمستهدفات برنامج التحول الاقتصادي: ما ينفعش نقول للمواطن انتظر لـ 2030 لتشعر بالتحسن",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=8d4f1950-a71f-446b-8072-8c96d1e61431"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=a406f750-bdf6-4b61-aaab-ca30953bdf16"
         },
         {
-          "titulo": "رئيس الوزراء يوجه بفتح تحقيق في حادث حريق الطريق الدائري بالوراق",
+          "titulo": "مصر تدين الاعتداءات التي استهدفت الكويت",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=0f4b2994-6352-47ec-aa05-aa8978e1016f"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=d357e390-bd81-4c07-b74c-e2ec14326f0c"
         },
         {
-          "titulo": "مصدر بالتضامن لـ الشروق: صرف تعويضات لأسر ضحايا ومصابي حريق الطريق الدائري بالوراق بعد حصر الأعداد",
+          "titulo": "إيران تعلن اشتعال ناقلتي نفط إثر اصطدامهما بألغام شرقي هرمز",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=4742a2bb-96ac-408e-aaa9-1600ec2cde87"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=da6902cb-2f50-4b3f-aa51-fa7ee0acc9f4"
         },
         {
-          "titulo": "فيديو.. لحظة اندلاع حريق دائري الوراق المروع",
+          "titulo": "حماس تنفي تقريرا بشأن لقاء جديد بين الحية وكوشنر في إسطنبول",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25112026&id=adde7f2e-1ebb-49dc-bd73-fc161d97a520"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=25122026&id=4c6e5e74-e663-4990-addd-2cb69bd3f8b5"
         }
       ],
       "analisis": {
-        "resumen": "- Un incendio en la carretera de circunvalación de Al Warraq concentra la portada. Sanidad informa de 31 muertos y 21 heridos; la Fiscalía habla de 30 muertos, 25 heridos y 27 vehículos calcinados.\n- Testigos y un superviviente relatan el incendio; también se destaca un vídeo del momento en que comenzó.\n- El primer ministro ordena una investigación y el Ministerio de Transporte desmiente declaraciones atribuidas a este sobre la caída previa de un cable eléctrico.\n- Se anuncian apoyo de la Media Luna Roja y compensaciones para las familias de las víctimas y los heridos.\n- La circulación se restablece tras retirar los restos; también se recogen una iniciativa parlamentaria y mensajes de condolencia.",
-        "populismo": 25,
-        "motivo_populismo": "Expresiones como «la carretera se convirtió en una masa de llamas» y «el espantoso incendio» aportan dramatismo, pero no aparecen apelaciones al pueblo contra las élites ni descalificaciones.",
-        "sesgo": "La portada se centra casi por completo en el incendio, combinando testimonios impactantes con información sobre víctimas y respuestas oficiales. La selección enfatiza tanto la gravedad del suceso como la actuación de las autoridades."
+        "resumen": "- **30 de junio y 3 de julio de 2013:** el papa Teodoro II afirma que no instó a las iglesias a salir a la calle, sino que fue el sentir del propio pueblo, y relata que un helicóptero lo trasladó desde Borg el-Arab a la reunión.\n- **Tensión regional:** las Brigadas de Hezbolá iraquíes anuncian un ataque contra una base estadounidense en Kuwait, Egipto condena las agresiones contra ese país e Irán informa del incendio de dos petroleros tras chocar con minas al este de Ormuz. Hamás desmiente un informe sobre una nueva reunión entre Al Hayya y Kushner en Estambul.\n- **Economía:** la crisis de Ormuz se presenta como beneficiosa para las exportaciones energéticas de EE. UU., y Lamis al-Hadidi pide plazos para las metas del programa de transformación económica.\n- **Cultura y religión:** Ahmed Karima sostiene que cantar no está prohibido dentro de ciertas normas éticas, e Ibrahim al-Moallem afirma que no hay renacimiento cultural sin libertades.\n- **Deporte y tiempo:** el Zamalek intenta recuperar a tres lesionados antes de jugar contra Pyramids, y se prevé un día templado y una noche fría, con 21 de máxima en El Cairo.",
+        "populismo": 12,
+        "motivo_populismo": "Predominan las formulaciones informativas y atribuidas a sus fuentes, con solo leves toques emotivos o llamativos como «el sentir del propio pueblo» (en una cita), «el Zamalek corre contra el tiempo» o el relato del helicóptero, sin descalificaciones ni enfrentamiento entre pueblo y élites.",
+        "sesgo": "Se aprecia cierto enfoque favorable al relato del 30 de junio de 2013 como movimiento popular espontáneo, recogido en declaraciones del papa Teodoro II y sin voces contrapuestas en estos titulares. También hay espacio para demandas críticas o reformistas (plazos para las mejoras económicas y libertades culturales), por lo que no se observa un sesgo marcado en el resto."
       }
     },
     {
@@ -330,61 +320,61 @@
       "web": "https://www.madamasr.com/ar/",
       "noticias": [
         {
-          "titulo": "بلا اطلاع.. بلا دفاع",
-          "entradilla": "تجديد حبس جميع صحفيي «متصدقش» 15 يومًا The post بلا اطلاع.. بلا دفاع first appeared on Mada Masr .",
-          "enlace": "https://www.madamasr.com/2026/10/27/news/u/%d8%a8%d9%84%d8%a7-%d8%a7%d8%b7%d9%84%d8%a7%d8%b9-%d8%a8%d9%84%d8%a7-%d8%af%d9%81%d8%a7%d8%b9/"
+          "titulo": "..وفينك",
+          "entradilla": "#290| دليل يصدر في الويك إند للتخلص من أعباء الأسبوع The post ..وفينك first appeared on Mada Masr .",
+          "enlace": "https://www.madamasr.com/2026/12/25/feature/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/%d9%88%d9%81%d9%8a%d9%86%d9%83/"
         },
         {
-          "titulo": "احتجاز لينا عطالله بعد حكم بغرامة 3 ملايين جنيه وغلق «مدى مصر»",
-          "entradilla": "قررت الدائرة التاسعة بمحكمة جنح القاهرة الجديدة، برئاسة المستشار محمد مبارك، معاقبة رئيسة تحرير «مدى مصر»، لينا عطالله، بغرامة قدرها ثلاثة ملايين جنيه، في اتهامها بإدارة موقع بدون ترخيص، وغلق «مدى مصر»، وهو الحكم الذي أعقبه احتجاز عطاالله على يد قوات الأمن.  المدير التنفيذي للمبادرة المصرية للحقوق ا",
-          "enlace": "https://www.madamasr.com/2026/10/27/news/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9/%d8%a7%d8%ad%d8%aa%d8%ac%d8%a7%d8%b2-%d9%84%d9%8a%d9%86%d8%a7-%d8%b9%d8%b7%d8%a7%d9%84%d9%84%d9%87-%d8%a8%d8%b9%d8%af-%d8%ad%d9%83%d9%85-%d8%a8%d8%ba%d8%b1%d8%a7%d9%85%d8%a9-3-%d9%85%d9%84%d8%a7%d9%8a/"
+          "titulo": "شمس مغيب 89: منير وسؤال الحرية",
+          "entradilla": "#290|#قراءة The post شمس مغيب 89: منير وسؤال الحرية first appeared on Mada Masr .",
+          "enlace": "https://www.madamasr.com/2026/12/25/feature/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/%d8%b4%d9%85%d8%b3-%d9%85%d8%ba%d9%8a%d8%a8-89-%d9%85%d9%86%d9%8a%d8%b1-%d9%88%d8%b3%d8%a4%d8%a7%d9%84-%d8%a7%d9%84%d8%ad%d8%b1%d9%8a%d8%a9/"
         },
         {
-          "titulo": "«مدى مصر» يطعن في دستورية مادتين من قانون «تنظيم الإعلام» في أولى جلسات محاكمة لينا عطالله",
-          "entradilla": "تعقد محكمة جنح القاهرة الجديدة، اليوم، أولى جلسات نظر اتهام رئيسة تحرير «مدى مصر»، لينا عطاالله، بـ«تأسيس وإدارة وتشغيل موقع إلكتروني بدون ترخيص»، في القضية رقم 11743 لسنة 2026. ومن المقرر أن يتقدم فريق الدفاع بعدد من الطلبات لتمكينه من الاطلاع على أدلة الدعوى، وما يتعلق بإجراءات الترخيص التي تقدمت ",
-          "enlace": "https://www.madamasr.com/2026/10/27/news/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9/%d9%85%d8%af%d9%89-%d9%85%d8%b5%d8%b1-%d9%8a%d8%b7%d8%b9%d9%86-%d9%81%d9%8a-%d8%af%d8%b3%d8%aa%d9%88%d8%b1%d9%8a%d8%a9-%d9%85%d8%a7%d8%af%d8%aa%d9%8a%d9%86-%d9%85%d9%86-%d9%82%d8%a7%d9%86/"
+          "titulo": "أيها المواطن.. أنت الأولوية في هذه المرحلة!",
+          "entradilla": "أكدت وزارة التموين ثبات وزن وسعر رغيف الخبز المدعم، وانتظام صرف الحصص المقررة للمواطنين The post أيها المواطن.. أنت الأولوية في هذه المرحلة! first appeared on Mada Masr .",
+          "enlace": "https://www.madamasr.com/2026/12/24/news/u/%d8%a3%d9%8a%d9%87%d8%a7-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b7%d9%86-%d8%a3%d9%86%d8%aa-%d8%a7%d9%84%d8%a3%d9%88%d9%84%d9%88%d9%8a%d8%a9-%d9%81%d9%8a-%d9%87%d8%b0%d9%87-%d8%a7%d9%84%d9%85%d8%b1%d8%ad/"
         },
         {
-          "titulo": "عدوان الاحتلال على زيتون فلسطين.. حرب على الهوية والصمود",
-          "entradilla": "في مثل هذا الوقت من كل عام، يبدأ مزارعو الزيتون في فلسطين موسم الحصاد، لكن الحرب الإسرائيلية على غزة حوّلت الموسم إلى خسارة جديدة للمزارعين، بعدما طالت عمليات التجريف مساحات واسعة من المزارع، وسيطر الاحتلال على أراضٍ تقع فيها وضمها إلى المنطقة الواقعة خلف «الخط الأصفر». وفي الضفة الغربية، يواجه المز",
-          "enlace": "https://www.madamasr.com/2026/10/26/news/u/%d8%b9%d8%af%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%b9%d9%84%d9%89-%d8%b2%d9%8a%d8%aa%d9%88%d9%86-%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d8%ad%d8%b1%d8%a8-%d8%b9%d9%84/"
+          "titulo": "تحوُّل اقتصادي لتحسين معيشة المواطن.. و2 جنيه",
+          "entradilla": "صدور أحدث بيانات الفقر، التي تعود لعام 2024، ضمن بحث الدخل والإنفاق الذي دفنته الحكومة لست سنوات The post تحوُّل اقتصادي لتحسين معيشة المواطن.. و2 جنيه first appeared on Mada Masr .",
+          "enlace": "https://www.madamasr.com/2026/12/23/news/u/%d8%aa%d8%ad%d9%88%d9%8f%d9%91%d9%84-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%84%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d9%85%d8%b9%d9%8a%d8%b4%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b7%d9%86-%d9%882/"
         },
         {
-          "titulo": "«النواب» يفوض السيسي لدعم السعودية عسكريًا.. والمعارضة: «تفويض على بياض»",
-          "entradilla": "في جلسته السرية الثالثة، وافق مجلس النواب، بأغلبية ثلثي أعضائه، وقوفًا، على تفويض الرئيس عبد الفتاح السيسي «لاتخاذ ما يلزم من إجراءات لدعم المملكة العربية السعودية، وعقب التنسيق بين البلدين، للدفاع عن أراضيها وسيادتها ومقدساتها ضد أي اعتداءات خارجية»، بحسب بيان أصدره رئيس المجلس هشام بدوي اليوم. في ",
-          "enlace": "https://www.madamasr.com/2026/10/26/news/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9/%d8%a7%d9%84%d9%86%d9%88%d8%a7%d8%a8-%d9%8a%d9%81%d9%88%d8%b6-%d8%a7%d9%84%d8%b3%d9%8a%d8%b3%d9%8a-%d9%84%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%b9%d8%b3/"
+          "titulo": "فقر أحدث.. فقر أكتر",
+          "entradilla": "«نقل ومواصلات النواب» توجه بزيادة مخصصات تطوير الطرق The post فقر أحدث.. فقر أكتر first appeared on Mada Masr .",
+          "enlace": "https://www.madamasr.com/2026/12/22/news/u/%d9%81%d9%82%d8%b1-%d8%a3%d8%ad%d8%af%d8%ab-%d9%81%d9%82%d8%b1-%d8%a3%d9%83%d8%aa%d8%b1/"
         },
         {
-          "titulo": "تفويض",
-          "entradilla": "«الخارجية» تتابع ملابسات احتجاز مركب صيد مصري في السعودية The post تفويض first appeared on Mada Masr .",
-          "enlace": "https://www.madamasr.com/2026/10/26/news/u/%d8%aa%d9%81%d9%88%d9%8a%d8%b6/"
+          "titulo": "ما وراء انتخابات جنوب السودان المؤجلة؟",
+          "entradilla": "كان من شأن الانتخابات أن تطوي مرحلة انتقالية طال أمدها The post ما وراء انتخابات جنوب السودان المؤجلة؟ first appeared on Mada Masr .",
+          "enlace": "https://www.madamasr.com/2026/12/22/feature/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d9%85%d8%a4%d8%ac%d9%84%d8%a9/"
         },
         {
-          "titulo": "يمكن بكرة",
-          "entradilla": "يبدو عملنا في أحسن الأيام كأنه الوظيفة المثالية؛ إذ لا تضطر إلى أن تصارع لفهم الصورة الأكبر ثم تتوقف عن المحاولة لتنصرف إلى حياتك الخاصة؛ لأنها هي أصلًا محاولة فهم ما يجري، مع من حولك ومن أجلهم. ولتدرك ذلك، تستنفر أدواتك، تغذّيها وتصقلها. تبدأ بالبحث عن الحقائق، خاصة تلك المستترة منها. تدقق في الموا",
-          "enlace": "https://www.madamasr.com/2026/10/26/opinion/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9/%d9%8a%d9%85%d9%83%d9%86-%d8%a8%d9%83%d8%b1%d8%a9/"
+          "titulo": "النازحون تحت الحصار: مياه ساخنة للبيع.. ولا أنسولين لمرضى السكري",
+          "entradilla": "مع اشتداد البرد في قطاع غزة، لم يعد الحصول على المياه الساخنة أو تدفئة الأطفال من الاحتياجات اليومية البسيطة، بل بات عبئًا إضافيًا على النازحين الذين يواجهون نقصًا حادًا في الغاز وارتفاعًا في أسعار الحطب، وسط تراجع قدرتهم على توفير أبسط مقومات الحياة. وبينما تحولت المياه الساخنة إلى سلعة تُباع بالدل",
+          "enlace": "https://www.madamasr.com/2026/12/21/news/u/%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%88%d9%86-%d8%aa%d8%ad%d8%aa-%d8%a7%d9%84%d8%ad%d8%b5%d8%a7%d8%b1-%d9%85%d9%8a%d8%a7%d9%87-%d8%b3%d8%a7%d8%ae%d9%86%d8%a9-%d9%84%d9%84%d8%a8%d9%8a%d8%b9/"
         },
         {
-          "titulo": "تأجيل طعون ملكية أراضي «سانت كاترين» بعد موافقة رئيس الدير على اتفاق حكومي مصري يوناني",
-          "entradilla": "بعد إعلان رئيس دير سانت كاترين عزمه اتفاق مع الحكومة المصرية بشأن الدير والأراضي المحيطة به، قررت محكمة استئناف الإسماعيلية (مأمورية الطور)، برئاسة المستشار علاء عبد الرازق، اليوم، تأجيل نظر جميع الدعاوى المقامة من دير سانت كاترين ومحافظة جنوب سيناء بشأن أراضي الدير إلى جلسة 27 ديسمبر المقبل، لتقديم",
-          "enlace": "https://www.madamasr.com/2026/10/25/news/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9/%d8%aa%d8%a3%d8%ac%d9%8a%d9%84-%d8%b7%d8%b9%d9%88%d9%86-%d9%85%d9%84%d9%83%d9%8a%d8%a9-%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%b3%d8%a7%d9%86%d8%aa-%d9%83%d8%a7%d8%aa%d8%b1%d9%8a%d9%86-%d8%a8/"
+          "titulo": "«التموين» تختبر «تصغير الرغيف».. والمخابز تحذر من غضب الشارع",
+          "entradilla": "تدرس وزارة التموين والتجارة الداخلية خفض وزن رغيف الخبز المدعم من 90 إلى 70 جرامًا، بهدف تقليل احتياجات منظومة الدعم من الدقيق والقمح. الخطوة التي ستعني حصول المواطنين على كميات أقل من الخبز بالسعر الحالي؛ 20 قرشاً للرغيف، يقابلها اعتراضات من أصحاب المخابز، باعتبارها تؤثر في جودة الخبز وتزيد الأعباء",
+          "enlace": "https://www.madamasr.com/2026/12/21/news/u/%d8%a7%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%86-%d8%aa%d8%ae%d8%aa%d8%a8%d8%b1-%d8%aa%d8%b5%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d8%b1%d8%ba%d9%8a%d9%81-%d9%88%d8%a7%d9%84%d9%85%d8%ae/"
         },
         {
-          "titulo": "انفض المنتدى",
-          "entradilla": "تبدأ بعثة من صندوق النقد الدولي، اليوم، محادثات المراجعة الثامنة والأخيرة لبرنامج القرض الممنوح لمصر The post انفض المنتدى first appeared on Mada Masr .",
-          "enlace": "https://www.madamasr.com/2026/10/25/news/u/%d8%a7%d9%84%d9%86%d8%b4%d8%b1%d8%a9-3/"
+          "titulo": "سلام يا ملك",
+          "entradilla": "«الأهلي» يستحوذ على فروع بنك مصر الخمسة في الإمارات The post سلام يا ملك first appeared on Mada Masr .",
+          "enlace": "https://www.madamasr.com/2026/12/21/news/u/%d8%b3%d9%84%d8%a7%d9%85-%d9%8a%d8%a7-%d9%85%d9%84%d9%83/"
         },
         {
-          "titulo": "سابع مدى| عبير تنقذ الأمير",
-          "entradilla": "قصة قصيرة The post سابع مدى| عبير تنقذ الأمير first appeared on Mada Masr .",
-          "enlace": "https://www.madamasr.com/2026/10/25/feature/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/%d8%b3%d8%a7%d8%a8%d8%b9-%d9%85%d8%af%d9%89-%d8%b9%d8%a8%d9%8a%d8%b1-%d8%aa%d9%86%d9%82%d8%b0-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d8%b1/"
+          "titulo": "مناشدات لوقف سحب أراضي «البحوث الزراعية».. وبدء نقل 759 موظفًا من «الصبحية»",
+          "entradilla": "نقل 759 موظفًا من «الصبحية» لإخلائها The post مناشدات لوقف سحب أراضي «البحوث الزراعية».. وبدء نقل 759 موظفًا من «الصبحية» first appeared on Mada Masr .",
+          "enlace": "https://www.madamasr.com/2026/12/21/feature/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9/%d9%85%d9%86%d8%a7%d8%b4%d8%af%d8%a7%d8%aa-%d9%84%d9%88%d9%82%d9%81-%d8%b3%d8%ad%d8%a8-%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d8%a7%d9%84%d8%a8%d8%ad%d9%88%d8%ab-%d8%a7%d9%84%d8%b2%d8%b1%d8%a7%d8%b9/"
         }
       ],
       "analisis": {
-        "resumen": "- Se renueva por 15 días la detención de periodistas de «Matصدقش», mientras el titular denuncia falta de acceso y defensa.\n- Una sentencia impone a Lina Attalah una multa de tres millones de libras egipcias y ordena el cierre de Mada Masr; después, las fuerzas de seguridad la detienen. Otra noticia aborda la impugnación de artículos de la ley de medios.\n- La portada destaca los daños a los olivares palestinos y presenta la situación como una amenaza a la identidad y la resistencia.\n- El Parlamento autoriza a Al Sisi a apoyar militarmente a Arabia Saudí; también se menciona la retención de un pesquero egipcio allí.\n- Se aplazan litigios sobre tierras de Santa Catalina y el FMI inicia la revisión final de su programa de préstamo a Egipto; también aparecen textos reflexivos y literarios.",
-        "populismo": 25,
-        "motivo_populismo": "Predominan los titulares informativos, aunque expresiones como «sin acceso, sin defensa» y «guerra contra la identidad y la resistencia» recurren a un lenguaje enfático y de confrontación.",
-        "sesgo": "La selección destaca la situación judicial de periodistas y medios, con atención a las garantías de defensa. La noticia sobre los olivares adopta una perspectiva crítica con la ocupación israelí, mientras que la oposición parlamentaria aparece citada al describir la autorización a Al Sisi como un «cheque en blanco»."
+        "resumen": "- **Pan subvencionado:** el Ministerio de Suministro estudia («prueba», según el titular) reducir el peso de la hogaza de 90 a 70 gramos, al precio actual de 20 piastras, y las panaderías advierten del malestar en la calle. Otra pieza recoge que el ministerio afirma que el peso y el precio se mantienen.\n- **Pobreza y economía:** se publican los datos de pobreza más recientes, de 2024, de una encuesta de ingresos y gastos que, según el texto, el Gobierno «enterró» durante seis años. Aparece además una comisión parlamentaria de Transporte que pide más fondos para carreteras.\n- **Gaza y Sudán del Sur:** los desplazados afrontan frío, falta de gas, agua caliente de pago y escasez de insulina; otra nota analiza el aplazamiento de las elecciones en Sudán del Sur.\n- **Banca y tierras:** Al Ahly adquiere las cinco sucursales del Banque Misr en Emiratos, y hay peticiones para frenar la retirada de tierras de investigación agrícola, con el traslado de 759 empleados.\n- **Cultura y ocio:** una lectura sobre Mounir y la cuestión de la libertad, y una guía para el fin de semana.",
+        "populismo": 22,
+        "motivo_populismo": "Predomina un registro informativo, pero hay ironía y carga emocional en «أيها المواطن.. أنت الأولوية», «فقر أحدث.. فقر أكتر», «دفنته الحكومة» y «غضب الشارع», que contraponen de forma implícita al Gobierno y a los ciudadanos, sin insultos ni llamamientos directos al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque crítico hacia la gestión gubernamental, centrado en el coste social (pan, pobreza, traslados y tierras), con titulares irónicos que ponen en duda el discurso oficial. También destaca la situación humanitaria de los desplazados en Gaza."
       }
     }
   ]

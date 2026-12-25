@@ -1,39 +1,39 @@
 {
   "pais": "Brasil",
-  "fecha": "2026-11-26",
+  "fecha": "2026-12-25",
   "turno": 14,
-  "generado": "26/11/2026 21:54",
-  "modelo": "gpt-6.1-terra",
+  "generado": "25/12/2026 23:02",
+  "modelo": "Claude Sonnet",
   "general": {
-    "temas": "El tema más repetido es la posibilidad de que Luiz Carlos Trabuco asuma el Ministerio de Hacienda: varias portadas informan de sus conversaciones con Lula, las reacciones políticas y la subida de la Bolsa. También aparecen la composición del futuro gobierno y asuntos económicos, como el crédito y las inversiones. Solo O Globo destaca el enfrentamiento entre Amazonas y Pará por el origen del humo de las quemas en Manaos.",
-    "crispacion": 55,
-    "motivo_crispacion": "La tensión es moderada: la posible llegada de Trabuco a Hacienda encuentra resistencia en el PT, mientras Gazeta do Povo refleja desacuerdos dentro del gobierno sobre el ajuste fiscal. El caso Master también aparece vinculado a fricciones entre la Policía Federal, la Fiscalía General y el Supremo. CartaCapital recoge acusaciones de persecución y críticas políticas, y O Globo informa de un desacuerdo entre gobiernos estatales. Las noticias sobre mercados, turismo, cultura y consumo compensan parcialmente ese tono."
+    "temas": "Lo más repetido es el clima extremo: calor récord en São Paulo y Río, temporales en Rio Grande do Sul y otras zonas, e inundaciones en el exterior. También se repiten la Navidad y las fiestas, el pedido de Paulo Gonet sobre el caso Master, Milei y la inflación, deportes (Raphinha) y entretenimiento (Harry Potter). Solo CartaCapital destaca que el gobierno de Lula desbloqueó la compra de armas a Israel.",
+    "crispacion": 38,
+    "motivo_crispacion": "La tensión es moderada y se concentra en el caso Master: Gonet pide que Fachin lo asuma en lugar de André Mendonça, Gazeta do Povo cuestiona su base legal y Folha considera inevitable investigar a ministros del STF. Se suman la crítica del PL al futuro ministro de Justicia, abogado de Lulinha, y el lenguaje duro contra el PT. Compensan la Navidad, el calor y las lluvias, que ocupan mucho espacio sin conflicto político, además de cultura, deportes y recetas."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Me preocupa que la posibilidad de poner al frente de Hacienda al presidente del consejo de Bradesco despierte entusiasmo en la Bolsa. No confundo esa reacción con una medida del bienestar colectivo: los intereses del gran capital no son necesariamente los de quienes viven de su salario. Yo defendería impuestos sobre las grandes fortunas, los beneficios y los dividendos para financiar servicios públicos, en lugar de descargar el ajuste sobre la clase trabajadora.\n\nEn São Paulo, la propuesta de compensar con viajes a quienes sufren fallos ferroviarios reconoce un perjuicio, pero no sustituye un transporte fiable. Y facilitar edificios privados sobre estaciones y terminales plantea una pregunta: ¿quién debe beneficiarse del suelo asociado a una infraestructura colectiva? Yo apuesto por la propiedad y la gestión públicas, con control social, para que ese valor sirva a la movilidad de todos y no a la rentabilidad de unos pocos."
+      "texto": "Navidad con 36,6 ºC en São Paulo, récord en 83 años de mediciones, y en Río más de 41 mil inmuebles a oscuras, hasta el punto de que la Defensoría Pública ha tenido que acudir a los tribunales contra Light. La luz no puede ser una mercancía: un servicio del que dependen la salud y la comida de una familia debe ser público, planificado y controlado por quienes lo usan. El calor cae sobre todos, pero no todos pueden protegerse igual.\n\nMientras tanto, Brasilia crea una empresa estatal para absorber el pasivo que dejó la relación del BRB con el Banco Master. Fíjense: cuando hay ganancias, son privadas; cuando hay agujeros, descubrimos de pronto las virtudes de lo público. Yo quiero propiedad colectiva, sí, pero de la riqueza, no de las pérdidas. Que la factura la paguen los responsables y el gran capital, jamás la clase trabajadora."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Veo una misma pregunta atravesando las noticias: ¿quién decide sobre nuestra vida cotidiana? La Cámara de São Paulo recurre al Supremo para facilitar edificios privados sobre estaciones y terminales, mientras el Ministerio Público propone treinta viajes a quienes sufren fallos graves en los trenes. Compensar importa, pero yo quiero que pasajeros y trabajadores decidan cómo se organiza y mantiene el transporte, no que reciban soluciones desde arriba.\n\nTambién observo la expectativa del mercado ante la posible llegada de un banquero a Hacienda. No confío en que cambiar de dirigente, ni de partido, altere por sí solo la concentración del poder económico. Prefiero construir cooperativas y redes de apoyo mutuo que permitan satisfacer necesidades sin depender de jefes ni gobernantes. La libertad individual necesita autonomía colectiva, no tutela estatal ni dominio empresarial."
+      "texto": "Navidad, 36,6 grados en São Paulo, temporales en Rio Grande do Sul y más de 41 mil inmuebles sin luz en Río. La Defensoría tiene que ir a los tribunales para pedir que vuelva la electricidad: hasta lo básico depende de una empresa y de la firma de un juez. Mientras tanto, el gobierno del Distrito Federal crea una estatal para absorber el pasivo ligado al Banco Master, y el federal destraba la compra de obuses a Israel. Para las deudas bancarias y los cañones siempre aparece una ventanilla.\n\nLa desaprobación del Congreso sube al 32%. Mi desconfianza va más lejos: cambiar de diputados no cambia quién decide. Propongo asambleas de barrio, cooperativas de energía controladas por quienes la usan y redes de apoyo mutuo ante el calor y las inundaciones. Toquemos la puerta del vecino hoy, sin esperar permiso."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "La subida de la Bolsa ante la posibilidad de que Trabuco asuma Hacienda revela algo importante: la confianza importa. Pero yo no confundiría la reacción del mercado con una garantía de buenas políticas. Brasil necesita disciplina fiscal duradera, menos privilegios y un Estado que gaste mejor, no simplemente impuestos más altos sobre quienes invierten y producen. Prefiero impuestos bajos y reglas previsibles que permitan a las empresas planificar y crear oportunidades.\n\nTambién veo con preocupación las nuevas restricciones al crédito para personas muy endeudadas. Proteger a los consumidores es legítimo, pero limitar su acceso al crédito puede terminar perjudicando a quienes necesitan financiación. Yo apostaría por información clara, competencia entre entidades y responsabilidad personal: los bancos deben responder por sus prácticas y los ciudadanos deben poder decidir, conociendo los riesgos que asumen."
+      "texto": "Mi regalo de Navidad sería que los gobiernos explicaran quién paga sus regalos. Según Gazeta do Povo, Lula reafirmó en su mensaje navideño la promesa de ampliar el gasto social sin explicar cómo controlará la deuda pública. La generosidad con dinero ajeno luce mucho en televisión, pero la factura llega en impuestos, intereses o inflación, y suele golpear con más dureza a quien menos tiene. En el Distrito Federal, además, se crea una empresa estatal para absorber pasivos del BRB ligados al Banco Master. Cuando las pérdidas acaban cerca del contribuyente, la responsabilidad se diluye. Milei, en cambio, anuncia el «fin inevitable» de la inflación argentina. Comparto el rumbo de disciplina, aunque ninguna frase sustituye a los resultados: sin plazo, habrá que juzgarlo por los precios. Gobernar en libertad exige algo poco festivo: gastar menos de lo que se promete y responder por cada peso y cada real."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Me preocupa que Brasil se excluya de una iniciativa regional contra el crimen organizado. La soberanía no consiste en encerrarse mientras las bandas operan más allá de nuestras fronteras: consiste en defenderlas, cooperar desde una posición de firmeza y exigir que se respeten nuestras decisiones. Quiero un Estado capaz de proteger a las familias y hacer cumplir la ley.\n\nTambién veo con recelo que la posible llegada de un gran banquero a Hacienda se celebre como solución en sí misma. Los mercados importan, pero el gobierno debe responder ante los brasileños, no ante las élites financieras. Y frente a los ataques a la carne brasileña, espero una defensa clara de nuestros productores, sustentada en controles rigurosos y en el orgullo por el trabajo nacional."
+      "texto": "Mientras las familias celebraban la Navidad, el poder seguía ocupado en protegerse. El fiscal general quiere que el juez Mendonça deje el caso Master y que lo asuma el presidente del Supremo. Según Gazeta do Povo, lo pide sin citar ley ni Constitución. Cuando se discute investigar a magistrados, cambiar de instructor exige razones impecables. Además, el futuro Ministerio de Justicia apunta a manos del abogado del hijo del presidente. Aunque fuera legal, ¿a quién puede parecerle prudente?\n\nEn su mensaje navideño, Lula prometió más gasto social sin explicar cómo controlará la deuda. Esa factura la heredarán nuestros hijos. Y en Río, más de 41.000 inmuebles seguían sin luz. Una nación soberana empieza por lo básico: justicia que no parezca de casta, cuentas en orden y servicios que funcionen. Las élites piden confianza. Que primero la merezcan."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Veo en la posible llegada de Trabuco a Hacienda una oportunidad para tender puentes, no una garantía de éxito. La reacción favorable de los mercados importa: la confianza ayuda a financiar la economía. Pero gobernar exige algo más que celebrarla. Harían falta un plan fiscal creíble, diálogo con el Congreso y protección para quienes dependen de los servicios públicos. El desacuerdo dentro del propio gobierno debería resolverse con argumentos y acuerdos, no con vetos automáticos.\n\nTambién considero razonable examinar las nuevas restricciones al crédito para personas muy endeudadas. Proteger a los consumidores no debe significar cerrarles toda posibilidad de financiación: las reglas tendrán que evaluarse y corregirse si producen ese efecto. Prefiero reformas graduales, con objetivos claros y supervisión, a elegir entre un mercado sin límites y un Estado que pretenda sustituirlo."
+      "texto": "En una Navidad de calor récord en São Paulo y temporales en Rio Grande do Sul, me preocupa también la temperatura institucional. El caso Master pone a prueba al Supremo. Nadie debe estar por encima de una investigación, pero tampoco por fuera de las reglas: si se quiere apartar a un juez de una causa, el fundamento jurídico tiene que ser claro. La serenidad que pide Fachin es necesaria; la transparencia, también.\n\nAl gobierno le pido la misma vara. Proponer para Justicia al abogado del hijo del presidente es una mala decisión, por capaz que sea el elegido: la confianza pública exige distancia. Y ampliar la protección social es un objetivo noble que se debilita si no se explica cómo controlar la deuda. Defender las instituciones y a los más vulnerables obliga a cuidar las formas y las cuentas."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://www.folha.uol.com.br",
       "noticias": [
         {
-          "titulo": "Paulo Vieira pede para fãs assistirem a 'Pablo e Luisão': 'Se não entregar resultado, o bagulho fica sinistro'",
-          "entradilla": "Paulo Vieira publicou um vídeo nas redes sociais nesta quinta-feira (26), pedindo aos fãs que assistam à segunda temporada da série de comédia \"Pablo e Luisão\", que chegará ao Globoplay na próxima quinta-feira (3). Leia mais (11/26/2026 - 17h55)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/11/paulo-vieira-pede-para-fas-assistirem-a-pablo-e-luisao-se-nao-entregar-resultado-o-bagulho-fica-sinistro.shtml"
+          "titulo": "Flores para 2027",
+          "entradilla": "Leia mais (12/25/2026 - 19h09)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/flores-para-2027.shtml"
         },
         {
-          "titulo": "Livro investigativo sobre Elizabeth Holmes vai ganhar nova edição na Intrínseca",
-          "entradilla": "Em breve, tudo poderá ser lido. A Intrínseca comprou os direitos para relançar \"Bad Blood\", livro com a investigação seminal sobre a ascensão e queda de Elizabeth Holmes , ex-bilionária do Vale do Silício que voltou aos holofotes com o filme-sensação \"Tudo Pode Ser Visto\" . Leia mais (11/26/2026 - 1",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/walter-porto/2026/11/livro-investigativo-sobre-elizabeth-holmes-vai-ganhar-nova-edicao-na-intrinseca.shtml"
+          "titulo": "A quem faremos falta?",
+          "entradilla": "Se, no dia seguinte à minha morte , as empresas que fundei abrirem as portas, atenderem bem aos clientes, venderem, pagarem suas contas e continuarem crescendo sem que a minha ausência altere em nada a rotina, terei feito um excelente trabalho. Leia mais (12/25/2026 - 19h00)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/flavio-augusto/2026/12/a-quem-faremos-falta.shtml"
         },
         {
-          "titulo": "Câmara de SP recorre ao STF por lei que libera prédios privados sobre estações de metrô e terminais",
-          "entradilla": "A Câmara Municipal de São Paulo recorreu ao STF (Supremo Tribunal Federal) para liberar mudança na legislação urbanística da capital paulista que facilitava a construção de prédios privados sobre terminais de ônibus e estações de metrô e trem. A remessa à corte foi autorizada na terça-feira (24). Le",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/camara-de-sp-recorre-ao-stf-por-lei-que-libera-predios-privados-sobre-estacoes-de-metro-e-terminais.shtml"
+          "titulo": "Teatro Vivo fecha temporada com 42 mil espectadores e terá Vera Fischer e 'Rent' em 2027",
+          "entradilla": "O Teatro Vivo , em São Paulo, encerra o ano com um balanço de mais de 42 mil espectadores nos 13 espetáculos que sediou. Eduardo Moscovis, com \"O Motociclista no Globo da Morte\", Drica Moraes, Caco Ciocler e Caio Cesar Passos, com \"Inter Alia\" , Denise Stoklos, com \"Mary Stuart\", e Vladimir Brichta,",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/teatro-vivo-fecha-temporada-com-42-mil-espectadores-e-tera-vera-fischer-e-rent-em-2027.shtml"
         },
         {
-          "titulo": "Americanos querem nos enfiar o peru goela abaixo",
-          "entradilla": "Amolece o Peru é o nome de uma cachaça que já foi vendida como souvenir na estância hidromineral de São Lourenço. Coisa do tempo em que nossos pais achavam engraçado presentear outros homens com garrafas de Amansa Corno e Cura Veado. Leia mais (11/26/2026 - 17h44)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/cozinha-bruta/2026/11/americanos-querem-nos-enfiar-o-peru-goela-abaixo.shtml"
+          "titulo": "Mulher morre após ser arrastada por correnteza durante fortes chuvas no Rio Grande do Sul",
+          "entradilla": "Uma mulher de 66 anos morreu após ser arrastada nesta quinta-feira (25) por correnteza no município de Rosário do Sul (RS) , a cerca de 390 km de Porto Alegre. Amália Gonçalves Pacheco era professora da rede municipal de ensino da cidade. Leia mais (12/25/2026 - 18h37)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/mulher-morre-apos-ser-arrastada-por-correnteza-durante-fortes-chuvas-no-rio-grande-do-sul.shtml"
         },
         {
-          "titulo": "Brasileiro faz história em leilão de vinhos na Borgonha",
-          "entradilla": "A primeira vez que o empresário Alaor Pereira Lino provou uma garrafa de vinho do Hospice de Beaune , tradicional instituição da Borgonha , perguntou ao amigo que a serviu: \"Cara, você é louco? Você é mágico? Que vinho é esse?\". Foi amor ao primeiro gole. Mais de uma década depois, ele fez história ",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/isabelle-moreira-lima/2026/11/brasileiro-faz-historia-em-leilao-de-vinhos-na-borgonha.shtml"
+          "titulo": "'Quem Ama Cuida': Ulisses abandona Lyris no Ano Novo e reata casamento com Fábia",
+          "entradilla": "A virada de ano de \" Quem Ama Cuida \", novela das nove da , vai oficializar o fim do romance entre Ulisses ( Alexandre Borges ) e Lyris (Pri Helena) e recolocar Fábia ( Flávia Alessandra ) no centro da história amorosa do personagem. Leia mais (12/25/2026 - 18h35)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/quem-ama-cuida-ulisses-abandona-lyris-no-ano-novo-e-reata-casamento-com-fabia.shtml"
         },
         {
-          "titulo": "Trabuco vai ao Palácio da Alvorada para se reunir com Lula",
-          "entradilla": "O presidente do Conselho de Administração do Bradesco, Luiz Trabuco, 75, pousou em Brasília e foi ao Palácio da Alvorada para uma reunião com o presidente Luiz Inácio Lula da Silva (PT) nesta quinta-feira (26). A expectativa é que ele responda a Lula se aceita ou não participar do governo, convite f",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/trabuco-vai-ao-palacio-da-alvorada-para-se-reunir-com-lula.shtml"
+          "titulo": "Investidores em vinhos comemoram ganhos após três anos no vermelho",
+          "entradilla": "Os investidores em vinhos finos finalmente voltam a brindar a um bom ano, à medida que os preços começam a se recuperar após um brutal mercado de baixa de três anos para os rótulos de alto padrão da Borgonha ( França ) e os champanhes safrados. Leia mais (12/25/2026 - 18h35)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/investidores-em-vinhos-comemoram-ganhos-apos-tres-anos-no-vermelho.shtml"
         },
         {
-          "titulo": "Alta do preço da soja irriga o campo com mais receitas na reta final do ano",
-          "entradilla": "O ano não começou bem para a soja , pelo menos em preços. Mas, após um plantio difícil em 2025, a colheita nos primeiros meses de 2026 já apontava para um bom rendimento da oleaginosa. O resultado foi uma safra recorde de 180 milhões de toneladas nos números da Conab (Companhia Nacional de Abastecim",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/11/alta-do-preco-da-soja-irriga-o-campo-com-mais-receitas-na-reta-final-do-ano.shtml"
+          "titulo": "Primeira das três tréguas de fim de ano da Guerra da Ucrânia termina sem grandes ataques",
+          "entradilla": "O primeiro dos três acordos de cessar-fogo da guerra da Ucrânia mediados pelos Estados Unidos terminou nesta sexta-feira (25) sem grandes ataques de longo alcance, proporcionando uma rara calmaria às cidades ucranianas, apesar de ataques com drones perto da linha de frente. Leia mais (12/25/2026 - 1",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/primeira-das-tres-treguas-de-fim-de-ano-da-guerra-da-ucrania-termina-sem-grandes-ataques.shtml"
         },
         {
-          "titulo": "Ministério Público propõe recompensar passageiros com 30 viagens após falhas de trens de SP",
-          "entradilla": "O Ministério Público de São Paulo propôs recompensar com um cartão com 30 passagens os usuários que enfrentam falhas graves no sistema de trens da região metropolitana. Leia mais (11/26/2026 - 17h27)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/ministerio-publico-propoe-recompensar-passageiros-com-30-viagens-apos-falhas-de-trens-de-sp.shtml"
+          "titulo": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
+          "entradilla": "O presidente da Argentina , Javier Milei , diz que previu o \"fim inevitável\" da inflação em uma mensagem de Natal , a dez meses das eleições de outubro, nas quais tentará conquistar um segundo mandato. Leia mais (12/25/2026 - 18h15)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml"
         },
         {
-          "titulo": "Mounjaro lidera em valor de vendas de canetas emagrecedoras em farmácias paulistas, diz pesquisa",
-          "entradilla": "O Mounjaro respondeu por 61% do valor das vendas de canetas para diabetes e obesidade em outubro nas farmácias paulistas monitoradas pela HYPR, empresa de análise de dados de consumo. Leia mais (11/26/2026 - 17h27)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/mounjaro-lidera-em-valor-de-vendas-de-canetas-emagrecedoras-em-farmacias-paulistas-diz-pesquisa.shtml"
+          "titulo": "Almir Suruí retorna liderança do movimento indígena após 25 anos",
+          "entradilla": "Após 25 anos, Almir Narayamoga Suruí , liderança do povo Paiter Suruí , retorna à coordenação-geral da Organização dos Povos Indígenas de Rondônia e Noroeste do Mato Grosso ( Opiroma ). Seu retorno marca um novo capítulo na história do movimento indígena regional e carrega um importante significado ",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/txai-surui/2026/12/almir-surui-retorna-lideranca-do-movimento-indigena-apos-25-anos.shtml"
         },
         {
-          "titulo": "Inadimplência cresce entre os fornecedores e acende um alerta antes da reforma tributária",
-          "entradilla": "O Índice de Saúde Fiscal de Fornecedores B2B, que mede a inadimplência de empresas fornecedoras, teve sua primeira alta da série histórica, desde março de 2025, interrompendo uma sequência de cinco trimestres seguidos de queda. O indicador saltou de 9,02% para 9,90% do primeiro para o segundo trimes",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/11/inadimplencia-cresce-entre-os-fornecedores-e-acende-um-alerta-antes-da-reforma-tributaria.shtml"
+          "titulo": "Homem é suspeito de matar ex-companheira a tiros na véspera de Natal em São Paulo",
+          "entradilla": "Uma mulher de 39 anos morreu após ser baleada na tarde desta quinta-feira (24), véspera de Natal, na região de Sapopemba, na zona leste de São Paulo. O ex-companheiro dela é um dos dois suspeitos de envolvimento no crime, investigado como feminicídio. Leia mais (12/25/2026 - 18h07)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/homem-e-suspeito-de-matar-ex-companheira-a-tiros-na-vespera-de-natal-em-sao-paulo.shtml"
         },
         {
-          "titulo": "Encontro de Sofía Vergara com presidente da Colômbia gera críticas nas redes sociais",
-          "entradilla": "Usuários nas redes sociais ficaram revoltados após o presidente colombiano Abelardo de la Espriella publicar nesta quarta-feira (25) um vídeo ao lado da atriz Sofía Vergara , conhecida por interpretar Gloria em \" Modern Family \", durante uma visita a Barranquilla, cidade localizada no norte do país.",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/11/encontro-de-sofia-vergara-com-presidente-da-colombia-gera-criticas-nas-redes-sociais.shtml"
+          "titulo": "Investigação dos ministros do STF tornou-se inevitável",
+          "entradilla": "O procurador-geral da República, Paulo Gonet , tem na sua mesa pelas próximas semanas a missão mais espinhosa da história do Ministério Público : decidir se pede investigação contra autoridades que nunca foram investigadas no período democrático. Leia mais (12/25/2026 - 18h00)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/investigacao-dos-ministros-do-stf-tornou-se-inevitavel.shtml"
         },
         {
-          "titulo": "Legado da professora Zélia Amador de Deus faz pensar o Brasil a partir do Pará",
-          "entradilla": "Na última vez que encontrei a professora Zélia Amador de Deus , ouvi, encantada, seus causos do Marajó e de Belém . Ao fim da conversa, dei a ela minha palavra de que faria uma série de encontros pelo Pará , um estado imenso em território e em história. Quando soube de sua morte, semanas depois do e",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/djamila-ribeiro/2026/11/legado-da-professora-zelia-amador-de-deus-faz-pensar-o-brasil-a-partir-do-para.shtml"
+          "titulo": "Sesc Pompeia recebe mostra inédita sobre cinco anos do Sertão Negro",
+          "entradilla": "Os cinco anos do Sertão Negro , complexo cultural e escola de arte sediado em um quilombo em Goiás, serão celebrados em uma exposição gratuita no Sesc Pompeia, em São Paulo , a partir de 30 de janeiro. Leia mais (12/25/2026 - 18h00)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/sesc-pompeia-recebe-mostra-inedita-sobre-cinco-anos-do-sertao-negro.shtml"
         }
       ],
       "analisis": {
-        "resumen": "- Paulo Vieira pide a sus seguidores que vean la nueva temporada de «Pablo e Luisão»; también se anuncia la reedición de un libro sobre Elizabeth Holmes.\n- La Cámara de São Paulo recurre al Supremo por una ley urbanística; el Ministerio Público propone compensar a pasajeros afectados por fallas ferroviarias.\n- Luiz Trabuco se reúne con Lula ante la expectativa de que responda a una invitación para participar en el Gobierno.\n- Suben los precios de la soja y la morosidad de proveedores; Mounjaro lidera por valor las ventas de medicamentos inyectables para adelgazar en farmacias paulistas.\n- La portada incluye temas culturales, gastronómicos y de sociedad, como el legado de Zélia Amador de Deus y las críticas a un encuentro de Sofía Vergara con el presidente colombiano.",
-        "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo, aunque expresiones como «enfiar o peru goela abaixo» y «o bagulho fica sinistro» aportan exageración y lenguaje coloquial.",
-        "sesgo": "La selección combina actualidad política y económica con cultura y entretenimiento, con atención particular a São Paulo. No se aprecia un sesgo político definido en el conjunto."
+        "resumen": "- **Justicia y política:** una pieza sostiene que la investigación de ministros del STF se ha vuelto inevitable y que el fiscal general, Paulo Gonet, debe decidir si la pide.\n- **Internacional:** la primera de tres treguas de fin de año en la guerra de Ucrania termina sin grandes ataques. Milei prevé el \"fin inevitable\" de la inflación en Argentina, a diez meses de las elecciones.\n- **Sucesos:** una profesora de 66 años muere arrastrada por la corriente en Rio Grande do Sul, y en São Paulo se investiga como feminicidio la muerte a tiros de una mujer de 39 años.\n- **Cultura y entretenimiento:** balance y programación del Teatro Vivo, exposición sobre Sertão Negro en el Sesc Pompeia y avance de la novela \"Quem Ama Cuida\".\n- **Otros:** recuperación de la inversión en vinos finos, regreso de Almir Suruí a la coordinación de una organización indígena, una reflexión sobre el legado empresarial y \"Flores para 2027\".",
+        "populismo": 8,
+        "motivo_populismo": "El tono es mayoritariamente informativo y sobrio, sin apelaciones al pueblo contra las élites ni descalificaciones, y solo hay algún énfasis como \"la misión más espinosa de la historia del Ministerio Público\", \"brutal mercado de baixa\" o los sucesos de muertes violentas.",
+        "sesgo": "No se aprecia un sesgo político claro en la selección, que es variada. La excepción en el enfoque es el texto sobre el STF, que por su redacción parece de opinión y da por \"inevitable\" la investigación de sus ministros."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://oglobo.globo.com",
       "noticias": [
         {
-          "titulo": "Carro 0 km: o que comparar antes de aceitar o seguro oferecido na compra",
-          "entradilla": "De janeiro a outubro de 2026, o Brasil emplacou 2,41 milhões de automóveis e comerciais leves, 17,29% a mais do que no mesmo período de 2025, segundo a Fenabrave (Federação Nacional da Distribuição de Veículos Automotores). Para quem compra, a decisão sobre o seguro pode surgir ainda na concessionár",
-          "enlace": "https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/11/26/carro-0-km-o-que-comparar-antes-de-aceitar-o-seguro-oferecido-na-compra-1.ghtml"
+          "titulo": "Alagamento em trilhos afeta circulação de trens da Linha Rubi",
+          "entradilla": "As chuvas que atingem a Região Metropolitana de São Paulo nesta sexta-feira (25) já provocam problemas no transporte público. O trecho entre as estações Vila Aurora e Jaraguá, na Linha 7 (Rubi), operada pela TIC Trens, está alagado, e por isso os trens estão circulando em via única e com maiores int",
+          "enlace": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/25/alagamento-em-trilhos-afeta-circulacao-de-trens-da-linha-rubi.ghtml"
         },
         {
-          "titulo": "Trabuco chega ao Alvorada para falar com Lula após convite para a Fazenda",
-          "entradilla": "Convidado para assumir o Ministério da Fazenda, o presidente do Conselho do Administração do Bradesco, Luiz Carlos Trabuco, chegou na tarde desta quinta-feira ao Palácio da Alvorada, em Brasília, para conversar com o presidente Luiz Inácio Lula da Silva.",
-          "enlace": "https://oglobo.globo.com/economia/noticia/2026/11/26/trabuco-chega-ao-alvorada-para-falar-com-lula-apos-convite-para-a-fazenda.ghtml"
+          "titulo": "Aos 52 anos, Hilary Swank anuncia nascimento do terceiro filho no Natal",
+          "entradilla": "A atriz americana Hilary Swank anunciou o nascimento de seu terceiro filho, aos 52 anos, nesta sexta-feira (25), dia de Natal. A novidade foi compartilhada nas redes sociais pela artista, que celebrou a chegada do bebê ao lado do marido, o empresário Philip Schneider.\n2026, o ano das grávidas: de Sa",
+          "enlace": "https://oglobo.globo.com/cultura/noticia/2026/12/25/aos-52-anos-hilary-swank-anuncia-nascimento-do-terceiro-filho-no-natal.ghtml"
         },
         {
-          "titulo": "Amazonas culpa Pará por fumaça de queimadas em Manaus; governo paraense nega",
-          "entradilla": "O governo do Amazonas afirmou nesta quinta-feira que grande parte da fumaça que está tomando o ar de Manaus vem do Pará. Em um post feito nas redes sociais, o governo declarou que o vento de leste a oeste pode transportar a fumaça das queimadas do estado vizinho na direção de Manaus. Em nota, o gove",
-          "enlace": "https://oglobo.globo.com/brasil/noticia/2026/11/26/amazonas-culpa-para-por-fumaca-de-queimadas-em-manaus-governo-paraense-nega.ghtml"
+          "titulo": "Estudo aponta cinco desafios que empresas vão enfrentar para ampliar o uso de IA em 2027; saiba quais",
+          "entradilla": "Em um cenário de transformação tecnológica acelerada, a inteligência artificial (IA) ocupa a agenda de milhares de organizações ao redor do mundo. Já não se trata mais de simples programas-piloto, mas de uma ferramenta que participa de forma cada vez mais ativa de cada processo dos negócios.\nSabotar",
+          "enlace": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/25/ia-nas-empresas-os-cinco-desafios-que-vao-definir-o-rumo-de-2027.ghtml"
         },
         {
-          "titulo": "Iphan tomba antigo DOI-Codi do Rio, local da morte de Rubens Paiva",
-          "entradilla": "O Conselho Consultivo do Patrimônio Cultural aprovou nesta quinta-feira, por unanimidade, o tombamento da antiga sede do DOI-Codi do Rio de Janeiro. Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
-          "enlace": "https://oglobo.globo.com/blogs/bernardo-mello-franco/post/2026/11/iphan-tomba-antigo-doi-codi-do-rio-local-da-morte-de-rubens-paiva.ghtml"
+          "titulo": "Defensoria Pública exige que luz seja restabelecida de forma imediata no Rio, que tem mais de 41 mil imóveis às escuras",
+          "entradilla": "A Defensoria Pública do Rio entrou com uma ação civil pública contra a Ligth para o restabelecimento imediato do fornecimento de luz aos 41 mil imóveis que estão às escuras na capital. No pedido de tutela provisória de urgência, assinado nesta sexta-feira, o defensor Lucas Aparecido Alves Nunes refo",
+          "enlace": "https://oglobo.globo.com/rio/noticia/2026/12/25/defensoria-publica-exige-que-luz-seja-restabelecida-de-forma-imediata-no-rio-que-tem-mais-de-41-mil-imoveis-as-escuras.ghtml"
         },
         {
-          "titulo": "Juros futuros caem firme e Bolsa dispara 5% com possibilidade de Trabuco na Fazenda; dólar cai aos R$ 5,74",
-          "entradilla": "Juros futuros caem firme e Bolsa dispara 5% com possibilidade de Trabuco na Fazenda; dólar cai aos R$ 5,74 IPCA-15 mais baixo do que o estimado contribuiu com a redução dos juros futuros; mercados no exterior estavam fechados por feriado",
-          "enlace": "https://oglobo.globo.com/economia/financas/ao-vivo/ibovespa-hoje-acompanhe-bolsa-e-dolar.ghtml"
+          "titulo": "Líder do PL na Câmara critica indicação de advogado de Lulinha para o Ministério da Justiça",
+          "entradilla": "O líder do PL na Câmara, Sóstenes Cavalcante (RJ), criticou a futura indicação do advogado Marco Aurélio de Carvalho para chefiar o Ministério da Justiça no novo mandato de Luiz Inácio Lula da Silva (PT). Coordenador do grupo Prerrogativas, Carvalho é advogado de Fábio Luís Lula da Silva, o Lulinha,",
+          "enlace": "https://oglobo.globo.com/politica/noticia/2026/12/25/lider-do-pl-na-camara-critica-indicacao-de-advogado-de-lulinha-para-o-ministerio-da-justica.ghtml"
         },
         {
-          "titulo": "David, do Vasco, passará a noite no presídio de Benfica enquanto aguarda audiência de custódia",
-          "entradilla": "O atacante do Vasco David passará a noite no presídio de Benfica. Preso nesta quinta-feira por tentativa de obstrução de uma investigação contra uma facção criminosa, o jogador foi levado do CT Moacyr Barbosa para a delegacia, onde passou a maior parte do dia detido. Ele deixou o local próximo das 1",
-          "enlace": "https://oglobo.globo.com/esportes/futebol/vasco/noticia/2026/11/26/david-do-vasco-passara-a-noite-no-presidio-de-benfica-enquanto-aguarda-audiencia-de-custodia.ghtml"
+          "titulo": "El Niño no Peru: sobe para 73 o número de mortos em avalanche de lama após fortes chuvas",
+          "entradilla": "O número de mortos em uma avalanche de lama registrada a sudeste de Lima, associada ao fenômeno climático El Niño voltou a subir, nesta sexta-feira (25), para 73, segundo uma autoridade municipal.\n'Ápice do El Niño': Verão começa com onda de calor e previsão de temporais; veja o que esperar da estaç",
+          "enlace": "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/el-nino-no-peru-sobe-para-73-o-numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas.ghtml"
         },
         {
-          "titulo": "Programa de fidelidade muda participação do app nas vendas",
-          "entradilla": "A transformação de um aplicativo em um dos principais canais de receita de uma empresa envolve mais do que modernização tecnológica. É preciso integrar arquitetura, experiência do usuário e estratégia de negócio. Essa é uma das experiências apresentadas no livro Loyalty Management de A a Z, dos espe",
-          "enlace": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/11/26/programa-de-fidelidade-muda-participacao-do-app-nas-vendas-1.ghtml"
+          "titulo": "Enchentes na América do Sul e na África matam centenas de pessoas em meio a alegações sobre impacto do El Niño",
+          "entradilla": "Quatro dias de chuvas torrenciais provocaram inundações na capital da República Democrática do Congo (RDC), causando a morte de ao menos 115 pessoas. Altos índices de precipitação também provocaram deslizamentos na região andina do Peru, com o número de mortos chegando a 73, em meio a uma contagem a",
+          "enlace": "https://oglobo.globo.com/mundo/noticia/2026/12/25/enchentes-na-america-do-sul-e-na-africa-matam-centenas-de-pessoas-em-meio-a-alegacoes-sobre-impacto-do-el-nino.ghtml"
         },
         {
-          "titulo": "Tentativa de fraude a cada 5,3 segundos desafia cadastros",
-          "entradilla": "As tentativas de fraude de identidade no Brasil somaram 3.889.581 ocorrências entre janeiro e agosto de 2026, alta de 33,4% em relação ao mesmo período de 2025, segundo o Mapa da Fraude, levantamento da Serasa Experian. Em agosto, foram 505.759 tentativas, o equivalente a uma a cada 5,3 segundos, e ",
-          "enlace": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/11/26/tentativa-de-fraude-a-cada-53-segundos-desafia-cadastros-1.ghtml"
+          "titulo": "Quem é o único ator dos filmes de 'Harry Potter' a retornar na nova série da HBO",
+          "entradilla": "Passados 25 anos desde que “Harry Potter e a pedra filosofal” (2001) chegou aos cinemas, um rosto familiar aos fãs da saga criada pela escritora britânica J.K. Rowling estará de volta a Hogwarts. Entre os atores escalados para a série homônima da HBO, que estreou nesta sexta-feira (25), um constitui",
+          "enlace": "https://oglobo.globo.com/cultura/noticia/2026/12/25/quem-e-o-unico-ator-dos-filmes-de-harry-potter-a-retornar-na-nova-serie-da-hbo.ghtml"
         },
         {
-          "titulo": "Toky: minoritários aumentam pressão por OPA bilionária na dona da Tok&Stok",
-          "entradilla": "O clima segue quente na Toky, dona de Tok&Stok e Mobly. Um grupo de acionistas minoritários e um instituto que representa investidores enviaram ao conselho de administração do grupo um pedido formal de convocação de Assembleia Geral Extraordinária (AGE). Uma das demandas do grupo é o restabeleciment",
-          "enlace": "https://oglobo.globo.com/blogs/capital/post/2026/11/toky-minoritarios-aumentam-pressao-por-opa-bilionaria-na-dona-da-tokandstok.ghtml"
+          "titulo": "Milei prevê o 'fim inevitável' da inflação na Argentina, mas não estabelece prazo",
+          "entradilla": "O presidente Javier Milei previu o \"fim inevitável\" da inflação na Argentina em uma mensagem de Natal a dez meses das eleições presidenciais de outubro de 2027, nas quais tentará a reeleição.\nO futuro da economia da Argentina: seis 'balas de prata' para que a aposta de Milei sobreviva às eleições\nVe",
+          "enlace": "https://oglobo.globo.com/economia/noticia/2026/12/25/milei-preve-o-fim-inevitavel-da-inflacao-na-argentina-mas-nao-estabelece-prazo.ghtml"
         },
         {
-          "titulo": "Deputada pede bloqueio de R$ 79 milhões em emendas de Flávio Bolsonaro e alega fuga aos EUA",
-          "entradilla": "A deputada federal Fernanda Melchionna (PSOL-RS) pediu ao relator-geral do Orçamento de 2027, senador Eduardo Braga (MDB-AM), que impeça a aprovação de 14 emendas parlamentares apresentadas pelo senador Flávio Bolsonaro (PL-RJ), que somam R$ 79,3 milhões.  Matéria exclusiva para assinantes. Para ter",
-          "enlace": "https://oglobo.globo.com/blogs/bela-megale/post/2026/11/deputada-pede-bloqueio-de-r-79-milhoes-em-emendas-de-flavio-bolsonaro-e-alega-fuga-aos-eua.ghtml"
+          "titulo": "São Paulo registra Natal mais quente da história, com máxima de 36,6 ºC",
+          "entradilla": "A capital paulista registrou nesta sexta-feira (25) o Natal mais quente da história, desde que as medições começaram há 83 anos na estação meteorológica do Mirante de Santana, na Zona Norte, em 1943. Até as 15h, os termômetros do posto marcaram 36,6 ºC, superando o recorde anterior para a data, de 3",
+          "enlace": "https://oglobo.globo.com/brasil/noticia/2026/12/25/sao-paulo-tem-o-natal-mais-quente-em-83-anos-com-maxima-de-366-oc.ghtml"
         },
         {
-          "titulo": "Reuso na hemodiálise levanta debate sobre segurança",
-          "entradilla": "Falhas na limpeza e desinfecção de materiais utilizados na hemodiálise podem expor pacientes a microrganismos e contribuir para infecções na corrente sanguínea. Em casos graves, essas infecções podem evoluir para sepse e levar à morte, conforme alertam os Centros de Controle e Prevenção de Doenças d",
-          "enlace": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/11/26/reuso-na-hemodialise-levanta-debate-sobre-seguranca-1.ghtml"
+          "titulo": "Duque de Caxias registra máxima de 39,2°C nesta sexta-feira; na capital, a maior temperatura foi na Barra, com 38,8°C",
+          "entradilla": "A maior temperatura registrada hoje no estado do Rio, segundo o Instituto Nacional de Meteorologia (Inmet), foi de 39,2°C, na estação de Duque de Caxias/Xerém, na Baixada Fluminense. Na capital, os termômetros chegaram a 38,8°C às 9h30, na estação Barra/Riocentro, na Zona Sudoeste, de acordo com o A",
+          "enlace": "https://oglobo.globo.com/rio/noticia/2026/12/25/duque-de-caxias-registra-maxima-de-392c-nesta-sexta-feira-na-capital-a-maior-temperatura-foi-na-barra-com-388c.ghtml"
         },
         {
-          "titulo": "Black Friday: como saber se um site de venda é falso? O GLOBO tira dúvidas de leitores",
-          "entradilla": "A Black Friday acontece nesta sexta-feira, 27, e traz muitas oportunidades boas de compra. Mas também acende alertas sobre possibilidades de golpes e promoções enganosas. Por isso, O GLOBO abriu um canal de comunicação com os leitores e quis saber suas principais dúvidas para aproveitar a campanha. ",
-          "enlace": "https://oglobo.globo.com/o-globo-por-dentro/noticia/2026/11/26/black-friday-como-saber-se-um-site-de-venda-e-falso-o-globo-tira-duvidas-de-leitores.ghtml"
+          "titulo": "Enchentes deixam ao menos 115 mortos e 12 desaparecidos na RD Congo; vídeos mostram carros sendo arrastados",
+          "entradilla": "Pelo menos 115 pessoas morreram e 12 estão desaparecidas após quatro dias de chuvas torrenciais que atingiram Kinshasa, capital da República Democrática do Congo, nos últimos dias, informaram as autoridades.\nVeja regiões: Inmet emite alerta de calor extremo, com temperaturas 5°C acima da média, para",
+          "enlace": "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/enchentes-deixam-ao-menos-115-mortos-e-12-desaparecidos-na-rd-congo-videos-mostram-carros-sendo-arrastados.ghtml"
         }
       ],
       "analisis": {
-        "resumen": "- Trabuco se reúne con Lula tras ser invitado a asumir Hacienda; la Bolsa sube y el dólar baja ante esa posibilidad.\n- Amazonas atribuye al Pará parte del humo que afecta a Manaus; el gobierno paraense lo niega.\n- Una diputada pide bloquear enmiendas presupuestarias de Flávio Bolsonaro. Además, se aprueba la protección patrimonial de la antigua sede del DOI-Codi de Río.\n- El futbolista David permanece detenido a la espera de una audiencia; se informa también del aumento de los intentos de fraude de identidad.\n- La portada aborda seguros de automóviles, compras seguras en Black Friday, reutilización de materiales de hemodiálisis y noticias empresariales.",
-        "populismo": 12,
-        "motivo_populismo": "Predomina el tono informativo, aunque expresiones como «la Bolsa se dispara» y «una tentativa de fraude cada 5,3 segundos» aportan intensidad.",
-        "sesgo": "La selección da protagonismo a la economía, los mercados y las noticias de servicio para consumidores, junto con asuntos políticos y de seguridad. No se aprecia una orientación política inequívoca en los titulares proporcionados."
+        "resumen": "- **Clima extremo en Brasil:** São Paulo registra la Navidad más calurosa desde 1943 (36,6 ºC), Duque de Caxias llega a 39,2 ºC y las lluvias inundan las vías de la Línea 7 (Rubi).\n- **Desastres en el exterior:** las inundaciones dejan al menos 115 muertos en la RD Congo y un alud de lodo en Perú deja 73, con referencias al fenómeno El Niño.\n- **Servicios y política:** la Defensoría Pública de Río exige restablecer la luz en más de 41 mil inmuebles, y el líder del PL en la Cámara critica la futura designación del abogado de Lulinha como ministro de Justicia.\n- **Economía y tecnología:** Milei prevé el \"fin inevitable\" de la inflación argentina sin fijar plazo, y un estudio señala cinco desafíos para ampliar el uso de la IA en 2027.\n- **Entretenimiento:** Hilary Swank anuncia el nacimiento de su tercer hijo y se estrena la serie de \"Harry Potter\" de HBO.",
+        "populismo": 8,
+        "motivo_populismo": "El tono es mayoritariamente informativo, con cifras y atribuciones (\"según una autoridad municipal\", Inmet), y solo hay leves ganchos o énfasis como \"saiba quais\", \"Quem é o único ator\", \"às escuras\" o \"vídeos mostram carros sendo arrastados\", sin apelaciones al pueblo contra las élites ni descalificaciones propias del medio.",
+        "sesgo": "No se aprecia un sesgo político claro: la única noticia de política interna recoge una crítica opositora atribuida a su autor, sin que el fragmento disponible muestre respuesta de la otra parte. La selección da prioridad al clima extremo y sus efectos, combinados con entretenimiento y actualidad internacional."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.estadao.com.br",
       "noticias": [
         {
-          "titulo": "Live da Virada: ofertas, cupons, promoções e desconto!",
+          "titulo": "Big techs buscam profissionais para trabalhar no Brasil; veja vagas abertas",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/tecmundo/ao-vivo-black-friday-estadao-tecmundo-live-virada/"
+          "enlace": "https://www.estadao.com.br/tecmundo/big-techs/big-techs-buscam-profissionais-para-trabalhar-no-brasil-veja-vagas-abertas/"
         },
         {
-          "titulo": "Passageiro tenta abrir porta de avião nos EUA e é imobilizado por tripulação; voo foi desviado",
+          "titulo": "Quem morre em Vingadores: ‘Doutor Destino’? Confira",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/internacional/passageiro-tenta-abrir-porta-de-aviao-nos-eua-e-e-imobilizado-por-tripulacao-voo-foi-desviado-npr/"
+          "enlace": "https://www.estadao.com.br/minha-serie/radar-pop/quem-morre-em-vingadores-doutor-destino-confira/"
         },
         {
-          "titulo": "Quem são os cotados para compor o governo Lula 4? Veja os nomes",
+          "titulo": "Carbonara e arroz-doce: o cardápio da Espanha na conquista da Copa do Mundo",
+          "entradilla": "Carbonara, arroz-doce e frango com mel: conheça o cardápio da seleção espanhola campeã da Copa do Mundo de 2026 e a filosofia de sua nutricionista.",
+          "enlace": "https://www.estadao.com.br/paladar/comida/carbonara-e-arroz-doce-o-cardapio-da-espanha-na-conquista-da-copa-do-mundo/"
+        },
+        {
+          "titulo": "Fim de Tarde 1955",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/politica/cotados-ministerios-estatais-governo-lula-4/"
+          "enlace": "https://www.estadao.com.br/eldorado/programas/fim-de-tarde/fim-de-tarde-1955/"
         },
         {
-          "titulo": "Receitas de Natal na AirFryer: veja como fazer bacalhau, pudim, farofa e mais",
-          "entradilla": "Da entrada à sobremesa, a chef Bru Calderon ensina receitas práticas para aproveitar a versatilidade da fritadeira elétrica no preparo da ceia natalina",
-          "enlace": "https://www.estadao.com.br/paladar/comida/receitas-de-natal-na-airfryer-veja-como-fazer-bacalhau-pudim-farofa-e-mais/"
-        },
-        {
-          "titulo": "Neuralink é autorizada a realizar novos testes em pessoas com paralisia grave",
+          "titulo": "Quem é Lox Pratt, o novo Draco Malfoy de Harry Potter? Saiba mais sobre o ator",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/tecmundo/stem/neuralink-e-autorizada-a-realizar-novos-testes-em-pessoas-com-paralisia-grave/"
+          "enlace": "https://www.estadao.com.br/minha-serie/play/quem-e-lox-pratt-o-novo-draco-malfoy-de-harry-potter-saiba-mais-sobre-o-ator/"
         },
         {
-          "titulo": "Palmeiras x Estudiantes: o reencontro de uma final histórica no Centenário",
+          "titulo": "SP teve o Natal mais quente da história. Não foi impressão sua",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/esportes/marcel-rizzo/palmeiras-x-estudiantes-o-reencontro-de-uma-final-historica-no-centenario/"
+          "enlace": "https://www.estadao.com.br/sao-paulo/sp-tem-o-natal-mais-quente-da-historia/"
         },
         {
-          "titulo": "Casa em Perdizes onde fica colégio de elite será demolida para dar lugar a prédio",
+          "titulo": "Temporais no Natal causam morte, deixam feridos e espalham danos em 44 cidades no RS",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/sao-paulo/casa-em-perdizes-onde-fica-colegio-de-elite-sera-demolida-para-dar-lugar-a-predio/"
+          "enlace": "https://www.estadao.com.br/brasil/temporais-no-natal-causam-morte-e-estragos-no-rs/"
         },
         {
-          "titulo": "Filme ‘Pecadora’ desafia os tabus sobre sexo e religião: ‘É legal desencaretar um pouco o cinema’",
-          "entradilla": "Com direção de Dainara Toffoli e elenco majoritariamente feminino, filme transforma o despertar sexual de uma mulher evangélica em ponto de partida para discutir autonomia",
-          "enlace": "https://www.estadao.com.br/cultura/cinema/filme-pecadora-desafia-os-tabus-sobre-sexo-e-religiao-e-legal-desencaretar-um-pouco-o-cinema/"
-        },
-        {
-          "titulo": "Poupança perde força e abre novas oportunidades de investimento no mercado imobiliário",
-          "entradilla": "Gestores da XP Asset apontam oportunidades em fundos de crédito imobiliário diante da redução dos recursos da poupança e destacam os cuidados com garantias.",
-          "enlace": "https://www.estadao.com.br/einvestidor/onde-investir/poupanca-perde-forca-e-abre-novas-oportunidades-de-investimento-no-mercado-imobiliario/"
-        },
-        {
-          "titulo": "Salários de até R$ 150 mil: saiba quais são as profissões que devem aquecer o mercado em 2027",
+          "titulo": "Raphinha diz ser possível alcançar recorde de gols de Messi em La Liga: ‘Não é uma loucura’",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/economia/salarios-de-ate-r-150-mil-saiba-quais-sao-as-profissoes-que-devem-aquecer-o-mercado-em-2027/"
+          "enlace": "https://www.estadao.com.br/esportes/futebol/raphinha-diz-ser-possivel-alcancar-recorde-de-gols-de-messi-em-la-liga-nao-e-uma-loucura/"
         },
         {
-          "titulo": "‘Kits do apocalipse’ viram moda na Europa em meio a ameaças de bomba e ciberataques",
+          "titulo": "Flamengo é o clube mais valioso do Brasil e tem Palmeiras no encalço; veja ranking",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/internacional/kits-do-apocalipse-viram-moda-na-europa-em-meio-a-ameacas-de-bomba-e-ciberataques/"
+          "enlace": "https://www.estadao.com.br/esportes/futebol/flamengo-e-o-clube-mais-valioso-do-brasil-e-tem-palmeiras-no-encalco-veja-ranking/"
         },
         {
-          "titulo": "Ibovespa dispara 5% com ‘efeito Trabuco’ e recupera os 175 mil pontos; dólar cai a R$ 5,74",
-          "entradilla": "O Ibovespa hoje opera em forte alta, com a sondagem do governo a Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco, para assumir o Ministério da Fazenda; veja os destaques desta quinta-feira (26)",
-          "enlace": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/sem-wall-street-ibovespa-hoje-fica-mais-sensivel-a-noticias-de-brasilia-e-previa-da-inflacao/"
+          "titulo": "Como foi o Natal das estrelas do Esporte?",
+          "entradilla": "",
+          "enlace": "https://www.estadao.com.br/esportes/como-foi-o-natal-das-estrelas-do-esporte/"
+        },
+        {
+          "titulo": "Calor: 5 receitas refrescantes para ajudar na hidratação",
+          "entradilla": "Água aromatizada, chá gelado, picolé de frutas, suco com água de coco e gaspacho: confira 5 receitas refrescantes que ajudam na hidratação",
+          "enlace": "https://www.estadao.com.br/paladar/caderno-de-receitas/calor-5-receitas-refrescantes-para-ajudar-na-hidratacao/"
+        },
+        {
+          "titulo": "Calor vai dar trégua em SP? Frente fria pode refrescar algumas regiões; veja detalhes",
+          "entradilla": "",
+          "enlace": "https://www.estadao.com.br/sao-paulo/calor-vai-dar-tregua-em-sp-frente-fria-pode-refrescar-algumas-regioes-veja-detalhes/"
         }
       ],
       "analisis": {
-        "resumen": "- La bolsa sube ante el sondeo a Carlos Trabuco para Hacienda; también se repasan posibles integrantes de un gobierno Lula 4.\n- Un pasajero intenta abrir la puerta de un avión en EE. UU. y el vuelo es desviado.\n- Neuralink recibe autorización para nuevas pruebas en personas con parálisis grave; los «kits del apocalipsis» se ponen de moda en Europa.\n- La portada aborda inversiones inmobiliarias, profesiones con salarios elevados y la demolición de una casa que alberga un colegio de élite.\n- Incluye ofertas, recetas navideñas, el partido Palmeiras-Estudiantes y una película sobre sexo y religión.",
-        "populismo": 20,
-        "motivo_populismo": "Expresiones como «kits del apocalipsis», «dispara» y «salarios de hasta R$ 150 mil» buscan impacto, aunque predominan titulares informativos y no se aprecia una confrontación entre pueblo y élites.",
-        "sesgo": "La selección da espacio a mercados, inversiones, consumo y servicios, junto con política, sucesos y cultura. No se aprecia un sesgo político partidista claro en los titulares."
+        "resumen": "- **Clima extremo:** temporales en Navidad dejan muertos, heridos y daños en 44 ciudades de Rio Grande do Sul. São Paulo tuvo la Navidad más calurosa de la historia y se plantea si un frente frío dará un respiro.\n- **Deportes:** Flamengo figura como el club más valioso de Brasil, seguido de cerca por Palmeiras. Raphinha ve posible alcanzar el récord de goles de Messi en La Liga, y se repasa la Navidad de las estrellas del deporte.\n- **Entretenimiento:** quién muere en la película de Vengadores sobre el Doctor Doom y quién es Lox Pratt, el nuevo Draco Malfoy de Harry Potter.\n- **Estilo de vida:** el menú de la selección española campeona del Mundial de 2026 y 5 recetas refrescantes contra el calor.\n- **Empleo y otros:** grandes tecnológicas buscan profesionales para trabajar en Brasil; aparece además el titular «Fim de Tarde 1955», sin más contexto.",
+        "populismo": 8,
+        "motivo_populismo": "El tono es mayormente informativo y de servicio, sin enfrentamientos, apelaciones al pueblo ni descalificaciones; solo hay ganchos leves de clic como «Quem morre…? Confira» o «Não foi impressão sua».",
+        "sesgo": "No se aprecia sesgo político en los titulares. El enfoque prioriza contenidos ligeros (deporte, entretenimiento, recetas) y de utilidad, junto con las noticias sobre el clima."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.gazetadopovo.com.br",
       "noticias": [
         {
-          "titulo": "O cinismo do pizzaiolo Andrei Rodrigues",
-          "entradilla": "Andrei Rodrigues agora diz que PGR pode usar outras informações sobre Moraes e Vorcaro, mas o documento oficial continua a ser seu relatório desidratado.",
-          "enlace": "https://www.gazetadopovo.com.br/opiniao/editoriais/andrei-rodrigues-relatorio-moraes-cinismo/"
+          "titulo": "Paulo Gonet evita base legal ao pedir saída de André Mendonça de inquérito",
+          "entradilla": "O procurador-geral Paulo Gonet defende que Edson Fachin assuma o caso Master no lugar de André Mendonça, citando riscos de anulação e precedentes da Lava Jato.",
+          "enlace": "https://www.gazetadopovo.com.br/republica/paulo-gonet-evita-base-legal-ao-pedir-saida-de-andre-mendonca-de-inquerito/"
         },
         {
-          "titulo": "Dr. Vacina projeta 5 novas franquias no Paraná",
-          "entradilla": "Rede está entre as 10 maiores empresas de imunização do Brasil, já opera em Curitiba e Maringá, e mira Londrina, Ponta Grossa e Cascavel para a expansão",
-          "enlace": "https://www.gazetadopovo.com.br/vozes/parana-sa/dr-vacina-franquias-parana/"
+          "titulo": "Quem é Laura Carvalho, a economista indicada por Lula que rivaliza com indicado de Trabuco",
+          "entradilla": "Laura Carvalho defende maior atuação do Estado e tributação dos mais ricos, em contraste com Samuel Pessôa, escolhido por Trabuco.",
+          "enlace": "https://www.gazetadopovo.com.br/economia/quem-e-laura-carvalho-a-economista-indicada-por-lula-que-rivaliza-com-indicado-de-trabuco/"
         },
         {
-          "titulo": "Governo e BC aprovam novas regras para concessão de crédito",
-          "entradilla": "Medidas restringem empréstimos para clientes muito endividados, limitam o uso do rotativo do cartão e aumentam a fiscalização dos bancos. Leia na Gazeta do Povo.",
-          "enlace": "https://www.gazetadopovo.com.br/economia/governo-bc-aprovam-novas-regras-concessao-credito/"
+          "titulo": "Bombas, anarquismo e democracia",
+          "entradilla": "Alexandre Garcia relembra histórico da guerrilha urbana e diferencia anarquismo como ideologia da violência praticada por grupos extremistas.",
+          "enlace": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/bombas-anarquismo-e-democracia/"
         },
         {
-          "titulo": "Líder do PT diz que Trabuco “pode não ser a melhor opção” para Fazenda",
-          "entradilla": "Líder do PT na Câmara sinaliza resistência a nome de Luiz Carlos Trabuco no comando da equipe econômica em 2027.",
-          "enlace": "https://www.gazetadopovo.com.br/economia/lider-do-pt-diz-que-trabuco-pode-nao-ser-a-melhor-opcao-para-fazenda/"
+          "titulo": "A economia além do curto prazo",
+          "entradilla": "Dar racionalidade à política econômica e colocar o país na rota do crescimento após anos e anos de descalabro petista será um desafio para Trabuco. Leia na Gazeta do Povo.",
+          "enlace": "https://www.gazetadopovo.com.br/opiniao/editoriais/a-economia-alem-do-curto-prazo/"
         },
         {
-          "titulo": "Master: PF usa ordem de Fachin para se defender, PGR evita confronto e STF tenta se blindar",
-          "entradilla": "PF diz ter cumprido ordem de Fachin e que não cabia a investigadores cruzar informações ou apurações sobre ministros no caso Master.",
-          "enlace": "https://www.gazetadopovo.com.br/republica/master-pf-usa-ordem-fachin-para-se-defender-pgr-evita-confronto-stf-tenta-se-blindar/"
+          "titulo": "Lideranças brasileiras compartilham rituais e memórias afetivas nas festas de Natal",
+          "entradilla": "Conheça as tradições de Natal de Luciano Hang, Silas Malafaia e outras lideranças. Veja como eles celebram a data com simplicidade, fé e união familiar.",
+          "enlace": "https://www.gazetadopovo.com.br/familia/liderancas-brasileiras-compartilham-rituais-e-memorias-afetivas-nas-festas-de-natal/"
         },
         {
-          "titulo": "A soberania do crime organizado",
-          "entradilla": "Ao se excluir de uma iniciativa que reúne inclusive países vizinhos, o Brasil abre mão da oportunidade de influenciar decisões que serão tomadas a respeito de organizações criminosas brasileiras. A pretensão de exercer uma liderança regional também fica comprometida. Afinal, o que o Brasil tem a ofe",
-          "enlace": "https://www.gazetadopovo.com.br/vozes/leonardo-coutinho/a-soberania-do-crime-organizado/"
+          "titulo": "Reprovação ao Congresso chega a 32% após quatro anos de legislatura",
+          "entradilla": "Reprovação ao Congresso sobe de 26% para 32%, aponta Datafolha. Nova legislatura começa com expectativa positiva e PL fortalecido.",
+          "enlace": "https://www.gazetadopovo.com.br/republica/reprovacao-ao-congresso-chega-a-32-apos-quatro-anos-de-legislatura/"
         },
         {
-          "titulo": "Dólar cai e Ibovespa dispara com possibilidade de Trabuco na Fazenda",
-          "entradilla": "Possibilidade de Trabuco assumir Fazenda melhora humor do mercado, em meio à desaceleração da inflação e ao cenário externo favorável.",
-          "enlace": "https://www.gazetadopovo.com.br/economia/dolar-cai-e-ibovespa-dispara-com-possibilidade-de-trabuco-na-fazenda/"
+          "titulo": "Lula reafirma promessa de ampliar gastos sociais em pronunciamento de Natal",
+          "entradilla": "Em pronunciamento de Natal, presidente anunciou novas medidas sociais, mas não apresentou explicações sobre o controle da dívida pública.",
+          "enlace": "https://www.gazetadopovo.com.br/republica/lula-reafirma-promessa-de-ampliar-gastos-sociais-em-pronunciamento-de-natal/"
         },
         {
-          "titulo": "Os 3 documentos que moldaram a visão missionária de Papa Francisco",
-          "entradilla": "Cardeal Fernández revela os três documentos sobre evangelização que Papa Francisco guardava em sua mesa e que formaram a base teológica de seu pontificado.",
-          "enlace": "https://www.gazetadopovo.com.br/mundo/os-3-documentos-que-moldaram-a-visao-missionaria-de-papa-francisco/"
+          "titulo": "Fachin volta a falar em “serenidade” ao abordar pedido de Gonet para assumir o caso Master",
+          "entradilla": "Em nota, presidente do STF disse que \"não reivindica competências\" e que se pronunciará nos autos. Leia na Gazeta do Povo.",
+          "enlace": "https://www.gazetadopovo.com.br/republica/fachin-volta-a-falar-em-serenidade-ao-analisar-pedido-de-gonet-para-assumir-o-caso-master/"
         },
         {
-          "titulo": "Pé no freio: apenas 9% dos pequenos e médios empresários estão investindo nos negócios",
-          "entradilla": "Levantamento mostra que empresários estão com caixa no vermelho e têm dificuldade em contratar crédito. Veja na Gazeta do Povo",
-          "enlace": "https://www.gazetadopovo.com.br/economia/negocios-apenas-9-pequenos-medios-empresarios-estao-investindo-juros-altos/"
+          "titulo": "Milhares celebram Natal em Belém após anos de guerra e restrições",
+          "entradilla": "Cristãos da Terra Santa e peregrinos se reuniram em Belém para celebrar o Natal com esperança renovada após anos de guerra em Gaza e restrições pela pandemia.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/milhares-celebram-natal-em-belem-apos-anos-de-guerra-e-restricoes-2/"
         },
         {
-          "titulo": "PT racha governo e rejeita segunda parte do ajuste fiscal",
-          "entradilla": "Pedro Uczai defende redução de privilégios e propõe aumentar impostos sobre grandes fortunas, lucros e dividendos. Leia na Gazeta do Povo.",
-          "enlace": "https://www.gazetadopovo.com.br/republica/pt-racha-governo-rejeita-segunda-parte-ajuste-fiscal/"
+          "titulo": "Minas Gerais pede que Gilmar Mendes relate ação sobre bilhão da dívida",
+          "entradilla": "Minas Gerais pede que Gilmar Mendes relate ação para abater R$ 35,9 bilhões da dívida com a União. Entenda o impasse jurídico e o histórico com Zema.",
+          "enlace": "https://www.gazetadopovo.com.br/republica/minas-gerais-pede-que-gilmar-mendes-relate-acao-sobre-bilhao-da-divida/"
         },
         {
-          "titulo": "Gazeta Agora: apoio da Câmara e do Senado abre saída para Van Hattem",
-          "entradilla": "A edição desta quinta-feira (26) destaca, entre outros assuntos, como a Câmara pode defender a imunidade de Marcel van Hattem no STF.",
-          "enlace": "https://www.gazetadopovo.com.br/gazeta-agora/gazeta-agora-apoio-da-camara-e-do-senado-abre-saida-para-van-hattem/"
+          "titulo": "Gonet não cita lei ou Constituição para justificar a saída de Mendonça do caso Master",
+          "entradilla": "Procurador-geral mencionou Lava Jato, livro de Moraes e pediu que Fachin faça \"interpretação teleológica\". Leia na Gazeta do Povo.",
+          "enlace": "https://www.gazetadopovo.com.br/republica/gonet-nao-cita-lei-ou-constituicao-para-justificar-saida-de-mendonca-do-caso-master/"
         },
         {
-          "titulo": "Quem são as mulheres negras que a esquerda tenta emplacar no STF",
-          "entradilla": "Militância pressiona o governo a considerar mais a identidade racial e o gênero como elementos centrais da escolha. Leia na Gazeta do Povo.",
-          "enlace": "https://www.gazetadopovo.com.br/ideias/quem-sao-as-quatro-candidatas-que-a-esquerda-tenta-emplacar-no-stf/"
+          "titulo": "Míssil russo derrubado em solo finlandês, aviso prévio de Moscou e pressão de Paris: o que se sabe",
+          "entradilla": "Paris promete aumentar a pressão sobre Moscou. UE e Otan também manifestaram solidariedade a Helsinque, e o Eucom diz que a trégua de Natal na Ucrânia foi mantida.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/missil-russo-derrubado-em-solo-finlandes-aviso-previo-de-moscou-e-pressao-de-paris-o-que-se-sabe/"
         }
       ],
       "analisis": {
-        "resumen": "- El caso Master centra críticas a Andrei Rodrigues y noticias sobre la actuación de la Policía Federal, la Fiscalía y el Supremo.\n- El PT expresa reservas sobre Trabuco en Hacienda y rechaza parte del ajuste fiscal, mientras su posible nombramiento impulsa al mercado.\n- Una columna cuestiona la ausencia de Brasil en una iniciativa regional contra el crimen organizado.\n- Se anuncian nuevas reglas de crédito; una encuesta señala que solo el 9 % de las pequeñas y medianas empresas está invirtiendo.\n- La portada aborda la defensa de Van Hattem, las candidaturas de mujeres negras al Supremo, la expansión de Dr. Vacina y el legado misionero de Francisco.",
-        "populismo": 52,
-        "motivo_populismo": "Expresiones como «el cinismo del pizzaiolo», «el Supremo intenta blindarse» y «la soberanía del crimen organizado» aportan descalificación, dramatización y conflicto, aunque otros titulares mantienen un tono informativo.",
-        "sesgo": "La selección y la redacción muestran un enfoque crítico hacia el Gobierno, el PT, la izquierda y algunas instituciones judiciales. La posible llegada de Trabuco a Hacienda se presenta desde una reacción favorable del mercado."
+        "resumen": "- **Caso Master y STF:** el procurador-general Paulo Gonet pide que Edson Fachin asuma el caso en lugar de André Mendonça. Se cuestiona la base legal del pedido y Fachin apela a la “serenidad”.\n- **Economía y política fiscal:** perfil de Laura Carvalho, indicada por Lula, frente a Samuel Pessôa, escogido por Trabuco, y un texto sobre el reto económico ante el “descalabro petista”. Lula promete más gasto social, y Minas Gerais pide que Gilmar Mendes relate su acción sobre la deuda con la Unión.\n- **Congreso:** según Datafolha, la reprobación sube del 26% al 32% tras cuatro años de legislatura. La nueva arranca con expectativa positiva y un PL fortalecido.\n- **Navidad:** tradiciones de líderes brasileños como Luciano Hang y Silas Malafaia, y celebraciones en Belén tras años de guerra y restricciones.\n- **Internacional y opinión:** un misil ruso derribado en suelo finlandés, con reacciones de París, la UE y la OTAN, y una columna de Alexandre Garcia sobre guerrilla urbana y anarquismo.",
+        "populismo": 18,
+        "motivo_populismo": "Predomina un tono informativo y sobrio, con excepciones como la descalificación “años y años de descalabro petista” y, en menor medida, el titular llamativo “Bombas, anarquismo e democracia” o el énfasis en que Gonet no cita ley ni Constitución.",
+        "sesgo": "Se aprecia un enfoque crítico hacia el PT, el gobierno de Lula y la actuación de Gonet en el caso Master: se habla de “descalabro petista”, se subraya que Lula no explicó cómo controlará la deuda y se insiste en dos titulares en la falta de base legal del pedido. La selección de líderes en la nota navideña, con figuras como Hang y Malafaia, sugiere además cierta afinidad con sectores conservadores."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://www.cartacapital.com.br",
       "noticias": [
         {
-          "titulo": "Gayer acusa Moraes e até presidente do PL de Goiás de ‘perseguição’ após denúncia da PGR",
-          "entradilla": "O deputado federal diz que o senador Wilder Morais tenta impedir que ele se torne o presidente local da sigla",
-          "enlace": "https://www.cartacapital.com.br/politica/gayer-acusa-moraes-e-ate-presidente-do-pl-de-goias-de-perseguicao-apos-denuncia-da-pgr/"
+          "titulo": "Peru assado sobre cama de arroz: aprenda a servir esse prato clássico de um jeito diferente",
+          "entradilla": "O peru é presença garantida nas ceias de fim de ano, mas a forma de servir pode ganhar um toque especial e surpreender os convidados. Em vez do tradicional acompanhamento à parte, que tal apresentar a ave dourada sobre uma generosa cama de arroz temperado, […]",
+          "enlace": "https://www.cartacapital.com.br/receitas/peru-assado-sobre-cama-de-arroz-aprenda-a-servir-esse-prato-classico-de-um-jeito-diferente/"
         },
         {
-          "titulo": "Trump chama números do PIB de ‘falsos’ e exige investigação",
-          "entradilla": "Sem apresentar provas, presidente afirmou que a revisão do crescimento de 3,4% para 4,3%, feita após a derrota republicana nas eleições, teve motivação política",
-          "enlace": "https://www.cartacapital.com.br/mundo/trump-chama-numeros-do-pib-de-falsos-e-exige-investigacao/"
+          "titulo": "7 frutas para consumir no verão e os benefícios de cada uma para a saúde",
+          "entradilla": "Nos dias quentes de verão, as frutas trazem frescor e sabor às refeições e ajudam a complementar a ingestão de água. Elas também fornecem vitaminas, minerais, fibras e compostos antioxidantes que contribuem para o bom funcionamento do organismo. Melancia, melão, abacaxi, manga, goiaba, maracujá e […",
+          "enlace": "https://www.cartacapital.com.br/bem-estar/7-frutas-para-consumir-no-verao-e-os-beneficios-de-cada-uma-para-a-saude/"
         },
         {
-          "titulo": "Em meio a alta nos preços, açougues da Argentina começam a vender carne de pombo",
-          "entradilla": "Comercialização foi identificada em cidades da província de Misiones, em meio à queda do consumo de carne bovina e à alta dos preços dos alimentos",
-          "enlace": "https://www.cartacapital.com.br/mundo/em-meio-a-alta-nos-precos-acougues-da-argentina-comecam-a-vender-carne-de-pombo/"
+          "titulo": "Da prosperidade ao amor: veja qual cor de vela acender para receber 2027",
+          "entradilla": "Acender uma vela é um gesto presente em diversas tradições religiosas e espiritualistas. A chama simboliza a luz, a transformação, a conexão com o sagrado e a força das nossas intenções. Durante a passagem do ano, esse ritual ganha um significado especial, representando o encerramento […]",
+          "enlace": "https://www.cartacapital.com.br/astrologia/da-prosperidade-ao-amor-veja-qual-cor-de-vela-acender-para-receber-2027/"
         },
         {
-          "titulo": "Mais de 80% do mercado de vale-alimentação é dominado por 4 empresas, diz ministrério",
-          "entradilla": "Dados do Ministério do Trabalho mostram que as maiores operadoras chegam a cobrar taxas de 9% dos estabelecimentos; novo decreto fixa teto de 3,6%",
-          "enlace": "https://www.cartacapital.com.br/sociedade/mais-de-80-do-mercado-de-vale-alimentacao-e-dominado-por-4-empresas-diz-ministrerio/"
+          "titulo": "Após queda de Netanyahu, governo Lula destrava compra de armas de Israel",
+          "entradilla": "Compra de dois obuseiros por US$ 7,96 milhões estava suspensa desde 2024 por pressão de aliados de Lula contrários à ofensiva israelense em Gaza. Contrato foi assinado no último dia 14",
+          "enlace": "https://www.cartacapital.com.br/cartaexpressa/apos-queda-de-netanyahu-governo-lula-destrava-compra-de-armas-de-israel/"
         },
         {
-          "titulo": "Gasto de turistas estrangeiros no Brasil bate recorde e chega a quase R$ 54 bi em 2026",
-          "entradilla": "Receita, referente aos dez primeiros meses do ano, é a maior da série histórica; país já superou a meta anual prevista de 7,5 milhões de visitantes do exterior",
-          "enlace": "https://www.cartacapital.com.br/economia/gasto-de-turistas-estrangeiros-no-brasil-bate-recorde-e-chega-a-quase-r-54-bi-em-2026/"
+          "titulo": "O que muda para as empresas com a NR-1?",
+          "entradilla": "'Do Micro ao Macro' é uma produção de CartaCapital em parceria com o Sebrae",
+          "enlace": "https://www.cartacapital.com.br/do-micro-ao-macro/o-que-muda-para-as-empresas-com-a-nr-1/"
         },
         {
-          "titulo": "Entidades reagem a Macron e classificam fala sobre carne brasileira como ‘grave e inaceitável’",
-          "entradilla": "Abiec e ABPA contestam declaração do presidente francês, que chamou carne brasileira de ‘dopada’; governo Lula ainda não se manifestou sobre o episódio",
-          "enlace": "https://www.cartacapital.com.br/politica/entidades-reagem-a-macron-e-classificam-fala-sobre-carne-brasileira-como-grave-e-inaceitavel/"
+          "titulo": "Lateral do São Paulo aceita abrir mão de dívida para ficar livre no mercado",
+          "entradilla": "Enzo Díaz está em negociações com o Racing e pode abrir mão de valores para sair do clube paulista.",
+          "enlace": "https://www.cartacapital.com.br/esporte/lateral-do-sao-paulo-aceita-abrir-mao-de-divida-para-ficar-livre-no-mercado/"
         },
         {
-          "titulo": "Senado aprova fim da fiança para acidente de trânsito provocado por embriaguez",
-          "entradilla": "A proposta prevê que motoristas envolvidos em acidentes de trânsito com mortes serão presos em flagrante, mesmo que prestem socorro às vítimas",
-          "enlace": "https://www.cartacapital.com.br/politica/senado-aprova-fim-da-fianca-para-acidente-de-transito-provocado-por-embriaguez/"
+          "titulo": "Brasil celebra o Natal sufocado por forte onda de calor",
+          "entradilla": "Rio chega a 36,7°C no Natal, e São Paulo registrou na véspera a maior temperatura em três anos",
+          "enlace": "https://www.cartacapital.com.br/sociedade/brasil-celebra-o-natal-sufocado-por-forte-onda-de-calor/"
         },
         {
-          "titulo": "A ofensiva de Nikolas Ferreira contra o Ministério do Idoso — antes mesmo de sua criação",
-          "entradilla": "O presidente Lula anunciou a futura pasta na semana passada",
-          "enlace": "https://www.cartacapital.com.br/cartaexpressa/a-ofensiva-de-nikolas-ferreira-contra-o-ministerio-do-idoso-antes-mesmo-de-sua-criacao/"
+          "titulo": "Finlândia diz que objeto derrubado no centro do país provavelmente é míssil russo",
+          "entradilla": "O incidente não deixou vítimas. A Guarda de Fronteira do país abriu uma investigação por suposta violação do território",
+          "enlace": "https://www.cartacapital.com.br/mundo/finlandia-diz-que-objeto-derrubado-no-centro-do-pais-provavelmente-e-missil-russo/"
         },
         {
-          "titulo": "Dia Nacional do Bolo: aprenda a fazer o famoso bolo de chocolate do filme Matilda",
-          "entradilla": "Celebrado em 26 de novembro, o Dia Nacional do Bolo é uma oportunidade para experimentar novos sabores, testar receitas e transformar ingredientes simples em sobremesas que despertam memórias afetivas. Nas redes sociais, versões de doces que marcaram o cinema também ganham espaço. É o caso […]",
-          "enlace": "https://www.cartacapital.com.br/receitas/dia-nacional-do-bolo-aprenda-a-fazer-o-famoso-bolo-de-chocolate-do-filme-matilda/"
+          "titulo": "Raphinha revela objetivo no Barcelona e ousa ultrapassar marca de Messi",
+          "entradilla": "Super artilheiro do Barcelona, Raphinha faz a temporada dos sonhos. O brasileiro sonha com títulos no ápice da carreira.",
+          "enlace": "https://www.cartacapital.com.br/esporte/raphinha-revela-objetivo-no-barcelona-e-ousa-ultrapassar-marca-de-messi/"
         },
         {
-          "titulo": "Almoço saudável: 5 receitas fáceis e leves com salmão para incluir no cardápio",
-          "entradilla": "Incluir peixes na alimentação é uma maneira de variar o cardápio e acrescentar nutrientes importantes às refeições do dia a dia. O salmão, por exemplo, é fonte de proteínas e de ômega 3. Com sabor marcante, ele combina com ingredientes como limão, ervas frescas e […]",
-          "enlace": "https://www.cartacapital.com.br/receitas/almoco-saudavel-5-receitas-faceis-e-leves-com-salmao-para-incluir-no-cardapio/"
+          "titulo": "Governo do DF cria estatal para administrar reestruturação do BRB",
+          "entradilla": "Empresa vai absorver passivo decorrente da relação com o Banco Master",
+          "enlace": "https://www.cartacapital.com.br/economia/governo-do-df-cria-estatal-para-administrar-reestruturacao-do-brb/"
         },
         {
-          "titulo": "6 cuidados ao interpretar resultados de exames com ajuda da tecnologia",
-          "entradilla": "A inteligência artificial tem ampliado o acesso à informação em saúde e se tornado uma ferramenta cada vez mais utilizada pelos pacientes para esclarecer dúvidas e compreender resultados de exames. Dados da pesquisa “IA na Saúde”, realizada pelo Research & Innovation Center da Afya, em […]",
-          "enlace": "https://www.cartacapital.com.br/bem-estar/6-cuidados-ao-interpretar-resultados-de-exames-com-ajuda-da-tecnologia/"
+          "titulo": "Palmeiras estuda renovar com titular da equipe",
+          "entradilla": "Carlos Miguel está nos planos de renovação de contrato com a diretoria palestrina.",
+          "enlace": "https://www.cartacapital.com.br/esporte/palmeiras-estuda-renovar-com-titular-da-equipe/"
         },
         {
-          "titulo": "Executivo da Nvidia se casou com mulher investigada por contrabando de chips para China, diz jornal",
-          "entradilla": "Jay Puri casou-se em março com Cenly Chen, então executiva de crescimento da Super Micro Computer",
-          "enlace": "https://www.cartacapital.com.br/tecnologia/executivo-da-nvidia-se-casou-com-mulher-investigada-por-contrabando-de-chips-para-china-diz-jornal/"
+          "titulo": "Terrine de salmão: aprenda a preparar essa entrada sofisticada para as festas de fim de ano",
+          "entradilla": "Para quem deseja impressionar os convidados nas festas de fim de ano, a terrine de salmão é uma excelente opção de entrada. Elegante e cheia de sabor, ela combina a delicadeza do salmão defumado com um recheio cremoso e refrescante, ideal para os dias quentes […]",
+          "enlace": "https://www.cartacapital.com.br/receitas/terrine-de-salmao-aprenda-a-preparar-essa-entrada-sofisticada-para-as-festas-de-fim-de-ano/"
         }
       ],
       "analisis": {
-        "resumen": "- Gayer denuncia una supuesta persecución tras una denuncia de la Fiscalía; Trump cuestiona sin pruebas cifras del PIB.\n- Carnicerías argentinas venden carne de paloma ante la subida de precios; cuatro empresas dominan más del 80 % del mercado brasileño de vales de alimentación.\n- El gasto de turistas extranjeros en Brasil alcanza un récord y supera la meta anual de visitantes.\n- Entidades del sector cárnico rechazan las declaraciones de Macron sobre la carne brasileña; el Senado aprueba eliminar la fianza en ciertos accidentes causados por embriaguez.\n- También destacan la oposición de Nikolas Ferreira a un futuro ministerio, consejos de salud y recetas, y una noticia sobre un ejecutivo de Nvidia.",
-        "populismo": 20,
-        "motivo_populismo": "Predomina un tono informativo, aunque términos como «persecución», «dopada» y «ofensiva» resaltan conflictos y aportan cierta carga emocional, en parte mediante citas atribuidas.",
-        "sesgo": "La selección da protagonismo a controversias políticas y económicas, junto con noticias de consumo y servicios. La redacción contextualiza algunas afirmaciones, como la de Trump, señalando que no presentó pruebas, sin que se aprecie una orientación partidista clara."
+        "resumen": "- **Política y defensa:** según el titular, tras la «queda de Netanyahu» el gobierno Lula desbloquea la compra de dos obuses a Israel por 7,96 millones de dólares, suspendida desde 2024.\n- **Clima e internacional:** Brasil celebra la Navidad bajo una fuerte ola de calor (36,7 °C en Río), y Finlandia afirma que un objeto derribado en su territorio es probablemente un misil ruso.\n- **Economía:** el Gobierno del Distrito Federal crea una empresa estatal para la reestructuración del BRB, ligada a su relación con Banco Master; hay además un contenido sobre la NR-1 y las empresas, producido en colaboración con Sebrae.\n- **Fiestas y bienestar:** recetas de pavo y terrina de salmón, velas para recibir 2027 y frutas de verano.\n- **Fútbol:** posible salida de Enzo Díaz del São Paulo, objetivos de Raphinha en el Barcelona y posible renovación de Carlos Miguel en el Palmeiras.",
+        "populismo": 8,
+        "motivo_populismo": "El tono es mayoritariamente informativo o de servicio, sin apelaciones al pueblo contra las élites ni descalificaciones, y solo hay leves toques emotivos o de gancho como «sufocado por forte onda de calor», «ousa ultrapassar marca de Messi» o «temporada dos sonhos».",
+        "sesgo": "No se aprecia un sesgo político claro en el conjunto, que mezcla actualidad, deporte y estilo de vida. La noticia sobre Israel destaca que la suspensión respondía a la presión de aliados de Lula, un encuadre que subraya el componente político de la decisión, aunque con un solo titular no permite atribuir una línea editorial."
       }
     }
   ]

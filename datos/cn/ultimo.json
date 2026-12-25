@@ -1,39 +1,39 @@
 {
   "pais": "China",
-  "fecha": "2026-11-26",
+  "fecha": "2026-12-25",
   "turno": 14,
-  "generado": "26/11/2026 21:54",
-  "modelo": "gpt-6.1-terra",
+  "generado": "25/12/2026 23:02",
+  "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Se repiten la diplomacia y las relaciones internacionales, la tecnología y la exploración espacial, así como la protección de la naturaleza. También aparecen asuntos de seguridad y defensa, y noticias sobre dirigentes y políticas chinas. Xinhua destaca en solitario la vacunación y los consejos de prevención frente a la COVID-19.",
-    "crispacion": 40,
-    "motivo_crispacion": "La tensión se concentra en las relaciones de China con Estados Unidos, Japón y Filipinas, y en las protestas en Estados Unidos contra los ataques a Irán. También contribuyen la investigación por corrupción de un dirigente de Shanghái y la competencia electoral en Taiwán. La rebajan noticias sobre medioambiente, agricultura, cultura y cooperación tecnológica. Las portadas proporcionadas incluyen referencias a distintos momentos, por lo que la cifra resume el conjunto y no necesariamente un solo día."
+    "temas": "Se repiten la rivalidad entre China y EE. UU., sobre todo en chips y comercio (SCMP, CGTN, Global Times); la defensa y las capacidades militares (SCMP, Diario del Pueblo); la agenda de Xi Jinping (Diario del Pueblo, Xinhua), y el programa espacial (SCMP, Global Times, Xinhua). Solo Xinhua destaca la covid-19. Aviso: varias noticias de Xinhua y del Diario del Pueblo parecen de fechas anteriores, por lo que la comparación no refleja un único día.",
+    "crispacion": 35,
+    "motivo_crispacion": "La tensión es moderada y principalmente exterior: Pekín y Washington chocan por las restricciones a los chips, con anuncios chinos de represalias, y aparecen Taiwán, críticas a Filipinas, el santuario Yasukuni y protestas en EE. UU. por los ataques contra Irán. La compensan la prórroga de la tregua comercial y abundantes noticias sobre medioambiente, agricultura, cultura, fauna y espacio. Apenas se reflejan conflictos políticos o sociales internos. La mezcla de fechas hace que esta valoración sea orientativa."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Veo en las noticias sobre protección ambiental y seguridad alimentaria una misma cuestión de clase: quién decide sobre la tierra, el agua y los frutos del trabajo. La experiencia de saneamiento rural en Zhejiang recuerda que el crecimiento económico no basta si las comunidades tienen que vivir entre residuos y asumir el coste de la contaminación.\n\nCelebro que se inspeccione el cumplimiento de la ley de ahorro energético y que se preste atención a la producción agrícola. Pero, para mí, proteger la naturaleza exige servicios públicos sólidos, participación de quienes trabajan el campo y control colectivo de los recursos. La transición ecológica no debe convertirse en otra oportunidad de lucro para el gran capital: sus costes deben recaer en quienes más se benefician de la producción, no en las familias trabajadoras. La prosperidad solo es duradera si es compartida."
+      "texto": "Miro las portadas y veo una disputa de fondo: quién manda sobre la técnica y la riqueza. Washington prepara nuevas restricciones y leyes sobre los chips como si el conocimiento fuera un coto privado. Frente a eso, la iniciativa china de IA abierta para docentes del Sur Global, que recoge Global Times, apunta a algo que los comunistas defendemos: el saber compartido desarrolla a los pueblos; el monopolio los somete.\n\nTambién informa ese diario de miles de protestas en Estados Unidos contra los ataques a Irán. No me extraña: las guerras las deciden arriba y las paga la gente trabajadora.\n\nY cuando CGTN presume de sanidad asequible y de base, tomo la palabra. Ese es el terreno decisivo. El socialismo se mide en el consultorio, en el campo y en el salario, y exige que quienes producen puedan también decidir. La propiedad colectiva es poder obrero o se queda en rótulo.\n\n*Nota al margen de la columna: las portadas mezclan fechas. Hay piezas sobre la reapertura tras la pandemia y otras de junio de 2025 que no parecen de hoy, así que no las he tratado como actualidad.*"
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Leo las noticias ambientales y comparto la urgencia de proteger ríos, montañas y pueblos. Pero desconfío de que esa tarea se presente como una misión dirigida desde arriba. Quienes habitan y trabajan la tierra necesitan poder real para decidir cómo cuidarla, no solo recibir instrucciones. La autogestión y el apoyo mutuo pueden convertir la protección del entorno en una responsabilidad compartida, con decisiones abiertas a quienes viven sus consecuencias.\n\nTambién leo sobre la nueva normativa para construir instalaciones militares y sobre planes de nuevos misiles japoneses. No veo en esa lógica de poder una garantía de seguridad para la gente común. Prefiero la cooperación entre comunidades a la competencia entre Estados y partidos. La libertad colectiva no nace de obedecer una jerarquía: exige que cada persona pueda participar en las decisiones que afectan su vida."
+      "texto": "Leo las portadas y veo dos Estados que se presentan como rivales y hablan el mismo idioma. Washington restringe chips, Pekín promete represalias, y ambos llaman \"seguridad\" a su pulso por mandar. En China, un reglamento de instalaciones militares se propone servir a la preparación para la guerra, y el examen de acceso a la universidad debe \"educar para el Partido y seleccionar para el país\". Ni las aulas se libran. Hasta la naturaleza aparece como misión política del Partido, como si los ríos necesitaran carné para ser cuidados.\n\nNo me consuela mirar al otro lado: Global Times cuenta miles de protestas en Estados Unidos contra los ataques a Irán. Ahí, en la gente que se planta, encuentro más esperanza que en cualquier cumbre. Quien cultiva, estudia o cuida un río puede organizarse con sus vecinos, decidir en asamblea y apoyarse mutuamente. No necesitamos mejores amos. Necesitamos aprender a vivir sin ellos."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Las noticias sobre la protección ambiental y la producción de alimentos me recuerdan que la prosperidad no consiste solo en producir más, sino en vivir mejor. Pero no creo que una economía necesite más dirección política para lograrlo. Agricultores y empresarios responden mejor a precios libres, derechos de propiedad seguros e impuestos bajos que a objetivos fijados desde arriba. Su responsabilidad también incluye no trasladar a otros el coste de la contaminación.\n\nLa posible exclusión estadounidense de laboratorios chinos de ensayo apunta a otro riesgo: levantar barreras al comercio puede encarecer los productos y perjudicar a consumidores y empresas. Prefiero reglas abiertas y verificables a restricciones basadas en la nacionalidad. Un Estado limitado debe proteger derechos y exigir responsabilidades, no decidir quién puede competir ni sustituir el juicio de quienes producen, compran e innovan."
+      "texto": "Hoy me quedo con los chips. Según el South China Morning Post, Washington y Pekín prorrogan seis meses su tregua comercial y, al día siguiente, Trump anuncia que firmará, a regañadientes, nuevos controles a la exportación, mientras China promete represalias. Los liberales entendemos que la seguridad nacional existe, pero debe ser una excepción precisa y justificada, no un cheque en blanco para que los gobiernos decidan quién puede comerciar con quién. La factura del proteccionismo suele acabar en empresas y consumidores.\n\nTampoco me tranquiliza la receta china. En el mismo diario, un académico militar pide que Pekín desarrolle modelos de inteligencia artificial en lenguas minoritarias para reforzar la seguridad fronteriza y contrarrestar relatos extranjeros. Cuando el Estado aspira a construir la herramienta y además vigilar el relato, la libertad individual queda en segundo plano. La innovación necesita competencia, mercados abiertos y ciudadanos capaces de juzgar por sí mismos."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Yo veo en estas portadas una lección que muchos dirigentes prefieren olvidar: una nación que no protege su capacidad de alimentarse y defenderse acaba dependiendo de la voluntad ajena. La atención a las cosechas y a las infraestructuras militares responde a prioridades legítimas. Pero los planes oficiales no bastan: la seguridad exige resultados comprobables y responsabilidades claras.\n\nTambién celebro que se reconozca el valor de los oficios tradicionales, como la elaboración del té de Longjing. Conservar un paisaje y transmitir un saber heredado no son caprichos nostálgicos: son formas de preservar una comunidad.\n\nDicho esto, desconfío de una prensa que convierte cada iniciativa del poder en una ceremonia de elogios. El patriotismo no consiste en aplaudir a las autoridades, sino en exigirles que sirvan a su pueblo y rindan cuentas."
+      "texto": "Leo la prensa china y veo propaganda, sí: el Diario del Pueblo rodea a su líder de una devoción que ningún periodista libre debería imitar. No quiero ese régimen para mi país. Pero sería de necios ignorar lo que hace: habla de asegurar la cosecha, regula sus instalaciones militares, quiere una inteligencia artificial propia para blindar sus fronteras y cuida oficios como el del té Longjing. Comida, defensa, tecnología y tradición: soberanía.\n\n¿Y nosotros? Nuestras élites políticas y mediáticas suelen tratar esas palabras como reliquias sospechosas. Mientras Washington y Pekín pelean por los chips, quien no produzca lo esencial acabará obedeciendo a quien sí lo haga. No se trata de copiar a China, sino de tomarnos tan en serio como ella se toma a sí misma. Una nación que no puede alimentarse, defenderse ni recordar quién es vive de prestado."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Veo una oportunidad de consenso en dos asuntos que dominan estas portadas: la protección ambiental y la cooperación internacional. Cuidar ríos y campos no es un lujo: afecta a la salud y a los ingresos de las comunidades. Pero los objetivos necesitan leyes aplicadas con rigor, evaluaciones independientes y participación de quienes soportan los costes de la transición. La inspección de la ley de ahorro energético apunta en esa dirección; su valor dependerá de los resultados que se hagan públicos.\n\nTambién celebro el diálogo entre China y Estados Unidos y el acuerdo entre China y Países Bajos sobre la necesidad de reglas internacionales para la inteligencia artificial militar. La competencia es inevitable, pero no exige renunciar a la cooperación. Prefiero avances graduales y verificables a grandes declaraciones sin mecanismos de rendición de cuentas."
+      "texto": "Leo las portadas y me quedo con una noticia modesta: según el South China Morning Post, Washington y Pekín han prorrogado seis meses su acuerdo comercial. Lo celebro. Una tregua imperfecta vale más que una escalada brillante. Pero medio año no es una política. Entre las restricciones a los chips y las «contramedidas» anunciadas, hacen falta reglas estables, verificables y negociadas. Proteger tecnología sensible es legítimo; convertir cada intercambio en un pulso, no.\n\nTambién me preocupa el tono de buena parte de la prensa oficial china, donde el liderazgo aparece como respuesta a casi todo, desde los ríos hasta el té. Cuidar el medio ambiente es una causa excelente, y precisamente por eso necesita algo más que consignas: datos abiertos, tribunales independientes y periodistas que puedan preguntar. El consenso que merece ese nombre se construye escuchando también a quien discrepa.\n\n*Nota al margen de la columna: la selección mezcla fechas. Los textos del Diario del Pueblo parecen de junio de 2025 y varios de Xinhua corresponden a la pandemia, así que no los he tratado como actualidad de hoy.*"
     }
   ],
   "periodicos": [
@@ -103,10 +103,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- El Día Mundial del Medio Ambiente centra varias noticias sobre protección ecológica y las iniciativas de Xi Jinping.\n- La portada aborda la cosecha de cereales y el censo agrícola previsto para 2026.\n- Han Zheng se reúne con una delegación estadounidense de diálogo no gubernamental de alto nivel.\n- Se anuncian normas sobre instalaciones militares y disciplina del Partido, junto con medidas para los exámenes de acceso a la universidad y una inspección de la ley de ahorro energético.\n- Otras piezas destacan la tradición del té Longjing y las actividades de Xi Jinping durante mayo.",
-        "populismo": 20,
-        "motivo_populismo": "Predomina un tono institucional, aunque expresiones como «volcarse por completo en la cosecha» o la justicia como «línea vital» aportan énfasis emocional; no se aprecia una oposición entre pueblo y élites.",
-        "sesgo": "La selección privilegia las actividades de las autoridades y presenta de forma elogiosa el liderazgo de Xi Jinping, especialmente en medio ambiente y desarrollo. Predomina el enfoque institucional, sin voces críticas en los textos facilitados."
+        "resumen": "- **Medio ambiente y Xi Jinping:** con motivo del Día Mundial del Medio Ambiente (5 de junio), varias piezas destacan su visión ecológica, sus visitas de inspección y el programa de mejora del entorno rural iniciado en Zhejiang hace 22 años.\n- **Inspecciones de altos cargos:** Liu Guozhong revisa la cosecha de verano en Anhui y Ding Xuexiang la organización del examen de acceso universitario (*gaokao*) y la energía en Shanxi.\n- **Normas y medidas oficiales:** se publican un reglamento de construcción de instalaciones militares, un procedimiento de sanciones a miembros del Partido, la convocatoria del cuarto censo agrícola (2026) y una inspección de la ley de ahorro energético.\n- **Diplomacia:** Han Zheng recibe en Pekín a una delegación estadounidense de un diálogo de alto nivel no gubernamental. Además, un resumen de la agenda de Xi en mayo resalta su actividad internacional.\n- **Cultura:** reportaje sobre el té Longjing del Lago del Oeste y la preservación del patrimonio inmaterial.",
+        "populismo": 18,
+        "motivo_populismo": "Predomina un registro institucional y sin alarmismo ni descalificaciones, aunque hay lenguaje emotivo y exaltador («大美中国，江山如画», «中华民族伟大复兴», «环境就是民生»), apelaciones al bienestar del pueblo y elogios al líder, sin un enfrentamiento claro entre pueblo y élites.",
+        "sesgo": "Se aprecia un enfoque claramente favorable al Gobierno y al Partido Comunista: Xi Jinping ocupa un lugar central y se presenta en tono elogioso (por ejemplo, «展现世界领导力»), y las noticias se apoyan en actos y documentos oficiales sin voces críticas ni puntos de vista discrepantes."
       }
     },
     {
@@ -175,16 +175,21 @@
         }
       ],
       "analisis": {
-        "resumen": "- Reapertura de comercios y recuperación de la actividad tras la optimización de las medidas contra la COVID-19.\n- Plan para una segunda dosis de refuerzo y consejos de vacunación y protección para personas mayores y pacientes cardiovasculares.\n- Explicaciones sobre los datos de infecciones asintomáticas e información sobre la variante BQ.1.\n- Un vídeo presenta los cambios en China; otra noticia destaca los años de preparación de tres astronautas.\n- Se anuncian una intervención de Xi Jinping sobre biodiversidad, contenidos sobre diplomacia y supervisión financiera, y una nueva ola de frío.",
-        "populismo": 10,
-        "motivo_populismo": "Los titulares son mayormente informativos, aunque algunos recurren al lenguaje promocional de la «nueva» China o a la curiosidad por la preparación de los astronautas.",
-        "sesgo": "La portada muestra un enfoque institucional favorable a las autoridades, con atención a sus medidas, sus mensajes y las explicaciones de fuentes oficiales. También presenta los cambios y logros de China en términos positivos."
+        "resumen": "- **COVID-19:** se informa de la relajación de las medidas y la reapertura de comercios y mercados, del plan para una segunda dosis de refuerzo y de por qué ya no se publican datos de asintomáticos.\n- **Consejos sanitarios:** orientación para enfermos cardiovasculares y sobre la vacunación de personas mayores, además de una explicación sobre la variante BQ.1, a raíz de rumores en internet sobre Japón.\n- **Liderazgo y política:** Xi Jinping intervendrá por vídeo en la conferencia del Convenio sobre la Diversidad Biológica, y se destacan las palabras clave de su diplomacia reciente y la regulación financiera tras el XX Congreso del Partido.\n- **Espacio:** se relatan los años de preparación de los astronautas Chen Dong, Liu Yang y Cai Xuzhe.\n- **Otros:** llega un nuevo frente frío con viento y bajada de temperaturas, y un microvídeo sobre la innovación en China.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo e institucional, sin enfrentamientos ni descalificaciones, con solo algunos toques emotivos o llamativos («日新月异», «再次“飞天”圆梦», «杀疯了», citado como rumor de internet) y apelaciones a proteger al «pueblo» (“保障人民群众生命安全和身体健康”).",
+        "sesgo": "Se aprecia un enfoque favorable al Gobierno y al Partido: se da relieve a Xi Jinping, a las consignas del XX Congreso y a los logros nacionales, con lenguaje oficial. La relajación de las medidas contra la COVID-19 se presenta como un retorno ordenado a la normalidad, sin voces críticas en los textos ofrecidos."
       }
     },
     {
       "nombre": "Global Times",
       "web": "https://www.globaltimes.cn",
       "noticias": [
+        {
+          "titulo": "From African classrooms to Egypt's medical app, China's open-source AI initiative trains Global South teachers in affordable computing to build local solutions",
+          "entradilla": "",
+          "enlace": "https://www.globaltimes.cn/page/202612/1375961.shtml"
+        },
         {
           "titulo": "US FCC plan to bar Chinese testing labs could disrupt global electronics supply chains, raise industry costs: analysts",
           "entradilla": "",
@@ -239,18 +244,13 @@
           "titulo": "NPC deputy calls to make comprehensive sex education a formal part of China's basic education curriculum",
           "entradilla": "",
           "enlace": "https://www.globaltimes.cn/page/202603/1356812.shtml"
-        },
-        {
-          "titulo": "Renowned scholar and political advisor expresses confidence in China's AI development, computing power",
-          "entradilla": "",
-          "enlace": "https://www.globaltimes.cn/page/202603/1356746.shtml"
         }
       ],
       "analisis": {
-        "resumen": "- Analistas advierten de posibles costes y trastornos por el plan de EE. UU. sobre laboratorios chinos.\n- Un experto chino critica una afirmación filipina sobre Japón; otro titular aborda el relato del santuario Yasukuni y el Juicio de Tokio.\n- La portada recoge protestas en EE. UU. contra los ataques a Irán y un tiroteo en Washington.\n- China anuncia cambios ferroviarios y prepara una misión lunar; un asesor destaca sus avances en inteligencia artificial.\n- También se tratan el Día de la Libertad sudafricano, el multilateralismo, las visitas desde Taiwán y la educación sexual.",
-        "populismo": 35,
-        "motivo_populismo": "Predomina un tono informativo, aunque expresiones como «propósitos ocultos», «notorio» y «más caos» aportan carga emocional y confrontación.",
-        "sesgo": "La selección destaca iniciativas y perspectivas favorables a China, mientras presenta varias acciones de EE. UU., Japón y Filipinas de forma crítica. En asuntos internacionales, da protagonismo a valoraciones de expertos y fuentes chinas."
+        "resumen": "- **Relaciones internacionales y geopolítica:** un experto chino critica al canciller filipino por la delimitación Japón-Filipinas; se publica una pieza sobre los Juicios de Tokio y el santuario Yasukuni; los participantes del Foro de Bakú miran a China para impulsar el multilateralismo.\n- **Estados Unidos:** más de 3.000 protestas en el primer mes de ataques contra Irán, el plan de la FCC para vetar laboratorios de pruebas chinos y los escritos del sospechoso del tiroteo en una gala en Washington.\n- **Tecnología y ciencia:** iniciativa china de IA de código abierto para formar a profesores del Sur Global y una nueva misión lunar prevista para este año.\n- **China y Taiwán:** nuevo horario de trenes desde el 1 de julio, casi 4,9 millones de visitas de Taiwán al continente en 2025 y una propuesta para incluir la educación sexual integral en la enseñanza básica.\n- **África:** la conmemoración del Día de la Libertad en Sudáfrica y su búsqueda de dignidad y gobernanza inclusiva.",
+        "populismo": 18,
+        "motivo_populismo": "El tono es mayormente informativo, con algunas expresiones cargadas como «notorious», «inverted narrative», «ulterior purposes» o «risks more chaos», pero sin apenas apelaciones al pueblo frente a las élites ni alarmismo generalizado.",
+        "sesgo": "Se aprecia un enfoque favorable a China, presentada como proveedora de tecnología y referente de multilateralismo y estabilidad, frente a una mirada crítica o problemática sobre Estados Unidos, Japón y Filipinas. Varias de esas valoraciones se expresan a través de expertos citados."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.cgtn.com",
       "noticias": [
         {
-          "titulo": "Senior CPC official meets PCC delegation",
-          "entradilla": "Senior Communist Party of China (CPC) official Cai Qi met with a delegation led by Jorge Luis Broche Lorenzo, member of the Secretariat of the Central Committee and head of the Economic Productive Department of the Central Committee of the Communist Party of Cuba (PCC), in Beijing on Wednesday.",
-          "enlace": "https://news.cgtn.com/news/2026-11-26/Senior-CPC-official-meets-PCC-delegation-1SnpZ24m4EM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "Can US restriction on chips decide the AI race?",
+          "entradilla": "Can US restriction on chips decide the AI race?",
+          "enlace": "https://news.cgtn.com/news/2026-12-24/Can-US-restriction-on-chips-decide-the-AI-race--1T8IO6mIh56/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "Floral headdress trend brings new life to historic fishing village",
-          "entradilla": "Wearing floral headdresses has for centuries been a tradition among the women of Xunpu, a small fishing village in Quanzhou, east China's Fujian Province. Today, the practice has become a popular tourist experience, attracting visitors from across China and beyond.",
-          "enlace": "https://news.cgtn.com/news/2026-11-25/Floral-headdress-trend-brings-new-life-to-historic-fishing-village-1SmncVzrhkI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "CGTN Poll Review 2026: Why the world needs China more than ever",
+          "entradilla": "CGTN Poll Review 2026: Why the world needs China more than ever",
+          "enlace": "https://news.cgtn.com/news/2026-12-24/CGTN-Poll-Review-2026-Why-the-world-needs-China-more-than-ever-1T8wC7sPJ6g/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "Cutting-edge tech on display in Beijing's Zhongguancun",
-          "entradilla": "Cutting-edge tech on display in Beijing's Zhongguancun",
-          "enlace": "https://news.cgtn.com/news/2026-11-23/Cutting-edge-tech-on-display-in-Beijing-s-Zhongguancun-1SjnW6yCPGo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "Shannan: A living sanctuary of wildlife in Xizang",
+          "entradilla": "Nestled in the southern reaches of southwest China's Xizang Autonomous Region, Shannan City is widely celebrated as the cradle of traditional culture in Xizang. Yet beyond its ancient heritage and magnificent landscapes, the city is also a remarkable ecological sanctuary.",
+          "enlace": "https://news.cgtn.com/news/2026-12-22/Shannan-A-living-sanctuary-of-wildlife-in-Xizang-1T3BsDFeIeI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "CGTN poll: Why does the world need to re-examine China's experience?",
-          "entradilla": "CGTN poll: Why does the world need to re-examine China's experience?",
-          "enlace": "https://news.cgtn.com/news/2026-11-23/CGTN-poll-Why-does-the-world-need-to-re-examine-China-s-experience--1SjjrVNXaLu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "Spain's first Chinese film festival brings the big screen to Madrid",
+          "entradilla": "In 2025, Chinese films saw a decade-high overseas box-office surge, and this year, helped by the blockbuster Pegasus 3, new film festivals have emerged in 43 countries and counting – including one in Madrid.",
+          "enlace": "https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "Victory Dumplings: A space launch tradition",
-          "entradilla": "Victory Dumplings: A space launch tradition",
-          "enlace": "https://news.cgtn.com/news/2026-11-25/Victory-Dumplings-A-space-launch-tradition-1SlXsjban1C/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "What does China eat on the winter solstice?",
+          "entradilla": "On the shortest day of the year, Chinese families enjoy very different festive dishes for the winter solstice.",
+          "enlace": "https://news.cgtn.com/news/2026-12-22/What-does-China-eat-on-the-winter-solstice--1T5fe6q2dtS/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "Chinese envoy: Humanity should use technologies in responsible manner",
-          "entradilla": "A Chinese envoy said Tuesday that humanity should use and govern emerging technologies such as artificial intelligence (AI) in a responsible manner.",
-          "enlace": "https://news.cgtn.com/news/2026-11-25/Chinese-envoy-Humanity-should-use-technologies-in-responsible-manner-1Smduf1YwPm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "China urges US to work with China to maintain stable trade ties",
+          "entradilla": "A Chinese Foreign Ministry spokesperson on Thursday called on the United States to work with China to maintain the stable development of bilateral economic and trade relations.",
+          "enlace": "https://news.cgtn.com/news/2026-12-24/China-urges-US-to-work-with-China-to-maintain-stable-trade-ties-1T8x7Oj4T1m/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "How the Hani people shaped a living landscape through coexistence",
-          "entradilla": "Behind this breathtaking scenery of Yuanyang Hani Rice Terraces in Yunnan lies a remarkable story of coexistence – between forests and farmland, people and water, and humans and nature.",
-          "enlace": "https://news.cgtn.com/news/2026-11-25/How-the-Hani-people-shaped-a-living-landscape-through-coexistence-1Smm5EadQRy/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "Under the full moon: Wild Tibetan kiangs roam the Changtang Plateau",
+          "entradilla": "Under the full moon: Wild Tibetan kiangs roam the Changtang Plateau",
+          "enlace": "https://news.cgtn.com/news/2026-12-24/Under-the-full-moon-Wild-Tibetan-kiangs-roam-the-Changtang-Plateau-1T8NWc7UCis/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "China urges Japan to destroy abandoned chemical weapons",
-          "entradilla": "China urged Japan to accelerate the destruction of abandoned chemical weapons in China at the 31st Session of the Conference of the States Parties to the Chemical Weapons Convention (CSP-31) in The Hague on Wednesday, stressing that prolonged delays in addressing the issue remain a major practical o",
-          "enlace": "https://news.cgtn.com/news/2026-11-26/China-urges-Japan-to-destroy-abandoned-chemical-weapons-1SnqFQ4FRmw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "How China keeps the world's largest healthcare system working",
+          "entradilla": "With the world's largest health system and a clear promise to protect people's health, China's approach offers solutions in scale, affordability and grassroots access.",
+          "enlace": "https://news.cgtn.com/news/2026-12-24/How-China-keeps-the-world-s-largest-healthcare-system-working-1T8kXIxR528/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "2026 World Life Science Conference set to kick off in Guangzhou",
-          "entradilla": "2026 World Life Science Conference set to kick off in Guangzhou",
-          "enlace": "https://news.cgtn.com/news/2026-11-25/2026-World-Life-Science-Conference-set-to-kick-off-in-Guangzhou-1SmE9kGmv7y/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "China hits the ice and snow",
+          "entradilla": "China hits the ice and snow",
+          "enlace": "https://news.cgtn.com/news/2026-12-24/China-hits-the-ice-and-snow-1T8lSBHIXTi/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "Xi extends congratulations to UN meeting supporting Palestinians",
-          "entradilla": "Chinese President Xi Jinping extended congratulations to a UN meeting held on Monday to mark the International Day of Solidarity with the Palestinian People.",
-          "enlace": "https://news.cgtn.com/news/2026-11-24/Xi-extends-congratulations-to-UN-meeting-supporting-Palestinians-1SkabORnRCw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "3 rescued, 7 missing after boat capsizes in China's Liaoning",
+          "entradilla": "3 rescued, 7 missing after boat capsizes in China's Liaoning",
+          "enlace": "https://news.cgtn.com/news/2026-12-24/3-rescued-7-missing-after-boat-capsizes-in-China-s-Liaoning-1T8mBBYDA5i/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "China through their eyes: What do international guests think?",
-          "entradilla": "China through their eyes: What do international guests think?",
-          "enlace": "https://news.cgtn.com/news/2026-11-25/China-through-their-eyes-What-do-international-guests-think--1Sm3IaM4faU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "Sister partnership launches between China, US schools",
+          "entradilla": "Ronald Sakolsky describes the inaugural sister school agreement between California’s West County Mandarin Immersion School and the Luoyang No. 2 Foreign Language School in China’s Henan province, as “a dream come true.”",
+          "enlace": "https://newsus.cgtn.com/news/2026-12-25/Sister-partnership-launches-between-China-US-schools-1T99QwryIG4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         },
         {
-          "titulo": "China will actively support Nepal's post-disaster reconstruction",
-          "entradilla": "China will actively support Nepal's post-disaster reconstruction efforts and help people in disaster-hit areas rebuild their homes and return to normal life and work as early as possible, Chinese Foreign Ministry spokesperson Guo Jiakun said Monday.",
-          "enlace": "https://news.cgtn.com/news/2026-11-24/China-will-actively-support-Nepal-s-post-disaster-reconstruction-1Sk7cmoU6Xu/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
+          "titulo": "Growing vegetables catches on with young Chinese",
+          "entradilla": "Growing vegetables catches on with young Chinese",
+          "enlace": "https://news.cgtn.com/news/2026-12-24/Growing-vegetables-catches-on-with-young-Chinese-1T89Qb0cwMw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China"
         }
       ],
       "analisis": {
-        "resumen": "- Un dirigente del Partido Comunista de China se reúne en Pekín con una delegación del Partido Comunista de Cuba.\n- China pide a Japón que acelere la destrucción de armas químicas abandonadas y anuncia apoyo a la reconstrucción de Nepal.\n- Xi Jinping felicita a una reunión de la ONU de solidaridad con el pueblo palestino.\n- La portada destaca tecnologías en Pekín, su uso responsable y una conferencia de ciencias de la vida en Guangzhou.\n- Varias noticias abordan tradiciones y paisajes de China, así como las opiniones de visitantes internacionales y una encuesta sobre la experiencia china.",
-        "populismo": 12,
-        "motivo_populismo": "Los titulares son mayoritariamente informativos y sobrios, aunque la pregunta sobre por qué el mundo debe reexaminar la experiencia china sugiere una conclusión favorable.",
-        "sesgo": "La selección da protagonismo a las posiciones oficiales chinas y presenta el país mediante tecnología, tradiciones y perspectivas internacionales. La pregunta sobre la experiencia china adopta un enfoque favorable a su relevancia."
+        "resumen": "- **Relación con EE. UU. y tecnología:** se plantea si las restricciones estadounidenses a los chips decidirán la carrera de la IA, y la Cancillería china pide a EE. UU. colaborar para mantener estables los lazos comerciales.\n- **Proyección internacional de China:** una encuesta de CGTN sobre por qué el mundo necesita a China, un festival de cine chino en Madrid y un hermanamiento entre escuelas chinas y estadounidenses.\n- **Naturaleza y Xizang:** fauna en Shannan y kiangs tibetanos en la meseta de Changtang.\n- **Sociedad y cultura:** el sistema sanitario chino, la comida del solsticio de invierno, los deportes de hielo y nieve y el gusto de los jóvenes por cultivar verduras.\n- **Sucesos:** el vuelco de una embarcación en Liaoning deja 3 personas rescatadas y 7 desaparecidas.",
+        "populismo": 8,
+        "motivo_populismo": "El tono es sobrio, sin alarmismo, descalificaciones ni oposición entre pueblo y élites, y solo hay algunos rasgos promocionales o emotivos, como «Why the world needs China more than ever» o «a dream come true» (en una cita).",
+        "sesgo": "Se aprecia un enfoque claramente favorable a China: predominan los logros, la proyección exterior, la cultura y la naturaleza (incluida Xizang), con formulaciones elogiosas como la sanidad china que «ofrece soluciones». La relación con EE. UU. se presenta con China como parte que pide cooperación, y casi no hay noticias problemáticas salvo el naufragio."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://www.scmp.com",
       "noticias": [
         {
-          "titulo": "More than 50% of Americans believe China is winning. So does the rest of the world",
-          "entradilla": "More than half of Americans believe China has already overtaken or will eventually surpass the United States in technology, economic strength and even military power, according to a study based on US public opinion data.\nThe proportions reached 68.8 per cent in technology, 65.2 per cent in economic ",
-          "enlace": "https://www.scmp.com/news/china/science/article/3375869/more-50-americans-believe-china-winning-so-does-rest-world"
+          "titulo": "Can China-Russia ties survive a shifting balance of power?",
+          "entradilla": "China and Russia’s celebrated strategic partnership could be put to the test by Beijing’s rising clout and a shrinking military gap, a Chinese observer has warned.\nStill, that shifting dynamic made a repeat of Cold War patterns unlikely, the observer and a second analyst said, pointing instead to a ",
+          "enlace": "https://www.scmp.com/news/china/diplomacy/article/3379356/can-china-russia-ties-survive-shifting-balance-power"
         },
         {
-          "titulo": "China busts cross-border blood smuggling ring over biosecurity fears",
-          "entradilla": "China has cracked down on the smuggling of blood samples from pregnant women, highlighting what authorities describe as a threat to national biosecurity.\nState broadcaster CCTV reported on Wednesday that Shenzhen Customs anti-smuggling officers had dismantled an underground network that illegally co",
-          "enlace": "https://www.scmp.com/news/china/politics/article/3375953/china-busts-cross-border-blood-smuggling-ring-over-biosecurity-fears"
+          "titulo": "Beyond Beijing: why so many world leaders went to China’s industrial hubs in 2026",
+          "entradilla": "Beijing is no longer the whole story for visiting world leaders, who increasingly moved beyond the red-carpet protocols of the capital and into the industrial heartland during their trips to China in 2026.\nMore than 50 foreign leaders visited China in the past 12 months. Notably, many routed their i",
+          "enlace": "https://www.scmp.com/news/china/diplomacy/article/3379321/beyond-beijing-why-so-many-world-leaders-went-chinas-industrial-hubs-2026"
         },
         {
-          "titulo": "Japan plans new long-range anti-ship missile to bolster naval build-up",
-          "entradilla": "Tokyo is planning to introduce a new long-range anti-ship missile that could be launched from a broader range of vessels, according to Japanese media reports, potentially complicating Chinese military planning in a conflict.\nThe proposed capability could allow Japan to equip vessels that traditional",
-          "enlace": "https://www.scmp.com/news/china/military/article/3375933/japan-plans-new-long-range-anti-ship-missile-bolster-naval-build"
+          "titulo": "How China’s military spent the past year gearing up for its key 2027 target",
+          "entradilla": "This year saw the Chinese military making a critical final push towards its goal of becoming a modern fighting force in time for its 100th anniversary in 2027.\nThe People’s Liberation Army has expanded its operations, extended its global presence and continued institutional reforms. Meanwhile, the o",
+          "enlace": "https://www.scmp.com/news/china/military/article/3379340/how-chinas-military-spent-past-year-gearing-its-key-2027-target"
         },
         {
-          "titulo": "Shenzhen’s Apec legacy: China’s shift from recognition to responsibility",
-          "entradilla": "As the Asia-Pacific Economic Cooperation summit concluded in Shenzhen, one question rose above the diplomacy and symbolism: what does China’s growing global influence now require of it?\nFor much of the past four decades, China’s paramount goal was integration. It sought access to markets, technology",
-          "enlace": "https://www.scmp.com/opinion/china-opinion/article/3375625/shenzhens-apec-legacy-chinas-shift-recognition-responsibility"
+          "titulo": "Stealth-ready? China’s Shandong appears to have left dry dock after a year-long overhaul",
+          "entradilla": "China’s second aircraft carrier, the Shandong, appeared to leave dry dock earlier this week in a major step towards completing nearly a year of maintenance.\nA commercial satellite image widely circulated on social media showed the Shandong to be halfway out of dry dock at Yulin Naval Base in China’s",
+          "enlace": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul"
         },
         {
-          "titulo": "Will Solomon Islands’ Australia treaty prompt China to rethink its Pacific strategy?",
-          "entradilla": "The Solomon Islands’ decision to replace its 2022 security pact with China with a sweeping new Australian treaty may push Beijing to rethink its Pacific playbook, observers say.\nWhile some analysts said Honiara’s pivot reflected hard-nosed domestic pragmatism rather than a regional rush to shut out ",
-          "enlace": "https://www.scmp.com/news/china/diplomacy/article/3375923/will-solomon-islands-australia-treaty-prompt-china-rethink-its-pacific-strategy"
+          "titulo": "Trump signals selective China chip curbs, Beijing vows to retaliate",
+          "entradilla": "Beijing warned on Friday of retaliation after US President Donald Trump signalled that his administration could enforce new US restrictions on China’s access to advanced AI chips.\nTrump suggested the most sophisticated semiconductors would remain off-limits while less advanced chips could still be s",
+          "enlace": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits"
         },
         {
-          "titulo": "China and Netherlands send ‘positive signal’ over global controls on military AI",
-          "entradilla": "China and the Netherlands have agreed on the need for international regulations on the military use of AI, a move hailed as an encouraging step forward.\nThe two countries agreed on the necessity of global cooperation on artificial intelligence and the opportunities and risks from the technology, acc",
-          "enlace": "https://www.scmp.com/news/china/diplomacy/article/3375936/china-and-netherlands-send-positive-signal-over-global-controls-military-ai"
+          "titulo": "Type 05 vehicles: the PLA’s armoured vanguard in a Taiwan attack?",
+          "entradilla": "If the People’s Liberation Army ever attempts an amphibious landing on Taiwan, its Type 05 armoured vehicles are likely to play a central role in the operation, according to US defence analysts.\nLaunched from amphibious ships offshore, these vehicles would carry infantry and heavy guns towards the T",
+          "enlace": "https://www.scmp.com/news/china/military/article/3379303/type-05-vehicles-plas-armoured-vanguard-taiwan-attack"
         },
         {
-          "titulo": "PLA overhauls joint training after drills expose coordination gaps",
-          "entradilla": "China’s military is overhauling how its various services train together as joint exercises continue to expose shortcomings in the People’s Liberation Army’s ability to fight as an integrated force.\nIn the latest example, a navy destroyer flotilla under the PLA’s Eastern Theatre Command changed how i",
-          "enlace": "https://www.scmp.com/news/china/military/article/3375877/pla-overhauls-joint-training-after-drills-expose-coordination-gaps"
+          "titulo": "How the wars of 2026 are reshaping China’s military strategy for the year ahead",
+          "entradilla": "Despite four presidential summits in 2026, relations between Beijing and Washington face greater challenges following the profound shifts in both the global balance of power and the nature of modern warfare over the past 12 months.\nA more assertive US Congress, potential arms sales to Taiwan and the",
+          "enlace": "https://www.scmp.com/news/china/military/article/3379249/how-wars-2026-are-reshaping-chinas-military-strategy-year-ahead"
         },
         {
-          "titulo": "Shanghai party chief’s downfall shows reach of anti-corruption drive",
-          "entradilla": "Shanghai’s Communist Party chief, Chen Jining, was placed under investigation for corruption as China’s widening anti-corruption drive toppled a fourth Politburo member ahead of a major leadership reshuffle next year.\nChen is suspected of “serious breaches of discipline and law”, state broadcaster C",
-          "enlace": "https://www.scmp.com/plus/news/china/politics/article/3375916/shanghai-party-chiefs-downfall-shows-reach-anti-corruption-drive"
+          "titulo": "China must build up home-grown AI for ethnic minority languages: expert",
+          "entradilla": "Beijing must build up its own AI language models to bolster border security and counter biased foreign narratives, according to a leading academic at China’s top military university.\nThe call by Liang Xiaobo, a professor at the National University of Defence Technology in Changsha, comes as generati",
+          "enlace": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert"
         },
         {
-          "titulo": "What others can learn from China’s effective governance",
-          "entradilla": "To understand China today, one must understand the Communist Party of China. The close attention the world paid to the fifth plenum of the 20th party congress, held in Beijing last month, underscores the global significance and contemporary relevance of this century-old party’s experience in self-su",
-          "enlace": "https://www.scmp.com/opinion/china-opinion/article/3375562/what-others-can-learn-chinas-effective-governance"
+          "titulo": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+          "entradilla": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months.\n“I think it’s a bill that can cause lots of problems, but I’m going to sign it,” ",
+          "enlace": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures"
         },
         {
-          "titulo": "How China’s leadership will weigh its choices for picking Shanghai’s next party chief",
-          "entradilla": "Beijing is considering its options for the next Shanghai Communist Party boss following the sudden downfall of Chen Jining.\nHis ousting breaks decades of precedent and leaves a high-stakes vacuum in the country’s main financial hub less than a year before the party’s 21st congress, when there is lik",
-          "enlace": "https://www.scmp.com/news/china/politics/article/3375898/how-chinas-leadership-will-weigh-its-choices-picking-shanghais-next-party-chief"
+          "titulo": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+          "entradilla": "Before the US and China extended their fragile trade agreement on Wednesday, it came close to unravelling.\nJust a week earlier in Miami, senior officials from both sides had a “very difficult conversation” regarding the extension of the Busan deal, amid the US tightening chip export controls, growin",
+          "enlace": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled"
         },
         {
-          "titulo": "The uphill battle for the opposition Kuomintang in Taiwan’s local elections",
-          "entradilla": "Taiwan’s main opposition Kuomintang (KMT) faces an uphill battle in Saturday’s local elections, with its goal of retaining 15 local administrations looking increasingly difficult to achieve.\nWhat was once expected to be a relatively comfortable election season for the KMT has turned into a critical ",
-          "enlace": "https://www.scmp.com/news/china/politics/article/3375867/taiwans-main-opposition-kuomintang-faces-uphill-battle-local-elections"
+          "titulo": "China unveils plans for key moon missions in 2027, including lander’s first flight",
+          "entradilla": "China plans to carry out two moon missions next year – a survey of the south pole and a test flight to put its key lander on the lunar surface for the first time – as it steps up preparations for a crewed moon landing by 2030.\nThe Chang’e-7 and Lanyue-1 missions were among eight space flights planne",
+          "enlace": "https://www.scmp.com/news/china/science/article/3379287/china-unveils-plans-key-moon-missions-2027-including-landers-first-flight"
         },
         {
-          "titulo": "China’s anti-corruption campaign tracker",
-          "entradilla": "China’s top graft-buster has ensnared 61 senior civilian officials so far this year, including two sitting Politburo members, according to a tally by the SCMP.\nShanghai Party Secretary Chen Jining is the latest to fall from grace. Together with the earlier removals of Ma Xingrui, the former Party ch",
-          "enlace": "https://www.scmp.com/plus/news/china/politics/article/3375860/chinas-anti-corruption-campaign-tracker"
+          "titulo": "Forget Christmas Eve? Chinese state media pushes Korean war victory date",
+          "entradilla": "Official Chinese media have urged the public to mark December 24 as the anniversary of a major Chinese military victory against American forces in the Korean war, continuing a wartime remembrance campaign linked with Christmas Eve.\nState news agency Xinhua released two posts on Thursday morning feat",
+          "enlace": "https://www.scmp.com/news/china/politics/article/3379265/forget-christmas-eve-chinese-state-media-pushes-korean-war-victory-date"
         }
       ],
       "analisis": {
-        "resumen": "- Un estudio sobre opinión estadounidense aborda la percepción de que China supera o superará a Estados Unidos en tecnología, economía y poder militar.\n- China desarticula una red de contrabando de muestras de sangre; Japón planea un misil antibuque de largo alcance y el ejército chino revisa su entrenamiento conjunto.\n- La portada analiza la influencia global de China, su estrategia en el Pacífico y su cooperación con Países Bajos sobre la regulación militar de la inteligencia artificial.\n- La investigación por corrupción del jefe del Partido en Shanghái centra varias noticias sobre la campaña anticorrupción y su posible sucesión.\n- Otros artículos destacan la gobernanza china y las dificultades del Kuomintang en las elecciones locales de Taiwán.",
-        "populismo": 18,
-        "motivo_populismo": "El tono es mayormente informativo, aunque expresiones como «China está ganando» y la generalización sobre «el resto del mundo» introducen simplificación y dramatización.",
-        "sesgo": "La selección prioriza la influencia de China, la seguridad y la política interna, con atención a sus desafíos militares y de corrupción. También incluye un artículo que presenta favorablemente la gobernanza china."
+        "resumen": "- **EE. UU.–China y los chips:** Trump anuncia que firmará, a regañadientes, un paquete de controles de exportación dirigido a China y sugiere restricciones selectivas a los chips de IA. Pekín promete represalias.\n- **Tregua comercial:** ambos países la prorrogaron seis meses, tras unas conversaciones «muy difíciles» en Miami que casi la hacen fracasar.\n- **Defensa:** el ejército chino avanza hacia su objetivo de 2027, el portaaviones Shandong parece salir del dique seco, se analizan los vehículos Type 05 ante un posible asalto a Taiwán y la estrategia militar tras las guerras de 2026.\n- **Diplomacia:** se cuestiona cómo afectará el cambio de poder a la relación China-Rusia y se destaca que líderes extranjeros visitaron los polos industriales chinos.\n- **Otros:** dos misiones lunares previstas para 2027, un experto pide IA propia en lenguas de minorías y los medios estatales promueven el 24 de diciembre como aniversario de una victoria en la guerra de Corea.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo y analítico, con preguntas abiertas y fuentes atribuidas; solo hay leves toques llamativos como «Stealth-ready?», «Forget Christmas Eve?» o el posible «Taiwan attack», y el lenguaje combativo («vows to retaliate», «resolute countermeasures») aparece atribuido a Pekín.",
+        "sesgo": "La selección prioriza la rivalidad estratégica, militar y tecnológica de China, sobre todo con EE. UU., y da espacio a su proyección de poder y sus logros. La redacción es en general distante y atribuye las posturas a sus fuentes, incluidas las de medios estatales chinos y analistas estadounidenses, sin que se aprecie un alineamiento claro."
       }
     }
   ]

@@ -1,39 +1,39 @@
 {
   "pais": "Italia",
-  "fecha": "2026-11-26",
+  "fecha": "2026-12-25",
   "turno": 14,
-  "generado": "26/11/2026 21:54",
-  "modelo": "gpt-6.1-terra",
+  "generado": "25/12/2026 23:02",
+  "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Los asuntos más repetidos son la muerte de dos técnicos italianos en un ataque con drones en Kuwait y el caso de Gianni De Gennaro, incluida la petición familiar de publicar su carta. También destacan las tensiones internacionales relacionadas con Rusia y Ucrania, y, en dos periódicos, las noticias deportivas sobre Ferrari y Bagnaia. Solo Corriere della Sera destaca el caso de Giovanni Toti y sus vínculos con el empresario Spinelli.",
-    "crispacion": 76,
-    "motivo_crispacion": "La tensión es elevada por el ataque en Kuwait, las discrepancias sobre la implicación iraní y las noticias sobre la guerra entre Rusia y Ucrania. En Italia, el caso De Gennaro suscita interrogantes y titulares enfrentados sobre la actuación de la justicia, mientras el decreto escolar provoca protestas de la oposición y críticas sindicales. También aparecen choques entre aliados de gobierno y acusaciones sobre el caso Toti. Las noticias deportivas, culturales y de consumo ofrecen un contrapunto menos conflictivo."
+    "temas": "Se repiten la tensión con Rusia y la guerra en Ucrania, la Navidad con los mensajes del Papa y de Carlos III, el ataque informático a Nexi y la cancelación en Roma del concierto de un coro ruso. También coinciden, en menos diarios, Cuba entre Estados Unidos y China y el desarme de Hamás. Solo Corriere della Sera destaca el caso de Liguria, con Toti, Spinelli y el alcalde Bucci.",
+    "crispacion": 48,
+    "motivo_crispacion": "La tensión nace del caso judicial de Liguria, los choques en la mayoría por el Superbonus y el impuesto al azúcar, y la línea de Salvini contra más armas a Ucrania. Fuera, pesan los roces de Rusia con Finlandia e Italia y el pulso entre Washington y Pekín por Cuba. Los mensajes navideños, la solidaridad, los sucesos y el deporte la moderan. Atención: la portada del Corriere parece de otra fecha; sin ella, la crispación sería menor."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Hoy veo dos caras de una misma injusticia. Dos trabajadores italianos han muerto en un ataque con drones en Kuwait, mientras realizaban tareas de mantenimiento. Me sumo a la petición de la Fiom de que regresen quienes trabajan en zonas de guerra: ninguna estrategia militar ni beneficio empresarial vale una vida.\n\nTambién me indigna que, según un estudio de la UIL, la tarifa plana para autónomos reste al Estado 4.000 millones de euros y favorezca a los más acomodados frente a asalariados con iguales ingresos. Esa es una decisión de clase: recursos que podrían sostener la escuela y la sanidad públicas dejan de estar disponibles. Frente al poder del gran capital, defiendo una fiscalidad progresiva y la propiedad colectiva de los sectores estratégicos, bajo control democrático de trabajadores y ciudadanía. Los bienes comunes deben servir a la mayoría, no al beneficio privado."
+      "texto": "Feliz Navidad, dicen las portadas. En Bari, un conductor gana en los tribunales su contrato indefinido y trece días después recibe la carta de despido. He ahí la lección: para el trabajador, hasta un derecho reconocido por un juez puede durar menos que un turrón. En Calabar, Nigeria, diecinove personas mueren aplastadas haciendo cola por alimentos donados por un senador. Sant'Egidio sirve en Italia 80.000 comidas. La solidaridad honra a quien la practica, pero el pan no debería depender de la generosidad de nadie: es un derecho, y los derechos se garantizan con salarios, servicios públicos y control colectivo de la riqueza.\n\nMientras, leemos que los milmillonarios de Silicon Valley se preparan refugios para el apocalipsis. Ellos proyectan salvarse solos. Nuestra clase no tiene búnker: tiene sindicato, organización y la fuerza de ser mayoría. Conviene usarlas."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "La muerte de dos trabajadores italianos en un ataque con drones en Kuwait me recuerda que las decisiones militares se toman lejos de quienes pagan sus consecuencias. Apoyo la petición sindical de que regresen quienes trabajan en zonas de guerra. Ningún empleo debería exigir que una persona arriesgue la vida para sostener una maquinaria bélica.\n\nTambién me inquieta el decreto escolar italiano: limitar la presencia de alumnado extranjero y vigilar los libros no construye una comunidad libre, sino que entrega más poder a quienes clasifican y controlan. No espero que otro partido resuelva desde arriba lo que nace de esa lógica de autoridad. Prefiero escuelas gestionadas por quienes las habitan, con docentes, estudiantes y familias decidiendo juntos, y redes de apoyo mutuo que permitan a cada cual aprender sin renunciar a su libertad ni a la de los demás."
+      "texto": "Navidad, y las portadas retratan bien el mundo que nos proponen. En Nigeria, al menos diecinueve personas mueren aplastadas haciendo cola por la comida que donaba un senador: la caridad del poderoso exige multitudes agradecidas y con hambre. En Bari, un conductor gana en los tribunales su contrato fijo y trece días después recibe el despido: esto da de sí el derecho cuando la llave del sustento la guarda otro. Rusia llama a filas a 286.000 personas; los Estados siempre encuentran cuerpos para sus guerras. Y La Stampa cuenta que los multimillonarios de Silicon Valley se preparan búnkeres para el apocalipsis.\n\nEllos se salvan solos. Nosotros no podemos, ni queremos. La salida está en cajas de resistencia, cooperativas y comedores gestionados por quienes comen en ellos, sin senador que reparta ni jefe que perdone. Apoyo mutuo: entre iguales, todo el año."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "La discusión sobre la flat tax plantea una pregunta legítima: ¿por qué dos personas con ingresos iguales deben soportar cargas tan distintas? Yo defiendo impuestos bajos, también para los asalariados, no una carrera por gravar más al autónomo. La respuesta es reducir privilegios y gasto, y establecer reglas sencillas y equitativas. El dinero que gana una persona no pertenece primero al Estado.\n\nTambién me preocupa la propuesta de vigilar la conformidad de los libros escolares. La enseñanza necesita debate y pluralismo, no guardianes políticos de la ortodoxia. Un Estado limitado debe proteger la libertad de aprender y enseñar, no decidir qué ideas merecen circular.\n\nLa libertad exige responsabilidad: de los ciudadanos, al hacerse cargo de sus decisiones, y de los gobernantes, al justificar cada euro que les confían."
+      "texto": "Hoy me quedo con una pregunta que asoma en el Corriere: quién pagará la deuda que se acumula tan alegremente. La respuesta es sencilla: usted, sus hijos y quienes todavía no votan. La pelea en la mayoría italiana por el Superbonus y la *sugar tax* lo retrata bien. Primero el Estado reparte incentivos como si el dinero brotara del suelo y después busca cómo taparlo, con nuevos gravámenes o cambiando las reglas hacia atrás.\n\nForza Italia hace bien en rechazar la retroactividad y los impuestos nuevos. Un ciudadano que invierte confiando en la ley merece que el Gobierno cumpla su palabra. Y un adulto puede decidir qué bebe sin que Hacienda le cobre por tutelarlo. Si faltan recursos, empiecen por gastar menos. La responsabilidad que se nos exige a las familias debería regir también para quienes administran lo ajeno."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "La muerte de dos trabajadores italianos en Kuwait me recuerda que la seguridad nacional no es una consigna: empieza por proteger a nuestros compatriotas y exigir claridad sobre lo ocurrido. Italia debe defender sus intereses sin aceptar que la guerra se extienda al Mediterráneo ni quedar reducida a espectadora en Libia.\n\nTambién creo que una nación tiene derecho a preservar su identidad. El límite de alumnos extranjeros por aula puede servir para facilitar la integración y asegurar una enseñanza compartida, siempre que vaya acompañado de recursos y de una política migratoria estricta. No es hostilidad hacia nadie: es responsabilidad hacia quienes ya viven aquí y hacia quienes llegan.\n\nFinalmente, ante el caso De Gennaro, desconfío tanto de los secretos del poder como de los juicios mediáticos. Quiero verdad, respeto a las investigaciones y responsabilidad institucional, no una competición de consignas."
+      "texto": "Hoy es Navidad y conviene mirar lo que muchos preferirían esconder tras las luces. *Il Giornale* habla de más de mil cristianos asesinados en 2026 y de masacres yihadistas; en Maldivas se prohíben árboles y fiestas navideñas. ¿Dónde está la indignación de quienes nos dan lecciones de derechos? En Roma, mientras tanto, se cae un concierto de música sacra rusa. Se puede rechazar la política del Kremlin sin tenerle miedo a un coro.\n\nCelebro, en cambio, que según *Il Fatto* se imponga la línea de no enviar más armas a Ucrania en esta legislatura: un gobierno se debe primero a la seguridad y al bolsillo de los suyos. Y si los magnates tecnológicos preparan refugios, como cuenta *La Stampa*, el ciudadano corriente solo tiene su nación, su familia y sus tradiciones. Defendámoslas sin pedir perdón. Feliz Navidad."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Me preocupa que el decreto escolar apueste por un techo de alumnos extranjeros en lugar de reforzar la integración. Una escuela pública exigente e inclusiva necesita recursos, apoyo lingüístico y docentes capaces de atender aulas diversas. También me inquieta la propuesta de vigilar los libros «no conformes»: la libertad de enseñanza merece protección, no una supervisión ideológica.\n\nEn materia fiscal, el estudio sindical sobre la flat tax plantea una pregunta legítima: ¿por qué personas con ingresos similares deben contribuir de forma tan distinta? Quiero impuestos simples que favorezcan la iniciativa, pero también progresivos y suficientes para sostener servicios públicos. Reformar gradualmente ese régimen sería más responsable que defender privilegios o castigar el trabajo autónomo.\n\nLa muerte de dos técnicos italianos en Kuwait exige, además, esclarecer lo ocurrido y proteger mejor a los trabajadores en zonas de conflicto."
+      "texto": "Me quedo con la frase del Papa sobre el buio de los niños en Ucrania, Gaza y Sudán. La compasión de un día necesita política todos los demás. Terminada la tregua navideña, Finlandia denuncia una violación de su espacio aéreo y Ucrania, un ataque mortal en Zaporiyia. Por eso me preocupa que, según Il Fatto Quotidiano, el Gobierno italiano vaya a descartar nuevas armas para Kiev hasta el final de la legislatura. La paz exige diplomacia, sí, pero quien anuncia de antemano lo que no hará negocia peor y debilita la palabra común de Europa.\n\nLa misma lógica vale para Cuba, donde las amenazas entre potencias piden derecho internacional y cabeza fría, y para la tecnología. Carlos III advierte sobre sus riesgos y el ataque a Nexi recuerda nuestra fragilidad. Ni miedo ni barra libre: reglas claras, instituciones capaces y empresas que respondan a tiempo.\n\n---\n\n*Nota al margen: las noticias del Corriere della Sera sobre Toti, Génova y Spinelli parecen ser de 2024, no de hoy, así que no las he incluido.*"
     }
   ],
   "periodicos": [
@@ -103,10 +103,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- Cambios en el código de circulación y dudas sobre su eficacia para reducir las víctimas.\n- Investigación en Liguria: encuentros en un yate, declaraciones de Bucci y presunta manipulación de datos de la pandemia.\n- Fedez ha sido denunciado por el caso Iovino; Camila Giorgi afronta una investigación fiscal sobre sus ingresos.\n- El superbonus y la tasa a las bebidas provocan desacuerdos en la mayoría de Gobierno; también se aborda la deuda y cómo invertir los ahorros.\n- Las fuerzas rusas avanzan hacia Járkov y Zelenski describe la situación como extremadamente difícil.",
-        "populismo": 30,
-        "motivo_populismo": "Predomina la información, pero expresiones como «juego al masacre», «estalla el caso» y «perseguida por el fisco» aportan dramatismo y énfasis en el conflicto.",
-        "sesgo": "La portada da especial relevancia a las investigaciones sobre dirigentes de Liguria y a los desacuerdos dentro del Gobierno, con un enfoque crítico y centrado en el conflicto. No se aprecia una orientación partidista inequívoca a partir de estos titulares."
+        "resumen": "- **Caso Liguria:** publican palabras del gobernador Giovanni Toti al empresario Spinelli y fotos de encuentros en un yate; según los fiscales, en la región se manipularon datos del covid. El alcalde de Génova, Bucci, niega irregularidades y se ofrece a declarar.\n- **Política económica:** choque en la mayoría por el Superbonus y el impuesto al azúcar; Forza Italia rechaza la retroactividad y los nuevos impuestos, y la Liga critica sus ataques al gobierno.\n- **Guerra en Ucrania:** el ejército ruso avanza hacia Járkov y Zelenski admite que la situación es «extremadamente difícil».\n- **Crónica y famosos:** Fedez, denunciado por el caso Iovino, niega los hechos; el fisco persigue a la tenista Camila Giorgi, con 6 millones de euros en ingresos bajo examen.\n- **Otros:** críticas al nuevo código de circulación, un texto sobre la acumulación de deuda y consejos para invertir los ahorros.",
+        "populismo": 22,
+        "motivo_populismo": "El tono es mayormente informativo, con algo de sensacionalismo en citas y ganchos como «Ecco le immagini», «Io avevo già truccato», «Gioco al massacro» o «inseguita dal fisco», pero casi sin apelaciones al pueblo frente a las élites ni descalificaciones propias del medio.",
+        "sesgo": "Destaca con mucho espacio la investigación de Liguria, con citas interceptadas y fotos que pueden reforzar la impresión de culpabilidad, aunque también recoge la defensa de Bucci. Titulares como el del código de circulación («non ridurrà il numero delle vittime») o el de la deuda («Accumulare allegramente debito») tienen un enfoque crítico y valorativo; no se aprecia un alineamiento partidista claro."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.repubblica.it",
       "noticias": [
         {
-          "titulo": "Con Repubblica in edicola la collana di libri di Corrado Augias",
-          "entradilla": "Dal 27 novembre con “Repubblica” le opere del giornalista appena scomparso. Un viaggio in dodici titoli che attraversa impegno civile e passioni. La prima uscita è il saggio autobiografico “La vita s’impara”",
-          "enlace": "https://www.repubblica.it/cultura/2026/11/26/news/collana_libri_corrado_augias_edicola-425753172/"
+          "titulo": "Bonucci dice no al Lecce e resta nello staff della Nazionale",
+          "entradilla": "L’ex difensore rimane con Mancini. Per la panchina dei salentini in nomi più gettonati sono ora quelli di Paulo Sousa e Liverani",
+          "enlace": "https://www.repubblica.it/sport/calcio/2026/12/25/news/bonucci_no_lecce_resta_staff_nazionale-425826122/"
         },
         {
-          "titulo": "Polemica su Naza, the real story: il contro-documentario su Gaza in Regione con Arianna Meloni",
-          "entradilla": "Il film, autoprodotto, è stato realizzato come risposta al documentario “Naza”. Il Pirellone è sponsor della serata. Paladini (Patto civico): “Fuori luogo il logo istituzionale”",
-          "enlace": "https://milano.repubblica.it/cronaca/2026/11/26/news/naza_contro_documentario_su_gaza_polemica_regione_lombardia_arianna_meloni-425753044/"
+          "titulo": "Israele: disarmo di Hamas entro il 15 aprile",
+          "entradilla": "La data è stata stabilita da Eisenkot e Lieberman. In caso contrario, dopo quella data, l’Idf potrebbe tornare all’offensiva",
+          "enlace": "https://www.repubblica.it/esteri/2026/12/25/news/israele_disarmo_di_hamas_entro_il_15_aprile-425826106/"
         },
         {
-          "titulo": "Leclerc: “Con Hamilton ci stiamo parlando, ma l’atmosfera in Ferrari non è buona”",
-          "entradilla": "Il monegasco ha risposto alle domande sui reiterati problemi con il compagno di squadra apparsi evidenti a Las Vegas",
-          "enlace": "https://www.repubblica.it/sport/formulauno/2026/11/26/news/leclerc_dichiarazione_hamilton_tensione-425752853/"
+          "titulo": "Sardegna, morta una donna arrivata in ospedale con ferite e traumi. Interrogato un uomo",
+          "entradilla": "Silvia Congia, 37 anni, era madre di una bimba di 7 anni. Viveva a Buggerru, nel Sulcis",
+          "enlace": "https://www.repubblica.it/cronaca/2026/12/25/news/sardegna_morta_donna_ospedale_ferite_traumi_sulcis-425825912/"
         },
         {
-          "titulo": "Bagnaia: “Ho una commozione cerebrale, non posso fare neanche i test”. Addio senza pista alla Ducati",
-          "entradilla": "Il pilota italiano, che ha vinto due mondiali con la Rossa di Borgo Panigale, non potrà gareggiare nell’ultima gara a Valencia. Ma non ci sarà due giorni dopo per i primi giri con l’Aprilia, suo nuovo team",
-          "enlace": "https://www.repubblica.it/sport/moto-gp/2026/11/26/news/bagnaia_ematoma_testa_ducati_addio-425752784/"
+          "titulo": "Londra, il discorso di Natale di Carlo III: “La tecnologia non eclissi la luce della nostra umanità”",
+          "entradilla": "Il sovrano britannico, pur senza nominare direttamente l’Ia, ha messo in guardia dallo strapotere della tecnologia. “Ci sono valori che non possono essere scritti con un codice informatico”",
+          "enlace": "https://www.repubblica.it/esteri/2026/12/25/news/il_discorso_di_natale_di_carlo_iii_la_tecnologia_non_eclissi_la_luce_della_nostra_umanita-425825813/"
         },
         {
-          "titulo": "Attacco con droni in Kuwait, chi sono i due tecnici italiani rimasti uccisi",
-          "entradilla": "Antonio Saccoccio e Emanuele Lo Russo erano due tecnici esperti della fabbrica Rheinmetall. Abituati alle trasferte, erano in missione per un’operazione di manutenzione. La Fiom chiede il rientro di tutti i lavoratori impiegati in zone di guerra",
-          "enlace": "https://www.repubblica.it/cronaca/2026/11/26/news/attacco_con_droni_kuwait_chi_sono_tecnici_italiani_uccisi-425752764/"
+          "titulo": "Jake Paul, ko terribile per il pugile youtuber: Doumbé lo abbatte al sesto round",
+          "entradilla": "A Dubai lo statunitense, a un anno di distanza dalla rottura della mascella ad opera di Anthony Joshua, fa la stessa fine contro il franco camerunense. Nel sottoclou, sconfitta per la romana Stephanie Silva: kot al nono contro la giapponese Hiruta per il mondiale supermosca",
+          "enlace": "https://www.repubblica.it/sport/vari/2026/12/25/news/jake_paul_ko_terribile_contro_doumbe-425825675/"
         },
         {
-          "titulo": "Caso De Gennaro, i familiari: “Pubblicare tutta la lettera testamento e riserbo su quella per noi”",
-          "entradilla": "Il vertice tra procure voluto dalla Dna. Intanto la famiglia di De Gennaro chiede intanto di rendere pubblica la lettera che l’ex capo della polizia ha lasciato per consegnare la sua verità all’opinione pubblica",
-          "enlace": "https://firenze.repubblica.it/cronaca/2026/11/26/news/de_gennaro_hard_disk_dda_dna_firenze_accertamento-425752505/"
+          "titulo": "Nexi, attacco informatico: rubati dati delle carte relativi a 42 mila transazioni",
+          "entradilla": "Sottratti anche codici di sicurezza e recapiti dei clienti. L’intrusione scoperta il 10 dicembre, resa nota undici giorni dopo. La società assicura di aver informato tutti i clienti coinvolti",
+          "enlace": "https://www.repubblica.it/economia/2026/12/25/news/nexi_attacco_informatico_rubati_dati_carte_codici_sicurezza-425825621/"
         },
         {
-          "titulo": "Missili, mitragliere e basi radar: l’antiaerea dell’Emirato affidata alle aziende italiane",
-          "entradilla": "Le due vittime erano addette alla manutenzione dei sistemi d’arma stanziati dopo la fine della prima Guerra del Golfo",
-          "enlace": "https://www.repubblica.it/esteri/2026/11/26/news/armi_la_barriera_italiana_che_difende_il_kuwait-425752436/"
+          "titulo": "Il caso Nigrisoli: il dottore che uccise la moglie con il curaro sognando un nuovo matrimonio",
+          "entradilla": "Delitti al veleno, puntata 4. Il medico bolognese Carlo Nigrisoli fu condannato per aver tolto la vita a Ombretta Galeffi con delle iniezioni alla sincurarina il 14 marzo 1963. Una vicenda che fece scalpore",
+          "enlace": "https://www.repubblica.it/cronaca/2026/12/25/news/delitti_veleno_carlo_nigrisoli_uccise_moglie_curaro_amante-425825596/"
         },
         {
-          "titulo": "Siamo andati sul set della nuova serie di Harry Potter",
-          "entradilla": "Negli studi, blindatissimi, dove si girano i nuovi episodi. Dopo il boom è impossibile utilizzare le strade di Londra",
-          "enlace": "https://www.repubblica.it/venerdi/2026/11/26/news/studios_londra_harry_potter_londra_serie_tv_lavoratori_set-425752308/"
+          "titulo": "Tricarico: “La parolaccia non fa più scandalo: si dice di tutto e così non si dice più niente”",
+          "entradilla": "Il cantautore milanese torna con “Immensamente”: “Ho fatto il padre, non si può essere una rockstar e un papà presente allo stesso tempo”",
+          "enlace": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_la_parolaccia_non_fa_piu_scandalo_si_dice_di_tutto_e_cosi_non_si_dice_piu_niente-425825580/"
         },
         {
-          "titulo": "Harry Potter è tornato a Hogwarts dove la vera magia è l’amore",
-          "entradilla": "Il 25 dicembre arriva su Hbo Max la serie su Harry Potter. Una scrittrice che ha divorato tutti i romanzi della saga spiega perché vale ancora la pena prendere il treno dal Binario 9 ¾",
-          "enlace": "https://www.repubblica.it/venerdi/2026/11/26/news/harry_potter_nuova_serie_tv_uscita_25_dicembre-425752287/"
+          "titulo": "Tricarico, “Immensamente”, una poesia di Natale da cantare a squarciagola",
+          "entradilla": "Il nuovo brano è una declamazione di tutto lo scibile umano del presente. Da recitare in piedi sulla sedia per tornare per qualche minuto alla libertà di quando ci sembrava di potere dire tutto quello che ci passava per la testa",
+          "enlace": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_immensamente_una_poesia_di_natale_da_cantare_a_squarciagola-425825584/"
         },
         {
-          "titulo": "Game over: l’Italia fuori dalla partita libica",
-          "entradilla": "L’attacco ucraino a Bengasi ha fatto riaprire gli occhi sulle insidie del Paese. Dove cresce il peso di Ankara e si dissolve quello di Roma",
-          "enlace": "https://www.repubblica.it/esteri/rubriche/la-sottile-linea-rossa/2026/11/26/news/guerra_libia_rischi_italia-425751930/"
+          "titulo": "Taranto, brutale aggressione a autista del bus: preso a pugni e quasi gli staccano un dito a morsi",
+          "entradilla": "E’ successo ieri durante l’ultima corsa al quartiere Paolo VI",
+          "enlace": "https://bari.repubblica.it/cronaca/2026/12/25/news/taranto_brutale_aggressione_a_autista_del_bus_preso_a_pugni_e_quasi_gli_staccano_un_dito_a_morsi-425825552/"
         },
         {
-          "titulo": "Attacco in Kuwait: morti due tecnici italiani della Rheinmetall. Telefonata Tajani- Araghchi: “Drone costruito in Iran ma negano ruolo”",
-          "entradilla": "Le vittime Antonio Saccoccio e Emanuele Lo Russo, di 65 e 36 anni, erano impegnate nella manutenzione dei sistemi antidrone Skyguard. Il ministro degli Esteri: “Forse coinvolti i proxy iraniani”. Teheran: “Disponibili a partecipare a commissione d’inchiesta congiunta”. E lanciano l’ipotesi della reg",
-          "enlace": "https://www.repubblica.it/esteri/2026/11/26/news/attacco_iraniano_in_kuwait_due_italiani_feriti_gravi_condizioni-425752146/"
+          "titulo": "Cervino, salvato l’alpinista bloccato a 3.700 metri: “Non avrebbe resistito a un’altra notte”",
+          "entradilla": "Il vento forte aveva impedito per ore l’intervento degli elicotteri. I soccorritori italiani e svizzeri lo hanno raggiunto via terra e recuperato con il gancio baricentrico. Trasportato ad Aosta per accertamenti",
+          "enlace": "https://torino.repubblica.it/cronaca/2026/12/25/news/cervino-alpinista-bloccato-cresta-leone-425825445/"
         },
         {
-          "titulo": "L’Argentina entra ufficialmente in recessione: si inceppa la motosega del presidente Milei",
-          "entradilla": "A tre anni dall’elezione dell’ultraliberista, i dati ufficiali sul Pil del terzo trimestre dell’anno hanno confermato due trimestri consecutivi di contrazione",
-          "enlace": "https://www.repubblica.it/esteri/2026/11/26/news/argentina_recessione_pil_economia_javier_milei-425752134/"
+          "titulo": "Soffocato da un boccone, muore durante la cena di Natale a 49 anni",
+          "entradilla": "L’uomo era a cena con i colleghi in un locale nel Ragusano",
+          "enlace": "https://www.repubblica.it/cronaca/2026/12/25/news/soffocato_da_un_boccone_muore_durante_la_cena_di_natale_a_49_anni-425825436/"
         }
       ],
       "analisis": {
-        "resumen": "- Dos técnicos italianos mueren en un ataque con drones en Kuwait; se investigan las posibles responsabilidades.\n- La familia de De Gennaro pide publicar una de sus cartas y preservar la privacidad de otra.\n- Un contradocumental sobre Gaza genera polémica por el patrocinio institucional de una proyección.\n- La portada aborda la pérdida de influencia italiana en Libia y la entrada de Argentina en recesión.\n- En deportes, destacan los problemas en Ferrari y la ausencia de Bagnaia; en cultura, una colección de Augias y la nueva serie de Harry Potter.",
-        "populismo": 20,
-        "motivo_populismo": "Predomina un tono informativo, aunque expresiones como «Game over» y «se atasca la motosierra» aportan dramatización y simplifican asuntos complejos.",
-        "sesgo": "La selección prioriza el impacto italiano de los conflictos internacionales y presenta la situación de Italia en Libia en términos de pérdida de influencia. El titular sobre Argentina adopta un enfoque crítico hacia la gestión de Milei."
+        "resumen": "- **Internacional:** Israel fija el 15 de abril como plazo para el desarme de Hamás, con posible vuelta a la ofensiva. Carlos III advierte en su discurso de Navidad contra el dominio de la tecnología.\n- **Sucesos:** muere en Cerdeña una mujer de 37 años con heridas y traumatismos (un hombre ha sido interrogado), agreden a un conductor de autobús en Tarento, un hombre muere atragantado en una cena de Navidad y rescatan a un alpinista en el Cervino.\n- **Ciberseguridad:** un ataque informático a Nexi expone datos de tarjetas relativos a 42.000 transacciones.\n- **Deportes:** Bonucci rechaza al Lecce y sigue en la selección italiana. Jake Paul cae por KO ante Doumbé y Stephanie Silva pierde en el mundial supermosca.\n- **Cultura y crónica:** el cantautor Tricarico presenta «Immensamente» (dos piezas) y se recupera el caso Nigrisoli, un crimen de 1963.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo, con algo de sensacionalismo en sucesos y deporte («brutale aggressione», «quasi gli staccano un dito a morsi», «ko terribile», «uccise la moglie con il curaro»), pero sin enfrentamiento entre pueblo y élites ni descalificaciones políticas.",
+        "sesgo": "No se aprecia un sesgo político claro en estos titulares. La selección es generalista, con bastante peso de sucesos y de contenidos culturales y deportivos, y sin noticias de política interna italiana."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.lastampa.it",
       "noticias": [
         {
-          "titulo": "Gran ripresa rossonera, il Milan vince in rimonta con l'Olympiakos e rivede i playoff",
-          "entradilla": "Finisce 2-4. La squadra di Amorim, sotto 1-0 all'intervallo per un'autorete di Mike Maignan al 31', ha incassato il raddoppio di Jota Silva al 49'. La reazione milanista è stata però immediata",
-          "enlace": "https://www.lastampa.it/sport/2026/11/26/news/gran_ripresa_rossonera_il_milan_vince_in_rimonta_con_l_olympiakos_2-4-15810741/"
+          "titulo": "Finlandia: “Un caccia russo ha violato il nostro spazio aereo stasera. Il 23 abbattuto un missile di Mosca”",
+          "entradilla": "L’Ucraina: tregua violata, raid sulla regione di Zaporizhzhia, uccisa una donna",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/25/diretta/guerra_russia_ucraina_news_oggi-15836350/"
         },
         {
-          "titulo": "Tregua Ferrari, Leclerc: “L’atmosfera con Hamilton non è buona, bisogna trovare una soluzione”",
-          "entradilla": "Confronto tra i due piloti e Vasseur prima del Gp del Qatar. Charles: “Nel contratto non ho nessuna clausola da prima guida”. Lewis: “Siamo ancora liberi di correre, vogliamo evitare episodi come quello di Las Vegas”",
-          "enlace": "https://www.lastampa.it/sport/2026/11/26/news/f1_ferrari_leclerc_hamilton_vasseur_gp_qatar-15810502/"
+          "titulo": "Roma, salta il concerto del coro russo Sretensky a Sant’Ignazio di Loyola. Zakharova: “Atto ostile”",
+          "entradilla": "La portavoce del ministero degli Esteri: «La sola prospettiva di ascoltare musica sacra russa ha suscitato in alcuni un'inquietudine tale da costringere gli organizzatori a cancellare l'evento»",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/25/news/zakharova_lo_stop_al_coro_russo_a_roma_e_un_atto_ostile-15836484/"
         },
         {
-          "titulo": "Bagnaia dà l’addio alla Ducati, ma niente ultima gara: ha una lieve emorragia cerebrale",
-          "entradilla": "Dopo l’ok dei medici potrà salire sulla nuova moto: l’Aprilia",
-          "enlace": "https://www.lastampa.it/sport/2026/11/26/news/bagnaia_addio_ducati_emorragia_cerebrale-15810654/"
+          "titulo": "Putin chiama alle armi 286 mila russi: come sta preparando il suo esercito per il 2027 e perché",
+          "entradilla": "Il Parlamento ha stanziato circa 17,15 trilioni di rubli (208,9 miliardi di dollari) per la difesa nazionale nel nuovo anno",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/25/news/putin_chiama_alle_armi_286_mila_russi_come_sta_preparando_il_suo_esercito_per_il_2027_e_perche-15836535/"
         },
         {
-          "titulo": "Due italiani morti in Kuwait durante un attacco iraniano di droni. Il cordoglio di Meloni",
-          "entradilla": "Sono tecnici della Rheinmetall. Feriti un kuwaitiano e un pakistano. Tajani: “Il governo vicino alle famiglie delle vittime”. Von der Leyen: “Intensificare la pressione sull’Iran”",
-          "enlace": "https://www.lastampa.it/esteri/2026/11/26/news/kuwait_italiani_feriti-15810123/"
+          "titulo": "Perché i miliardari della Silicon Valley si preparano all’apocalisse",
+          "entradilla": "Da Altman a Zuckerberg, passando per Thiel: residenze blindate, rifugi sotterranei e riserve alimentari. Le paure dei super ricchi tra guerre nucleari, rivolte sociali e tecnologie fuori controllo",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/25/news/bunker-miliardari-silicon-valley-apocalisse-altman-zuckerberg-15836540/"
         },
         {
-          "titulo": "Attacco con droni in Kuwait, chi sono i due tecnici italiani rimasti uccisi",
-          "entradilla": "Antonio Saccoccio, di Formia, aveva 65 anni ed era prossimo alla pensione, Emanuele  Lo Russo, romano, di anni ne aveva 36",
-          "enlace": "https://www.lastampa.it/esteri/2026/11/26/news/attacco_con_droni_in_kuwait_chi_sono_i_due_tecnici_rimasti_uccisi-15810490/"
+          "titulo": "Israele ha fissato al 15 aprile il disarmo di Hamas nella Striscia di Gaza",
+          "entradilla": "La mossa del premier Eisenkot dopo l’incontro dei giorni scorsi con Trump",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/25/news/israele_ha_fissato_al_15_aprile_il_disarmo_di_hamas_nella_striscia_di_gaza-15836611/"
         },
         {
-          "titulo": "Kuwait, perché Teheran colpisce le monarchie del Golfo e perché ora nega l’attacco",
-          "entradilla": "La strategia iraniana per provocare Washington e Gerusalemme. L’analista israeliano Raz Zimmt: “Non intendevano colpire gli italiani. È per questo che negano”",
-          "enlace": "https://www.lastampa.it/esteri/2026/11/26/news/kuwait-attacco-iran-strategia-golfo-smentita-italiani-15810600/"
+          "titulo": "Il Papa scuote il mondo a Natale: “Il buio dei bambini tra guerre, fame e violenze”",
+          "entradilla": "Leone denuncia «l’oscurità dei numerosi conflitti che si stanno combattendo in questo momento, nei quali si compiono anche gravi violazioni del diritto umanitario»",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/25/news/leone_in_ucraina_gaza_e_sudan_i_bambini_soffrono_per_guerre_interminabili_e_crisi_umanitarie-15836437/"
         },
         {
-          "titulo": "De Gennaro, Mattarella ai funerali. Meloni, in forse. La famiglia: “Pubblicare tutta la lettera”",
-          "entradilla": "La premier: «La cosa più seria da fare è aiutare le procure a fare chiarezza, il gioco delle tifoserie non aiuta». Salvini: «Alle esequie non ci sarò perché impegnato a Bruxelles»",
-          "enlace": "https://www.lastampa.it/cronaca/2026/11/26/news/meloni_de_gennaro_funerale_procura_inchiesta_suicidio-15809989/"
+          "titulo": "Il messaggio di Re Carlo: “L’intelligenza artificiale non eclissi l’umanità”",
+          "entradilla": "«Le nuove tecnologie si sviluppano a un ritmo sempre più serrato con il potere di rivoluzionare il mondo, apportare un bene immenso, ma anche di causare grandi danni»",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/25/news/il_messaggio_di_re_carlo_per_natale_l_intelligenza_artificiale_non_eclissi_l_umanita-15836583/"
         },
         {
-          "titulo": "La lettera-testamento di De Gennaro: \"Un condannato a morte non può mentire, ho obbedito agli ordini\"",
-          "entradilla": "Otto pagine scritte a mano con la data del 20 novembre, inserite in una busta insieme all’hard disk che la procura di Caltanissetta stava cercando: «Ho evitato che fosse acquisito da chi non ritenevo in grado di valutarne il contenuto»",
-          "enlace": "https://www.lastampa.it/cronaca/2026/11/26/news/de_gennaro_lettera_testamento_obbedito_ordini-15809808/"
+          "titulo": "Il Natale solidale di Sant’Egidio: 80 mila pasti serviti in tutta Italia",
+          "entradilla": "L’iniziativa rivolta alle persone in difficoltà economica, famigliare e ai rifugiati. Coinvolti 70 Paesi del mondo",
+          "enlace": "https://www.lastampa.it/cronaca/2026/12/25/news/il_natale_solidale_di_sant_egidio_80_mila_pasti_serviti_in_tutta_italia-15836605/"
         },
         {
-          "titulo": "Dalle chiamate cifrate al blitz in ritardo. Contorno e i misteri dentro la polizia",
-          "entradilla": "Le carte della procura di Caltanissetta e le parole di Genchi su una delle vicende più controverse dell’antimafia",
-          "enlace": "https://www.lastampa.it/cronaca/2026/11/26/news/loggia_contorno_misteri_polizia-15809517/"
+          "titulo": "Nexi: “Abbiamo subito un attacco informatico: rubati dati delle carte e codici di sicurezza”",
+          "entradilla": "L’«accesso non autorizzato» registrato lo scorso 10 dicembre. I consigli: non aprire link sospetti, non fornire informazioni personali",
+          "enlace": "https://www.lastampa.it/cronaca/2026/12/25/news/nexi_attacco_informatico_carte_di_credito_codici-15836546/"
         },
         {
-          "titulo": "Perché il Nord Europa sta costruendo muri, barriere e fossati verso la Russia",
-          "entradilla": "Dalla Finlandia alla Polonia tutte le contromisure alla possibile invasione di Putin sul confine orientale",
-          "enlace": "https://www.lastampa.it/esteri/2026/11/26/news/finlandia_norvegia_svezia_polonia_baltici_muri_difesa_russia_ucraina-15810314/"
+          "titulo": "Come mai Trump ha messo Cuba nel mirino e quali interessi spingono la Cina a difenderla",
+          "entradilla": "Dalla nuova dottrina Monroe alle presunte basi di intelligence cinesi, passando per gli interessi economici e il contenzioso sulle proprietà confiscate: le ragioni strategiche e politiche dello scontro e il valore simbolico della caduta del regime castrista per il presidente americano",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/25/news/cuba-trump-perche-usa-cina-interessi-strategici-15836525/"
         },
         {
-          "titulo": "Londra allerta 100 mila riservisti: “Tenetevi pronti in caso di guerra”",
-          "entradilla": "Il sostegno della Gran Bretagna a Kiev alimenta lo scontro con Mosca, ecco tutti i fronti della tensione",
-          "enlace": "https://www.lastampa.it/esteri/2026/11/26/news/inghilterra_riservisti_guerra-15810128/"
+          "titulo": "Alta tensione su Cuba, la Cina avvisa gli Usa: stop alle minacce di ricorrere alla forza",
+          "entradilla": "Trump: “Valuteremo se agire, non vogliamo che abbiano armi”",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/25/news/alta_tensione_su_cuba_la_cina_avvisa_gli_usa_stop_alle_minacce_di_ricorrere_alla_forza-15836410/"
         },
         {
-          "titulo": "Meloni a Zelensky: no alla guerra nel Mediterraneo. Trump a Putin: stop aggressioni all’Europa",
-          "entradilla": "Il Cremlino a von der Leyen: «Non puoi dettare condizioni per i negoziati». Salvini: “Zelensky non si permetta di portare la guerra qui”. Arrestato a Mosca per corruzione il vice comandante delle forze aerospaziali",
-          "enlace": "https://www.lastampa.it/esteri/2026/11/26/diretta/guerra_russia_ucraina_news_oggi-15809568/"
+          "titulo": "Cuba senza più turisti: arrivi giù del 67%. Sette catene alberghiere lasciano l’isola",
+          "entradilla": "Per decenni è stata una delle mete più desiderate dei Caraibi, con le spiagge bianche di Varadero, le strade colorate dell'Avana e il fascino senza tempo delle sue città coloniali.Oggi, ...",
+          "enlace": "https://www.lastampa.it/viaggi/mondo/2026/12/25/news/cuba_senza_turisti-15836396/"
         }
       ],
       "analisis": {
-        "resumen": "- El Milan remonta ante el Olympiakos; Ferrari aborda la tensión entre Leclerc y Hamilton.\n- Bagnaia se despide de Ducati sin correr la última carrera por una leve hemorragia cerebral.\n- Dos técnicos italianos mueren en Kuwait en un ataque con drones atribuido a Irán, que niega la autoría.\n- La portada recoge el funeral y la carta de De Gennaro, además de una investigación sobre la policía y la antimafia.\n- En Europa aumentan las medidas de seguridad ante Rusia, mientras continúan las tensiones y los contactos diplomáticos.",
-        "populismo": 22,
-        "motivo_populismo": "El tono es mayormente informativo, aunque expresiones como «misterios» y «tened lista en caso de guerra» aportan dramatismo; no se aprecia una apelación al pueblo contra las élites.",
-        "sesgo": "La selección combina una amplia cobertura deportiva con atención a los conflictos internacionales desde la seguridad europea y el impacto sobre Italia. En el ataque de Kuwait se destaca una interpretación de la estrategia iraní atribuida a un analista israelí."
+        "resumen": "- **Rusia y Ucrania:** Finlandia denuncia que un caza ruso violó su espacio aéreo; Ucrania habla de tregua violada con una mujer muerta en Zaporiyia; se informa de la llamada a filas de 286.000 rusos, y en Roma se cancela un concierto de un coro ruso.\n- **Cuba, EE. UU. y China:** Pekín advierte a Washington contra el uso de la fuerza, Trump dice que valorará si actuar y el turismo en la isla cae un 67 %.\n- **Mensajes de Navidad y solidaridad:** el Papa denuncia el sufrimiento de los niños por guerras, hambre y violencia; el rey Carlos advierte sobre la inteligencia artificial; Sant'Egidio sirve 80.000 comidas en Italia.\n- **Oriente Próximo:** Israel fija el 15 de abril para el desarme de Hamás en Gaza.\n- **Tecnología y sociedad:** Nexi comunica un ciberataque con robo de datos de tarjetas, y se aborda cómo los multimillonarios de Silicon Valley se preparan para un posible apocalipsis.",
+        "populismo": 18,
+        "motivo_populismo": "El tono es mayoritariamente informativo y basado en citas y cifras, con algunos giros llamativos o alarmistas como «Il Papa scuote il mondo», «Putin chiama alle armi», «si preparano all'apocalisse» o «Alta tensione su Cuba», pero casi sin enfrentamiento entre pueblo y élites ni descalificaciones propias.",
+        "sesgo": "No se aprecia un sesgo partidista claro, aunque la selección da mucho peso a las amenazas y la tensión internacional, con Rusia presentada a menudo como foco de riesgo (espacio aéreo, movilización), si bien también se recoge la queja de su portavoz Zajárova. Las expresiones más fuertes sobre los conflictos proceden en general de citas atribuidas."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.ilgiornale.it",
       "noticias": [
         {
-          "titulo": "Mattarella parteciperà ai funerali di De Gennaro. Meloni: “In questa vicenda il gioco delle tifoserie non aiuta”",
+          "titulo": "Finlandia, abbattuto un missile russo mercoledì. Poi una nuova denuncia: “Altri sospetti di violazione dello spazio aereo” Scaduta la tregua per il Natale tra Russia e Ucraina",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/politica/mattarella-partecipera-ai-funerali-di-de-gennaro-meloni-in-questa-vicenda-il-gioco-delle-tifoserie-non-aiuta/"
+          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/finlandia-stubb-abbattuto-un-missile-da-crociera-russo-leuropa-si-schiera-con-helsinki/"
         },
         {
-          "titulo": "Esclusivo - Il grido disperato di De Gennaro al pm De Luca: “Io perseguitato ingiustamente. Se hai coscienza mi avrai sulla coscienza”.  Poi l’altra lettera: “Mai venuto meno al giuramento”",
+          "titulo": "No al coro Sretensky di Mosca nella basilica di Sant’Ignazio a Roma, ira di Zakharova: “Atto ostile”",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/magistratura/se-hai-coscienza-mi-avrai-sulla-coscienza/"
+          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/no-al-coro-sretensky-di-mosca-nella-basilica-di-santignazio-a-roma-ira-di-zakharova-atto-ostile/"
         },
         {
-          "titulo": "De Gennaro stritolato dagli anti Cav",
+          "titulo": "L’affondo di Mosca su Kiev: “Cellula terroristica nel cuore dell’Europa”",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/magistratura/stritolato-dagli-anti-cav/"
+          "enlace": "https://www.ilgiornale.it/news/guerra/laffondo-di-mosca-su-kiev-cellula-terroristica-nel-cuore-delleuropa/"
         },
         {
-          "titulo": "Claudio Scajola: “Dopo il G8 volevo spostarlo. Poi scoppiò il caso Biagi e tutto saltò...”",
+          "titulo": "Alta tensione Usa-Cina su Cuba. Trump: “Stato fallito, non voglio che abbia armi”. Pechino: “Difendiamo l’isola, basta minacce” Marines a Guantanamo, navi in arrivo e voli spia: così The Donald prepara la stretta su Cuba",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/interni/claudio-scajola-volevo-spostarlo-poi-scoppio-il-caso-biagi-e-tutto-salto/"
+          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/alta-tensione-usa-cina-su-cuba-trump-stato-fallito-non-voglio-che-disponga-di-armi-pechino-difendiamo-lisola-basta-minacce/"
         },
         {
-          "titulo": "Caltanissetta, una procura contro tutti",
+          "titulo": "Il Natale dei cristiani sotto assedio: oltre mille fedeli uccisi nel 2026. La mappa dei massacri jihadisti Il Papa alla benedizione Urbi et Orbi: “Guerre, ingiustizie e tecnologie disprezzano il volto umano”",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/magistratura/caltanissetta-una-procura-contro-tutti/"
+          "enlace": "https://www.ilgiornale.it/news/terrorismo/il-natale-dei-cristiani-sotto-assedio-oltre-mille-fedeli-uccisi-nel-2026-la-mappa-dei-massacri-jihadisti/"
         },
         {
-          "titulo": "Droni iraniani sul Kuwait, uccisi due civili italiani. Tajani sente Araghchi: “Iran nega, pronto a commissione d’inchiesta congiunta”. Il cordoglio di Meloni Antonio Saccoccio ed Emanuele Lo Russo, 65 e 36 anni: chi sono le vittime",
+          "titulo": "Attacco hacker a Nexi: rubati i dati dei codici di sicurezza, cosa sappiamo Ondata di cyberattacchi in Spagna, colpite anche Iberia e Ikea",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/diretta/guerra/droni-iraniani-sul-kuwait-feriti-due-italiani-cosa-e-successo-durante-lattacco/"
+          "enlace": "https://www.ilgiornale.it/news/nazionale/attacco-hacker-a-nexi-rubati-i-dati-dei-codici-di-sicurezza-cosa-sappiamo/"
         },
         {
-          "titulo": "Skyguard, cos’è e come funziona il sistema antiaereo su cui lavoravano i due italiani uccisi in Kuwait",
+          "titulo": "Vietati alberi, Babbo Natale e feste. La stretta islamica sul Natale alle Maldive",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/skyguard-cose-e-come-funziona-il-sistema-antiaereo-su-cui-lavoravano-i-due-italiani-uccisi-in-kuwait/"
+          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/vietati-alberi-babbo-natale-e-feste-la-stretta-islamica-sul-natale-alle-maldive/"
         },
         {
-          "titulo": "Cosa è Rheinmetall e perché i tecnici italiani si trovavano in Kuwait",
+          "titulo": "\"Sarò banale, ma vi auguro Buon Natale”",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/cosa-e-rheinmetall-e-perche-i-tecnici-italiani-si-trovavano-in-kuwait/"
+          "enlace": "https://www.ilgiornale.it/video/attualita/saro-banale-ma-vi-auguro-buon-natale/"
         },
         {
-          "titulo": "Il Giro (d’Italia) alle poltrone del Corriere",
+          "titulo": "Passeggiate nella natura e zuppe nel menù: il Natale a casa dei bimbi della famiglia nel bosco",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/editoria-e-media/il-giro-ditalia-alle-poltrone-del-corriere/"
+          "enlace": "https://www.ilgiornale.it/news/nazionale/passeggiate-nella-natura-e-zuppe-nel-menu-il-natale-a-casa-dei-bimbi-della-famiglia-nel-bosco/"
         },
         {
-          "titulo": "Meloni frena sul bilancio Ue: “Siamo a anni luce da una soluzione. La manovra? Faremo ciò che serve per migliorarla” La premier: “La guerra non si deve allargare al Mediterraneo”",
+          "titulo": "Mistero a Dubai, investitore di cripto valute russo muore dopo essere precipitato nel vuoto. Trovata senza vita anche la moglie",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/interni/meloni-frena-su-bilancio-ue-siamo-a-anni-luce-da-una-soluzione-la-manovra-faremo-cio-che-serve-per-migliorarla/"
+          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/mistero-a-dubai-investitore-di-cripto-russo-muore-dopo-essere-precipitato-nel-vuoto-trovata-morta-anche-la-moglie/"
         },
         {
-          "titulo": "“Dialoghi impropri tra Scarpinato e Natoli”, “La Russa prenda provvedimenti”. È scontro tra Gasparri e i 5s sulla Commissione antimafia",
+          "titulo": "Giappone, morto a 99 anni “l’ultimo kamikaze”: chi era Kazuo Odachi (sopravvissuto a otto missioni suicide)",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/interni/dialoghi-impropri-tra-scarpinato-e-natoli-la-russa-prenda-provvedimenti-e-scontro-tra-gasparri-e-i-5s-sulla-commissione-antimafia/"
+          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/giappone-morto-a-99-anni-lultimo-kamikaze-chi-era-kazuo-odachi-sopravvissuto-a-otto-missioni-suicide/"
         },
         {
-          "titulo": "Lavitola stupito dalla decisione di Ranucci di costituirsi parte civile. Il suo legale: “È pronto a chiarire” Il lungo interrogatorio del conduttore, verbale secretato",
+          "titulo": "Irpef 2027, come cambia lo stipendio di gennaio fascia per fascia",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/cronaca-giudiziaria/lavitola-stupito-dalla-decisione-di-ranucci-di-costituirsi-parte-civile-il-suo-legale-e-pronto-a-chiarire/"
+          "enlace": "https://www.ilgiornale.it/news/cittadini/irpef-2027-come-cambia-lo-stipendio-di-gennaio-fascia-per-fascia/"
         }
       ],
       "analisis": {
-        "resumen": "- Mattarella asistirá al funeral de De Gennaro; la portada destaca cartas en las que él denunciaba una persecución injusta.\n- Dos civiles italianos murieron en Kuwait por drones iraníes; Irán lo niega y propone una investigación conjunta.\n- La portada aborda el sistema antiaéreo y la empresa vinculados al trabajo de las víctimas.\n- Meloni ve lejana una solución sobre el presupuesto de la UE y advierte contra la extensión de la guerra al Mediterráneo.\n- También se recogen el enfrentamiento en la Comisión Antimafia y noticias sobre medios de comunicación y procesos judiciales.",
-        "populismo": 55,
-        "motivo_populismo": "Expresiones como «el grito desesperado», «triturado por los anti-Cav» y «una fiscalía contra todos» emplean dramatización y presentan los conflictos en términos de bandos enfrentados.",
-        "sesgo": "La selección y redacción muestran un enfoque favorable a De Gennaro y crítico con sus adversarios y con una fiscalía. También se concede espacio a las declaraciones del Gobierno italiano."
+        "resumen": "- **Rusia, Ucrania y Europa:** Finlandia informa del derribo de un misil ruso y de nuevas sospechas de violación de su espacio aéreo; vence la tregua navideña. Moscú acusa a Kiev de ser una «célula terrorista», y Zakharova protesta por el veto a un coro ruso en una basílica de Roma.\n- **EE. UU. y China por Cuba:** Trump llama a la isla «Estado fallido» y Pekín promete defenderla; se informa de marines en Guantánamo, barcos en camino y vuelos espía.\n- **Navidad y religión:** se cifran en más de mil los cristianos asesinados en 2026, el Papa denuncia guerras e injusticias en la bendición Urbi et Orbi y Maldivas veta las celebraciones navideñas. Hay además notas de felicitación y ambiente festivo.\n- **Ciberataques:** robo de datos de códigos de seguridad en Nexi y oleada de ataques en España, con Iberia e Ikea entre los afectados.\n- **Otros:** muerte en Dubái de un inversor ruso en criptomonedas y su esposa, fallecimiento en Japón del «último kamikaze» y cambios del Irpef en la nómina de enero de 2027.",
+        "populismo": 27,
+        "motivo_populismo": "Predominan los titulares informativos, pero hay expresiones alarmistas o dramáticas como «cristianos bajo asedio», «masacres yihadistas», «ofensiva islámica sobre la Navidad», «alta tensión» o «misterio en Dubái», sin apelaciones claras al pueblo contra las élites; varias descalificaciones duras son citas atribuidas.",
+        "sesgo": "Se aprecia un enfoque que destaca la amenaza a los cristianos y a la Navidad, con especial peso del islamismo («asedio», «masacres yihadistas», «ofensiva islámica»). En la información internacional se recogen declaraciones de distintas partes, por lo que solo con estos titulares no se aprecia un alineamiento claro."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://www.ilfattoquotidiano.it",
       "noticias": [
         {
-          "titulo": "Attacco in Kuwait, chi erano i due italiani uccisi dai droni: il “veterano” della Rheinmetall e il tifoso della Roma",
-          "entradilla": "Avevano 65 e 36 anni Antonio Saccoccio ed Emanuele Lo Russo, i due lavoratori italiani morti nell’esplosione avvenuta in Kuwait in seguito a un attacco con droni. Entrambi erano dipendenti della società Rheinmetall Italia ed erano impegnati in attività di manutenzione presso una base militare del Pa",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/attacco-droni-kuwait-italiani-morti-notizie-2/8585050/"
+          "titulo": "L’ultimo cdm dell’anno del governo Meloni è sugli aiuti all’Ucraina. Ma con “tregua”: passa la linea Salvini su “basta armi fino a fine legislatura”",
+          "entradilla": "Non una nuova arma dall’Italia all’Ucraina fino alla fine della legislatura. A questo picchetto piantato dal leader della Lega Matteo Salvini qualche giorno fa sembra legata la linea che terrà il governo nei prossimi mesi. Certo, “fine legislatura” è senz’altro una formula ambigua per non dire furba",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/lultimo-cdm-dellanno-del-governo-meloni-e-sugli-aiuti-allucraina-ma-con-tregua-passa-la-linea-salvini-su-basta-armi-fino-a-fine-legislatura/8612987/"
         },
         {
-          "titulo": "Il buco flat tax, regalo da 4 miliardi agli autonomi più benestanti",
-          "entradilla": "La flat tax al 15% sul lavoro autonomo costa allo Stato, già oggi, 4 miliardi di minori incassi fiscali e provoca disparità di tassazione a favore delle partite Iva che, rispetto a un subordinato con lo stesso reddito, pagano fino a 18mila euro in meno all’anno. Lo studio è della Uil, che contesta l",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/il-buco-flat-tax-regalo-da-4-miliardi-agli-autonomi-piu-benestanti/8584993/"
+          "titulo": "Vince la causa per il contratto a tempo indeterminato, licenziato 13 giorni dopo: il caso di un autista a Bari",
+          "entradilla": "Tredici giorni dopo aver ottenuto dal Tribunale di Bari il riconoscimento di un rapporto di lavoro a tempo indeterminato, si è visto recapitare la lettera di licenziamento. È quanto accaduto a Giancarlo, 52 anni, autista residente a Castellaneta, in provincia di Taranto, dipendente di una società di",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/licenziamento-ritorsivo-autista-bari-notizie/8612997/"
         },
         {
-          "titulo": "Caso Emanuela Orlandi, ‘Chi l’ha visto?’ svela il nome dietro la voce del telefonista “Mario”: “È l’ex agente del Sisde Claudio Martufi”. Nessuna conferma ufficiale",
-          "entradilla": "È stato un post diffuso sui canali social della trasmissione Chi l’ha visto? a mettere nero su bianco un nome atteso da quarantatré anni: dietro la voce del telefonista anonimo noto come “Mario” (che il Fatto Quotidiano pubblicò qui in esclusiva nel 2024) ci sarebbe Claudio Martufi, ex agente del Si",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/caso-emanuela-orlandi-chi-lha-visto-svela-il-nome-dietro-la-voce-del-telefonista-mario-e-lex-agente-del-sisde-claudio-martufi/8584785/"
+          "titulo": "Bonucci dice no alla panchina del Lecce: resta in Nazionale al fianco del ct Roberto Mancini",
+          "entradilla": "Leonardo Bonucci ha detto no alla panchina del Lecce. Dopo una notte di riflessione, l’ex difensore della Juventus ha deciso di restare nello staff del commissario tecnico della Nazionale italiana, Roberto Mancini. Il club salentino gli aveva proposto di guidare la squadra fino al termine della stag",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/bonucci-lecce-mancini-nazionale-notizie/8612990/"
         },
         {
-          "titulo": "Il decreto scuola è legge: tetto agli alunni stranieri, multe ai genitori e divieto di burqa. Cgil: “Propaganda xenofoba”. Ecco tutte le novità",
-          "entradilla": "Tra le proteste delle opposizioni, che mostravano cartelli con scritto “Qui nessuno è straniero”, la Camera ha dato il via libera definitivo al discusso Decreto Scuola. Dopo il primo sì del Senato, venerdì scorso, non senza polemiche, una volta che il provvedimento sarà firmato dal presidente della ",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/decreto-scuola-tetto-stranieri-burqa-notizie-2/8584975/"
+          "titulo": "“Sono stati i pazienti oncologici ad insegnarmi come si sta al mondo. Come sto? Un po’ acciaccatino però andiamo avanti”: parla Giovanni Allevi",
+          "entradilla": "“Sono stati i pazienti oncologici ad insegnarmi come si sta al mondo. E’ stato un 2026 in cui ho camminato tantissimo, penso che continuerò anche nel 2027. Sanremo? Chi lo sa… “. A dirlo è Giovanni Allevi, il pianista e compositore é intervenuto ai microfoni di Red Carpet Radio2, il programma condot",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/sono-stati-i-pazienti-oncologici-ad-insegnarmi-come-si-sta-al-mondo-come-sto-un-po-acciaccatino-pero-andiamo-avanti-parla-giovanni-allevi/8612964/"
         },
         {
-          "titulo": "Tutto passa, anzi ritorna. Da Pasolini a via D’Amelio, l’Italia immobile incollata alla sua storia e ai suoi veleni",
-          "entradilla": "Tutto passa, anzi ritorna. Due settimane fa la procura di Roma ha deciso di riaprire le indagini sull’omicidio di Pier Paolo Pasolini avvenuto 51 anni fa. E così sembrano pochini persino i 34 anni della strage di mafia di via D’Amelio dentro cui siamo precipitati, i processi che sono stati celebrati",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/tutto-passa-anzi-ritorna-da-pasolini-a-via-damelio-litalia-immobile-incollata-alla-sua-storia-e-ai-suoi-veleni/8584773/"
+          "titulo": "Ciro Grillo tentato dalla politica: “Sono di destra, il mio processo è una persecuzione”",
+          "entradilla": "E’ tutto da vedere se possa avere il carisma del padre che ha fondato un movimento portandolo a essere la prima forza politica assicurando di essere “né di destra né di sinistra”. Invece su una cosa Ciro Grillo, figlio di Beppe, le idee le ha chiare: “Mi considero un uomo tendenzialmente di destra” ",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/ciro-grillo-tentato-dalla-politica-sono-di-destra-il-mio-processo-e-una-persecuzione/8612966/"
         },
         {
-          "titulo": "Autogol della destra in Ue: niente sostegno a Milano per una sede Onu sull’Ai (e gli alleati litigano)",
-          "entradilla": "Le intenzioni erano buone, ma una banale risoluzione al Parlamento europeo diventa un autogol per il centrodestra italiano, che finisce per scambiarsi accuse reciproche. Tutto parte dal voto in plenaria sulla città che dovrà ospitare un nuovo pilastro delle Nazioni Unite per la “valutazione indipend",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/milano-sede-onu-intelligenza-artificiale-centrodestra-notizie/8584857/"
+          "titulo": "Natale con 25 gradi a Domodossola: in Piemonte temperature da primavera, record di 25,1 gradi",
+          "entradilla": "Un Natale con temperature da primavera, tanto che a Domodossola c’è chi è uscito a passeggiare in maglietta. Il 25 dicembre, nella località del Verbano di circa 17mila abitanti al confine con la Svizzera, l’Arpa ha registrato 25,1 gradi alle 13. Un valore decisamente insolito per il periodo, che ha ",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/caldo-anomalo-natale-piemonte-notizie/8612973/"
         },
         {
-          "titulo": "De Gennaro, quali ordini contro la sua volontà? Rivedi la diretta con Peter Gomez e Giuseppe Pipitone",
-          "entradilla": "In una lettera datata 20 novembre, il giorno prima di togliersi la vita, Gianni De Gennaro ha scritto di aver sempre “obbedito agli ordini che mi sono stati impartiti” e di aver “assolto ai compiti che mi sono stati affidati, anche contro la mia volontà, con impegno”. Di questo e di tutti gli altri ",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/de-gennaro-riunione-redazione-gomez-diretta/8584977/"
+          "titulo": "“Ci sono legami che le sbarre non spezzano”. A Natale Radio Popolare trasmette i messaggi dei detenuti e le famiglie rispondono in diretta",
+          "entradilla": "“Ci sono persone che diventano casa anche quando non si può stare insieme. Ci sono legami che nemmeno il tempo, la distanza e le sbarre riescono a spezzare”. Sono le parole di Alice per Edoardo, il fidanzato in carcere. A fargliele arrivare nella mattinata di Natale ci ha pensato Radio Popolare, che",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/detenuti-natale-radio-popolare-messaggi-carcere/8612972/"
         },
         {
-          "titulo": "FdI vuole un osservatorio per segnalare i libri scolastici “non conformi”. Sindacati e studenti: “È censura. A rischio la libertà di insegnamento”",
-          "entradilla": "Con 142 sì e 112 no, l’Aula della Camera ha approvato il Decreto Scuola. Molte le misure contenute nel testo. Dal tetto del 30% degli stranieri per le classi prime, alle novità sui libri digitali, passando per il divieto del burqa in classe, il cambio del nome degli istituti tecnologici e profession",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/decreto-scuola-osservatorio-libri-testo-notizie/8584949/"
+          "titulo": "Soffocato da un boccone di carne durante la cena della Vigilia di Natale: morto 49enne nel Ragusano",
+          "entradilla": "Un boccone di carne gli è rimasto bloccato in gola mentre cenava con altre persone la sera della Vigilia di Natale. Per un uomo di 49 anni, nella zona di Chiaramonte Gulfi, in provincia di Ragusa, non c’è stato nulla da fare. Nonostante i soccorsi, è arrivato in ospedale già privo di vita. Secondo u",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/soffocamento-chiaramonte-gulfi-vigilia-natale-notizie/8612970/"
         },
         {
-          "titulo": "Tajani: “Non sapevamo dell’attacco di Kiev in Libia”. Renzi lo sfotte in Aula: “Lei è come pillola del giorno dopo”",
-          "entradilla": "“Dopo l’attacco ucraino a Bengasi lei ha detto ’sono stato colto di sorpresa’. Le domando: ma davvero? Quando lei rilascia dichiarazioni alle agenzie noi siamo sempre in dubbio se siano dichiarazioni vere o se siano ‘tajanate’”. Inizia così Matteo Renzi il suo question time a Palazzo Madama rivolto ",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/tajani-renzi-attacco-ucraina-libia-pillola-del-giorno-dopo-video/8584916/"
+          "titulo": "Roma, salta il concerto del coro russo nella chiesa di Sant’Ignazio. Protesta Mosca, Zakharova: “Ennesimo atto ostile”",
+          "entradilla": "Un “ennesimo atto ostile nei confronti della Russia” che va oltre la “cancel culture”. Alla vigilia di Natale è intervenuta anche la portavoce del ministero degli Esteri russo, Maria Zakharova, sul caso del concerto natalizio del coro del Monastero Sretenskij di Mosca, in programma il 20 dicembre ne",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/coro-russo-roma-concerto-spostato-notizie/8612942/"
         },
         {
-          "titulo": "Il governo del Regno Unito invia lettera a 100mila riservisti: “Preparatevi in caso di guerra”",
-          "entradilla": "Echi di guerra nella vecchia Europa. Il ministro della Difesa del Regno Unito, Wes Streeting, ha fatto inviare una lettera circolare a ben 100mila riservisti, ex militari soggetti a richiamo in caso di emergenze, sollecitati a tenersi pronti a fronteggiare un orizzonte di “minacce rafforzate”, fra c",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/regno-unito-riservisti-lettera-guerra-notizie/8584944/"
+          "titulo": "La denuncia di Papa Leone XIV: “Bambini in Ucraina, Gaza e Sudan ancora avvolti da buio, freddo, fame”",
+          "entradilla": "“Quanto buio ci avvolge ancora! È il buio e il freddo che soffrono i bambini in Ucraina, dove sempre più spesso si mietono vittime tra i civili“, “che patiscono i bambini di Gaza, la cui situazione è aggravata dall’insufficienza degli aiuti umanitari e dalle piogge degli ultimi mesi”, “è il buio e l",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/la-denuncia-di-papa-leone-xiv-bambini-in-ucraina-gaza-e-sudan-ancora-avvolti-da-buio-freddo-fame/8612926/"
         },
         {
-          "titulo": "L’appello della famiglia di Gianni De Gennaro: “Rendere pubblica integralmente la sua lettera aperta”",
-          "entradilla": "“La famiglia De Gennaro auspica che la lettera aperta sia resa pubblica nella sua interezza, nel rigoroso rispetto della legge e delle prerogative delle Procure che hanno avviato le indagini sulla drammatica scomparsa di Gianni De Gennaro“. È l’appello della famiglia dell’ex capo della polizia, mort",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/morte-de-gennaro-lettera-appello-famiglia-notizie/8584922/"
+          "titulo": "Calpestati nella calca durante la distribuzione di aiuti alimentari: 19 morti e 12 feriti in Nigeria",
+          "entradilla": "Almeno 19 persone sono morte schiacciate dalla folla durante la distribuzione di aiuti alimentari a Calabar, nel sud della Nigeria. La tragedia si è verificata nello Stato di Cross River, dove centinaia di persone si erano messe in fila per ricevere generi alimentari donati da un senatore. Altre 12 ",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/undefined-104/8612960/"
         },
         {
-          "titulo": "Gli apparati, il potere e i segreti dello Stato: 40 anni di intrecci nella storia di De Gennaro: “Ho obbedito anche contro la mia volontà”. Ma a chi?",
-          "entradilla": "“Ho obbedito sempre agli ordini che mi sono stati impartiti ed ho assolto ai compiti che mi sono stati affidati, anche contro la mia volontà”. Tra le parole lasciate da Gianni De Gennaro nella sua ultima lettera, quella del 20 novembre, sono forse queste le più importanti. Perché aprono un interroga",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/11/26/de-gennaro-apparati-segreti-stato-notizie/8584365/"
+          "titulo": "Natale dei Reali inglesi, la regina Camilla non si presenta alla messa di Sandringham: “È molto dispiaciuta”. Il discorso Re Carlo: “AI non eclissi la luce dell’umanità”",
+          "entradilla": "Sui viali della tenuta di Sandringham, nell’Inghilterra orientale, al fianco del monarca si nota subito un posto rimasto vuoto. Al consueto appuntamento del 25 dicembre si sono presentati Re Carlo III, il figlio maggiore William, la principessa Catherine e i loro tre bambini — George, 13 anni, Charl",
+          "enlace": "https://www.ilfattoquotidiano.it/2026/12/25/natale-dei-reali-inglesi-la-regina-camilla-non-si-presenta-alla-messa-di-sandringham-e-molto-dispiaciuta-il-discorso-re-carlo-non-eclissino-la-luce-dellumanita/8612941/"
         }
       ],
       "analisis": {
-        "resumen": "- Dos trabajadores italianos murieron en Kuwait tras un ataque con drones.\n- Un estudio sindical critica el coste y las desigualdades de la tributación fija para autónomos.\n- La ley escolar incluye límites a alumnos extranjeros y otras medidas que suscitan críticas; también se cuestiona una propuesta sobre libros escolares.\n- Varias noticias abordan la carta de Gianni De Gennaro y la petición de su familia de publicarla íntegramente.\n- La portada trata además el caso Orlandi, las tensiones políticas sobre asuntos internacionales y la alerta a reservistas británicos.",
-        "populismo": 45,
-        "motivo_populismo": "Expresiones como «regalo», «autogol» y «venenos», junto con preguntas como «¿pero a quién?», aportan dramatización y confrontación, aunque no aparece una apelación explícita al pueblo contra las élites.",
-        "sesgo": "La selección y la redacción muestran un enfoque crítico hacia la derecha y algunas medidas gubernamentales, con protagonismo de las objeciones sindicales y de la oposición. También se destaca la dimensión conflictiva y controvertida de la política."
+        "resumen": "- **Ucrania y el Gobierno:** el último Consejo de Ministros del año del Gobierno Meloni trata la ayuda a Ucrania; según el titular, se impone la línea de Salvini de no enviar nuevas armas hasta el fin de la legislatura.\n- **Internacional:** el Papa León XIV denuncia la situación de los niños en Ucrania, Gaza y Sudán; 19 muertos en una estampida durante un reparto de alimentos en Nigeria; Moscú protesta por la cancelación de un concierto de un coro ruso en Roma.\n- **Sucesos y trabajo:** un conductor de Bari es despedido 13 días después de ganar en los tribunales un contrato indefinido; un hombre de 49 años muere atragantado en la cena de Nochebuena en la zona de Ragusa.\n- **Navidad y clima:** récord de 25,1 °C en Domodossola; una radio emite mensajes entre presos y sus familias; la reina Camila no acude a la misa de Sandringham.\n- **Personajes y deporte:** Ciro Grillo se declara de derechas y califica su juicio de persecución; Giovanni Allevi habla de su experiencia con la enfermedad; Bonucci rechaza el banquillo del Lecce.",
+        "populismo": 18,
+        "motivo_populismo": "El tono es mayoritariamente informativo, con algunos recursos emocionales o dramáticos («Calpestati nella calca», «Soffocato da un boccone di carne», el despido 13 días después de ganar el juicio) y alguna expresión valorativa («formula ambigua per non dire furba»), pero sin un enfrentamiento propio entre pueblo y élites ni descalificaciones graves; las expresiones más duras («persecuzione», «atto ostile») son citas de terceros.",
+        "sesgo": "Se aprecia un enfoque algo crítico o irónico hacia el Gobierno en la noticia sobre Ucrania, con comillas en «tregua» y el comentario de que la fórmula de Salvini es ambigua o «furba»; también hay atención al interés social y humano (trabajador despedido, presos, víctimas civiles). En el resto de la selección no se observa una orientación política clara."
       }
     }
   ]

@@ -1,39 +1,39 @@
 {
   "pais": "Francia",
-  "fecha": "2026-11-26",
+  "fecha": "2026-12-25",
   "turno": 14,
-  "generado": "26/11/2026 21:54",
-  "modelo": "gpt-6.1-terra",
+  "generado": "25/12/2026 23:02",
+  "modelo": "Claude Sonnet",
   "general": {
-    "temas": "La campaña presidencial de 2027 se repite en varias portadas, especialmente por el enfrentamiento entre Macron y Marine Le Pen. También destacan las revelaciones sobre escritos antisemitas atribuidos a Jordan Bardella, la guerra en Ucrania y las movilizaciones estudiantiles. Los incidentes entre aficionados del Marsella y el Levski Sofía aparecen en dos diarios. Solo Libération destaca la contaminación alimentaria por PFAS.",
-    "crispacion": 72,
-    "motivo_crispacion": "La tensión política es elevada por el cruce entre Macron y Le Pen y la polémica sobre los escritos atribuidos a Bardella, que este rechaza y por los que contempla ampliar una denuncia. La guerra de Ucrania enfrenta también a candidatos sobre el apoyo a Kiev. Las protestas estudiantiles y policiales, junto con los incidentes entre aficionados, reflejan tensión social. Como contrapunto, hay noticias deportivas, culturales y científicas de tono más informativo."
+    "temas": "Se repiten sobre todo la tensión entre Finlandia y Rusia (misil abatido y posible incursión de un avión militar), presente en Le Monde, Le Figaro, Le Parisien y Ouest-France; los bebés defenestrados en Pantin; las lluvias ligadas a El Niño en Sudamérica; la carrera presidencial de 2027 y el déficit; la inteligencia artificial, y el tiroteo de Villejuif. Solo Libération destaca las cuotas de vivienda social (HLM) y la flexibilización de sanciones a los municipios que las incumplen.",
+    "crispacion": 38,
+    "motivo_crispacion": "La principal tensión es exterior: el misil probablemente ruso abatido en Finlandia y la nueva incursión presunta generan condenas de la OTAN, la UE y Francia. En el interior pesan sucesos violentos (Pantin, Villejuif), el debate sobre la deuda, las secuelas de los bloqueos de liceos y las críticas a la rebaja de sanciones sobre vivienda social, sin grandes choques partidistas. Compensan el clima noticias navideñas, deportivas, culturales y médicas, como la llegada de un tratamiento contra el cáncer de páncreas."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Veo en las noticias de hoy una misma disputa: quién decide sobre la riqueza que producimos y para qué se utiliza. Según la CGT, solo 55 de las 164 ramas con salarios iniciales por debajo del mínimo han abierto negociaciones. Mientras tanto, no hay acuerdo sobre el presupuesto de la Seguridad Social. Para mí, la prioridad debe ser subir los salarios y financiar los servicios públicos, no hacer que la clase trabajadora pague las incertidumbres económicas.\n\nLa reducción de producción anunciada por Stellantis recuerda que las decisiones de unos pocos directivos condicionan la vida de miles de trabajadores. Defiendo la propiedad colectiva y el control democrático de sectores estratégicos: quienes trabajan y las comunidades afectadas deben poder decidir sobre la producción, en lugar de quedar a merced de las estrategias del gran capital."
+      "texto": "Hoy las portadas retratan bien quién paga la factura. El BHV cierra tras 170 años, sin una oferta capaz de salvarlo, y con él se va un trozo de barrio. En el Norte, cientos de vecinos acuden a las loterías navideñas con la esperanza de mejorar lo cotidiano ante la vida cara. Mientras, el Gobierno topa las multas a los municipios que incumplen su cuota de vivienda social: indulgencia para quien cierra la puerta a las familias trabajadoras. Y Bercy encarga a cuatro economistas recetas contra el déficit. Ya sabemos dónde suele caer la tijera: hospitales, escuelas, pensiones.\n\nFrente a eso, recordemos que el socorro en montaña nació como servicio público tras una tragedia. Lo que protege la vida no puede depender del bolsillo ni del beneficio. Vivienda, sanidad y enseñanza, en manos de todos. Y que el déficit lo pague el gran capital."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Mientras los partidos disputan quién dirigirá Francia, yo desconfío de la idea misma de entregar nuestro destino a gobernantes. Le Monde presenta pruebas sobre la autoría de mensajes antisemitas que el dirigente del RN niega. El antisemitismo no es una opinión inocua: divide a quienes podrían vivir y luchar juntos en libertad. Combatirlo exige solidaridad cotidiana, no confianza ciega en otro partido.\n\nTambién me inquieta que la OTAN ensaye operaciones coordinadas por la inteligencia artificial de Palantir: concentrar decisiones militares en jerarquías estatales y tecnología privada aleja aún más a la población del control sobre su futuro. Y, tras el fracaso de la COP31, no quiero esperar a que los gobiernos resuelvan solos la crisis climática. Frente a esas concentraciones de poder, apuesto por comunidades autogestionadas, apoyo mutuo y decisiones tomadas desde abajo. La libertad individual necesita una libertad colectiva que la haga posible."
+      "texto": "Navidad, y el poder reparte sus regalos. A los municipios que incumplen su cuota de vivienda social, el Gobierno les limita las multas: la ley aprieta al inquilino que no paga y se ablanda con el ayuntamiento que no construye. En Dunkerque y Valenciennes, mientras tanto, hay vecinos que juegan al loto con la esperanza de aliviar la carestía. Y Bercy encarga a cuatro economistas recetas contra el déficit. ¿Alguien preguntará a quienes tendrán que tragarlas?\n\nPara 2027 ya asoman salvadores, incluso en vídeos hechos con inteligencia artificial, como el que ha difundido François Hollande. No necesitamos que nos rescaten. Necesitamos asambleas de barrio, cooperativas de vivienda, cajas de apoyo mutuo. Si los vecinos saben juntarse para cantar números, también pueden hacerlo para decidir sobre sus alquileres, sus comercios y sus vidas. Ese premio no sale en ningún bombo: se organiza."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "La propuesta de bajar el impuesto de sociedades a las pequeñas empresas va en la dirección correcta. Yo preferiría una reducción amplia y duradera, no un privilegio reservado a unos negocios frente a otros: quien emprende debe poder invertir, contratar y asumir riesgos sin que el Estado absorba más de lo necesario. La competencia, no la selección política de ganadores, es la mejor disciplina para el mercado.\n\nEl desacuerdo sobre el presupuesto de la Seguridad Social plantea la otra cara de la cuestión. No basta con prometer impuestos bajos: hay que revisar gastos, fijar prioridades y reconocer que los recursos son limitados. Un Estado limitado debe cumplir bien sus funciones esenciales y dejar más decisiones en manos de las personas. Esa libertad exige también responsabilidad por las decisiones propias, no la expectativa de que otros paguen siempre la factura."
+      "texto": "Mientras medio país celebra la Navidad, Bercy encarga a cuatro economistas ideas para reducir el déficit porque, según el ministerio, la mayoría de los candidatos ignora el asunto. Bienvenidas sean, pero la pregunta de fondo no necesita mucho misterio: ¿qué debe dejar de hacer el Estado? Quien promete más gasto sin decir quién lo paga está prometiendo impuestos futuros a quienes hoy ni siquiera votan. Ojalá el informe empiece por el gasto y no por el bolsillo del contribuyente.\n\nY conviene ordenar prioridades. El misil abatido en Finlande, probablemente ruso, recuerda para qué existe ante todo un Estado: proteger la libertad y las fronteras de sus ciudadanos. Esa tarea cuesta dinero, y precisamente por eso no puede financiarse todo lo demás como si no hubiera que elegir. Un Estado limitado no es un Estado débil: es uno que hace bien lo esencial."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Me preocupa que una simulación de defensa de la OTAN haya sido coordinada íntegramente por un sistema estadounidense de inteligencia artificial. Cooperar con nuestros aliados no debe significar entregar a una tecnología extranjera el control de decisiones que comprometen la seguridad de Francia. Quiero una defensa nacional capaz de decidir y actuar por sí misma.\n\nTambién escucho a los policías que reclaman reconocimiento: proteger a los ciudadanos exige respaldar a quienes hacen cumplir la ley, sin renunciar a exigirles responsabilidades. Y la propuesta de reducir el impuesto de sociedades para las pequeñas empresas merece atención: son parte del tejido nacional que debemos preservar.\n\nSobre los mensajes antisemitas atribuidos a Bardella, los medios presentan pruebas y él las contesta. Exijo que se examinen rigurosamente, sin convertir la lealtad partidista en excusa para el antisemitismo ni la cobertura mediática en sentencia."
+      "texto": "Finlandia derriba lo que muy probablemente era un misil ruso y Europa responde con condenas y prudencia. Una nación que no vigila su cielo y sus fronteras con medios propios acaba dependiendo de comunicados. La soberanía se ejerce, y eso exige ejército, industria y voluntad. También dentro de casa: un tiroteo mortal en Villejuif, junto a un punto de droga, en plena Navidad. El Estado que promete proteger a todos debe empezar por recuperar cada calle.\n\nMientras, el BHV baja la persiana tras 170 años y la casa del general de Gaulle es objeto de una disputa familiar. Dos símbolos de una Francia que se nos va entre las manos. ¿Y la política? Un expresidente difunde un vídeo hecho con inteligencia artificial que lo presenta como salvador. Los franceses no necesitan superhéroes digitales, sino dirigentes que defiendan fronteras, orden y herencia."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Me preocupa que el presupuesto de la Seguridad Social siga sin acuerdo. Proteger las prestaciones exige financiarlas de forma sostenible, no enfrentar la disciplina fiscal con la solidaridad como si una pudiera sobrevivir sin la otra. Apoyaría un compromiso gradual que preserve la protección social y dé a empresas y trabajadores reglas previsibles.\n\nTambién creo que las revelaciones sobre los mensajes antisemitas atribuidos a Jordan Bardella merecen una respuesta clara. Él las cuestiona, y corresponde respetar ese derecho; pero combatir el antisemitismo no puede depender de la conveniencia electoral. La prensa debe poder investigar y los responsables políticos, rendir cuentas.\n\nPor último, el fracaso de la COP31 no justifica la resignación. Europa debería impulsar acuerdos climáticos viables, con objetivos verificables y medidas que acompañen a quienes soportan el coste de la transición."
+      "texto": "Hoy me quedo con Finlandia. Derribar un misil de crucero, probablemente ruso, que violó su espacio aéreo fue un acto legítimo, y el respaldo de la OTAN y la Unión Europea, imprescindible. La prudencia en la respuesta no es debilidad, siempre que vaya acompañada de medios y unidad: la disuasión cuesta dinero.\n\nPor eso celebro que Bercy encargue a cuatro economistas propuestas para reducir el déficit. Un Estado endeudado protege peor, tanto sus fronteras como a sus ciudadanos. Los candidatos a 2027 deberían decir qué recortarían, qué impuestos tocarían y a quién protegerían, en lugar de fiarlo todo a promesas o a vídeos de campaña hechos con inteligencia artificial.\n\nY rigor no significa renunciar a la cohesión. Limitar las sanciones a los municipios que incumplen la cuota de vivienda social me parece un error. Las reglas pueden reformarse, con debate y evaluación, pero incumplirlas no debería salir más barato."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://www.lemonde.fr",
       "noticias": [
         {
-          "titulo": "Messages antisémites de Jordan Bardella : les 19 preuves que le président du RN est bien l’auteur des propos incriminés sur Messenger",
-          "entradilla": "« Le Monde » s’est procuré les échanges privés de Jordan Bardella sur Facebook en 2013, révélés par « Mediapart » le 28 septembre, et s’est entretenu avec son interlocuteur de l’époque. En comparaison de ses déclarations ou écrits publics, ces éléments attestent que le président du Rassemblement nat",
-          "enlace": "https://www.lemonde.fr/politique/article/2026/11/26/messages-antisemites-de-jordan-bardella-les-19-preuves-que-le-president-du-rn-est-bien-l-auteur-des-propos-incrimines-sur-messenger_6815482_823448.html"
+          "titulo": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+          "entradilla": "La destruction, par l’armée de l’air finlandaise, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN.",
+          "enlace": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html"
         },
         {
-          "titulo": "Le virage au forceps des alliés de l’OTAN vers des opérations militaires dopées à l’IA de Palantir",
-          "entradilla": "Le 30 octobre, sur la base d’Adazi, en Lettonie, a été organisée une simulation grandeur nature de défense du territoire de l’Alliance atlantique, intégralement coordonnée par l’intelligence artificielle du système américain Palantir. L’exercice a eu lieu dans le contexte d’une lutte impitoyable ent",
-          "enlace": "https://www.lemonde.fr/international/article/2026/11/26/le-virage-au-forceps-des-allies-de-l-otan-vers-des-operations-militaires-dopees-a-l-ia-de-palantir_6815581_3210.html"
+          "titulo": "Le christianisme, du message de Jésus à une religion universelle, par l’historien Pierre Maraval : l’émancipation du judaïsme",
+          "entradilla": "« Les débuts du christianisme » (1/3). Au départ simple tendance innovante au sein de la tradition juive, le culte du Christ s’en distingue peu à peu pour devenir une nouvelle religion à part entière. « Le Monde des religions » vous propose d’en redécouvrir les origines, à travers trois articles du ",
+          "enlace": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/25/le-christianisme-du-message-de-jesus-a-une-religion-universelle-par-l-historien-pierre-maraval-l-emancipation-du-judaisme_6825233_6038514.html"
         },
         {
-          "titulo": "EN DIRECT, présidentielle 2027 | Emmanuel Macron à propos de Marine Le Pen : « C’est une drôle d’arrogance de penser qu’elle serait déjà en charge du destin de la France »",
-          "entradilla": "« Jusqu’à preuve du contraire, elle n’a pas été élue. Et votre serviteur est élu jusqu’au 13 mai 2027 », a lancé le président français lors d’une conférence de presse au cours d’un sommet européen à Bruxelles.",
-          "enlace": "https://www.lemonde.fr/politique/live/2026/11/26/en-direct-presidentielle-2027-emmanuel-macron-a-propos-de-marine-le-pen-c-est-une-drole-d-arrogance-de-penser-qu-elle-serait-deja-en-charge-du-destin-de-la-france_6815062_823448.html"
+          "titulo": "Les 70 ans de l’affaire Vincendon et Henry au mont Blanc, drame fondateur du secours professionnel en montagne",
+          "entradilla": "L’agonie de ces deux alpinistes, suivie en direct de la vallée de Chamonix, a ému la France durant onze jours, à la fin de l’année 1956. Au-delà de l’emballement médiatique et des querelles de sauveteurs, cette tragédie a marqué la naissance d’un service public.",
+          "enlace": "https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html"
         },
         {
-          "titulo": "EN DIRECT, guerre en Ukraine : les services de renseignement militaires ukrainiens ont revendiqué l’attaque de la raffinerie russe de Slaviansk-sur-Kouban",
-          "entradilla": "« De graves incendies se sont déclarés dans les installations endommagées. De plus, les dommages causés aux réservoirs de stockage du pétrole ont entraîné des déversements », selon l’exploitant Slaviansk ECO.",
-          "enlace": "https://www.lemonde.fr/international/live/2026/11/26/en-direct-guerre-en-ukraine-les-services-de-renseignement-militaires-ukrainiens-ont-revendique-l-attaque-de-la-raffinerie-russe-de-slaviansk-sur-kouban_6814183_3210.html"
+          "titulo": "Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison",
+          "entradilla": "Le rappeur avait été libéré en novembre de la prison marocaine où il purgeait une peine d’un an ferme, contre sept initialement prononcés, pour « tentative d’enlèvement et de séquestration ». En France, il est soupçonné d’être le commanditaire de trois attaques ayant fait deux morts.",
+          "enlace": "https://www.lemonde.fr/societe/article/2026/12/25/le-rappeur-maes-soupconne-d-avoir-commandite-des-assassinats-de-nouveau-interpelle-au-maroc-un-mois-apres-sa-sortie-de-prison_6825295_3224.html"
         },
         {
-          "titulo": "A la tête de la BCE, un trio fraîchement nommé pour protéger l’Europe de l’inflation… et peut-être la France d’une attaque sur les marchés",
-          "entradilla": "Les dirigeants des 21 pays de la zone euro ont désigné, jeudi, les titulaires des postes les plus influents de la Banque centrale européenne, selon des sources diplomatiques. L’Espagnol Pablo Hernandez de Cos succédera à Christine Lagarde à la présidence de l’institution monétaire, la Française Laur",
-          "enlace": "https://www.lemonde.fr/economie/article/2026/11/26/a-la-tete-de-la-bce-un-trio-fraichement-nomme-pour-proteger-l-europe-de-l-inflation-et-peut-etre-la-france-d-une-attaque-sur-les-marches_6815550_3234.html"
+          "titulo": "Un apéro avec l’humoriste Ana Godefroy : « Les artistes ont un problème avec la culture dite “populaire” »",
+          "entradilla": "Chaque semaine, « L’Epoque » paie son coup. Connue pour son humour spontané et sarcastique sur les réseaux sociaux, la chroniqueuse de « Quotidien » jouera son seule-en-scène dans toute la France, dès janvier 2027.",
+          "enlace": "https://www.lemonde.fr/m-perso/article/2026/12/25/un-apero-avec-l-humoriste-ana-godefroy-les-artistes-ont-un-probleme-avec-la-culture-dite-populaire_6825290_4497916.html"
         },
         {
-          "titulo": "Notre avis sur « GTA VI » après soixante heures de jeu : entre vertige urbain et romance sous tension",
-          "entradilla": "Une semaine après sa sortie, nous avons vu le générique de fin de la superproduction de Rockstar Games. Retour sur une fresque explosive, monumentale mais poussive dans sa conclusion.",
-          "enlace": "https://www.lemonde.fr/pixels/article/2026/11/26/notre-avis-sur-gta-vi-apres-soixante-heures-de-jeu-entre-vertige-urbain-et-romance-sous-tension_6815568_4408996.html"
+          "titulo": "« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
+          "entradilla": "Cette vidéo, réalisée à l’aide de l’intelligence artificielle et inspirée de la saga « Retour vers le futur », a été publiée jeudi sur un compte X baptisé « Un meilleur futur » et relayée vendredi par l’ancien chef d’Etat.",
+          "enlace": "https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html"
         },
         {
-          "titulo": "Israël : Gadi Eisenkot et le parti de gauche Les Démocrates nouent un accord de coalition, premier pas vers la formation d’un gouvernement",
-          "entradilla": "Les discussions entre les deux partis avaient été rompues mardi, faute d’entente sur la répartition des portefeuilles ministériels.",
-          "enlace": "https://www.lemonde.fr/international/article/2026/11/26/israel-gadi-eisenkot-et-le-parti-de-gauche-les-democrates-nouent-un-accord-de-coalition-premier-pas-vers-la-formation-d-un-gouvernement_6815576_3210.html"
+          "titulo": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+          "entradilla": "Les ministres des comptes publics et de l’économie espèrent ainsi mettre la question des finances publiques au centre des débats à l’approche du scrutin. Le sujet étant, selon Bercy, ignoré par la plupart des candidats.",
+          "enlace": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
         },
         {
-          "titulo": "Après l’échec de la COP31 à Antalya, la diplomatie climatique confrontée à un « chantier gigantesque »",
-          "entradilla": "Les 194 parties ont quitté la Turquie, dimanche 22 novembre, sans parvenir à un accord sur la décision finale, soulevant de nombreuses questions quant au rôle des futures conférences mondiales.",
-          "enlace": "https://www.lemonde.fr/planete/article/2026/11/26/apres-l-echec-de-la-cop31-a-antalya-la-diplomatie-climatique-confrontee-a-un-chantier-gigantesque_6815571_3244.html"
+          "titulo": "Etre correspondant à Jérusalem : « Un journaliste ne devrait pas ressentir cela »",
+          "entradilla": "Comment ne pas être gagné par l’émotion lorsqu’il faut écrire au quotidien sur un pays où rien n’est neutre ? Correspondant du « Monde » en Israël et en Palestine depuis 2025, Luc Bronner vit à Jérusalem, au rythme d’une actualité sous haute tension. Il témoigne de son travail, alors qu’Israël tourn",
+          "enlace": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/etre-correspondant-a-jerusalem-un-journaliste-ne-devrait-pas-ressentir-cela_6825230_4500055.html"
         },
         {
-          "titulo": "Budget de la « Sécu » pour 2027 : un compromis à ce stade introuvable",
-          "entradilla": "Alors que les députés et les sénateurs, réunis en commission mixte paritaire, n’ont pas réussi à s’entendre, jeudi, sur une version commune du texte, le premier ministre, Sébastien Lecornu, a déclaré que le « travail » se poursuivait pour essayer de rapprocher les positions.",
-          "enlace": "https://www.lemonde.fr/politique/article/2026/11/26/budget-de-la-secu-pour-2027-un-compromis-a-ce-stade-introuvable_6815592_823448.html"
+          "titulo": "Le succès des lotos de Noël dans le Nord, un « loisir à peu de frais » au cours duquel on espère gagner pour améliorer le quotidien",
+          "entradilla": "A Dunkerque et à Valenciennes, des centaines d’habitants se rassemblent pour ces moments populaires et festifs. Ces jeux de chance sont aussi l’occasion, dans un contexte de vie chère, de pouvoir gagner cartes cadeaux et lots divers.",
+          "enlace": "https://www.lemonde.fr/politique/article/2026/12/25/le-succes-des-lotos-de-noel-dans-le-nord-un-loisir-a-peu-de-frais-au-cours-duquel-on-espere-gagner-pour-ameliorer-le-quotidien_6825278_823448.html"
         },
         {
-          "titulo": "A Paris, des lycéens et étudiants toujours mobilisés qui récusent tout « retour à la normale »",
-          "entradilla": "Quelques milliers de jeunes ont manifesté dans la capitale, jeudi 26 novembre, entre volonté de ne rien lâcher sur les revendications et doutes sur les conséquences de la mobilisation sur leur année scolaire et universitaire.",
-          "enlace": "https://www.lemonde.fr/campus/article/2026/11/26/a-paris-des-lyceens-et-etudiants-toujours-mobilises-qui-recusent-tout-retour-a-la-normale_6815594_4401467.html"
+          "titulo": "En Ecosse, le charme insolite des bureaux de poste immortalisé par le photographe Douglas Corrance",
+          "entradilla": "Dans les années 1970, le photographe Douglas Corrance se lançait dans une série sur les petits bureaux de poste ruraux pour l’office de tourisme britannique. Témoignages d’un passé révolu, ses clichés avaient alors été réunis sur une affiche devenue aussitôt un best-seller accroché dans bon nombre d",
+          "enlace": "https://www.lemonde.fr/m-le-mag/article/2026/12/25/en-ecosse-le-charme-insolite-des-bureaux-de-poste-immortalise-par-le-photographe-douglas-corrance_6825291_4500055.html"
         },
         {
-          "titulo": "En Turquie, le maréchal Haftar concrétise son rapprochement avec Recep Tayyip Erdogan",
-          "entradilla": "La visite officielle de l’« homme fort » de la Cyrénaïque à Ankara, mercredi 25 novembre, constitue une étape décisive du rapprochement entre les autorités turques et l’Est libyen. La Turquie dispose déjà d’une présence militaire importante dans l’ouest du pays.",
-          "enlace": "https://www.lemonde.fr/afrique/article/2026/11/26/en-turquie-le-marechal-haftar-concretise-son-rapprochement-avec-recep-tayyip-erdogan_6815587_3212.html"
+          "titulo": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
+          "entradilla": "L’épisode El Niño 2026-2027 est officiellement le plus intense jamais observé depuis le début des relevés modernes en 1950, comme annoncé par l’Organisation météorologique mondiale (OMM) début décembre.",
+          "enlace": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html"
         },
         {
-          "titulo": "Des policiers manifestent leur colère devant les commissariats en France : « On veut que notre travail soit reconnu »",
-          "entradilla": "Plusieurs rassemblements de fonctionnaires de police ont eu lieu, jeudi, pour réclamer, notamment, une hausse de la prime de risque. Cette démonstration de force, soutenue par les trois principaux syndicats, intervient à la veille des élections professionnelles dans la fonction publique.",
-          "enlace": "https://www.lemonde.fr/societe/article/2026/11/26/des-policiers-manifestent-leur-colere-devant-les-commissariats-en-france-on-veut-que-notre-travail-soit-reconnu_6815591_3224.html"
+          "titulo": "Dans la presse américaine, cinquante ans de « party reporting »",
+          "entradilla": "Ce journalisme au ton léger, faisant le récit très personnel de déjeuners en ville et de soirées branchées, a émergé en janvier 1977 avec la fameuse « Page Six » du « New York Post ».",
+          "enlace": "https://www.lemonde.fr/m-styles/article/2026/12/25/dans-la-presse-americaine-cinquante-ans-de-party-reporting_6825299_4497319.html"
         }
       ],
       "analisis": {
-        "resumen": "- Una investigación presenta 19 pruebas que atribuyen a Jordan Bardella mensajes antisemitas privados de 2013.\n- La OTAN ensaya operaciones militares coordinadas mediante inteligencia artificial de Palantir; Ucrania reivindica un ataque contra una refinería rusa.\n- Macron cuestiona que Marine Le Pen dé por hecha su llegada al poder en 2027; sigue sin acuerdo el presupuesto francés de la Seguridad Social.\n- La portada aborda los nombramientos en el BCE, el fracaso de la COP31 y un acuerdo de coalición en Israel.\n- En Francia continúan las movilizaciones de jóvenes y las protestas policiales; también se cubren el acercamiento entre Haftar y Turquía y el videojuego «GTA VI».",
-        "populismo": 20,
-        "motivo_populismo": "Expresiones como «viraje a la fuerza», «ataque en los mercados» o «obra gigantesca» dramatizan algunos asuntos, pero predominan los datos y no hay apelaciones al pueblo contra las élites.",
-        "sesgo": "La selección destaca la investigación sobre Bardella y presta atención a conflictos, desacuerdos y movilizaciones. Se aprecia un enfoque crítico y centrado en las tensiones políticas y sociales, sin que baste para atribuirle una orientación partidista definida."
+        "resumen": "- **Seguridad europea:** Finlandia derriba un misil de crucero, probablemente ruso, que violó su espacio aéreo; según la portada, es una primicia para un miembro de la OTAN.\n- **Política francesa:** François Hollande difunde un vídeo hecho con IA que lo presenta como salvador de Francia, y Bercy encarga a cuatro economistas propuestas para reducir el déficit de cara a las presidenciales de 2027.\n- **Internacional:** el alud de barro en Perú, ligado a lluvias de El Niño, deja ya 73 muertos; un corresponsal en Jerusalén relata las dificultades de su trabajo.\n- **Sucesos y sociedad:** el rapero Maes, sospechoso de encargar asesinatos, es detenido de nuevo en Marruecos; las loterías navideñas del Norte reúnen a cientos de personas en un contexto de carestía.\n- **Cultura e historia:** los orígenes del cristianismo, los 70 años del drama de Vincendon y Henry en el Mont Blanc, una entrevista con la humorista Ana Godefroy, las oficinas de correos rurales de Escocia y el «party reporting» estadounidense.",
+        "populismo": 8,
+        "motivo_populismo": "El tono es mayoritariamente informativo y explicativo, con solo algún giro llamativo como «la menace qui plane sur les pays européens» o «l’étrange clip… sauveur de la France», sin apelaciones al pueblo contra las élites ni descalificaciones.",
+        "sesgo": "No se aprecia un sesgo partidista claro: la selección combina actualidad con muchas piezas culturales, históricas y de sociedad, en un enfoque de contextualización. El titular sobre el misil subraya la amenaza para Europa, y el texto sobre Bercy atribuye al propio ministerio la idea de que la mayoría de los candidatos ignora el déficit."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.lefigaro.fr",
       "noticias": [
         {
-          "titulo": "EN DIRECT - Présidentielle 2027 : «C’est une drôle d’arrogance de penser qu’elle serait déjà en charge du destin de la France», lance Macron à Le Pen",
-          "entradilla": "La candidate du RN est en tête de tous les sondages, à cinq mois du premier tour de l’élection présidentielle.",
-          "enlace": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-se-declare-sereine-face-a-l-emergence-de-david-lisnard-20261126"
+          "titulo": "Missile russe intercepté en Finlande : l’Otan et l’Europe dénoncent, mais réagissent avec prudence",
+          "entradilla": "RÉCIT - La France a condamné « avec la plus grande fermeté » la violation de l’espace aérien de la Finlande. Le président finlandais, Alexander Stubb, a, lui, assuré que son pays n’était pas menacé militairement.",
+          "enlace": "https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225"
         },
         {
-          "titulo": "« Opération conviction » : à Reims, Marine Le Pen propose de baisser l’impôt sur les sociétés pour les petites entreprises",
-          "entradilla": "REPORTAGE - La candidate à l’élection présidentielle, donnée favorite dans les sondages, veut convaincre qu’elle entend les préoccupations des dirigeants de petites entreprises.",
-          "enlace": "https://www.lefigaro.fr/elections/presidentielles/operation-conviction-a-reims-marine-le-pen-propose-de-baisser-l-impot-sur-les-societes-pour-les-petites-entreprises-20261126"
+          "titulo": "Un avion militaire russe soupçonné d’avoir violé l’espace aérien finlandais le soir de Noël, deux jours après un premier incident",
+          "entradilla": "Cette nouvelle incursion présumée en mer Baltique intervient deux jours après la destruction d’un engin qui était «très probablement» un missile de croisière russe, selon Helsinki.",
+          "enlace": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225"
         },
         {
-          "titulo": "Présidentielle 2027 : «La guerre en Ukraine est notre guerre», répond Raphaël Glucksmann à Teddy Riner",
-          "entradilla": "En déplacement en Mayenne jeudi, le candidat à l’Élysée a défendu la poursuite du soutien à Kiev, estimant que la sécurité de la France et de l’Europe était en jeu.",
-          "enlace": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-guerre-en-ukraine-est-notre-guerre-repond-raphael-glucksmann-a-teddy-riner-20261126"
+          "titulo": "Bébés défenestrés à Pantin : le suspect, qui conteste les faits, présenté samedi à un juge en vue de sa mise en examen",
+          "entradilla": "L’une des jumelles de trois mois est décédée mercredi soir, tandis que sa sœur est toujours en réanimation, son pronostic vital engagé. L’ancien compagnon de leur mère encourt la réclusion criminelle à perpétuité.",
+          "enlace": "https://www.lefigaro.fr/faits-divers/bebes-defenestres-a-pantin-le-suspect-qui-conteste-les-faits-presente-samedi-a-un-juge-en-vue-de-sa-mise-en-examen-20261225"
         },
         {
-          "titulo": "«Fermer le robinet», référendum, avoirs russes… Ce que proposent les candidats à la présidentielle sur la guerre en Ukraine",
-          "entradilla": "En plein Congrès des maires, Teddy Riner a suscité un tollé en affirmant que «l’Ukraine n’est pas notre guerre». Une position singulière par rapport à la majorité des candidats, excepté Marine Le Pen.",
-          "enlace": "https://www.lefigaro.fr/politique/fermer-le-robinet-referendum-avoirs-russes-ce-que-proposent-les-candidats-a-la-presidentielle-sur-la-guerre-en-ukraine-20261126"
+          "titulo": "«C’était l’âme du quartier» : à Paris, les derniers jours du BHV, naufragé de la rue de Rivoli",
+          "entradilla": "REPORTAGE - Le grand magasin baissera définitivement le rideau ce dimanche 27 décembre, après 170 ans d’existence. Riverains et anciens clients racontent un lieu où l’on trouvait de tout, et qu’ils ne reconnaissaient plus.",
+          "enlace": "https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225"
         },
         {
-          "titulo": "Présidentielle 2027 : largement battu par Marine Le Pen dans les sondages de second tour, Jean-Luc Mélenchon a-t-il vraiment perdu d’avance ?",
-          "entradilla": "DÉCRYPTAGE - Si, à ce jour, les intentions de vote donnent l’Insoumis qualifié pour la finale, puis nettement devancé par la candidate RN, certains, à l’instar de Gérald Darmanin, prédisent sa victoire. Les sondeurs, eux, restent très prudents.",
-          "enlace": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-largement-battu-par-marine-le-pen-dans-les-sondages-de-second-tour-jean-luc-melenchon-a-t-il-vraiment-perdu-d-avance-20261126"
+          "titulo": "Le BHV fermera définitivement ses portes le 27 décembre au soir",
+          "entradilla": "L’annonce intervient alors que le BHV s’apprête à être placé en liquidation judiciaire, faute d’offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.",
+          "enlace": "https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224"
         },
         {
-          "titulo": "L’éditorial d’Yves Thréard : «La France insoumise doit rester une France impossible»",
-          "entradilla": "La droite et le centre doivent trouver le candidat qui empêchera un second tour opposant Jean-Luc Mélenchon à Marine Le Pen.",
-          "enlace": "https://www.lefigaro.fr/vox/politique/l-editorial-d-yves-threard-la-france-insoumise-doit-rester-une-france-impossible-20261126"
+          "titulo": "« Un survivant du milieu traditionnel marseillais » : Raymond Mihière, dit « Le Chinois », ancien voyou rattrapé par ses démons",
+          "entradilla": "PORTRAIT - L’ex-parrain des machines à sous est soupçonné d’avoir commandité l’assassinat d’un trafiquant d’armes en 2025 à Fréjus. Réputé intelligent, le septuagénaire vient de retomber dans les filets de la justice.",
+          "enlace": "https://www.lefigaro.fr/marseille/un-survivant-du-milieu-traditionnel-marseillais-raymond-mihiere-dit-le-chinois-ancien-voyou-rattrape-par-ses-demons-20261225"
         },
         {
-          "titulo": "Jean-Luc Mélenchon peut-il gagner la présidentielle, comme l'affirme Gérald Darmanin ?",
-          "entradilla": "",
-          "enlace": "https://www.lefigaro.fr/politique/jean-luc-melenchon-peut-il-gagner-la-presidentielle-comme-l-affirme-gerald-darmanin-20261126"
+          "titulo": "Val-de-Marne : une fusillade éclate en pleine rue à Villejuif, un mort et un blessé",
+          "entradilla": "Trois suspects vêtus de noir ont pris la fuite, indique une source policière concernant ces faits qui se sont déroulés à proximité d’un point de deal.",
+          "enlace": "https://www.lefigaro.fr/faits-divers/val-de-marne-une-fusillade-eclate-en-pleine-rue-a-villejuif-un-mort-et-un-blesse-20261225"
         },
         {
-          "titulo": "Écrits antisémites : Jordan Bardella fragilisé par de nouvelles révélations",
-          "entradilla": "DÉCRYPTAGE - Les journaux Le Monde et Mediapart ont publié de nouvelles enquêtes censées prouver que Jordan Bardella a bien tenu des propos antisémites en 2013, alors qu’il n’était que simple militant du Front national.",
-          "enlace": "https://www.lefigaro.fr/politique/jordan-bardella-fragilise-par-de-nouvelles-revelations-20261126"
+          "titulo": "Échappant au contrôle d’Anthropic, des millions d’IA bâtissent les inquiétantes fondations d’une «civilisation» non humaine",
+          "entradilla": "DÉCRYPTAGE - Les chercheurs indépendants du METR ont eu accès pendant deux mois aux entrailles des laboratoires d’IA de la firme californienne. Ils craignent, dans un rapport de 358 pages, que les humains ne soient plus assez nombreux pour les superviser.",
+          "enlace": "https://www.lefigaro.fr/secteur/high-tech/echappant-au-controle-d-anthropic-des-millions-d-ia-batissent-les-inquietantes-fondations-d-une-civilisation-non-humaine-20261224"
         },
         {
-          "titulo": "Écrits antisémites : Jordan Bardella «envisage un complément de plainte» pour faux et usage de faux visant Le Monde et Mediapart",
-          "entradilla": "Le président du Rassemblement national conteste les informations publiées jeudi par les deux médias, qui le désignent comme l’auteur de propos antisémites tenus en 2013.",
-          "enlace": "https://www.lefigaro.fr/politique/ecrits-antisemites-jordan-bardella-envisage-un-complement-de-plainte-pour-faux-et-usage-de-faux-visant-le-monde-et-mediapart-20261126"
+          "titulo": "Crue record du fleuve Paraguay à Asunción, le bilan des intempéries liées à El Niño s’alourdit à 28 morts",
+          "entradilla": "Plus de 45.000 familles ont été touchées dans le pays, où l’état de «catastrophe climatique» a été décrété mercredi. De nouvelles précipitations sont attendues ce week-end.",
+          "enlace": "https://www.lefigaro.fr/international/crue-record-du-fleuve-paraguay-a-asuncion-le-bilan-des-intemperies-liees-a-el-nino-s-alourdit-a-28-morts-20261225"
         },
         {
-          "titulo": "«Il y a beaucoup de choses qui s’accumulent quand même» : Robert Ménard réagit aux nouveaux éléments sur des propos antisémites attribués à Jordan Bardella",
-          "entradilla": "Le maire DVD de Béziers a aussi évoqué l’idéologue antisémite et négationniste Alain Soral, «un fou furieux» qui «a fasciné toute une génération».",
-          "enlace": "https://www.lefigaro.fr/elections/presidentielles/il-y-a-beaucoup-de-choses-qui-s-accumulent-quand-meme-robert-menard-reagit-aux-nouveaux-elements-sur-des-propos-antisemites-attribues-a-jordan-bardella-20261126"
+          "titulo": "Israël : Gadi Eisenkot veut rétablir les réunions régulières avec le chef de l’opposition Benyamin Netanyahou",
+          "entradilla": "Les deux hommes se sont entretenus ce vendredi, à la veille d’une nouvelle manifestation antigouvernementale à l’appel de l’ancien premier ministre, qui conteste la légitimité de son successeur.",
+          "enlace": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-veut-retablir-les-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou-20261225"
         },
         {
-          "titulo": "Soupçon de fuites vers le RN : le procureur surpris au siège du parti a admis qu'il avait connaissance de l'affaire",
-          "entradilla": "Christian de Rocquigny, procureur adjoint de Paris, a admis qu’il avait transmis fin juillet un rapport sur le sujet, préalablement «relu et corrigé», et donc «parti sous (sa) signature».",
-          "enlace": "https://www.lefigaro.fr/politique/soupcon-de-fuites-vers-le-rn-le-procureur-surpris-au-siege-du-parti-a-admis-qu-il-avait-connaissance-de-l-affaire-20261126"
+          "titulo": "Dette, déficit : Bercy missionne quatre économistes pour sortir la France du piège budgétaire",
+          "entradilla": "EXCLUSIF - Le gouvernement a chargé des experts de s’inspirer des pays voisins pour proposer des solutions concrètes visant à réduire le déficit dans la perspective de l’élection présidentielle.",
+          "enlace": "https://www.lefigaro.fr/economie/dette-deficit-bercy-missionne-quatre-economistes-pour-sortir-la-france-du-piege-budgetaire-20261225"
         },
         {
-          "titulo": "La Russie minée par le coût humain insoutenable de sa guerre contre l’Ukraine",
-          "entradilla": "RÉCIT - Selon des « fuites » de données exploitées par des activistes ukrainiens et biélorusses, l’armée russe aurait recensé 700.000 morts au combat depuis le début du conflit en 2022.",
-          "enlace": "https://www.lefigaro.fr/international/la-russie-minee-par-le-cout-humain-insoutenable-de-sa-guerre-contre-l-ukraine-20261126"
+          "titulo": "«C’est bon les gars ?» : Teddy Riner s’interpose en pleine rue à Saint-Ouen pour stopper une bagarre",
+          "entradilla": "Le candidat à l’élection présidentielle a confirmé sur X la véracité d’une vidéo le montrant tentant d’interrompre une bagarre entre deux hommes dans la rue.",
+          "enlace": "https://www.lefigaro.fr/elections/presidentielles/c-est-bon-les-gars-teddy-riner-s-interpose-en-pleine-rue-a-saint-ouen-pour-stopper-une-bagarre-20261225"
         }
       ],
       "analisis": {
-        "resumen": "- **Presidenciales de 2027:** Macron critica a Le Pen, favorita en los sondeos, mientras se examinan las posibilidades de Mélenchon.\n- **Programa de Le Pen:** la candidata propone reducir el impuesto de sociedades para las pequeñas empresas.\n- **Guerra en Ucrania:** se comparan las posiciones de los candidatos; Glucksmann defiende seguir apoyando a Kiev.\n- **Bardella:** nuevas investigaciones le atribuyen escritos antisemitas de 2013; él lo niega y contempla ampliar su denuncia contra los medios.\n- **Otras noticias:** se investigan posibles filtraciones al RN y se informa de supuestas pérdidas humanas rusas a partir de datos filtrados.",
-        "populismo": 30,
-        "motivo_populismo": "Predomina un tono informativo, aunque expresiones como «una Francia imposible» o «un loco furioso» aportan confrontación y carga emocional.",
-        "sesgo": "La portada se centra en la campaña presidencial, con especial atención a Le Pen y al RN. El editorial muestra un enfoque favorable a que la derecha y el centro impidan una segunda vuelta entre Le Pen y Mélenchon."
+        "resumen": "- **Tensión con Rusia:** Finlandia denuncia la violación de su espacio aéreo, con un misil interceptado y la sospecha de una nueva incursión de un avión militar ruso en Navidad; Francia la condena, y la OTAN y Europa reaccionan con prudencia.\n- **Sucesos:** en Pantin, una bebé muere y su gemela sigue en reanimación tras ser arrojadas por una ventana (el sospechoso niega los hechos); un tiroteo en Villejuif deja un muerto y un herido; y se publica un retrato de un antiguo capo marsellés bajo sospecha.\n- **Cierre del BHV:** el histórico gran almacén parisino cierra definitivamente el 27 de diciembre, tras 170 años, sin una oferta viable de recompra.\n- **Economía y política:** el Gobierno encarga a cuatro economistas propuestas para reducir el déficit; el candidato presidencial Teddy Riner intenta frenar una pelea en Saint-Ouen; en Israel, Eisenkot quiere restablecer las reuniones con Netanyahu, jefe de la oposición.\n- **Otros:** un informe alerta sobre la dificultad de supervisar millones de IA de Anthropic, y las inundaciones en Paraguay dejan ya 28 muertos.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayoritariamente informativo, con fuentes y cautelas («soupçonné», «conteste les faits», «selon Helsinki»), sin enfrentamiento entre pueblo y élites, y solo con algunos toques emocionales o alarmistas como «Bébés défenestrés», «rattrapé par ses démons» o «les inquiétantes fondations d'une «civilisation» non humaine».",
+        "sesgo": "No se aprecia un sesgo partidista claro; la selección da bastante peso a la amenaza rusa, los sucesos violentos y la vida parisina, y presenta el déficit como una «trampa presupuestaria» de la que Francia debe salir, un encuadre que subraya la gravedad del problema."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.liberation.fr",
       "noticias": [
         {
-          "titulo": "Ecrits antisémites de Bardella : le RN coincé entre dénégation du passé et dédiabolisation",
-          "entradilla": "Les dernières révélations de «Mediapart» et du «Monde» jeudi embarrassent un parti qui entretient des rapports compliqués avec son histoire, entre déni, ignorance voire fierté. Une schizophrénie qui les rattrape à chaque fois que le passé sulfureux d’un cadre du RN refait surface.",
-          "enlace": "https://www.liberation.fr/politique/elections/ecrits-antisemites-de-bardella-le-rn-coince-entre-denegation-du-passe-et-dediabolisation-20261126_CEQ53D6KRVDD7OOTTKN5CXNBKY/"
+          "titulo": "Espèces protégées et ventes sous le manteau : dans les coulisses de Terraristika, plus grande foire mondiale de reptiles et amphibien",
+          "entradilla": "Tous les trois mois, la plus grande bourse terrariophile du monde accueille familles, passionnés et éleveurs amateurs à Hamm, en Allemagne. Mais derrière ce rendez-vous prospère un commerce parallèle, propice au trafic d’espèces sauvages.",
+          "enlace": "https://www.liberation.fr/environnement/animaux/especes-protegees-et-ventes-sous-le-manteau-dans-les-coulisses-de-terraristika-plus-grande-foire-mondiale-de-reptiles-et-amphibien-20261225_IKDVJYXMGJG2JIY3HJKTN2XWYA/"
         },
         {
-          "titulo": "Europe, Ukraine… Les questions internationales qui pourraient empêcher le ralliement des Ecologistes à Mélenchon",
-          "entradilla": "Alors que des négociations se poursuivent au moins jusqu’à dimanche entre les verts et les insoumis, l’hypothèse d’un accord pourrait, comme souvent, achopper sur les enjeux de défense et diplomatiques.",
-          "enlace": "https://www.liberation.fr/politique/europe-ukraine-les-questions-internationales-qui-pourraient-empecher-le-ralliement-des-ecologistes-a-melenchon-20261126_OAHVPOB3YNHHBIGD6TZH7QK5CI/"
+          "titulo": "François Sureau, écrivain et avocat : «Nous vivons dans l’Ehpad des idées politiques»",
+          "entradilla": "A l’occasion de la sortie de son dernier polar, pris dans le désastre de 1940, l’académicien se prête pour «Libération» au jeu des ressemblances et dissemblances avec le climat politique «désespérant et ridicule» actuel.",
+          "enlace": "https://www.liberation.fr/idees-et-debats/francois-sureau-ecrivain-et-avocat-nous-vivons-dans-lehpad-des-idees-politiques-20261225_WMSJYRF7FBHOXGB2JQVAZ5ZDOM/"
         },
         {
-          "titulo": "«Est-ce qu’on peut avoir une vraie justice pour les agresseurs ?» La colère de l’humoriste Florence Mendez après sa chronique sur les victimes de Seb Mellia",
-          "entradilla": "Lors d’une séquence poignante sur Radio Nova dimanche 22 novembre, la chroniqueuse a porté les témoignages de 18 femmes qui mettent en cause le stand-uppeur et exprimé son exaspération face à la justice après le classement sans suite d’une des plaintes pour viol.",
-          "enlace": "https://www.liberation.fr/economie/medias/est-ce-quon-peut-avoir-une-vraie-justice-pour-les-agresseurs-la-colere-de-lhumoriste-florence-mendez-apres-sa-chronique-sur-les-victimes-de-seb-mellia-20261126_K7KGSYQNVZELVOVWLW7WWHUTWU/"
+          "titulo": "«Harry Potter» : HBO sort la com et remise la critique au placard pour une série très enfantine promise au succès",
+          "entradilla": "Lors de la projection des deux premiers épisodes, disponibles ce vendredi 25 décembre, HBO Max invitait la presse à produire du «contenu» plus que de la «critique». Le signe d’une certaine fébrilité et de l’identité diluée de la chaîne câblée autrefois synonyme d’audace.",
+          "enlace": "https://www.liberation.fr/culture/series/harry-potter-la-serie-avec-hbo-max-une-com-magique-et-la-critique-au-placard-20261225_GATZSMBMVVC5PIZHCL2TAUSWWI/"
         },
         {
-          "titulo": "«Enculé de bougnoule», «Elephant Man»… Trois policiers de la BAC jugés pour des violences aggravées",
-          "entradilla": "En mars 2025, Samir T. a été passé à tabac par trois agents de l’unité de police, qui ont échangé des propos racistes et homophobes ainsi que des messages humiliants à son encontre. Ils sont jugés vendredi 27 novembre notamment pour violences en réunion, faux en écriture publique et vol.",
-          "enlace": "https://www.liberation.fr/societe/police-justice/encule-de-bougnoule-elephant-man-trois-policiers-de-la-bac-juges-pour-des-violences-aggravees-20261126_3AXKCUF5C5EHJJ5IW55NVUXYIM/"
+          "titulo": "Quand vous leur parlez de santé, les IA diagnostiquent ce que vous voulez entendre, quitte à vous mettre en danger",
+          "entradilla": "Une étude publiée ce jeudi 24 décembre dans «Science» démontre que ChatGPT, Gemini, Claude, Deepseek et autres grands modèles de langage privilégient la satisfaction de leur interlocuteur au détriment des conseils de santé avisés. Au point même d’encourager des comportements à risque.",
+          "enlace": "https://www.liberation.fr/societe/sante/quand-vous-leur-parlez-de-sante-les-ia-diagnostiquent-ce-que-vous-voulez-entendre-20261224_N5UZXTATYZC2DIYHWXEAB7ST7M/"
         },
         {
-          "titulo": "Pourquoi le «vortex polaire», un tourbillon géant et glacial, fait-il planer le doute sur la météo de l’hiver en Europe ?",
-          "entradilla": "Depuis début novembre, les prévisionnistes observent une perturbation au niveau du pôle Nord, inédite à cette époque de l’année et susceptible de rafraîchir la météo du nord du Vieux Continent. Son arrivée précoce et intrigante pourrait être liée à «l’enfant terrible du Pacifique», El Niño.",
-          "enlace": "https://www.liberation.fr/environnement/le-vortex-polaire-un-tourbillon-geant-et-glacial-qui-fait-planer-le-doute-sur-la-meteo-de-lhiver-en-europe-20261126_OJMYNYTQ4JEFXK5PZRJUMO45PE/"
+          "titulo": "Epidémies de grippe et de Covid : oui au vaccin et aux arrêts de travail",
+          "entradilla": "Christian Lehmann est médecin et écrivain. Pour «Libération», il tient la chronique d’une société touchée par les crises sanitaires et du service public. Aujourd’hui, il appelle à ne pas prendre à la légère les virus respiratoires qui circulent activement en cette fin d’année.",
+          "enlace": "https://www.liberation.fr/societe/sante/epidemies-de-grippe-et-de-covid-oui-au-vaccin-et-aux-arrets-de-travail-20261225_AREYSKIIYZHXPPOPKBCSOIHZQA/"
         },
         {
-          "titulo": "Stan Douglas au Jeu de Paume : «On accepte les images standardisées par commodité et cela pollue notre liberté»",
-          "entradilla": "Révolution inachevée à Cuba, émeute à Vancouver… A la manière d’un DJ, l’artiste canadien, féru de musique, décompose et recompose des événements historiques dans une exposition réunissant photographies et films dans «Parallax» au Jeu de paume.",
-          "enlace": "https://www.liberation.fr/culture/stan-douglas-au-jeu-de-paume-on-accepte-les-images-standardisees-par-commodite-et-cela-pollue-notre-liberte-20261126_ROYQUCIMMNC7BCSTAR3N75UVXI/"
+          "titulo": "«On est obligés de trouver des palliatifs» : après les blocages des lycées, des élèves se tournent vers le soutien scolaire pour combler le retard",
+          "entradilla": "Conséquence du mouvement de contestation, certains lycéens n’ont pas eu cours pendant plus de deux mois. Leurs parents n’hésitent pas à les inscrire dans des stages intensifs, et payants, durant les vacances de Noël. Mais des solutions gratuites existent aussi.",
+          "enlace": "https://www.liberation.fr/societe/education/on-est-obliges-de-trouver-des-palliatifs-apres-les-blocages-des-lycees-des-eleves-se-tournent-vers-le-soutien-scolaire-pour-combler-le-retard-20261225_VA6VGE5XWNGYTOBX5T7NCBBS5I/"
         },
         {
-          "titulo": "Dominique de Villepin, l’apôtre de l’amour, par Julie Neveux",
-          "entradilla": "La linguiste, chroniqueuse à «Libération», analyse le premier clip de campagne de Dominique de Villepin qui, pour rassembler, a misé sur la rhétorique de l’amour chrétien.",
-          "enlace": "https://www.liberation.fr/idees-et-debats/opinions/dominique-de-villepin-lapotre-de-lamour-par-julie-neveux-20261126_W7SRJD6MRZFZFJFKXK7IDQ552A/"
+          "titulo": "Cancer du pancréas : «Je suis la plus heureuse du monde», le combat victorieux de Valérie Paecht pour l’accès au Rasonque",
+          "entradilla": "Emmanuel Macron avait annoncé, jeudi, que le laboratoire américain acceptait de déposer une demande d’accès précoce à son traitement en France. La mobilisation de cette Varoise de 65 ans devrait permettre à des milliers de patients de bénéficier du médicament.",
+          "enlace": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/"
         },
         {
-          "titulo": "Hausse du smic au 1er décembre : un baromètre de la CGT pointe le retard des négociations dans les branches",
-          "entradilla": "Selon le syndicat, seules 55 branches - sur les 164 où les premiers niveaux de rémunérations sont inférieurs au salaire minimum - ont engagé des négociations salariales. Ces dernières doivent pourtant en théorie être lancées avant le 15 décembre.",
-          "enlace": "https://www.liberation.fr/economie/social/hausse-du-smic-au-1er-decembre-un-barometre-de-la-cgt-pointe-le-retard-des-negociations-dans-les-branches-20261126_CEK25OSKZNGPRFBOOYC7DQT42Q/"
+          "titulo": "Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne",
+          "entradilla": "Dans un court métrage généré par IA et partagé ce vendredi 25 décembre sur les réseaux sociaux par l’ancien président socialiste, il se met en scène dans une mission de sauvetage de la France.",
+          "enlace": "https://www.liberation.fr/politique/presidentielle-2027-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-20261225_E3NSIVMDC5HOVAQ5VEEKOYGC54/"
         },
         {
-          "titulo": "Mouvement lycéen : moins de blocages, plus de tensions, et une absence de chiffres",
-          "entradilla": "Depuis le retour des vacances de la Toussaint, les blocus massifs ont laissé place à des actions plus ponctuelles, concentrées autour d’un noyau d’établissements. Les tentatives de reprise des cours y sont particulièrement fragiles.",
-          "enlace": "https://www.liberation.fr/societe/education/mouvement-lyceen-moins-de-blocages-plus-de-tensions-et-une-absence-de-chiffres-20261126_7I3LMNKVUBFDPDL7S2LCO2S5RM/"
+          "titulo": "A Colombey-les-Deux-Eglises, la maison du général de Gaulle au cœur d’une querelle d’héritage : «Le but, c’est d’éviter qu’elle tombe entre de mauvaises mains»",
+          "entradilla": "Deux des petits-fils de l’ancien Président veulent se séparer de la Boisserie, fief familial en Haute-Marne, tandis qu’un troisième entend la conserver. Un casse-tête politico-mémoriel qui agite jusqu’à l’Elysée.",
+          "enlace": "https://www.liberation.fr/politique/a-colombey-les-deux-eglises-la-maison-du-general-de-gaulle-au-coeur-dune-querelle-dheritage-le-but-cest-deviter-quelle-tombe-entre-de-mauvaises-mains-20261225_VCZ2CTHQDZEUZA6JCE2MOHBH24/"
         },
         {
-          "titulo": "Laits infantiles, poissons ou œufs contaminés aux Pfas : «Il faut obliger les industriels à cesser d’émettre ces substances chimiques»",
-          "entradilla": "Ce jeudi 26 novembre, l’association Générations Futures a publié un état des lieux de l’exposition des Français aux polluants éternels dans leur alimentation. La chimiste Manon Lenormand autrice du rapport en analyse les conclusions.",
-          "enlace": "https://www.liberation.fr/environnement/alimentation/laits-infantiles-poissons-ou-oeufs-contamines-aux-pfas-il-faut-obliger-les-industriels-a-cesser-demettre-ces-substances-chimiques-20261126_525QAYE33JB6HPXOC5WXTA2I2U/"
+          "titulo": "Val-de-Marne : une fusillade à Villejuif fait un mort et un blessé en pleine rue",
+          "entradilla": "Trois personnes ont pris la fuite après les faits qui se sont déroulés rue Youri-Gagarine ce vendredi 25 décembre. La piste d’un règlement de comptes lié au trafic de drogue est étudiée. La police judiciaire a été saisie.",
+          "enlace": "https://www.liberation.fr/societe/police-justice/val-de-marne-une-fusillade-a-villejuif-fait-un-mort-et-un-blesse-en-pleine-rue-20261225_KNCKYSC72FBOVC7DOQQDTGSZZA/"
         },
         {
-          "titulo": "Pour la première fois, les secrets du rein s’incarnent à l’image",
-          "entradilla": "Une équipe de physiciens français a mis au point un dispositif permettant de visualiser pour la première fois le trajet du sang dans l’intégralité d’un organe humain. Cette avancée nourrit l’espoir de mieux diagnostiquer certaines insuffisances rénales.",
-          "enlace": "https://www.liberation.fr/sciences/technologie-innovation/pour-la-premiere-fois-les-secrets-du-rein-sincarnent-a-limage-20261126_6FDWGCVVLZAONGD5MCBC43NHUM/"
+          "titulo": "Quotas de HLM : Vincent Jeanbrun, père Noël des villes hors la loi",
+          "entradilla": "Le ministère du Logement a confirmé, mercredi 23 décembre, qu’il plafonnait les pénalités des communes qui se dérobent à leur obligation de disposer d’un taux minimal de logements sociaux, imposée par le loi SRU. Un coup de canif porté à cet outil de mixité sociale.",
+          "enlace": "https://www.liberation.fr/societe/logement/quotas-de-hlm-vincent-jeanbrun-pere-noel-des-villes-hors-la-loi-20261225_V4VTS7R44BEWBN44FIKQCRYT6U/"
         },
         {
-          "titulo": "Les usines françaises de Peugeot et Citroën calent quand celles de Renault tournent à plein régime",
-          "entradilla": "Après l’annonce de suppressions de postes dans son usine de Sochaux, mardi, Stellantis entend réduire la production des sites de Rennes et de Mulhouse en cette fin d’année. En cause, le prix élevé de ses modèles et une stratégie électrique qui interroge.",
-          "enlace": "https://www.liberation.fr/economie/social/les-usines-francaises-de-peugeot-et-citroen-calent-quand-celles-de-renault-tournent-a-plein-regime-20261126_PPNDJWXFWRFKZEDZBC22AEKBKM/"
+          "titulo": "François-Henri Désérable, auteur : fin palet",
+          "entradilla": "Après une carrière dans le hockey sur glace, l’écrivain a reçu le prix Renaudot pour son «Palais».",
+          "enlace": "https://www.liberation.fr/portraits/francois-henri-deserable-auteur-fin-palet-20261225_N4G2ZAOXS5EETD24ZVOXOOOYVQ/"
         }
       ],
       "analisis": {
-        "resumen": "- Los escritos antisemitas atribuidos a Bardella reavivan el debate sobre la relación del RN con su pasado.\n- Las diferencias sobre Europa y Ucrania podrían dificultar un acuerdo entre los Ecologistas y Mélenchon.\n- Florence Mendez denuncia la respuesta judicial a las acusaciones contra Seb Mellia; tres policías son juzgados por violencia agravada.\n- La portada aborda el retraso de las negociaciones salariales, las tensiones en los institutos y la contaminación alimentaria por PFAS.\n- También trata el vórtice polar, una exposición de Stan Douglas, la retórica de Villepin, avances sobre el riñón y la producción de automóviles franceses.",
-        "populismo": 30,
-        "motivo_populismo": "Expresiones como «esquizofrenia», «pasado sulfuroso» y «cólera» aportan carga emocional, aunque no predomina una oposición entre pueblo y élites.",
-        "sesgo": "La selección presta atención a la violencia, la contaminación y los derechos laborales, y muestra un enfoque crítico hacia el RN. Algunos titulares emplean un lenguaje valorativo, aunque otros presentan los asuntos de forma explicativa."
+        "resumen": "- **Sociedad y sucesos:** tiroteo en Villejuif con un muerto y un herido (se estudia un ajuste de cuentas ligado al narcotráfico). Tras los bloqueos de liceos, algunos alumnos recurren a clases de refuerzo.\n- **Política:** vídeo de felicitación de François Hollande, generado con IA y con aire de campaña para 2027. También la disputa familiar por la casa de De Gaulle, una entrevista a François Sureau y las cuotas de vivienda social (SRU).\n- **Salud:** un estudio en *Science* advierte de que las IA tienden a complacer al usuario en consultas médicas. Además, una tribuna pide vacunarse ante la gripe y la covid, y una paciente logra avances para el acceso a un tratamiento contra el cáncer de páncreas.\n- **Investigación:** el comercio paralelo y el riesgo de tráfico de especies en la feria de reptiles Terraristika, en Alemania.\n- **Cultura:** crítica de la serie «Harry Potter» de HBO y perfil del escritor François-Henri Désérable.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo, con algunos giros expresivos u opinativos como «ventes sous le manteau», «quitte à vous mettre en danger», «père Noël des villes hors la loi» o la cita «Ehpad des idées politiques», pero sin una oposición clara entre pueblo y élites.",
+        "sesgo": "Se aprecia un enfoque crítico en algunos temas, sobre todo en vivienda social, donde la limitación de las multas se presenta como «un coup de canif» a la mixidad social y un regalo a municipios incumplidores; también hay juicios de valor sobre HBO y una tribuna a favor de la vacuna y las bajas laborales. La selección da peso a la cultura, la salud y lo social, y el resto de titulares es en general descriptivo."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.leparisien.fr",
       "noticias": [
         {
-          "titulo": "Ligue Europa : affrontements entre la police géorgienne et les fans du Besiktas à cause d’un drapeau palestinien",
+          "titulo": "La Finlande soupçonne un avion militaire russe d’avoir violé son espace aérien, deux jours après avoir abattu un probable missile",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/sports/football/ligue-europa-affrontements-entre-la-police-georgienne-et-les-fans-du-besiktas-a-cause-dun-drapeau-palestinien-26-11-2026-GTSE7HALOFHRJA4U7YXSDH4YZI.php"
+          "enlace": "https://www.leparisien.fr/international/la-finlande-soupconne-un-avion-militaire-russe-davoir-viole-son-espace-aerien-deux-jours-apres-avoir-abattu-un-probable-missile-25-12-2026-FLRQCD6BC5EU7GPCUS2GFPHJFE.php"
         },
         {
-          "titulo": "Deux trimestres au lieu de trois, des stages de la réussite : face au mouvement lycéen, le gouvernement revoit (un peu) la copie du bac",
+          "titulo": "215 jours : un astronaute bat le record chinois du plus long séjour dans l’espace et devrait y rester une année complète",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/societe/deux-trimestres-au-lieu-de-trois-des-stages-de-la-reussite-face-au-mouvement-lyceen-le-gouvernement-revoit-un-peu-la-copie-du-bac-26-11-2026-5RCLBCS6XBC2VBFIAOKGFB4VL4.php"
+          "enlace": "https://www.leparisien.fr/sciences/215-jours-un-astronaute-bat-le-record-chinois-du-plus-long-sejour-dans-lespace-et-devrait-y-rester-une-annee-complete-25-12-2026-5DI2CWJF6RHITDZ6YG46QB7V7U.php"
         },
         {
-          "titulo": "Présidentielle 2027 : Emmanuel Macron tacle la « drôle d’arrogance » de Marine Le Pen",
+          "titulo": "Eure : une mère et son enfant grièvement blessés après avoir été percutés par deux trains, le trafic reprend progressivement",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-emmanuel-macron-tacle-la-drole-darrogance-de-marine-le-pen-26-11-2026-TUL24VDTWZF6XP7FMOENF4JKMQ.php"
+          "enlace": "https://www.leparisien.fr/faits-divers/eure-une-mere-et-son-enfant-grievement-blesses-apres-avoir-ete-percutes-par-deux-trains-le-trafic-reprend-progressivement-25-12-2026-XC7IRAMRJZE4ZDDYVV2NBWACXU.php"
         },
         {
-          "titulo": "Hellfest 2027 : découvrez la liste des 300 groupes et la programmation dantesque du festival",
+          "titulo": "Tennis : Zhizhen Zhang privé d’Open d’Australie après un terrible oubli de son agent",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/culture-loisirs/musique/hellfest/hellfest-2027-decouvrez-la-liste-des-300-groupes-et-la-programmation-dantesque-du-festival-26-11-2026-V244BNIZEVBURMW4RJHEDUDFBY.php"
+          "enlace": "https://www.leparisien.fr/sports/tennis/tennis-zhizhen-zhang-prive-dopen-daustralie-apres-un-terrible-oubli-de-son-agent-25-12-2026-U2VVGSYLOBHTVG2IWDXOLWIFCE.php"
         },
         {
-          "titulo": "« On a voulu casser les codes » : à Paris, les gradins d’un nouveau coffee shop crispent et fascinent les réseaux sociaux",
+          "titulo": "Bébés défenestrés à Pantin : le suspect, qui nie les faits, sera présenté à un juge d’instruction samedi",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/paris-75/on-a-voulu-casser-les-codes-a-paris-les-gradins-dun-nouveau-coffee-shop-crispent-et-fascinent-les-reseaux-sociaux-26-11-2026-DE2I5RAHHJGLRMOCP3ZJX4COOA.php"
+          "enlace": "https://www.leparisien.fr/seine-saint-denis-93/bebes-defenestres-a-pantin-le-suspect-qui-nie-les-faits-sera-presente-a-un-juge-dinstruction-samedi-25-12-2026-FXYA64MPARAJ5MQ4LAOCWA4IYE.php"
         },
         {
-          "titulo": "Fuites du ministère de l’Intérieur au RN : le procureur surpris au siège du parti a admis qu’il avait connaissance de l’affaire des fuites",
+          "titulo": "NBA : le Père Noël portait le maillot des San Antonio Spurs, Victor Wembanyama mate New York avec 41 points face aux Knicks",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/politique/fuites-du-ministere-de-linterieur-au-rn-le-procureur-surpris-au-siege-du-parti-a-admis-quil-avait-connaissance-de-laffaire-des-fuites-26-11-2026-Q3MW72OAHFCTDDLLVPB745XX7M.php"
+          "enlace": "https://www.leparisien.fr/sports/basket/nba-le-pere-noel-portait-le-maillot-des-san-antonio-spurs-victor-wembanyama-mate-new-york-avec-41-points-face-aux-knicks-25-12-2026-NGS27N2YINAOHPKX5W4DT7ENPQ.php"
         },
         {
-          "titulo": "OM-Levski Sofia (1-0) : un pénalty réussi et une panenka ratée, Marseille se relance pour la qualification en Ligue Europa",
+          "titulo": "« C’est la vie, et on se bat pour elle ! » : l’annonce de l’arrivée en France d’un traitement contre le cancer du pancréas crée un immense espoir",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/sports/football/om-levski-sofia-1-0-un-penalty-reussi-et-une-panenka-ratee-marseille-se-relance-pour-la-qualification-en-ligue-europa-26-11-2026-IM2I74NG2RA5NEYZYT5FTKMZQY.php"
+          "enlace": "https://www.leparisien.fr/societe/sante/cest-la-vie-et-on-se-bat-pour-elle-lannonce-de-larrivee-en-france-dun-traitement-contre-le-cancer-du-pancreas-cree-un-immense-espoir-25-12-2026-H73AOABE6BGTDG4NXAMCX772GY.php"
         },
         {
-          "titulo": "Pillages du 17 octobre à Paris : « Je comprends les commerçants mais on ne peut pas multiplier à l’envi les policiers », assure le préfet de police",
+          "titulo": "NBA : petite alerte pour Victor Wembanyama, touché à la cheville gauche face à New York, mais qui revient sur le parquet",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/paris-75/pillages-du-17-octobre-a-paris-je-comprends-les-commercants-mais-on-ne-peut-pas-multiplier-a-lenvi-les-policiers-assure-le-prefet-de-police-26-11-2026-2RIIPUV47ZHT5ANJFTS2FXPVDM.php"
+          "enlace": "https://www.leparisien.fr/sports/basket/nba-petite-alerte-pour-victor-wembanyama-touche-a-la-cheville-gauche-face-a-new-york-mais-qui-revient-sur-le-parquet-25-12-2026-ACKU3T2INZDQXJVO7B32H5BBBY.php"
         },
         {
-          "titulo": "Affaire Depardieu : blacklisté en France, à l’affiche d’un film portugais, en salles en Algérie… Où en est sa carrière ?",
+          "titulo": "Neige, vent, pluies torrentielles : les images du ciel qui se déchaîne sur les Américains à Noël",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/culture-loisirs/cinema/affaire-depardieu-blackliste-en-france-a-laffiche-dun-film-portugais-en-salles-en-algerie-ou-en-est-sa-carriere-26-11-2026-IEWL2DAXOVATBK2HNARH4HIJIY.php"
+          "enlace": "https://www.leparisien.fr/international/etats-unis/neige-vent-pluies-torrentielles-les-images-du-ciel-qui-se-dechaine-sur-les-americains-a-noel-25-12-2026-AN6OKFHCAVE6XKWCNOG7RHCDGQ.php"
         },
         {
-          "titulo": "OM-Levski Sofia : gros incidents entre les supporters des deux équipes au Vélodrome, des projectiles et des fumigènes lancés",
+          "titulo": "Isère : un sexagénaire meurt emporté par une avalanche lors d’une sortie en ski de randonnée à Allemond",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/sports/football/om-levski-sofia-gros-incidents-entre-les-supporters-des-deux-equipes-au-velodrome-des-projectiles-et-des-fumigenes-lances-26-11-2026-YM4BRLNRVBCMRLSSLHLRWRIHAU.php"
+          "enlace": "https://www.leparisien.fr/faits-divers/isere-un-sexagenaire-meurt-emporte-par-une-avalanche-lors-dune-sortie-en-ski-de-randonnee-a-allemond-25-12-2026-3O2D3AQE6BHMDJIFWL3DP4XHXE.php"
         },
         {
-          "titulo": "Attentat de Trappes : des parties civiles demandent l’audition en urgence d’un proche de Kevin Tessier",
+          "titulo": "Meurtre de Glinda : un mois après la mort de la travailleuse du sexe au bois de Boulogne, deux suspects interpellés",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/faits-divers/attentat-de-trappes-des-parties-civiles-demandent-laudition-en-urgence-dun-proche-de-kevin-tessier-26-11-2026-NQQQG2V2EJEWJHQOLC2JF2OJJ4.php"
+          "enlace": "https://www.leparisien.fr/faits-divers/meurtre-de-glinda-un-mois-apres-la-mort-de-la-travailleuse-du-sexe-au-bois-de-boulogne-deux-suspects-interpelles-25-12-2026-VXNKZGCPKVHXXEOYEOSYWNCTWE.php"
         },
         {
-          "titulo": "« Devoir conjugal » : les parlementaires s’entendent pour exclure toute obligation sexuelle du mariage",
+          "titulo": "« Il était assez normal de se doper » : un ancien vainqueur d’étape du Tour de France raconte pourquoi il le referait « sans hésiter »",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/societe/devoir-conjugal-les-parlementaires-sentendent-pour-exclure-toute-obligation-sexuelle-du-mariage-26-11-2026-ZAYAXOFMOFH4REO4I2AEYVJVNY.php"
+          "enlace": "https://www.leparisien.fr/sports/cyclisme/il-etait-assez-normal-de-se-doper-un-ancien-vainqueur-detape-du-tour-de-france-raconte-pourquoi-il-le-referait-sans-hesiter-25-12-2026-R7NASMJCKJFUNLN5RAOARRURRU.php"
         }
       ],
       "analisis": {
-        "resumen": "- Enfrentamientos entre policías y aficionados del Besiktas por una bandera palestina; también hubo incidentes entre seguidores del Marsella y del Levski Sofia.\n- El Gobierno revisa parcialmente la reforma del bachillerato ante la movilización de estudiantes.\n- Macron critica la «extraña arrogancia» de Marine Le Pen; un fiscal reconoce que conocía el asunto de las filtraciones al RN.\n- Los parlamentarios acuerdan excluir toda obligación sexual del matrimonio.\n- La portada también aborda los saqueos en París, el atentado de Trappes, la carrera de Depardieu y noticias culturales y deportivas.",
-        "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo, aunque expresiones como «programación dantesca» o «grandes incidentes» aportan énfasis y cierto sensacionalismo, sin una apelación al pueblo contra las élites.",
-        "sesgo": "La selección da atención destacada a conflictos políticos, sucesos y enfrentamientos deportivos, junto con noticias culturales y sociales. En los titulares aportados no se aprecia una orientación partidista clara."
+        "resumen": "- **Seguridad internacional:** Finlandia sospecha que un avión militar ruso violó su espacio aéreo, dos días después de derribar un probable misil.\n- **Sucesos:** una madre y su hijo, heridos graves al ser arrollados por dos trenes en Eure; un sexagenario muere en una avalancha en Isère; hay avances judiciales en el caso de los bebés defenestrados en Pantin y dos detenidos por la muerte de Glinda en el bois de Boulogne.\n- **Deportes:** Wembanyama anota 41 puntos ante los Knicks pese a un susto en el tobillo; Zhizhen Zhang se queda sin Open de Australia por un olvido de su agente; un exganador de etapa del Tour justifica el dopaje.\n- **Ciencia y salud:** un astronauta supera el récord chino de permanencia en el espacio (215 días) y se anuncia la llegada a Francia de un tratamiento contra el cáncer de páncreas.\n- **Meteorología:** nieve, viento y lluvias torrenciales golpean Estados Unidos en Navidad.",
+        "populismo": 15,
+        "motivo_populismo": "Predomina un tono informativo, con algunos toques emocionales o sensacionalistas («le ciel qui se déchaîne», «terrible oubli», «immense espoir», «Bébés défenestrés»), pero sin oposición entre pueblo y élites, sin bandos de «nosotros contra ellos» ni descalificaciones.",
+        "sesgo": "No se aprecia un sesgo político claro; la selección se inclina hacia el interés general y el impacto humano, con mucho peso de los sucesos y el deporte (en especial Wembanyama) y sin noticias de política interior ni de economía en esta muestra."
       }
     },
     {
@@ -330,61 +330,61 @@
       "web": "https://www.ouest-france.fr",
       "noticias": [
         {
-          "titulo": "Ligue Conférence. Quatre à la suite pour Monaco, qui l’emporte au bout du suspense en Écosse contre Heart of Midlothian",
-          "entradilla": "Ce jeudi 26 novembre, l’AS Monaco s’est imposé (3-2) en Écosse sur la pelouse du Heart of Midlothian grâce à un dernier but de Folarin Balogun au bout du temps additionnel. Quatrième victoire en autant de matchs en Ligue Conférence. L’ASM se rapproche d’une qualification directe pour les huitièmes d",
-          "enlace": "https://www.ouest-france.fr/sport/football/monaco/ligue-conference-monaco-lemporte-au-bout-du-suspense-en-ecosse-contre-heart-of-midlothian-7fa019f2-e9d3-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "La Finlande soupçonne un avion militaire russe d’avoir violé son espace aérien le soir de Noël",
+          "entradilla": "La Finlande soupçonne qu’un avion militaire russe ait violé son espace aérien vendredi 25 décembre 2026 au soir en mer Baltique. Un événement qui arrive deux jours après la neutralisation d’un engin volant russe abattu mercredi dans le centre du pays.",
+          "enlace": "https://www.ouest-france.fr/europe/russie/la-finlande-soupconne-un-avion-militaire-russe-davoir-viole-son-espace-aerien-le-soir-de-noel-fe2c27a0-00aa-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "F1. « Nous devons faire au mieux pour Ferrari » : Charles Leclerc calme le jeu avec Lewis Hamilton avant le GP du Qatar",
-          "entradilla": "Charles Leclerc et Lewis Hamilton étaient tous les deux présents face à la presse ce jeudi 26 novembre, en amont du Grand Prix du Qatar. Devant les médias, les deux pilotes Ferrari ont souhaité montrer une cohésion d’équipe.",
-          "enlace": "https://www.ouest-france.fr/sport/formule-1/ferrari/f1-nous-devons-faire-au-mieux-pour-ferrari-charles-leclerc-calme-le-jeu-avec-lewis-hamilton-avant-le-gp-du-qatar-76d8cad6-e9d7-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Que prépare Serena Williams, qui se met à la « programmation » et va lancer un agent d’intelligence artificielle ?",
+          "entradilla": "De retour sur les courts de tennis cette année à 45 ans, Serena Williams n’a pas mis de côté ses nombreux investissements lancés ces dernières années. L’Américaine a même publié plusieurs messages pour louer les qualités de l’intelligence artificielle dans le développement de ses business.",
+          "enlace": "https://www.ouest-france.fr/sport/tennis/serena-williams/que-prepare-serena-williams-qui-se-met-a-la-programmation-et-va-lancer-un-agent-dintelligence-artificielle-1978fb56-00a5-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Euro Espoirs. Un « groupe particulièrement relevé » pour l’équipe de France, qui hérite de l’Angleterre",
-          "entradilla": "Le tirage au sort des poules du prochain Euro Espoirs de football a été effectué ce jeudi 26 novembre. L’équipe de France sera avec l’Angleterre, la Serbie et la Pologne dans le groupe 1. Le championnat d’Europe se jouera en Serbie et en Albanie, du 16 juin au 3 juillet.",
-          "enlace": "https://www.ouest-france.fr/sport/football/equipe-de-france-espoirs/euro-espoirs-de-football-un-groupe-particulierement-releve-pour-lequipe-de-france-qui-herite-de-langleterre-297aa824-e9d5-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« On a directement trouvé la tête » : grand espoir du judo, Dayyan Boulemtafes raconte le sauvetage miracle qu’il a réalisé en montagne",
+          "entradilla": "Dayyan Boulemtafes, grand espoir du judo français et son frère ont sauvé deux skieurs, emportés par une avalanche le 24 décembre en Savoie. Ils ont rapidement réagi pour venir en aide aux deux skieurs et les dégagés de la neige.",
+          "enlace": "https://www.ouest-france.fr/sport/on-a-directement-trouve-la-tete-grand-espoir-du-judo-dayyan-boulemtafes-raconte-le-sauvetage-miracle-quil-a-realise-en-montagne-1896db0e-00a0-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Il est à l’origine du tube de l’été 1995 : comment Scatman John a fait de son bégaiement un succès planétaire",
-          "entradilla": "En 1995, un quinquagénaire moustachu mélangeant le jazz et l’eurodance entreprenait de faire danser le monde. Avec son tube « Scatman (Ski Ba Bop Ba Dop Bop) », le chanteur américain prenait une revanche sur des décennies de galère.",
-          "enlace": "https://www.ouest-france.fr/leditiondusoir/2026-11-26/il-est-a-l-origine-du-tube-de-l-ete-1995-comment-scatman-john-a-fait-de-son-begaiement-un-succes-planetaire-3b85ebf0-1237-4cd3-9d41-166ed2d2910b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Teddy Riner s’interpose entre deux hommes lors dune bagarre dans la rue : « Il y a autre chose à faire que la violence »",
+          "entradilla": "Dans une vidéo publiée sur le compte du blogueur Aqababe ce vendredi 25 décembre, Teddy Riner a été aperçu en pleine rue de Saint-Ouen pour séparer deux hommes en train de se battre. Coup de communication ou réelle intervention ? Les réseaux sociaux s’enflamment depuis quelques heures.",
+          "enlace": "https://www.ouest-france.fr/sport/judo/teddy-riner/teddy-riner-sinterpose-entre-deux-hommes-lors-dune-bagarre-dans-la-rue-il-y-a-autre-chose-a-faire-que-la-violence-22c4d19e-00a0-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Près de Caen, le chauffeur de bus avait harcelé sexuellement une consœur par message jour et nuit : il est condamné",
-          "entradilla": "Un chauffeur de bus de 51 ans a été condamné par le tribunal correctionnel de Caen (Calvados), le 24 novembre 2026, pour harcèlement sexuel. Il avait adressé des centaines de messages dégradants ou à caractère sexuel à une femme, rencontrée lors d’une formation professionnelle.",
-          "enlace": "https://www.ouest-france.fr/faits-divers/harcelement/pres-de-caen-un-chauffeur-de-bus-de-51-ans-a-ete-juge-pour-harcelement-sexuel-il-est-condamne-a-six-mois-de-prison-avec-sursis-cf0891bc-e916-11f1-b706-1d273d1ab155?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "L’engin volant abattu en Finlande était « probablement » un missile russe transportant des explosifs, l’Otan et l’UE apportent leur soutien",
+          "entradilla": "L’engin volant abattu mercredi en Finlande était « probablement » un missile de croisière russe transportant des explosifs, a déclaré le président finlandais vendredi 25 décembre. L’Otan et l’Union européenne ont dénoncé cette « provocation » et apporté leur soutien à la Finlande.",
+          "enlace": "https://www.ouest-france.fr/europe/finlande/lengin-volant-abattu-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-lotan-et-lue-apportent-leur-soutien-7a6fea56-0059-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "« Pourquoi avez-vous une chaussure sur la tête ? » : quand la Gen Z prend sa revanche sur les recruteurs IA et leur fait perdre les pédales",
-          "entradilla": "Aux États-Unis, des entreprises font appel à des intelligences artificielles, souvent pour les premières étapes de leur processus de recrutement. Des méthodes moquées sur les réseaux sociaux, par des créateurs de contenus comme Nick Reid, qui s’acharnent à leur faire perdre les pédales.",
-          "enlace": "https://www.ouest-france.fr/leditiondusoir/2026-11-26/pourquoi-avez-vous-une-chaussure-sur-la-tete-quand-la-gen-z-prend-sa-revanche-sur-les-recruteurs-ia-et-leur-fait-perdre-les-pedales-f5669189-0b48-413c-963f-274d0fa32608?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "NBA. Malgré une cheville tordue inquiétante, Victor Wembanyama et les Spurs s’offrent une revanche face aux New York Knicks pour Noël",
+          "entradilla": "Malgré une frayeur sur une cheville tordue pour Victor Wembanyama, les San Antonio Spurs se sont imposés au Madison Square Garden face aux New York Knicks (91-93), ce vendredi 25 décembre, pour le premier match NBA de Noël. Le Français, énorme de bout en bout, a permis aux Texans de prendre leur rev",
+          "enlace": "https://www.ouest-france.fr/sport/basket/victor-wembanyama/nba-malgre-une-cheville-tordue-inquietante-victor-wembanyama-et-les-spurs-soffrent-une-revanche-pour-noel-face-aux-new-york-knicks-7ec79eac-0093-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "« Renier ce projet aurait eu un effet hyper destructeur » : Martin Fourcade admiratif d’Émilien Jacquelin, le cycliste",
-          "entradilla": "Alors qu’Émilien Jacquelin a décidé de mettre le biathlon entre parenthèses pour se consacrer pleinement au cyclisme professionnel avec l’équipe Decathlon-CMA CGM, Martin Fourcade a apporté son soutien au double champion du monde de la poursuite. Admiratif de son courage, le sextuple champion olympi",
-          "enlace": "https://www.ouest-france.fr/sport/biathlon/emilien-jacquelin/renier-ce-projet-ca-aurait-eu-un-effet-hyper-destructeur-martin-fourcade-admiratif-du-courage-demilien-jacquelin-a9f28ad4-e9d1-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« On va se remettre d’aplomb » : et si Jake Paul ne prenait finalement pas sa retraite malgré sa défaite contre Cédric Doumbé ?",
+          "entradilla": "Mis KO ce jeudi 24 décembre lors de son combat contre le Français Cédric Doumbé, Jake Paul ne semble pas avoir tenu sa promesse de prendre sa retraite en cas de défaite. L’Américain a souligné son envie de remonter sur le ring pour revenir encore plus fort.",
+          "enlace": "https://www.ouest-france.fr/sport/boxe/on-va-se-remettre-daplomb-et-si-jake-paul-ne-prenait-finalement-pas-sa-retraite-malgre-sa-defaite-contre-cedric-doumbe-e96e5f0a-009a-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Ligue Europa. À domicile, l’OM aura tremblé jusqu’au bout mais s’impose contre le Levski Sofia, des heurts entre supporters au coup d’envoi",
-          "entradilla": "Ce jeudi 26 novembre, l’Olympique de Marseille se sera fait peur au Vélodrome mais s’impose finalement 1-0 contre le Levski Sofia, lors de la cinquième journée de Ligue Europa. Un début de match marqué par des incidents en tribunes.",
-          "enlace": "https://www.ouest-france.fr/sport/football/olympique-de-marseille/ligue-europa-a-domicile-lom-aura-tremble-jusquau-bout-mais-simpose-contre-le-levski-sofia-53bc5176-e9d2-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Bébés défenestrés à Pantin : le suspect, qui a nié les faits en garde à vue, sera présenté à un juge d’instruction samedi",
+          "entradilla": "Le parquet de Bobigny annonce ce vendredi 25 décembre au soir que l’homme suspecté d’avoir défenestré des jumelles de trois mois a été déféré ce soir au tribunal, avant d’être présenté à un juge d’instruction demain. Durant sa garde à vue, il a nié les faits. L’une des jumelles est décédée et l’autr",
+          "enlace": "https://www.ouest-france.fr/faits-divers/meurtres/bebes-defenestres-a-pantin-le-suspect-qui-a-nie-les-faits-en-garde-a-vue-sera-presente-a-un-juge-dinstruction-samedi-a7df902c-009a-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Procès du meurtre d’une policière en Savoie : son ex-mari, qui l’avait tué à coups de machettes, condamné à la perpétuité",
-          "entradilla": "Après cinq heures de délibéré, la cour d’assises de la Savoie a condamné Georges Damiano, 64 ans, à la réclusion criminelle à perpétuité, après l’assassinat de son ex-femme, à la fin de l’été 2023.",
-          "enlace": "https://www.ouest-france.fr/faits-divers/feminicide/proces-du-meurtre-dune-policiere-en-savoie-son-ex-mari-condamne-a-la-perpetuite-863ec8cc-e9d2-11f1-b706-1d273d1ab155?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Au Pérou, le bilan de la coulée de boue s’alourdit de nouveau à 73 morts",
+          "entradilla": "Le bilan de la coulée de boue mortelle qui a frappé le Pérou lundi 21 décembre s’est de nouveau alourdi vendredi. 73 personnes ont perdu la vie dans ce drame a indiqué une autorité municipale.",
+          "enlace": "https://www.ouest-france.fr/monde/perou/au-perou-le-bilan-de-la-coulee-de-boue-salourdit-de-nouveau-a-73-morts-b6e550be-0097-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "« Il vient là pour ne pas être embêté » : loin du tumulte judiciaire, Gérard Depardieu trouve refuge à Tigné où il possède un château",
-          "entradilla": "Gérard Depardieu a ses habitudes en Maine-et-Loire. Ce jeudi 26 novembre, il était à Tigné, où il possède un château et une exploitation viticole depuis 1989. Le Courrier de l’Ouest a croisé l’acteur quelques minutes après la décision de la cour d’appel de Paris de le renvoyer devant la cour crimine",
-          "enlace": "https://www.ouest-france.fr/cinema/gerard-depardieu/il-vient-la-pour-ne-pas-etre-embete-loin-du-tumulte-judiciaire-gerard-depardieu-trouve-refuge-a-tigne-ou-il-possede-un-chateau-73091eb8-e9ac-11f1-9b33-2f81462d3339?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Une première mondiale : un hôpital espagnol réalise une double transplantation pulmonaire sur un bébé de quelques mois",
+          "entradilla": "Née avec une insuffisance respiratoire très grave, une petite fille de moins de six mois a subi une double transplantation pulmonaire à Madrid (Espagne). Une opération exceptionnelle qui constitue une première mondiale.",
+          "enlace": "https://www.ouest-france.fr/sante/une-premiere-mondiale-un-hopital-espagnol-realise-une-double-transplantation-pulmonaire-sur-un-bebe-de-quelques-mois-8749dd70-fee9-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         }
       ],
       "analisis": {
-        "resumen": "- El deporte ocupa buena parte de la portada: victorias del Mónaco y el Marsella, sorteo del Europeo sub-21 y actualidad de Ferrari y Émilien Jacquelin.\n- En sucesos judiciales, un conductor de autobús ha sido condenado por acoso sexual y un hombre a cadena perpetua por asesinar a su exmujer.\n- Gérard Depardieu se encuentra en Tigné tras la decisión judicial de remitirlo a un tribunal criminal.\n- Un reportaje recuerda cómo Scatman John convirtió su tartamudez en parte de su éxito musical.\n- Creadores de contenido se burlan en redes de la inteligencia artificial utilizada en procesos de selección de personal.",
-        "populismo": 20,
-        "motivo_populismo": "Expresiones como «hasta el final del suspense», «hacerles perder los papeles» o «un efecto hiperdestructivo» aportan dramatismo, pero no aparece una apelación al pueblo contra las élites.",
-        "sesgo": "La selección favorece claramente el deporte, junto con sucesos judiciales y noticias de personajes conocidos. La redacción combina información factual con un enfoque humano y, en algunos titulares, llamativo."
+        "resumen": "- **Tensión Finlandia-Rusia:** Finlandia sospecha que un avión militar ruso violó su espacio aéreo el 25 de diciembre. Además, su presidente afirma que el artefacto abatido el miércoles era «probablemente» un misil de crucero ruso con explosivos; la OTAN y la UE apoyan al país.\n- **Sucesos:** El sospechoso de defenestrar a dos gemelas de tres meses en Pantin (una ha muerto) niega los hechos y pasará ante un juez. En Perú, la avalancha de lodo deja ya 73 muertos.\n- **Rescates y altercados:** El judoka Dayyan Boulemtafes y su hermano salvan a dos esquiadores tras una avalancha en Saboya. Teddy Riner separa a dos hombres en una pelea en Saint-Ouen.\n- **Deporte y famosos:** Los Spurs de Wembanyama ganan a los Knicks, Jake Paul deja entrever que no se retirará y Serena Williams prepara un agente de inteligencia artificial.\n- **Salud:** Un hospital de Madrid realiza un doble trasplante pulmonar a un bebé de pocos meses, presentado como primicia mundial.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo y atribuye las afirmaciones («soupçonne», «probablement», el parquet), sin contraponer pueblo y élites ni descalificar, aunque hay toques de emoción y gancho como «sauvetage miracle», «On a directement trouvé la tête» o «Les réseaux sociaux s’enflamment».",
+        "sesgo": "No se aprecia un sesgo político claro; la selección mezcla actualidad internacional, sucesos, deporte y famosos, con cierta inclinación al interés humano y a los titulares que despiertan curiosidad. En el caso finlandés, las reacciones recogidas son las de Finlandia, la OTAN y la UE, sin que figure una versión rusa en el texto proporcionado."
       }
     }
   ]
