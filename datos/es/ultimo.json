@@ -1,39 +1,39 @@
 {
   "pais": "España",
-  "fecha": "2026-11-26",
+  "fecha": "2026-12-25",
   "turno": 14,
-  "generado": "26/11/2026 21:54",
-  "modelo": "gpt-6.1-terra",
+  "generado": "25/12/2026 22:58",
+  "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Las elecciones generales del 29-N dominan las portadas, especialmente el debate a cuatro, las propuestas de los partidos y el voto útil. También se repiten la llegada de Hernández de Cos al BCE, la clasificación de España para semifinales de la Copa Davis y el respaldo de RTVE a Silvia Intxaurrondo. Solo El Mundo destaca el naufragio de un buque frente a Ibiza.",
-    "crispacion": 72,
-    "motivo_crispacion": "La campaña electoral concentra buena parte de la tensión, con un debate entre candidatos y titulares que reflejan críticas entre partidos y bloques. Público recoge acusaciones sobre especulación inmobiliaria y una supuesta guerra judicial, mientras OKdiario informa de insultos a Sánchez a su llegada al debate. También generan controversia los expedientes electorales a Intxaurrondo y Ayuso, así como las investigaciones sobre posibles irregularidades en Navarra. Noticias deportivas, culturales y de salud aportan un contrapunto menos conflictivo."
+    "temas": "Lo más repetido es el discurso de Navidad de Felipe VI y las reacciones de los partidos (El País, El Mundo, Público y, de forma indirecta, OKdiario). También coinciden el mensaje del Papa sobre Gaza, Ucrania y Sudán (El País, El Mundo), el misil en Finlandia (El Mundo, ABC) y la huelga docente en Madrid (El País, Público). Solo OKdiario destaca la renuncia de la gestora del PSOE a renovar ahora el Tribunal Constitucional.",
+    "crispacion": 52,
+    "motivo_crispacion": "La tensión gira en torno al discurso del Rey: las izquierdas le reprochan equidistancia, el PSOE recibe críticas de El Mundo por eludir responsabilidades y Puigdemont llama a «confrontar». Se suman el pulso entre Ayuso y los profesores en huelga, el paro de repartidores, los desahucios y la alerta en Finlandia por un misil ruso. Compensan el ambiente navideño y las abundantes noticias de cultura, deporte, recetas y estilo de vida, sobre todo en ABC y OKdiario."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Ante el debate electoral, yo no quiero medir la política por la soltura de los candidatos, sino por los intereses de clase que defienden. La propuesta de Vox de recortar 112.000 millones del gasto público plantea una pregunta elemental: ¿quién pagaría el precio? Cuando se debilitan los servicios públicos, quienes viven de su trabajo pierden derechos y quedan más expuestos al negocio privado.\n\nLa crisis de la vivienda muestra también que dejar una necesidad básica en manos de la especulación no garantiza hogares asequibles. Yo defiendo ampliar la vivienda pública y la propiedad colectiva, con gestión democrática, para que el techo no dependa de la rentabilidad del gran capital. El voto importa, pero también la organización cotidiana de la clase trabajadora: ningún derecho social se sostiene sin fuerza colectiva que lo defienda."
+      "texto": "Nochebuena de llamamientos a la concordia. Felipe VI pide superar la división, pero España no está dividida por falta de buenos modales, sino por intereses opuestos. Cientos de familias pasan estas fiestas bajo la amenaza del desahucio, sin saber dónde empezarán el año. ¿Con quién deben abrazarse? ¿Con quien las echa? La concordia sin vivienda garantizada es pedir paciencia a los de abajo.\n\nLa noticia del día está en otra parte: los *riders* en huelga contra las grandes plataformas y el profesorado madrileño, al que la Comunidad exige poner las notas antes del 12 de enero en pleno conflicto. Uno de los repartidores apoya la protesta, pero necesita trabajar para llegar a fin de mes. Ahí está la lucha de clases, sin adornos. Por eso hacen falta caja de resistencia, sindicato y solidaridad. Los derechos no caen por la chimenea: se conquistan organizados."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Veo cómo el debate electoral y los cálculos del voto útil reducen la política a elegir quién gobernará en nuestro nombre. No desprecio a quienes votan para frenar una amenaza concreta, pero desconfío de la promesa de que cambiar a los dirigentes baste para cambiar una estructura que concentra el poder. La libertad no debería limitarse a depositar una papeleta cada cierto tiempo.\n\nLa propuesta de Vox de recortar el gasto público tampoco me parece una alternativa emancipadora: reducir el Estado sin cuestionar el poder económico puede dejar a más personas a merced de quienes poseen los recursos. Yo defiendo otra salida: organizar desde abajo la vivienda, los cuidados y el trabajo, mediante asociaciones libres, apoyo mutuo y decisiones tomadas por quienes se ven afectados. La autogestión no garantiza por sí sola la igualdad, pero permite disputar las jerarquías en lugar de pedirles permiso."
+      "texto": "El Rey pide abrazos y concordia; el PP aplaude, el PSOE cierra filas con matices y buena parte de la izquierda reprocha la equidistancia. Todos discuten qué debió decir un jefe de Estado al que nadie elige. A mí me sobra el púlpito. La concordia predicada desde arriba suele significar: discutid, pero no toquéis nada.\n\nMientras, el país real va por otro lado. Hay familias que no saben dónde empezarán el año por un desahucio, riders en huelga en plena Navidad y profesores de Madrid en huelga a quienes se ordena poner las notas. Ahí está la división que importa: entre quien manda y quien obedece.\n\nNo espero que la cosan unas Cortes nuevas. Espero más de la asamblea de claustro, de la caja de resistencia y del vecino que acude a parar un desahucio. Eso sí es un abrazo: apoyo mutuo, sin permiso y sin trono."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Ante el debate electoral, yo espero menos competición de consignas y más respuestas sobre cuánto poder y dinero deben quedar en manos de los ciudadanos. Defiendo impuestos bajos y un Estado limitado porque trabajar, emprender y ahorrar deberían ampliar nuestra libertad, no convertirnos en dependientes de decisiones políticas.\n\nLa propuesta de Vox de recortar gasto merece examinarse con rigor: no basta con anunciar una cifra, hay que explicar qué partidas se eliminarían y cómo se protegerían las funciones esenciales del Estado. También discrepo de la idea de hacerles la vida imposible a los inversores inmobiliarios. Para aliviar el problema de la vivienda, prefiero reglas estables y menos trabas para construir: ahuyentar capital no crea hogares. La libertad económica exige responsabilidad personal, competencia y un Gobierno que rinda cuentas."
+      "texto": "Me quedo con un repartidor que, en el primer día de huelga de *riders*, resume más sensatez que muchos discursos: «Estoy de acuerdo con todo, pero necesito trabajar». Protestar es un derecho; decidir no hacerlo, también. Quien regule su oficio debería escucharle, porque cada protección que encarece contratar puede acabar pagándola quien más necesita el empleo.\n\nEl Rey pide concordia, y hace bien. Pero convivir no exige pensar igual, sino aceptar límites al poder, sea quien sea el que gobierne.\n\nY ante una Navidad con amenazas de desahucio, celebro que vuelva a contemplarse una deducción por alquiler, aún pendiente de aprobación: el dinero está mejor en el bolsillo de quien lo gana. Aunque no basta. Sin más vivienda, seguiremos compitiendo por los mismos pisos. Hay que liberar suelo, agilizar licencias y dar seguridad al propietario. La compasión también se mide en casas construidas."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Espero que el debate electoral sirva para algo más que repartir consignas y calcular bloques. Yo quiero saber quién está dispuesto a defender la soberanía de España, controlar estrictamente sus fronteras y exigir que la inmigración se ajuste a nuestras leyes y a nuestra capacidad de acogida. La información sobre la protección española al jefe de los servicios secretos marroquíes merece explicaciones claras: la cooperación con Marruecos no puede estar por encima de los intereses nacionales.\n\nTambién desconfío de quienes prometen gestionar mejor el dinero público sin afrontar el despilfarro. La investigación sobre las obras del túnel de Belate debe esclarecerse sin privilegios ni condenas anticipadas.\n\nFrente a la política convertida en espectáculo, defiendo instituciones independientes, seguridad y respeto a nuestras tradiciones y familias. El voto no debería decidirlo un modelo de encuestas, sino la conciencia de cada español."
+      "texto": "Hoy el PP y el PSOE cierran filas con el discurso del Rey, y eso ya dice mucho. Se pide un debate migratorio «con profundidad y sosiego». De acuerdo, pero que sea un debate de verdad, con todas las opciones sobre la mesa, incluida la remigración que algunos despachan como espantajo. La concordia no puede consistir en que media España calle. Si hay enfado, habrá que preguntarse quién lleva años sin escuchar. Las fronteras no se gobiernan con abrazos: se gobiernan con ley, y decidir quién entra es el núcleo de la soberanía. También evitar muertes en el mar exige cortar de raíz las travesías. Mientras, hay familias que no saben dónde empezarán el año por un desahucio, y Finlandia denuncia un misil, muy probablemente ruso, en su cielo. Una nación seria protege primero su casa, su frontera y a los suyos."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Espero que el debate a cuatro sirva para algo más que medir quién domina el plató. Quiero escuchar propuestas comparables, sus costes y las alianzas posibles para llevarlas a cabo. Las encuestas ayudan a entender el escenario, pero no sustituyen al juicio de los votantes ni convierten una mayoría probable en un resultado seguro.\n\nMe preocupa la propuesta de Vox de recortar 112.000 millones de gasto público: antes de presentar una cifra así como moderada, hay que explicar qué servicios o prestaciones desaparecerían y quién asumiría el coste. Creo en un sector privado dinámico, pero también en una protección social sostenible. Para conseguir ambas cosas prefiero reformas graduales, evaluación rigurosa y acuerdos amplios. Y ante los expedientes electorales y las investigaciones judiciales, defiendo el mismo principio para todos: respeto a las instituciones, garantías y escrutinio sin condenas anticipadas."
+      "texto": "Me quedo con el mensaje del Rey y con su advertencia sobre dejar a los jóvenes un «país enfadado y dividido». Algunos lo tachan de equidistante. Entiendo la inquietud ante ideas como la remigración, que deben rebatirse sin titubeos, pero pedir concordia y un debate migratorio sosegado no obliga a dar por buenas todas las posturas. Obliga a discutirlas con datos, con la ley en la mano y sin olvidar a quienes mueren intentando llegar.\n\nLa prueba para PP y PSOE empieza ahora. Adherirse a un discurso sale gratis; pactar cuesta. La renovación del Tribunal Constitucional, que según OKdiario la gestora socialista deja para el próximo líder, sería un buen lugar para demostrarlo. Las instituciones no deberían esperar a los calendarios internos de ningún partido. Y vivienda, inmigración o educación piden acuerdos que sobrevivan a una legislatura. Es menos vistoso que un zasca, pero así avanza un país."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://elpais.com",
       "noticias": [
         {
-          "titulo": "Comparador de los programas electorales para las elecciones generales del 29-N",
-          "entradilla": "Conozca las principales propuestas electorales del PP, PSOE, Vox y Frente Amplio de cara a la próxima legislatura",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-25/comparador-de-los-programas-electorales-para-las-elecciones-generales-del-29-n.html"
+          "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
+          "entradilla": "Los socialistas se adhieren a las “reflexiones bienintencionadas” de Felipe VI, pero recuerdan también a los migrantes fallecidos “intentando llegar a nuestras costas” y a las víctimas de la violencia de género. Las izquierdas cargan contra la “falsa equidistancia” del monarca",
+          "enlace": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html"
         },
         {
-          "titulo": "Voto útil con todas las encuestas: Las opciones de izquierda y derecha en cada provincia",
-          "entradilla": "El modelo de EL PAÍS dice que hay 40 escaños en el aire. Consulta a qué partido le sirve más tu voto",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-21/se-ha-movido-el-voto-util-las-opciones-de-izquierda-y-derecha-en-cada-provincia-con-las-ultimas-encuestas.html"
+          "titulo": "Espíritu de equipo",
+          "entradilla": "Felipe VI alerta del peligro de que los jóvenes hereden un “país enfadado y dividido” y llama a la unidad para vencer los desafíos",
+          "enlace": "https://elpais.com/opinion/2026-12-24/espiritu-de-equipo.html"
         },
         {
-          "titulo": "Lea todas las entrevistas a los candidatos a las elecciones del 29-N",
-          "entradilla": "EL PAÍS conversa con los aspirantes de cada partido a lo largo de la campaña",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-20/lea-todas-las-entrevistas-a-los-candidatos-a-las-elecciones-del-29-n.html"
+          "titulo": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+          "entradilla": "Felipe VI pide un debate migratorio “con profundidad y sosiego” y “respeto y concordia” en la legislatura que acaba de arrancar",
+          "enlace": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
         },
         {
-          "titulo": "Debate electoral 29-N a cuatro, en directo | Los candidatos llegan al plató y preparan los últimos detalles para el debate a cuatro",
-          "entradilla": "Los candidatos de PSOE, PP, VOX y Frente Amplio se enfrentan en un encuentro organizado por la Academia de Televisión",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-26/debate-electoral-29-n-a-cuatro-entre-sanchez-feijoo-abascal-y-colau-en-directo.html"
+          "titulo": "De pie, en movimiento y en una sala cargada de historia: la apuesta de La Zarzuela para renovarse",
+          "entradilla": "La Casa del Rey elige diferentes planos para dinamizar un tradicional mensaje y conectar con las generaciones más jóvenes",
+          "enlace": "https://elpais.com/espana/2026-12-24/de-pie-en-movimiento-y-en-una-sala-cargada-de-historia-la-apuesta-de-la-zarzuela-para-renovarse.html"
         },
         {
-          "titulo": "Sánchez, Feijóo, Abascal y Colau afrontan un debate clave para la definición de los dos bloques ante el 29-N",
-          "entradilla": "La cita a cuatro tendrá la novedad de la presencia del líder del PP tras su ausencia en 2023",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-26/sanchez-feijoo-abascal-y-colau-afrontan-un-debate-clave-para-la-definicion-de-los-dos-bloques-ante-el-29-n.html"
+          "titulo": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+          "entradilla": "El Papa llama a “despertar” de las conciencias en su mensaje de Navidad y reivindica “el poder del derecho y no el derecho de la fuerza”",
+          "enlace": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html"
         },
         {
-          "titulo": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
-          "entradilla": "Nuestro modelo ve probable un gobierno de PP y Vox. Pero no está garantizado: el PSOE tiene la tendencia a favor y la derecha se queda corta una de cada seis veces",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html"
+          "titulo": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero",
+          "entradilla": "Un nuevo requerimiento, al que ha tenido acceso EL PAÍS, llegó a los centros educativos el martes para que sus profesores, sobre todo de Segundo de Bachillerato, evalúen a sus alumnos: “Es obligarme a trabajar”",
+          "enlace": "https://elpais.com/espana/madrid/2026-12-25/nuevo-jarro-de-agua-fria-para-los-profesores-en-huelga-de-madrid-ayuso-les-obliga-a-poner-las-notas-antes-del-12-de-enero.html"
         },
         {
-          "titulo": "¿Por qué las elecciones no están del todo decididas?",
-          "entradilla": "Nuevo episodio del pódcast ‘Entre datos’, donde Kiko Llaneras repasa todas las encuestas, explica su predicción y dice qué cifra mirar el domingo para saber pronto qué pasará",
-          "enlace": "https://elpais.com/podcasts/2026-11-26/por-que-las-elecciones-no-estan-del-todo-decididas.html"
+          "titulo": "Así funcionan las jerarquías invisibles dentro de los grupos de amigos",
+          "entradilla": "Compañeros, pero no iguales: están los que aglutinan, los emocionalmente dependientes, los que proponen o los que aportan mayor capital social. No todos ocupamos el mismo lugar dentro de estas estructuras informales",
+          "enlace": "https://elpais.com/estilo-de-vida/2026-12-25/asi-funcionan-las-jerarquias-invisibles-dentro-de-los-grupos-de-amigos.html"
         },
         {
-          "titulo": "Un juez en activo entra en “campaña” con un vídeo en redes contra el Gobierno, el PSOE y la periodista Silvia Intxaurrondo",
-          "entradilla": "El magistrado Ruiz de Lara, al que el Consejo ya abrió un expediente que acabó archivado, comparte una grabación con mofas e insultos a ministros y altos cargos",
-          "enlace": "https://elpais.com/espana/2026-11-26/un-juez-en-activo-entra-en-campana-con-un-video-en-redes-contra-el-gobierno-el-psoe-y-la-periodista-silvia-intxaurrondo.html"
+          "titulo": "Sangría en Nochebuena: Las plataformas confirman 16 series canceladas en una sola noche",
+          "entradilla": "Apple TV, Netflix o Amazon Prime Video resuelven el futuro de varias producciones cuyo destino no era muy halagüeño y que ahora quedarán a medias",
+          "enlace": "https://elpais.com/television/series/2026-12-25/las-plataformas-confirman-16-series-canceladas-en-una-sola-noche.html"
         },
         {
-          "titulo": "El Consejo de Administración de RTVE respalda a Silvia Intxaurrondo ante el expediente abierto por la Junta Electoral",
-          "entradilla": "En un comunicado apunta que la decisión “atenta contra la esencia” del periodismo y anuncia que le prestará “toda la asistencia y defensa jurídica necesaria”",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-26/el-consejo-de-administracion-de-rtve-respalda-a-silvia-intxaurrondo-ante-el-expediente-abierto-por-la-junta-electoral.html"
+          "titulo": "Estibaliz Díaz, experta en anguilas: “No me comería una cazuela de angulas, hago caso a la ciencia”",
+          "entradilla": "Dirige el grupo que asesora a la Unión Europea sobre los niveles de pesca de esta especie, en peligro crítico de extinción, para que las capturas sean sostenibles. En Navidad, el kilo llega a pagarse a 1.700 euros",
+          "enlace": "https://elpais.com/clima-y-medio-ambiente/2026-12-25/estibaliz-diaz-experta-en-anguilas-no-me-comeria-una-cazuela-de-angulas-hago-caso-a-la-ciencia.html"
         },
         {
-          "titulo": "José Bono, a Felipe González: “Hemos perdido un voto, pero ganamos miles”",
-          "entradilla": "El exministro destaca que las críticas del expresidente, como las de Aznar, han movilizado a la izquierda; advierte al Rey sobre “errores graves” y asegura que el sucesor de Sánchez “está estudiando bachillerato”",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-26/jose-bono-a-felipe-gonzalez-hemos-perdido-un-voto-pero-ganamos-miles.html"
+          "titulo": "El piso de 80 metros con vistas a la bahía de Santander que aprovecha un edificio anodino y demonizado",
+          "entradilla": "El estudio GFA2 ha reformado una vivienda en un bloque de Pedreña (Cantabria) que genera discordia por su silueta tosca. Por dentro todo es luz, delicadeza y espacios abiertos",
+          "enlace": "https://elpais.com/icon-design/2026-12-25/el-piso-de-80-metros-con-vistas-a-la-bahia-de-santander-que-aprovecha-un-edificio-anodino-y-demonizado.html"
         },
         {
-          "titulo": "Vox propone un recorte del gasto público de las dimensiones de la motosierra de Milei",
-          "entradilla": "“Con un recorte moderado se eliminarían 112.000 millones”, asegura su portavoz económico, José María Figaredo",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-26/vox-propone-un-recorte-del-gasto-publico-de-las-dimensiones-de-la-motosierra-de-milei.html"
+          "titulo": "Hallado un asentamiento romano fortificado en una sierra de Granada",
+          "entradilla": "El recinto amurallado estuvo habitado entre los siglos V y X hasta que Abderramán II desplazó su población a la alcazaba de Huéscar",
+          "enlace": "https://elpais.com/cultura/2026-12-25/hallado-un-asentamiento-romano-fortificado-en-una-sierra-de-granada.html"
         },
         {
-          "titulo": "La Junta Electoral abre un expediente a Ayuso por un vídeo contra Sánchez tras el desalojo de la Puerta del Sol",
-          "entradilla": "El órgano electoral revoca la decisión de la Junta Provincial y resuelve que la presidenta, que responsabilizó al presidente de supuestos “actos violentos” de los acampados, pudo vulnerar la LOREG",
-          "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-26/la-junta-electoral-abre-un-expediente-a-ayuso-por-un-video-contra-sanchez-tras-el-desalojo-de-la-puerta-del-sol.html"
+          "titulo": "El prodigio secreto",
+          "entradilla": "La natividad puede suceder ahora, en el mismo presente convulso de los titulares y los noticiarios, por ejemplo en Gaza",
+          "enlace": "https://elpais.com/opinion/2026-12-25/el-prodigio-secreto.html"
         }
       ],
       "analisis": {
-        "resumen": "- La portada se centra en las elecciones del 29-N, con un comparador de programas y entrevistas a los candidatos.\n- El debate a cuatro reúne a Sánchez, Feijóo, Abascal y Colau.\n- Las encuestas analizan el voto útil, los escaños indecisos y las posibles mayorías.\n- Un juez difunde un vídeo contra el Gobierno y Silvia Intxaurrondo; RTVE respalda a la periodista ante un expediente electoral.\n- La portada recoge declaraciones de José Bono, la propuesta de recorte de Vox y el expediente electoral abierto a Ayuso.",
-        "populismo": 25,
-        "motivo_populismo": "Predomina un tono informativo, aunque expresiones como «motosierra de Milei», «debate clave» y «contra el Gobierno» aportan dramatización y un enfoque de confrontación.",
-        "sesgo": "La selección prioriza la campaña y la competencia entre bloques, y presta atención crítica a actuaciones de Vox, Ayuso y un juez contrario al Gobierno. También destaca el respaldo de RTVE a Silvia Intxaurrondo; esto muestra un enfoque editorial, aunque no basta por sí solo para determinar una afiliación política."
+        "resumen": "- **Mensaje de Navidad del Rey:** Felipe VI alerta de un país \"enfadado y dividido\", llama a la unidad y pide un debate migratorio sosegado; la portada recoge también la nueva puesta en escena de La Zarzuela.\n- **Reacciones políticas:** PP y PSOE coinciden en respaldar el discurso, con matices socialistas sobre migrantes fallecidos y violencia de género; las izquierdas critican su \"falsa equidistancia\".\n- **Mensaje del Papa:** León XIV denuncia las violaciones del derecho humanitario y el sufrimiento infantil en Ucrania, Gaza y Sudán, y una pieza de tono reflexivo vincula la natividad con Gaza.\n- **Huelga docente en Madrid:** el Gobierno de Ayuso exige a los profesores en huelga poner las notas antes del 12 de enero.\n- **Sociedad y cultura:** jerarquías en los grupos de amigos, 16 series canceladas, la pesca de angulas, una vivienda reformada en Cantabria y un asentamiento romano hallado en Granada.",
+        "populismo": 12,
+        "motivo_populismo": "Predomina un tono informativo y sobrio, con apenas algunas expresiones llamativas como \"Sangría en Nochebuena\" (sobre series canceladas), \"Nuevo jarro de agua fría\" o \"cargan contra\", sin apelaciones al pueblo frente a las élites ni descalificaciones propias del medio.",
+        "sesgo": "Se aprecia un leve enfoque progresista en la selección y redacción: se destacan los matices del PSOE y las críticas de las izquierdas al Rey, y el conflicto docente se presenta como una imposición (\"Ayuso les obliga\"), con la queja de un profesorado afectado y sin que el texto recoja la versión del Gobierno regional. La cobertura del discurso real es, en general, descriptiva."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.elmundo.es",
       "noticias": [
         {
-          "titulo": "¿A qué partido político voto este 29-N?",
-          "entradilla": "Haga el cuestionario que EL MUNDO ha elaborado a partir de las propuestas de PP, PSOE, Vox y Frente Amplio sobre los principales asuntos del debate público español y descubra qué partido se aproxima más a sus ideas Leer",
-          "enlace": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/25/6b043899e85ecee5408b4597.html"
+          "titulo": "El PSOE elude su responsabilidad ante el diagnóstico de Felipe VI",
+          "entradilla": "Los miembros del Ejecutivo saliente no se pronuncian, salvo la ministra de Igualdad, que critica al Rey en redes. Vox rompe de forma testimonial dos años de silencio sin recoger los llamamientos Leer",
+          "enlace": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html"
         },
         {
-          "titulo": "Feijóo, Sánchez, Abascal y Colau: cuatro formas de conquistarte",
-          "entradilla": "¿Qué hace que un candidato consiga conectar con el votante? La política no consiste solo en convencer con argumentos Leer",
-          "enlace": "https://www.elmundo.es/podcasts/el-mundo-al-dia/2026/11/26/6b071f27fc6c839c3e8b45cb.html"
+          "titulo": "El Rey, un Pepito Grillo cargado de sensatez",
+          "entradilla": "Ni sobra la invitación del Rey al \"abrazo\" entre españoles y a bajar el diapasón entre tanta crispación en la nueva legislatura, ni podía no mojarse ante espantajos como la remigración Leer",
+          "enlace": "https://www.elmundo.es/espana/2026/12/24/6b2d389b21efa05c4b8b45b2.html"
         },
         {
-          "titulo": "Hernández de Cos será el próximo presidente del BCE y consigue el cargo europeo de mayor poder en la historia de España",
-          "entradilla": "Todos los países, incluido Países Bajos, ha confirmado su apoyo al ex gobernador del Banco de España. Su nombramiento definitivo será en diciembre y accederá al cargo en febrero Leer",
-          "enlace": "https://www.elmundo.es/economia/2026/11/26/6b083332fdddff741f8b4595.html"
+          "titulo": "Las navidades de la Familia Real: entre Zarzuela y Abu Dabi",
+          "entradilla": "Los Borbón Ortiz mantienen la tradición de cenar con Doña Sofía Leer",
+          "enlace": "https://www.elmundo.es/espana/2026/12/25/6b2eaf3ce9cf4a80368b456f.html"
         },
         {
-          "titulo": "La nueva España de Jódar y Mérida se clasifica para las semifinales de la Copa Davis por la vía rápida",
-          "entradilla": "Los dos superan los nervios de su estreno en unas Finales y derrotan a Austria (2-0) sin necesidad de que juegue Alcaraz. Gran Bretaña, que sorprendió a la Alemania de Zverev, será el próximo rival. Leer",
-          "enlace": "https://www.elmundo.es/deportes/tenis/2026/11/26/6b086d64fdddff7c108b45c8.html"
+          "titulo": "Las casas a las que no llega Papá Noel y ya esperan a los Reyes Magos: \"Hemos decidido no participar de la mentira\"",
+          "entradilla": "Aunque la decisión de regalar en Navidad crece, aún hay familias españolas que se niegan a celebrar Papa Noel y mantienen la tradición del 6 de enero Leer",
+          "enlace": "https://www.elmundo.es/papel/historias/2026/12/25/6b2e46befdddff771e8b4584.html"
         },
         {
-          "titulo": "El buque naufragó ante las costas de Ibiza por una entrada masiva de agua en los tanques de lastre, no hay vertido y se estudia remolcarlo a un puerto seguro",
-          "entradilla": "La mancha oleosa de 2,6 millas divisada esta mañana se ha degradado y ha desaparecido, según confirmó la capitana marítima Elena Delgado. Leer",
-          "enlace": "https://www.elmundo.es/comunidad-valenciana/2026/11/26/6b087ae8e4d4d8cb118b45c5.html"
+          "titulo": "Finlandia convoca al embajador ruso tras la \"grave violación de su espacio aéreo\" y apunta a que el objeto derribado el miércoles  era un misil  con explosivos",
+          "entradilla": "El presidente Stubb considera \"muy probable\" el origen ruso del proyectil, que llevaba explosivos, aunque descarta por ahora indicios de un ataque deliberado Leer",
+          "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html"
         },
         {
-          "titulo": "Un armador turco, una ruta \"habitual\" y una diferencia crucial con el Prestige: todas las claves del Med Emre, el barco volcado cerca de Ibiza",
-          "entradilla": "La embarcación transportaba 7.000 toneladas de combustible marítimo desde la refinería de San Roque (Algeciras) con destino al Puerto de Barcelona. Todo apunta a una vía de agua que desetabilizó la nave hasta invertirla Leer",
-          "enlace": "https://www.elmundo.es/economia/empresas/2026/11/26/6b082435e85ecede028b4582.html"
+          "titulo": "Primer día de huelga nacional de 'riders' en Navidad: \"Estoy de acuerdo con todo, pero necesito trabajar para poder tener mi sueldo asegurado a fin de mes\"",
+          "entradilla": "Según CCOO, afecta a más de 45.000 trabajadores en toda España y se dirige contra las principales plataformas del mercado digital, como Glovo, Just Eat y Uber Eats Leer",
+          "enlace": "https://www.elmundo.es/economia/2026/12/25/6b2e83fbe85ece53778b458a.html"
         },
         {
-          "titulo": "La UCO detecta \"posibles delitos\" en la mayor obra de Navarra en décadas, que Chivite encargó al socio de Cerdán por 70 millones",
-          "entradilla": "La Guardia Civil comunica al juez Ismael Moreno que ve irregularidades en la adjudicación y desarrollo de las obras del túnel de Belate, e incluso sospecha que el informe de la Cámara de Comptos de Navarra se amañó para disimularlas Leer",
-          "enlace": "https://www.elmundo.es/espana/2026/11/26/6b080638fdddff29568b4579.html"
+          "titulo": "Nina Schick, fanática aceleracionista de la IA: \"Hemos industrializado la inteligencia y 2027 será el último año normal de la humanidad\"",
+          "entradilla": "Sostiene que la IA ya se fabrica y se distribuye igual que la electricidad, que la UE se ha quedado fuera de la pelea y que, si quiere pintar algo, tiene que empezar por cambiar su política energética Leer",
+          "enlace": "https://www.elmundo.es/papel/el-mundo-que-viene/2026/12/25/6b257769e4d4d803738b458b.html"
         },
         {
-          "titulo": "La presidenta del Poder Judicial llama al ministro Marlaska por la retirada de la escolta permanente a la juez Biedma",
-          "entradilla": "La instructora, amenazada por las cloacas de Ferraz, ha visto reducida su protección policial. Leer",
-          "enlace": "https://www.elmundo.es/espana/2026/11/26/6b082497fc6c83625b8b457d.html"
+          "titulo": "Puigdemont llama al \"espíritu combativo\" de Macià y pide \"confrontar\" y \"plantar cara a los herederos de los duques de Alba\" en el Congreso",
+          "entradilla": "El líder de ERC, Oriol Junqueras, acusa a Cayetana Álvarez de Toledo de tener una \"obsesión\" contra el catalán Leer",
+          "enlace": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html"
         },
         {
-          "titulo": "El cáncer de pulmón crece en mujeres: ellas ya padecen casi un 30% de los tumores",
-          "entradilla": "Este tipo de tumor es el que más muertes causa en mujeres en España, según los datos del Grupo Español de Cáncer de Pulmón Leer",
-          "enlace": "https://www.elmundo.es/salud/2026/11/26/6b082650fdddffde708b45a3.html"
+          "titulo": "El Papa denuncia en la bendición 'Urbi et Orbi' el sufrimiento de los niños de Gaza, Ucrania y Sudán",
+          "entradilla": "En su mensaje ante miles de fieles presentes en la Plaza de San Pedro, atribuyó al \"sueño de la razón y de la responsabilidad\" las tantas tragedias que afligen al mundo. Leer",
+          "enlace": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html"
         },
         {
-          "titulo": "El forense confirma la presencia de restos biológicos del cirujano acusado de violar a una paciente sedada en Murcia",
-          "entradilla": "El Instituto Nacional de Toxicología atribuye al médico los restos de semen hallados en los genitales de la mujer, mientras un nuevo análisis policial confirma la coincidencia genética Leer",
-          "enlace": "https://www.elmundo.es/murcia/2026/11/26/6b087067e85ece933c8b4590.html"
+          "titulo": "Todo lo que subirá en 2027: alimentos, logística, hipotecas, SMI, telefonía...",
+          "entradilla": "El próximo año arrastra el 'shock' de los precios energéticos y el resto de costes seguirán en aumento, aunque a un menor ritmo Leer",
+          "enlace": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/24/6a706817fdddff7f5a8b45a5.html"
         },
         {
-          "titulo": "La picadora de carne de Putin: tres razones que explican la montaña de muertos rusos en Ucrania",
-          "entradilla": "Los registros oficiales de Rosstat, robados por hackers, confirman al menos 490.000 militares rusos muertos y más de mil suicidios, pero con el retraso en las notificaciones, la cifra estará más cercana a los 700.000 fallecidos Leer",
-          "enlace": "https://www.elmundo.es/internacional/2026/11/25/6b07173afc6c83c32c8b4588.html"
+          "titulo": "Violenta Nochebuena \"de mucha actividad\" en Madrid: las agresiones se multiplican por cuatro y los avisos por alcohol crecen un 700%",
+          "entradilla": "El único accidente de tráfico de gravedad se ha producido en Guardarrama Leer",
+          "enlace": "https://www.elmundo.es/madrid/2026/12/25/6b2e52a0fc6c83227d8b457a.html"
         },
         {
-          "titulo": "La carta de despedida del ex jefe Policía De Gennaro, el héroe contra la mafia investigado: \"Un condenado a muerte no puede mentir\"",
-          "entradilla": "Giovanni de Gennaro se suicidó tras conocer que estaba siendo investigado por obstrucción a la Justicia. Unos días antes escribió una carta de ocho páginas: \"Espero que, frente a la avalancha de falsedades, termine prevaleciendo la verdad\" Leer",
-          "enlace": "https://www.elmundo.es/internacional/2026/11/26/6b0891ecfdddffa1368b4597.html"
+          "titulo": "Mi cuidador es un robot: en la residencia japonesa donde las máquinas ayudan a los ancianos",
+          "entradilla": "En un país donde tres de cada 10 habitantes superan los 65 años, una residencia de Tokio utiliza robots, sensores inteligentes y brazos robóticos para hacer frente a la escasez de cuidadores Leer",
+          "enlace": "https://www.elmundo.es/internacional/2026/12/25/6af2eefee9cf4a7e7b8b456f.html"
         }
       ],
       "analisis": {
-        "resumen": "- La portada ofrece un cuestionario electoral y analiza cómo conectan cuatro candidatos con los votantes.\n- Hernández de Cos será el próximo presidente del BCE, según la información publicada.\n- Se destacan posibles irregularidades en una obra de Navarra y la reducción de la escolta de la jueza Biedma.\n- Se informa del naufragio de un buque cerca de Ibiza, sin vertido según las autoridades, y de su carga y ruta.\n- También figuran el aumento del cáncer de pulmón en mujeres, las bajas rusas en Ucrania y la clasificación española en la Copa Davis.",
-        "populismo": 38,
-        "motivo_populismo": "La mayoría de los titulares son informativos, pero expresiones como «las cloacas de Ferraz», «la picadora de carne de Putin» y «montaña de muertos» recurren a la descalificación o a imágenes emocionalmente intensas.",
-        "sesgo": "La selección concede espacio destacado a la política y a asuntos judiciales que afectan a dirigentes o entornos vinculados al PSOE. La expresión «cloacas de Ferraz» introduce un enfoque acusatorio, mientras que otras noticias emplean una redacción más descriptiva."
+        "resumen": "- **Discurso del Rey:** un titular afirma que el PSOE \"elude su responsabilidad\" ante el diagnóstico de Felipe VI, con la ministra de Igualdad criticándolo en redes. Otra pieza elogia al monarca y se informa de la Navidad de la Familia Real.\n- **Política e internacional:** Puigdemont pide \"plantar cara\" en el Congreso y Junqueras critica a Álvarez de Toledo. Finlandia convoca al embajador ruso por un misil con explosivos y el Papa denuncia el sufrimiento de los niños en Gaza, Ucrania y Sudán.\n- **Economía y trabajo:** se anuncian subidas en 2027 (alimentos, hipotecas, SMI, telefonía) y hay huelga de *riders* el día de Navidad.\n- **Sociedad y sucesos:** Nochebuena violenta en Madrid, con más agresiones y avisos por alcohol, y familias que solo celebran los Reyes Magos.\n- **Tecnología:** entrevista sobre el futuro de la IA y reportaje sobre robots cuidadores en Japón.",
+        "populismo": 23,
+        "motivo_populismo": "Predomina un tono informativo, pero hay rasgos valorativos y alarmistas como \"elude su responsabilidad\", \"espantajos como la remigración\", \"Violenta Nochebuena\" o \"Todo lo que subirá en 2027\", además de citas combativas o rotundas ajenas (\"plantar cara a los herederos de los duques de Alba\", \"el último año normal de la humanidad\").",
+        "sesgo": "Se aprecia un enfoque favorable al Rey y crítico con el PSOE y el Gobierno saliente, visible en \"elude su responsabilidad\" y en el elogio \"cargado de sensatez\" (que parece un texto de opinión); este último también descalifica la idea de la \"remigración\" y el titular sobre Vox le reprocha no recoger los llamamientos. El resto de la portada es mayoritariamente informativo y variado."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.abc.es",
       "noticias": [
         {
-          "titulo": "Todo listo para el debate a cuatro: Sánchez, Colau, Feijóo y Abascal ya están en la Academia de la Televisión",
-          "entradilla": "Sigue en directo el debate a cuatro de las elecciones generales del 29N, con las intervenciones de Pedro Sánchez, Feijóo, Abascal y Ada Colau y la última hora del ganador, el resultado y las reacciones hoy.--- Componente galeria-lead arrastrado. Para configurarlo, seleccionar cmp-galeria-lead del de",
-          "enlace": "https://www.abc.es/espana/debate-elecciones-generales-directo-pedro-sanchez-feijoo-20261126201502-di.html"
+          "titulo": "Morante de la Puebla toreará seis tardes en la Real Maestranza de Sevilla en 2027",
+          "entradilla": "Morante de la Puebla encabezará el cartel del Domingo de Resurrección de 2027 en la Real Maestranza de Sevilla y tiene previsto torear un total de seis tardes en el coso del Baratillo durante la próxima temporada, según el acuerdo cerrado entre el diestro y el empresario de Lances de Futuro, José Ma",
+          "enlace": "https://www.abc.es/cultura/toros/sevilla/morante-puebla-torerara-seis-tardes-real-maestranza-20261225194955-nts.html"
         },
         {
-          "titulo": "Interior da una «protección especial» al jefe de los espías de Marruecos desde 2022",
-          "entradilla": "La pregunta ya no es el cuándo sino desde cuándo. El líder de los servicios secretos marroquíes, Abdellatif Hammouchi, no solo recibió una inusual protección por parte de las Fuerzas y Cuerpos de Seguridad del Estado español este verano, en el que 80.000 personas invadieron Ceuta, sino que lleva ben",
-          "enlace": "https://www.abc.es/espana/interior-proteccion-especial-jefe-espias-marruecos-2022-20261127213031-nt.html"
+          "titulo": "Crítica de 'A puerta cerrada' (****): Los círculos del infierno",
+          "entradilla": "Ya he dicho alguna vez que hay que prestar mucha atención a los montajes de Ainhoa Amestoy. 'A puerta cerrada', la obra de Jean Paul Sartre, no es una excepción. Utilizando la traducción que hizo de ella Alfonso Sastre, nos encontramos ante tres individuos que acaban de morir y que son encerrados en",
+          "enlace": "https://www.abc.es/cultura/teatros/critica-puerta-cerrada-circulos-infierno-20261225165627-nt.html"
         },
         {
-          "titulo": "Pedro Sánchez, sobre su infancia: «Yo fui un penalti. Mi madre tenía 18 años y mi padre 20. Se casaron ya embarazada ella»",
-          "entradilla": "Desde que anunciara el adelanto electoral en octubre tras la falta de apoyos para aprobar los decretos Maricarmen, Pedro Sánchez no ha dejado de estar en el foco de la polémica: la crisis de la vivienda, el accidente de tren de Urda , los casos de corrupción en el PSOE y las causas judiciales abiert",
-          "enlace": "https://www.abc.es/gente/pedro-sanchez-sobre-infancia-penalti-madre-anos-20261126161845-nt.html"
+          "titulo": "La venganza de Wembanyama llegó el día de Navidad",
+          "entradilla": "Entre las infinitas luces y adornos navideños de la ciudad de Nueva York, el Madison Square Garden se vistió de gala para acoger una reedición de la última final de la NBA que protagonizaron los Knicks y los San Antonio Spurs y que se llevaron los locales en cinco partidos para conquistar el tercer ",
+          "enlace": "https://www.abc.es/deportes/baloncesto/venganza-wembanyama-llego-dia-navidad-20261225205348-nt.html"
         },
         {
-          "titulo": "The Strokes, Tame Impala, Raye o Faith No More, cabezas de cartel de Mad Cool 2027",
-          "entradilla": "El festival Mad Cool by Zurich ha desvelado el primer avance del cartel de su edición de 2027, que ya cuenta con 71 artistas confirmados. La programación se distribuirá en cuatro jornadas: un Opening Day independiente el miércoles 7 de julio, con entradas propias, y tres jornadas principales los día",
-          "enlace": "https://www.abc.es/cultura/musica/the-strokes-tame-impala-raye-faith-more-20261126212514-nt.html"
-        },
-        {
-          "titulo": "Lista de premios de Lotería Nacional del jueves 26 de noviembre",
-          "entradilla": "Consulta el resultado del sorteo de la Lotería Nacional de hoy, jueves 26 de noviembre de 2026, y la lista oficial de premios.Premios del sorteo de la Lotería Nacional de hoy, jueves 26 de noviembre de 2026 Primer premio (30.000 euros al décimo): 76325. Segundo premio (6.000 euros al décimo): 81897.",
-          "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-jueves-directo-comprobar-resultados-numeros-sorteo-20261126183000-di.html"
-        },
-        {
-          "titulo": "La vida personal de Ada Colau: su separación de Adrià Alemany, sus dos hijos y su nueva relación sentimental",
-          "entradilla": "Ada Colau (Barcelona, 1974) vuelve a estar en el centro de la actualidad política como candidata de Frente Amplio a las elecciones generales del próximo 29 de noviembre. La exalcaldesa de Barcelona, que gobernó la capital catalana entre 2015 y 2023, siempre ha mantenido cierta discreción sobre su vi",
-          "enlace": "https://www.abc.es/espana/cataluna/vida-personal-ada-colau-separacion-adria-alemany-20261126211438-nt.html"
-        },
-        {
-          "titulo": "La vida de Santiago Abascal, más allá de la política: cinco hijos y una moto BMW",
-          "entradilla": "Santiago Abascal tiene en sus manos una oportunidad única para ganarse el apoyo de los electores de cara a las elecciones generales del domingo. Este viernes, 26 de noviembre , se enfrenta a Pedro Sánchez, Alberto Núñez Feijóo y Ada Colau en un debate a cuatro de máxima audiencia. El programa comenz",
-          "enlace": "https://www.abc.es/gente/vida-santiago-abascal-alla-politica-dos-bodas-20261126210751-nt.html"
-        },
-        {
-          "titulo": "Mérida y Jódar llevan a España a semifinales con galones de veteranos",
-          "entradilla": "Da igual dónde vaya o dónde juegue, en cada pista hay unanimidad: Carlos Alcaraz es el ídolo de todos, aunque vista de España y se juegue la competición en Italia. La mayor ovación del día es para el murciano, que sonríe y saluda a la afición mientras se dirige al banquillo, desde donde empieza esta",
-          "enlace": "https://www.abc.es/deportes/tenis/merida-20261126165316-nt.html"
-        },
-        {
-          "titulo": "«La autoridad que concede decir Anatop At»",
+          "titulo": "Cómo hacer un capón relleno al horno",
           "entradilla": "",
-          "enlace": "https://www.abc.es/espana/autoridad-concede-decir-anatop-20261126210156-nt.html"
+          "enlace": "https://www.abc.es/recetasderechupete/capon-relleno-de-navidad/23193/"
         },
         {
-          "titulo": "España recupera su orgullo ante Montenegro",
-          "entradilla": "La selección española, tras perder ante Portugal y Grecia en las últimas ventanas, volvió a la senda de la victoria en su visita a Montenegro, un éxito que aumenta sus probabilidades de estar en el Mundial del año que viene, que se celebrará en Qatar. Aunque los pupilos de Chus Mateo tardaron en ent",
-          "enlace": "https://www.abc.es/deportes/baloncesto/espana-recupera-orgullo-ante-montenegro-20261126204611-nt.html"
-        },
-        {
-          "titulo": "José María Camarero: «¿Habrá más vivienda cuando acabe la legislatura? Las propuestas al problema número uno»",
+          "titulo": "Besugo al horno con patatas, paso a paso",
           "entradilla": "",
-          "enlace": "https://www.abc.es/economia/cuentas-corrientes/vivienda-acabe-legislatura-proponen-partidos-solucionar-gran-20261126023029-nt.html"
+          "enlace": "https://www.abc.es/gastronomia/falsa-rechupete-20240712032340-nt.html"
         },
         {
-          "titulo": "El Consejo de RTVE se lanza a defender a Silvia Intxaurrondo tras el expediente de la Junta Electoral Central",
-          "entradilla": "El Consejo de Administración de RTVE se ha lanzado a defender a su presentadora Silvia Intxaurrondo con un comunicado y ha expresado su «más firme respaldo y solidaridad a nte la apertura de un expediente sancionador a título personal por parte de la Junta Electoral Central (JEC), derivado de su lab",
-          "enlace": "https://www.abc.es/play/television/noticias/consejo-rtve-lanza-defender-silvia-intxaurrondo-tras-20261126124501-nt.html"
+          "titulo": "Navajas gallegas a la plancha con ajo y perejil",
+          "entradilla": "",
+          "enlace": "https://www.abc.es/recetasderechupete/navajas-gallegas-a-la-plancha-con-ajo-y-perejil/6593/"
+        },
+        {
+          "titulo": "Cómo hacer garbanzos con langostinos",
+          "entradilla": "",
+          "enlace": "https://www.abc.es/recetasderechupete/garbanzos-con-langostinos/13575/"
+        },
+        {
+          "titulo": "Muere un atleta olímpico de 28 años por causas desconocidas",
+          "entradilla": "El velocista sudafricano Clarence Munyai, poseedor del récord de su país en los 200 metros y atleta olímpico , murió el jueves a los 28 años, según anunció la Federación Sudafricana de Atletismo (ASA) este viernes en un comunicado. Jean Verster, presidente en funciones de la ASA, lo recordó como «un",
+          "enlace": "https://www.abc.es/deportes/muere-atleta-olimpico-anos-causas-desconocidas-20261225194031-nt.html"
+        },
+        {
+          "titulo": "La fiebre de Harry Potter en los adultos que no recibieron su carta de Hogwarts",
+          "entradilla": "En la puerta de la nevera de Nuria, entre un imán de Peñíscola y la lista de la compra para Navidad, cuelga un folio amarillento con letra de caligrafía y un sello de lacre dibujado con rotulador. Es una carta de admisión al Colegio Hogwarts de Magia y Hechicería, a su nombre. Se la hizo su hermano ",
+          "enlace": "https://www.abc.es/cultura/libros/fiebre-harry-potter-adultos-nunca-recibieron-carta-20261224171313-nt.html"
+        },
+        {
+          "titulo": "Máxima alerta en Finlandia tras la entrada de un misil ruso en su espacio aéreo",
+          "entradilla": "La Navidad no ha sido tranquila en Finlandia. El país nórdico vuelve a estar en alerta, una vez más, tras la incursión en su espacio aéreo de lo que «muy probablemente» sea un misil de crucero ruso Kh-101 «que contenía explosivos». Aunque su presidente, Alexander Stubb, no cree que se trate de un ac",
+          "enlace": "https://www.abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html"
+        },
+        {
+          "titulo": "Llega la nueva serie de 'Harry Potter' a HBO: tiene 8 episodios y adapta la aclamada saga de J. K. Rowling",
+          "entradilla": "Hace unas semanas abrió en pleno corazón de Londres la tienda oficial de Harry Potter más grande del mundo, cuyas colas para entrar acumularon durante días horas de espera. En el West End de la capital británica también cuelga diariamente el cartel de no hay entradas, desde hace una década, una obra",
+          "enlace": "https://www.abc.es/play/series/noticias/llega-hoy-hbo-nueva-serie-harry-potter-20261225070000-nt.html"
+        },
+        {
+          "titulo": "Joan Manuel Serrat, 82 años, sobre su infancia: «En mi niñez vivíamos 15 miembros de la familia en una casa de 50 metros cuadrados. Fue la época más feliz de mi vida»",
+          "entradilla": "A pocos días de cumplir 83 años, Joan Manuel Serrat sigue recordando con especial cariño su infancia en el Poble Sec, el barrio obrero de Barcelona que le vio nacer y crecer. Allí, en plena posguerra y en el seno de una familia humilde, el cantautor catalán vivió algunos de los años más felices de s",
+          "enlace": "https://www.abc.es/espana/cataluna/joan-manuel-serrat-anos-sobre-infancia-ninez-20261225190000-nt.html"
         }
       ],
       "analisis": {
-        "resumen": "- Seguimiento del debate electoral entre Sánchez, Colau, Feijóo y Abascal.\n- Interior ofrece protección especial al jefe de los servicios secretos marroquíes desde 2022.\n- El Consejo de RTVE respalda a Silvia Intxaurrondo tras el expediente de la Junta Electoral Central.\n- La portada aborda la vida personal de varios candidatos y las propuestas sobre vivienda.\n- También incluye noticias de deportes, el festival Mad Cool y la Lotería Nacional.",
-        "populismo": 25,
-        "motivo_populismo": "Predomina un tono informativo, aunque expresiones como «jefe de los espías», «se lanza a defender» y «recupera su orgullo» aportan dramatización o carga emocional.",
-        "sesgo": "La selección da un peso destacado a la campaña electoral y combina información política con aspectos personales de los candidatos. Algunos titulares presentan decisiones institucionales con un enfoque crítico o dramatizado, sin que se aprecie una orientación ideológica inequívoca."
+        "resumen": "- **Alerta en Finlandia:** un misil de crucero, «muy probablemente» un Kh-101 ruso con explosivos, habría entrado en su espacio aéreo.\n- **Deporte:** la NBA reedita en Navidad la final entre Knicks y Spurs con la «venganza» de Wembanyama, y muere a los 28 años el velocista olímpico sudafricano Clarence Munyai.\n- **Cultura y espectáculos:** Morante de la Puebla toreará seis tardes en Sevilla en 2027, se publica la crítica de «A puerta cerrada» y Serrat recuerda su infancia.\n- **Harry Potter:** un reportaje sobre la afición de los adultos y la llegada de la nueva serie de HBO.\n- **Cocina navideña:** recetas de capón, besugo, navajas y garbanzos con langostinos.",
+        "populismo": 8,
+        "motivo_populismo": "El tono es casi siempre informativo o de servicio, con solo algún toque llamativo como «Máxima alerta», «La venganza de Wembanyama» o «causas desconocidas», sin apelaciones al pueblo frente a las élites, descalificaciones ni enfrentamientos de «nosotros contra ellos».",
+        "sesgo": "No se aprecia un sesgo político claro: predominan la cultura, el ocio, la gastronomía y el deporte, con un enfoque ligero y propio de las fechas navideñas, y la única noticia internacional de calado recoge también la cautela del presidente finlandés."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.publico.es",
       "noticias": [
         {
-          "titulo": "Ada Colau: \"Ojalá los fondos buitre abandonen España algún día porque les hagamos la vida imposible\"",
+          "titulo": "\"Por favor, ChatGPT\": la IA resuelve mejor las tareas si le hablas de forma amable (y este es el motivo)",
           "entradilla": "",
-          "enlace": "https://www.publico.es/politica/ojala-fondos-buitre-abandonen-espana-dia-hagamos-vida-imposible.html"
+          "enlace": "https://www.publico.es/sociedad/favor-chatgpt-ia-resuelve-mejor-tareas-le-hablas-forma-amable-motivo.html"
         },
         {
-          "titulo": "\"El PSOE ha sido durante décadas cómplice de la especulación inmobiliaria\"",
+          "titulo": "¿Dónde se moldean las ideas de Vox? De la escuela de la sobrina de Le Pen a los 'think tanks' de Orbán y Trump",
           "entradilla": "",
-          "enlace": "https://www.publico.es/politica/video-ada-colau-ojala-fondos-buitre-abandonen-espana-hagamos-vida-imposible.html"
+          "enlace": "https://www.publico.es/politica/partidos/moldean-ideas-vox-escuela-sobrina-le-pen-think-tanks-orban-trump.html"
         },
         {
-          "titulo": "\"Lo que los poderes económicos no ganan en las urnas quieren ganarlo con guerra judicial\"",
+          "titulo": "Todos los hombres a la vez en todas partes",
           "entradilla": "",
-          "enlace": "https://www.publico.es/politica/video-ada-colau-poderes-economicos-ganan-urnas-quieren-ganarlo-guerra-judicial.html"
+          "enlace": "https://www.publico.es/opinion/columnas/todos-hombres-vez-todas-partes.html"
         },
         {
-          "titulo": "\"Para que haya un gobierno progresista, Marlaska no puede ser ministro\"",
+          "titulo": "Felipe de Borbón olvida sus \"líneas rojas\" frente a los extremismos justo cuando la ultraderecha está a punto de llegar al poder",
           "entradilla": "",
-          "enlace": "https://www.publico.es/politica/video-ada-colau-haya-gobierno-progresista-marlaska-puede-ministro.html"
+          "enlace": "https://www.publico.es/politica/felipe-borbon-olvida-lineas-rojas-frente-extremismos-justo-ultraderecha-punto-llegar-poder.html"
         },
         {
-          "titulo": "Podemos exprime \"hasta el último segundo\" la batalla en las calles y critica su ausencia en los debates",
+          "titulo": "El PP aplaude el discurso navideño de Felipe VI y las izquierdas le reprochan su equidistancia ante la ultraderecha",
           "entradilla": "",
-          "enlace": "https://www.publico.es/politica/podemos-exprime-ultimo-segundo-batalla-calles-critica-ausencia-debates.html"
+          "enlace": "https://www.publico.es/politica/pp-aplaude-discurso-navideno-felipe-vi-izquierdas-le-reprochan-equidistancia-ultraderecha.html"
         },
         {
-          "titulo": "El vídeo que Feijóo no quiere que veas: la verdad sobre su gestión en la Xunta",
+          "titulo": "Un abrazo para los fascistas",
           "entradilla": "",
-          "enlace": "https://www.publico.es/politica/partidos/video-feijoo-quiere-veas-verdad-sobre-gestion-xunta.html"
+          "enlace": "https://www.publico.es/opinion/abrazo-fascistas.html"
         },
         {
-          "titulo": "Hernández de Cos asumirá la presidencia del BCE en febrero y otras cuatro noticias de hoy",
+          "titulo": "El rey prepara el terreno para la venganza de las derechas",
           "entradilla": "",
-          "enlace": "https://www.publico.es/sociedad/ponte-dia-hernandez-cos-asumira-presidencia-bce-febrero-cuatro-noticias-hoy.html"
+          "enlace": "https://www.publico.es/opinion/rey-prepara-terreno-venganza-derechas.html"
         },
         {
-          "titulo": "Los candidatos ultiman los detalles con los asesores antes del debate",
+          "titulo": "El zasca de Gabriel Rufián a Felipe VI a cuenta de la vivienda, en seis palabras y un plano general",
           "entradilla": "",
-          "enlace": "https://www.publico.es/politica/debate-cuatro-elecciones-generales-29n-directo.html"
+          "enlace": "https://www.publico.es/tremending/zasca-gabriel-rufian-felipe-vi-cuenta-vivienda-seis-palabras-plano-general.html"
         },
         {
-          "titulo": "Canguelo del PP en Andalucía",
+          "titulo": "Ayuso destaca las palabras del rey sobre la división entre españoles y los tuiteros la retratan: \"Llamar dictador al presidente no ayuda\"",
           "entradilla": "",
-          "enlace": "https://www.publico.es/opinion/columnas/canguelo-pp-andalucia.html"
+          "enlace": "https://www.publico.es/tremending/ayuso-destaca-palabras-rey-sobre-division-espanoles-tuiteros-retratan-llamar-dictador-anterior-presidente-ayuda.html"
         },
         {
-          "titulo": "Voto útil: ¿para qué y para quién?",
+          "titulo": "Navidades bajo la amenaza del desahucio: cientos de familias no saben dónde empezarán el año",
           "entradilla": "",
-          "enlace": "https://www.publico.es/opinion/columnas/voto-util.html"
+          "enlace": "https://www.publico.es/sociedad/navidades-bajo-amenaza-desahucio-cientos-familias-saben-empezaran-ano.html"
         },
         {
-          "titulo": "Tres motivos para votar al Frente Amplio",
+          "titulo": "Ayuso lleva la IA a las aulas en plena huelga docente: \"Pretenden sustituir al profesorado por máquinas\"",
           "entradilla": "",
-          "enlace": "https://www.publico.es/opinion/columnas/tres-motivos-votar-frente-amplio.html"
+          "enlace": "https://www.publico.es/sociedad/educacion/ayuso-lleva-ia-aulas-plena-huelga-docente-pretenden-sustituir-profesorado-maquinas.html"
         },
         {
-          "titulo": "'Homenaje a Mujeres que han hecho Historia': así ha sido el acto de 'Público' y la Fundación 1º de Mayo",
+          "titulo": "La Comunidad de Madrid recrudece su pulso con los docentes en huelga y les exige poner las notas antes del 12 de enero",
           "entradilla": "",
-          "enlace": "https://www.publico.es/mujer/video-homenaje-mujeres-han-hecho-historia-sigue-directo-acto-publico-fundacion-1o-mayo.html"
+          "enlace": "https://www.publico.es/sociedad/educacion/ayuso-exige-docentes-huelga-madrid-poner-notas-12-enero.html"
         }
       ],
       "analisis": {
-        "resumen": "- Ada Colau critica a los fondos inmobiliarios, al PSOE y a los poderes económicos.\n- Podemos intensifica su campaña y cuestiona su ausencia en los debates.\n- Varias piezas abordan el debate electoral, el voto útil y el Frente Amplio.\n- La portada critica la gestión de Feijóo y al PP en Andalucía.\n- También recoge el nombramiento de Hernández de Cos y un homenaje a mujeres.",
-        "populismo": 68,
-        "motivo_populismo": "Expresiones como «fondos buitre», «guerra judicial» y «canguelo», junto con «la verdad sobre su gestión», emplean lenguaje confrontativo y sensacionalista.",
-        "sesgo": "La selección y redacción muestran un enfoque favorable a opciones de izquierda como Podemos y el Frente Amplio, con críticas al PP, al PSOE y a los poderes económicos."
+        "resumen": "- **Discurso navideño de Felipe VI:** es el tema dominante. El PP lo aplaude y las izquierdas le reprochan equidistancia ante la ultraderecha, con piezas críticas sobre las \"líneas rojas\" y reacciones de Rufián y Ayuso.\n- **Ultraderecha:** se aborda dónde se forman las ideas de Vox, con vínculos a la escuela de la sobrina de Le Pen y a los \"think tanks\" de Orbán y Trump.\n- **Madrid y educación:** Ayuso lleva la IA a las aulas en plena huelga docente, y la Comunidad exige a los profesores en huelga poner las notas antes del 12 de enero.\n- **Vivienda:** cientos de familias pasan la Navidad bajo amenaza de desahucio.\n- **Otros:** la IA responde mejor si se le habla con amabilidad, además de un titular sin tema explícito (\"Todos los hombres a la vez en todas partes\").",
+        "populismo": 52,
+        "motivo_populismo": "Hay titulares de tono combativo y emocional (\"Un abrazo para los fascistas\", \"la venganza de las derechas\", \"zasca\", \"los tuiteros la retratan\") y un marco de bloques enfrentados, que conviven con otros informativos sobre la reacción política, la huelga docente o los desahucios.",
+        "sesgo": "Se aprecia un enfoque cercano a posiciones de izquierda: varios titulares son críticos con el rey, el PP, Ayuso y Vox, y presentan a la ultraderecha como una amenaza. Las posturas favorables al discurso o a la derecha aparecen poco, como en el aplauso del PP."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://okdiario.com",
       "noticias": [
         {
-          "titulo": "Ferrer: «Necesitamos a Alcaraz y va a estar listo para semifinales»",
-          "entradilla": "España acababa de sellar el billete a semifinales de la Davis cuando David Ferrer, capitán que afronta su última capitanía, verbalizó sus sensaciones después de bajar a Alcaraz del individual y ubicar a Mérida en su lugar. «No fue fácil tomar la elección», inició. Posteriormente, expresó sus intenci",
-          "enlace": "https://okdiario.com/deportes/ferrer-necesitamos-alcaraz-va-estar-listo-semifinales-21283109"
+          "titulo": "Está confirmado y es oficial: los mayores de 65 años ya pueden comer por 2,80 euros gracias a la tarjeta Oro de la Junta de Andalucía",
+          "entradilla": "Comer un menú del día por menos de lo que cuesta un desayuno compuesto por un café y una tostada es posible para gran parte de pensionistas en Andalucía. Esto se debe a que los comedores públicos de la Junta, repartidos por todo el territorio andaluz, ofertan almuerzos a un módico precio para aquell",
+          "enlace": "https://okdiario.com/andalucia/esta-confirmado-oficial-mayores-65-anos-ya-pueden-comer-280-euros-gracias-tarjeta-oro-junta-andalucia-20716528"
         },
         {
-          "titulo": "Debate electoral a cuatro, en directo: cuándo empieza, a qué hora es y dónde se puede ver la última hora de Sánchez, Feijóo, Abascal y  Colau",
-          "entradilla": "A pocos días de la jornada electoral y con la campaña a punto de concluir, los cuatro principales candidatos a la presidencia del Gobierno se enfrentan en un debate organizado por la Academia de la Televisión. La cita comienza a las 22:00 horas y contará con la participación de Pedro Sánchez (PSOE),",
-          "enlace": "https://okdiario.com/espana/debate-electoral-del-29n-directo-horario-donde-ver-ultima-hora-sanchez-feijoo-abascal-colau-21280256"
+          "titulo": "La importante reflexión de Benito Pérez Galdós: «El verdadero amor, el sólido y durable, nace del trato; lo demás es invención de los poetas, de los músicos y demás gente holgazana»",
+          "entradilla": "Benito Pérez Galdós (1843-1920) fue uno de los escritores españoles más importantes del siglo XIX y uno de los grandes representantes de la novela realista. Nacido en Las Palmas de Gran Canaria, se trasladó a Madrid para estudiar derecho, aunque pronto abandonó la universidad para dedicarse a la lit",
+          "enlace": "https://okdiario.com/curiosidades/importante-reflexion-benito-perez-galdos-verdadero-amor-solido-durable-nace-del-trato-lo-demas-invencion-poetas-musicos-demas-gente-holgazana-21206813"
         },
         {
-          "titulo": "Abascal pone distancia con Sánchez y ni se le acerca en el posado de los candidatos previo al debate",
-          "entradilla": "El líder de Vox, Santiago Abascal, ha marcado distancias con Pedro Sánchez antes incluso de que comenzara el debate a cuatro de este jueves. En el posado para los fotógrafos en los estudios de la Academia de Televisión, Abascal se ha situado en un extremo del escenario y se ha mantenido alejado del ",
-          "enlace": "https://okdiario.com/espana/abascal-pone-distancia-sanchez-ni-acerca-posado-candidatos-previo-debate-21283063"
+          "titulo": "La preciosa lección vital de Mario Vargas Llosa, escritor: «La muerte a mí no me angustia, creo que la vida es tan maravillosa precisamente porque tiene fin»",
+          "entradilla": "¿Y si la vida fuese tan extraordinaria precisamente porque no dura para siempre? Mario Vargas Llosa dejó una reflexión sobre la muerte que invita a cambiar nuestra manera de entender el tiempo, las oportunidades y la propia existencia. En una entrevista en 2019, el escritor peruano reconoció que mor",
+          "enlace": "https://okdiario.com/curiosidades/preciosa-leccion-vital-mario-vargas-llosa-escritor-muerte-no-angustia-creo-que-vida-tan-maravillosa-precisamente-porque-tiene-fin-21232501"
         },
         {
-          "titulo": "Raphael, cantante español, en una entrevista en 2024: «No me arrepiento de nada de mi vida, todo me ha salido bien. Y lo que salió mal, lo arreglaron»",
-          "entradilla": "Raphael es uno de los artistas españoles más reconocidos de todos los tiempos y, después de más de seis décadas sobre los escenarios, sigue teniendo una manera muy particular de entender la vida. En una entrevista concedida en noviembre de 2024, el cantante dejó una reflexión que resume su filosofía",
-          "enlace": "https://okdiario.com/cool/famosos/raphael-cantante-espanol-entrevista-2024-no-arrepiento-nada-vida-todo-salido-bien-lo-que-salio-mal-lo-arreglaron-21264180"
+          "titulo": "La Gestora del PSOE renuncia a la renovación del Tribunal Constitucional: “Será el nuevo líder del PSOE quien lo decida”",
+          "entradilla": "La Comisión Gestora del PSOE, que preside Francina Armengol no tiene ninguna prisa por renovar los cuatro miembros del Tribunal Constitucional, que esperan desde hace un año su salida, de acuerdo con el calendario, y cuya renovación depende del acuerdo entre PP y PSOE. Fuentes del órgano socialista ",
+          "enlace": "https://okdiario.com/espana/gestora-del-psoe-renuncia-renovacion-del-tribunal-constitucional-sera-nuevo-lider-del-psoe-quien-lo-decida-21466001"
         },
         {
-          "titulo": "Los españoles residentes en el extranjero son el 20% de los nuevos votantes del 29-N",
-          "entradilla": "Los españoles residentes en el extranjero representan el 20% de los nuevos votantes de las elecciones del próximo 29 de noviembre. Así consta en el dossier de prensa elaborado por el Ministerio del Interior de cara a los comicios generales. De los 1.615.034 nuevos electores, 335.146 pertenecen al ce",
-          "enlace": "https://okdiario.com/espana/20-nuevos-votantes-del-29-n-son-espanoles-residentes-extranjero-21282818"
+          "titulo": "Según la psicología, los adultos que prefieren quedarse en casa el fin de semana no son aburridos, en realidad valoran más la soledad elegida",
+          "entradilla": "Los fines de semana son el momento perfecto para desconectar para quienes trabajan o estudian de lunes a viernes. En este sentido, cada persona elige qué hacer para despejar la mente. Algunas personas recurren a las actividades fuera de casa, al deporte u otros planes que impliquen pasar tiempo fuer",
+          "enlace": "https://okdiario.com/curiosidades/segun-psicologia-adultos-que-prefieren-quedarse-casa-fin-semana-no-son-aburridos-realidad-valoran-mas-soledad-elegida-21233338"
         },
         {
-          "titulo": "Clásico continental y revancha nórdica: así es el grupo de España en el Europeo Sub-21",
-          "entradilla": "Los ojos de la generación dorada del fútbol español miraban este jueves a Belgrado. En Serbia se dirimía el futuro de la España Sub-21 de David Gordo para el próximo verano, con la corona continental y el billete a los Juegos Olímpicos 2028 en juego. El sorteo ha encuadrado al combinado nacional jun",
-          "enlace": "https://okdiario.com/deportes/clasico-continental-revancha-nordica-asi-grupo-espana-europeo-sub-21-21283029"
+          "titulo": "Mónica Naranjo (52 años), sobre la salud mental: «España sigue siendo un país donde pedir ayuda psicológica es pensar que estás loco»",
+          "entradilla": "Mónica Naranjo es una de las voces más reconocidas de la música española. Nacida en Figueras (Cataluña) en 1974, su carrera despegó en los años 90, especialmente tras publicar «Palabra de mujer» en 1997, un álbum que superó los dos millones y medio de copias vendidas. A lo largo de su trayectoria ha",
+          "enlace": "https://okdiario.com/cool/famosos/monica-naranjo-52-anos-sobre-salud-mental-espana-sigue-siendo-pais-donde-pedir-ayuda-psicologica-pensar-que-estas-loco-21192465"
         },
         {
-          "titulo": "El Getafe de Bordalás no se levanta en la Conference League",
-          "entradilla": "El Getafe sigue sin regalarle una victoria a sus aficionados en la Conference League. Los de José Bordalás solo han conseguido un punto y tenía una oportunidad de oro ante el FC Iberia 1999, pero el equipo ha caído 1-0 en Tiflis, que tienen cada vez más imposible el objetivo de pasar de ronda. Giorg",
-          "enlace": "https://okdiario.com/deportes/getafe-bordalas-no-levanta-conference-league-21282968"
+          "titulo": "«Todos juntos» en los discursos de Navidad",
+          "entradilla": "Muchos españoles están impacientes e intranquilos, pero el procedimiento establecido por los artículos 68 y 99 de la Constitución marca los pasos a seguir y los tiempos en que se deben dar. Es cierto que el Real Decreto 806/2026 de 5 de octubre, por el que se disolvieron las Cortes y se convocaron l",
+          "enlace": "https://okdiario.com/opinion/todos-juntos-discursos-navidad-21470255"
         },
         {
-          "titulo": "Sánchez vuelve a ser recibido con gritos de «¡traidor!» y «¡vete a tu casa!» a su llegada al debate",
-          "entradilla": "El presidente del Gobierno y candidato del PSOE a la reelección, Pedro Sánchez, ha vuelto a ser recibido con gritos de «¡hijo de puta!», «¡traidor!» y «¡vete a tu casa!» a su llegada este jueves al plató de Tres Cantos (Madrid) donde se celebra el debate a cuatro, el último de la campaña antes de la",
-          "enlace": "https://okdiario.com/espana/sanchez-vuelve-ser-recibido-gritos-traidor-vete-tu-casa-llegada-debate-21282863"
+          "titulo": "La española CAF hará 16 trenes a batería para Baviera: 180 kilómetros sin catenaria entre Ratisbona y Hof desde finales de 2031",
+          "entradilla": "Para ir hoy en tren de Múnich a Hof hay que parar en Ratisbona a cambiar de locomotora. Hasta allí tira una eléctrica. El resto del camino no tiene catenaria, así que entra una diésel. Baviera va a quitar ese cambio con 16 trenes a batería de la española CAF. Circularán desde finales de 2031 … Conti",
+          "enlace": "https://okdiario.com/techy/caf-16-trenes-bateria-baviera-munich-hof-180-km-sin-catenaria-21466286"
         },
         {
-          "titulo": "Bellingham es el elegido para mandar en el Real Madrid",
-          "entradilla": "El Real Madrid tiene claro que Jude Bellingham debe ser el líder de su proyecto. Por encima de Mbappé y Vinicius. En los despachos de Valdebebas consideran que el inglés es el jugador idóneo para asumir esa responsabilidad dentro y fuera del campo, tanto por su peso en el juego como por su ética dia",
-          "enlace": "https://okdiario.com/diariomadridista/real-madrid/bellingham-elegido-mandar-real-madrid-21275574"
+          "titulo": "Clint Eastwood, actor y director, sobre cómo cambiar las cosas: «A veces, si quieres ver un cambio para mejor, tienes que tomar las riendas y hacerlo tú mismo»",
+          "entradilla": "Hay cambios que no llegan por esperar el momento adecuado ni porque otras personas decidan actuar. A veces, el primer paso consiste en tomar una decisión y ponerse manos a la obra. Esa es la idea que transmite una de las frases más compartidas de Clint Eastwood: «A veces, si quieres ver un cambio pa",
+          "enlace": "https://okdiario.com/cool/famosos/clint-eastwood-actor-director-sobre-como-cambiar-cosas-veces-si-quieres-ver-cambio-mejor-tienes-que-tomar-riendas-hacerlo-tu-mismo-21468063"
         },
         {
-          "titulo": "El Bournemouth remonta en Balaídos y obliga al Celta a una machada para sobrevivir en la Europa League",
-          "entradilla": "El Bournemouth remontó al Celta de Vigo en Balaidos, obligando a los gallegos a una machada para sobrevivir en la Europa League y no caer eliminados en fase de liga. Los de Claudio Giráldez comenzaron adelantándose en el 19′ con gol de Iago Aspas, pero Álvaro Rodríguez y Rayan le dieron la vuelta al",
-          "enlace": "https://okdiario.com/deportes/bournemouth-remonta-balaidos-obliga-celta-machada-sobrevivir-europa-league-21282874"
+          "titulo": "Es oficial y lo puedes revisar en el BOE: se avala la deducción de hasta 1.163 euros en la Renta 2026-27",
+          "entradilla": "El Real Decreto-ley 29/2026, publicado en el BOE y que está pendiente de la aprobación por parte de la Diputación Permanente, incluye el regreso de una deducción estatal por alquiler. El Boletín Oficial del Estado publicó hace unos días la recuperación de una deducción estatal por el alquiler de viv",
+          "enlace": "https://okdiario.com/economia/oficial-lo-puedes-revisar-boe-avala-deduccion-hasta-1-163-euros-renta-2026-27-20550498"
         },
         {
-          "titulo": "Tere vive alejada en un pueblo de Asturias cuyos últimos vecinos se marcharon en 1991: «Yo tengo tienda, pero es para mí sola»",
-          "entradilla": "Hace tiempo que Tere vive en un pueblo abandonado y no tiene vecinos, pero todavía conserva fotografías que demuestran que su aldea no siempre fue así. Ella todavía puede señalar quién vivía en cada casa y a qué se dedicaba cada persona. Gracias al canal de YouTube Hilux_Aventura hemos podido conoce",
-          "enlace": "https://okdiario.com/curiosidades/tere-vive-alejada-pueblo-asturias-cuyos-ultimos-vecinos-marcharon-1991-yo-tengo-tienda-pero-sola-20626335"
+          "titulo": "El año redondo de Cucurella: de ganar el Mundial a ser fijo en el Real Madrid",
+          "entradilla": "El 2026 ha sido el mejor año de la carrera deportiva de Marc Cucurella. Un año redondo. Conquistó en el mes de julio la Copa del Mundo con la selección española y acto seguido fichó por el Real Madrid. A las órdenes de José Mourinho se ha ganado el puesto como pieza indiscutible y vive … Continuar l",
+          "enlace": "https://okdiario.com/diariomadridista/real-madrid/ano-redondo-cucurella-ganar-mundial-ser-fijo-real-madrid-21469175"
         },
         {
-          "titulo": "La otra batalla del cara a cara: una experta pone bajo la lupa los looks de Sánchez, Feijóo, Abascal y Colau",
-          "entradilla": "El cara a cara entre los cuatro candidatos a la presidencia del Gobierno no sólo ha dejado titulares por sus propuestas, reproches y enfrentamientos políticos. La cita también ha convertido el plató en una pasarela improvisada en la que cada detalle cuenta y donde los estilismos han tenido su propio",
-          "enlace": "https://okdiario.com/cool/famosos/otra-batalla-del-cara-cara-experta-pone-bajo-lupa-looks-sanchez-feijoo-abascal-colau-21281131"
+          "titulo": "Canarias activa la prealerta por un posible derrame de combustible de «pequeña magnitud» en el sur de Gran Canaria",
+          "entradilla": "La Dirección General de Emergencia del Gobierno de Canarias ha activado la situación de prealerta del Plan Territorial de Emergencia de Protección Civil de la Comunidad Autónoma de Canarias (PLATECA) ante un «posible» derrame de combustible de «pequeña magnitud» en San Bartolomé de Tirajana, en el s",
+          "enlace": "https://okdiario.com/espana/canarias-activa-prealerta-posible-derrame-combustible-pequena-magnitud-sur-gran-canaria-21470106"
         }
       ],
       "analisis": {
-        "resumen": "- La portada sigue el debate electoral a cuatro y destaca gestos y protestas en su entorno.\n- Los residentes en el extranjero representan el 20 % de los nuevos votantes del 29-N.\n- España alcanza las semifinales de la Copa Davis; Ferrer espera contar con Alcaraz.\n- El fútbol ocupa varias noticias, con el sorteo de la Sub-21 y los resultados de Getafe y Celta.\n- También aparecen una entrevista a Raphael y la historia de una mujer que vive sola en una aldea asturiana.",
-        "populismo": 25,
-        "motivo_populismo": "Predomina el tono informativo, aunque algunos titulares enfatizan el conflicto y las emociones con expresiones como «¡traidor!», «batalla» y «machada».",
-        "sesgo": "La selección da amplio espacio a las elecciones y al deporte, y en la cobertura política destaca gestos, protestas y vestimenta además del debate. Con estos titulares no se aprecia una preferencia partidista clara."
+        "resumen": "- **Ayudas y fiscalidad:** los mayores de 65 años pueden comer por 2,80 euros en comedores de la Junta de Andalucía, y un Real Decreto-ley publicado en el BOE recupera una deducción por alquiler de hasta 1.163 euros, pendiente de aprobación.\n- **Política:** la Gestora del PSOE deja la renovación del Tribunal Constitucional en manos del futuro líder del partido; un texto sobre los discursos de Navidad alude a los plazos constitucionales tras la disolución de las Cortes.\n- **Reflexiones y bienestar:** frases de Galdós, Vargas Llosa, Clint Eastwood y Mónica Naranjo, y un artículo de psicología sobre quienes prefieren quedarse en casa el fin de semana.\n- **Industria y medio ambiente:** CAF fabricará 16 trenes a batería para Baviera, y Canarias activa la prealerta por un posible derrame menor de combustible en Gran Canaria.\n- **Deporte:** balance del 2026 de Cucurella, campeón del mundo y fichaje del Real Madrid.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo, sin enfrentamientos ni descalificaciones; solo hay ganchos sensacionalistas como «Está confirmado y es oficial», «Es oficial y lo puedes revisar en el BOE» o «La preciosa lección vital».",
+        "sesgo": "No se aprecia un sesgo ideológico claro en los titulares y fragmentos disponibles. El enfoque prioriza contenidos de atracción de lectores (ayudas económicas, citas de famosos y psicología cotidiana) frente a la actualidad política, que ocupa poco espacio."
       }
     }
   ]
