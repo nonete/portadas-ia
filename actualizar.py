@@ -790,7 +790,7 @@ def traducir_pais(codigo: str) -> list[str]:
         })
 
     print(f"{nombre_pais}: traduciendo a {', '.join(pendientes)}…")
-    modelo = ClaudeCode(model=os.environ.get("CLAUDE_MODEL_TRADUCCION", "").strip() or MODELO_TRADUCCION, razonar=False)
+    modelo = ClaudeCode(model=os.environ.get("CLAUDE_MODEL_TRADUCCION", "").strip() or MODELO_TRADUCCION, esfuerzo="low")
     cadena = PROMPT_TRADUCCION | modelo.with_structured_output(Traduccion)
     # return_exceptions=True: si un idioma falla, los demás se guardan igual.
     respuestas = cadena.batch(peticiones, return_exceptions=True)
