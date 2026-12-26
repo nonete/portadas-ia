@@ -23,6 +23,7 @@ Los pasos se repiten para cada país de la lista PAISES.
 import json
 import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
@@ -33,7 +34,7 @@ from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate
 from horarios import MADRID, hora_local, pendientes as paises_pendientes, turno_actual
 from modelo_claude import ClaudeCode, etiqueta_del_modelo, nombre_del_modelo, resumen_de_uso
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, create_model
 
 import prompts
 
@@ -723,6 +724,21 @@ class Traduccion(BaseModel):
     historial: list[str] = Field(description="Un comentario traducido por cada comentario recibido, en el mismo orden.")
 
 
+def clase_traduccion(periodicos: int, opiniones: int, historial: int) -> type[BaseModel]:
+    """Traduccion, pero exigiendo el número exacto de elementos de cada lista.
+    Si Claude se deja alguno o añade otro, la respuesta no vale y se vuelve a pedir."""
+    def lista(tipo, cuantos: int, nombre: str):
+        texto = f"{Traduccion.model_fields[nombre].description} Exactamente {cuantos}."
+        return (list[tipo], Field(description=texto, min_length=cuantos, max_length=cuantos))
+
+    return create_model(
+        "Traduccion", __base__=Traduccion,
+        periodicos=lista(PeriodicoTraducido, periodicos, "periodicos"),
+        opiniones=lista(str, opiniones, "opiniones"),
+        historial=lista(str, historial, "historial"),
+    )
+
+
 PROMPT_TRADUCCION = ChatPromptTemplate.from_messages(
     [("system", TEXTOS["traduccion_sistema"]), ("human", TEXTOS["traduccion_usuario"])]
 )
@@ -791,9 +807,15 @@ def traducir_pais(codigo: str) -> list[str]:
 
     print(f"{nombre_pais}: traduciendo a {', '.join(pendientes)}…")
     modelo = ClaudeCode(model=os.environ.get("CLAUDE_MODEL_TRADUCCION", "").strip() or MODELO_TRADUCCION, esfuerzo="low")
-    cadena = PROMPT_TRADUCCION | modelo.with_structured_output(Traduccion)
+    # Una petición por idioma, a la vez (ClaudeCode limita cuántas van juntas).
     # return_exceptions=True: si un idioma falla, los demás se guardan igual.
-    respuestas = cadena.batch(peticiones, return_exceptions=True)
+    tareas = {}
+    for idioma in pendientes:
+        clase = clase_traduccion(len(con_analisis), len(opiniones), len(fechas_pedidas[idioma]))
+        tareas[idioma] = PROMPT_TRADUCCION | modelo.with_structured_output(clase)
+    with ThreadPoolExecutor(max_workers=len(pendientes)) as hilos:
+        respuestas = list(hilos.map(
+            lambda par: tareas[par[0]].batch([par[1]], return_exceptions=True)[0], zip(pendientes, peticiones)))
 
     fallos = []
     for idioma, respuesta in zip(pendientes, respuestas):
