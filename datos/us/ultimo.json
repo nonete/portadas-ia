@@ -1,39 +1,39 @@
 {
   "pais": "Estados Unidos",
   "fecha": "2026-12-26",
-  "turno": 8,
-  "generado": "26/12/2026 17:33",
+  "turno": 14,
+  "generado": "26/12/2026 21:57",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Se repiten la Navidad y las fiestas (historias, treguas, tradiciones) en The Washington Post, The New York Times y New York Post; la pugna política interna (republicanos, fiscales, Trump) en Times, Post y The Wall Street Journal; la inteligencia artificial en Times, Post y Journal; el clima lluvioso en Los Angeles Times, Journal y New York Post; y los delitos y demandas. Solo The New York Times destaca la guerra de Rusia en Ucrania, con el fin de la tregua y los bombardeos sobre Kiev.",
+    "temas": "Se repiten las tormentas y la lluvia en California y Nueva York (Los Angeles Times, New York Post y Wall Street Journal), la Navidad (Washington Post, New York Times, New York Post y Los Angeles Times), la inteligencia artificial y las tecnológicas (sobre todo Wall Street Journal y Washington Post), la educación y universidades, y el deporte angelino y de fútbol americano. Solo The New York Times destaca la crisis política israelí, con las protestas convocadas por Netanyahu.",
     "crispacion": 38,
-    "motivo_crispacion": "Hay tensión moderada: divisiones republicanas y votaciones forzadas en la Cámara, acusaciones demócratas de mala gestión al Pentágono, la petición del Departamento de Justicia de datos de votantes texanos, recortes a los cupones de alimentos y choques en Israel y Ucrania. También pesan demandas contra grandes tecnológicas y una denuncia por comentarios racistas. Sin embargo, abundan las historias navideñas, el deporte, el entretenimiento, el clima y los sucesos locales, que rebajan claramente el tono general de un día festivo."
+    "motivo_crispacion": "Hay tensión política, pero no domina las portadas. Pesan las divisiones republicanas y las votaciones forzadas en la Cámara, la investigación migratoria contra Ilhan Omar, la petición de datos de votantes en Texas, las acusaciones demócratas de mala gestión en el Pentágono y las protestas en Israel. Se suman demandas y sucesos violentos. Compensan muchas piezas tranquilas: historias navideñas, deportes, salud, entretenimiento y el temporal, que informan sin apenas enfrentamiento partidista."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Hoy las portadas retratan una sociedad partida en clases. En Portland, mientras se recortan los cupones de alimentos, una mujer recoge latas para que sus vecinos coman. En Naples, Florida, la afluencia de jubilados ricos expulsa a los trabajadores que deben atenderlos. Y junto a una central de carbón que Trump mantuvo abierta, los vecinos temen por sus pozos. La solidaridad la ponen los de abajo; la factura, también.\n\nAhora se nos dice que la Seguridad Social riega de dinero a los ricos. Cuidado: la desigualdad entre jubilados nace de una vida entera de rentas y propiedad desiguales. Que el capital cotice y tribute mucho más, y que las pensiones públicas sigan siendo un derecho de todos. Convertirlas en beneficencia es el primer paso para desmantelarlas. La clase trabajadora necesita comida, vivienda, agua limpia y servicios públicos bajo control colectivo, no depender de la caridad."
+      "texto": "Lean las portadas juntas. Naples, en Florida, se llena de jubilados ricos que expulsan con sus precios a los trabajadores que deben atenderlos. Santa Mónica cierra un albergue y baraja enviar a parte de sus residentes a Bell, un municipio obrero. En Portland, con los cupones de alimentos recortados, el hambre se contiene gracias a una vecina que junta latas. Y el Post advierte que las ambulancias tardan cada vez más.\n\nNo son desgracias sueltas: es un orden donde el capital elige dónde vivir y la clase trabajadora carga con la factura. La caridad de barrio conmueve, pero comer es un derecho. Mientras, el Pentágono tiene apuros para pagar, con la guerra de Irán pesando en sus cuentas. Para la guerra se discute cómo cuadrar el presupuesto; al pobre se le recorta.\n\nVivienda pública, sanidad y emergencias públicas, alimentación garantizada. Y organización, porque ningún derecho cayó del cielo."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Hoy las portadas me dan la razón sin proponérselo. En Portland, mientras se recortan los cupones de alimentos, una mujer junta latas y sostiene una despensa de la que dependen cientos de vecinos. Eso es apoyo mutuo: hacer hoy lo que el Estado deshace o promete para mañana. Arriba, en cambio, se decide sobre vidas ajenas. Trump mantuvo abierta una central de carbón y sus vecinos temen por sus pozos. Santa Mónica podría trasladar a personas sin hogar a Bell, un municipio obrero cuyas autoridades se oponen, como si los pobres fueran bultos. Y el coste humano de la guerra de Putin recae lejos de Moscú, en pueblos más pobres.\n\nCambian las banderas, no el mecanismo: unos mandan y otros pagan. No necesitamos mejores amos, sino asambleas, cooperativas y redes vecinales que decidan sobre su agua, su techo y su pan."
+      "texto": "Hoy me quedo con una mujer de Portland que junta latas para que sus vecinos coman, mientras recortan los cupones federales de alimentos. El Estado quita el plato y el barrio lo pone. Eso es apoyo mutuo, y no necesitó campaña ni ministro. No celebro que haga falta: celebro que la gente sepa organizarse. Compárese con Santa Mónica, que podría trasladar a personas sin hogar a Bell, un municipio obrero cuyas autoridades se oponen. Los de arriba se disputan dónde ponerlas, cuando son ellas quienes deberían decidir sobre su vida.\n\nY mientras el Pentágono sufre para pagar su auge de reclutas y su guerra con Irán, en Rusia los muertos de la guerra pesan sobre pueblos pobres y lejanos. Los gobiernos declaran; los de abajo entierran. Aquella tregua de Navidad lo mostró: soldados enemigos compartiendo chocolate. Sobraban las órdenes, no los vecinos de trinchera."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "La noticia que más me importa hoy es que la Seguridad Social, según advierte una columna en The New York Times, riega cada vez más con dinero público a los estadounidenses más ricos. Un Estado que cobra impuestos a quien empieza para pagar a quien ya tiene patrimonio ha perdido el norte. La red de protección debe sostener al que la necesita, y cada trabajador debería poder ahorrar más de su sueldo y decidir sobre su propia jubilación.\n\nPor eso me preocupa el empuje populista de Vance. Si la derecha abandona el Estado limitado y compite con la izquierda en prometer protección y gasto, ¿quién defenderá al contribuyente? Los republicanos de la vieja escuela hacen bien en dar la batalla. Deben darla con valentía: reformar las pensiones, bajar impuestos y confiar en los mercados. Aplazar las cuentas solo se las endosa a nuestros hijos."
+      "texto": "Lo más revelador del día es que en el Partido Republicano haya que reivindicar el Estado pequeño como si fuera una reliquia. El empuje populista que encarna Vance parte de un malestar real, pero un gobierno que decide qué industrias proteger y qué empresas premiar no devuelve poder al ciudadano: se lo queda. Cambiar de manos el intervencionismo no lo convierte en libertad. Los impuestos bajos, la competencia y el gasto contenido siguen siendo la mejor política social, porque dejan el dinero y las decisiones en quien se los ha ganado.\n\nLa misma prudencia vale para California, donde se propone bajar el límite de alcohol al volante de 0,08 a 0,05. Quien conduce borracho y pone en peligro a otros debe responder con todo el rigor. Pero antes de ampliar la prohibición, exijamos pruebas de que salvará vidas y no solo multiplicará sanciones a conductores responsables."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Hoy la prensa retrata un país cuyas élites han olvidado para quién gobiernan. Santa Monica cierra un albergue y estudia enviar a parte de sus residentes a Bell, una ciudad obrera cuyos responsables se oponen. Siempre igual: unos deciden y otros cargan. El Pentágono celebra el auge del reclutamiento, pero le cuesta pagar a todos, con la guerra de Irán apretando el presupuesto. Una nación seria cumple primero con quienes visten su uniforme y se lo piensa mucho antes de embarcarse en guerras lejanas.\n\nMientras, los republicanos de la vieja escuela quieren recuperar el mando frente al empuje populista de Vance. Sería un error volver a un partido que recitaba las virtudes del mercado mientras se vaciaban los pueblos. La soberanía empieza en casa: industria propia, tecnología estratégica bajo control, límites a las grandes plataformas para proteger a nuestros hijos y fronteras que signifiquen algo."
+      "texto": "La portada de hoy retrata un país donde las élites siguen discutiendo entre sí. El Partido Republicano tiene que elegir: volver al viejo evangelio del Estado mínimo, que vio cerrar fábricas y lo llamó eficiencia, o asumir que una nación es algo más que un mercado. Vance acierta al empujar por la segunda vía. Quienes añoran la era anterior deberían explicar qué ganó con ella el trabajador.\n\nY mientras Washington presume de auge de reclutamiento, resulta que cuesta pagar a quienes se alistan. Un Gobierno serio paga primero a sus soldados y se pregunta después cuánto puede permitirse en guerras como la de Irán. Soberanía es también prudencia.\n\nEn cuanto a la investigación sobre el historial migratorio de Ilhan Omar, que llegue hasta el final, con todas las garantías. La ley de inmigración debe obligar igual a una congresista que a cualquiera. Si no hay delito, que se diga; si lo hay, sin privilegios."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Me quedo con la Seguridad Social. El New York Times titula que está repartiendo cada vez más dinero entre los estadounidenses más ricos y que hay que arreglarla. Quienes creemos en la protección social deberíamos ser los primeros en tomarnos esa advertencia en serio. Defender un programa es también cuidar que sea justo y sostenible. Una reforma gradual, pactada entre ambos partidos, que proteja a quien depende de su pensión y pida más a quien menos la necesita, me parece mejor que el inmovilismo o el hachazo.\n\nExige valentía, y el Congreso puede tenerla. La portada habla también de republicanos rebeldes y demócratas decididos que han forzado votaciones que la dirección republicana quería evitar. No celebro el desorden como método, pero sí que los representantes voten a cara descubierta. Las instituciones se fortalecen cuando los desacuerdos se resuelven en el pleno, con mayorías construidas voto a voto. Ahí debería decidirse el futuro de las pensiones."
+      "texto": "Entre las portadas de hoy me quedo con la del Congreso: republicanos díscolos y demócratas tenaces han forzado, un número récord de veces, votaciones que la mayoría quería evitar. Celebro que la Cámara vote; para eso está. Que unos y otros sepan sumar fuerzas demuestra que el acuerdo entre distintos sigue vivo. Pero legislar a base de maniobras de rescate es síntoma de una institución atascada. Lo sano sería que los asuntos con apoyo suficiente llegaran al pleno por la puerta principal.\n\nLa misma exigencia vale para la investigación sobre Ilhan Omar y para la petición de datos de votantes de Texas por el Departamento de Justicia. Investigar es legítimo; con al menos ochenta citaciones en un caso y datos personales en el otro, el Gobierno debe justificar su alcance y someterse a control judicial. Las garantías protegen a adversarios y aliados por igual. Quien hoy gobierna mañana estará en la oposición."
     }
   ],
   "periodicos": [
@@ -57,16 +57,6 @@
           "enlace": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html"
         },
         {
-          "titulo": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-          "entradilla": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-          "enlace": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
-        },
-        {
-          "titulo": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
-          "entradilla": "A coal ash pond on the property has been leaking metals into the groundwater for years. Now, its closure may be delayed until 2031.",
-          "enlace": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html"
-        },
-        {
           "titulo": "For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin",
           "entradilla": "Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.",
           "enlace": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html"
@@ -77,8 +67,8 @@
           "enlace": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html"
         },
         {
-          "titulo": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-          "entradilla": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+          "titulo": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+          "entradilla": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
           "enlace": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
         },
         {
@@ -87,32 +77,42 @@
           "enlace": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html"
         },
         {
+          "titulo": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+          "entradilla": "A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.",
+          "enlace": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html"
+        },
+        {
           "titulo": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
           "entradilla": "He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.",
           "enlace": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html"
         },
         {
-          "titulo": "What I Hate Most About A.I.",
-          "entradilla": "There are so many things to choose from.",
-          "enlace": "https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html"
+          "titulo": "Fixing American Education, One Child at a Time",
+          "entradilla": "If you want to help struggling kids bewildered by math, here’s your chance.",
+          "enlace": "https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html"
         },
         {
-          "titulo": "Social Security Showers Money on Our Wealthiest Generation",
-          "entradilla": "We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.",
-          "enlace": "https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html"
+          "titulo": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
+          "entradilla": "The eruption of Kilauea, which began on Dec. 23, 2024, isn’t threatening any communities. It periodically shoots lava into the sky, creating a breathtaking show in a national park.",
+          "enlace": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Política de EE. UU.:** los republicanos partidarios de un gobierno reducido buscan recuperar influencia ante el impulso populista de Vance; republicanos rebeldes y demócratas forzaron un número récord de votaciones en la Cámara.\n- **Guerra de Rusia y Ucrania:** las muertes de soldados marcan a zonas rusas remotas y pobres; Rusia ataca Kiev con fuerza al terminar la tregua navideña.\n- **Israel y Gaza:** la izquierda israelí ve una oportunidad de cambio tras la salida de Netanyahu, cuyos partidarios estaban llamados a protestar; los cristianos de Gaza temen por su futuro.\n- **Medio ambiente y sociedad:** vecinos de una central de carbón que Trump mantuvo abierta temen por sus pozos; una demanda contra una fraternidad pone el foco en su asesor.\n- **Opinión y cultura:** críticas a la inteligencia artificial y al reparto de la Seguridad Social, y un perfil del actor Johnny Flynn.",
-        "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo, con algunas expresiones cargadas como «Russia Hammers Kyiv», «rogue Republicans», «commandeered», «Showers Money on Our Wealthiest Generation» o «our richest Americans», esta última con un matiz de agravio frente a un grupo favorecido.",
-        "sesgo": "La selección y la redacción sugieren un enfoque moderadamente crítico con Trump, Putin y Netanyahu y atento a los afectados (vecinos, pueblos rusos, cristianos de Gaza), aunque también incluye una pieza que pide reformar la Seguridad Social, un planteamiento que no encaja en una sola línea ideológica. Con solo titulares y entradillas, esta valoración es limitada."
+        "resumen": "- **Política republicana:** el Partido Republicano llega a una encrucijada económica, con Vance impulsando un giro populista antes de 2028; además, republicanos rebeldes y demócratas forzaron un número récord de votaciones en la Cámara.\n- **Israel y Gaza:** la izquierda israelí ve una oportunidad de cambio con la victoria de Eisenkot; seguidores de Netanyahu protestan en Tel Aviv, y la comunidad cristiana de Gaza se ha reducido a cerca de la mitad de su población anterior a la guerra.\n- **Rusia:** las muertes de soldados en la guerra de Ucrania marcan especialmente a zonas remotas y pobres, lejos de Moscú.\n- **Justicia e investigaciones:** al menos 80 citaciones en la investigación migratoria sobre Ilhan Omar y una demanda contra la fraternidad Chi Phi en Cornell que pone el foco en su asesor.\n- **Sociedad y cultura:** perfil del actor Johnny Flynn, una iniciativa para ayudar a niños con dificultades en matemáticas y la erupción del Kilauea.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo, con solo algunos recursos emotivos o dramáticos (\"Human Cost of Putin's War\", \"They Wonder How Much Longer\", \"Where Was He?\", \"rogue Republicans\", \"Dazzles Lava Lovers\") y sin apelaciones al pueblo contra las élites ni descalificaciones directas.",
+        "sesgo": "Se aprecia un sesgo leve: varias piezas adoptan el ángulo de quienes sufren o quedan marginados (republicanos tradicionales, izquierda israelí, cristianos de Gaza, zonas pobres de Rusia), y expresiones como \"la guerra de Putin\" o \"una oportunidad de cambio\" aportan cierto encuadre interpretativo. Con solo titulares y entradillas no puede afirmarse una orientación partidista clara."
       }
     },
     {
       "nombre": "The Washington Post",
       "web": "https://www.washingtonpost.com",
       "noticias": [
+        {
+          "titulo": "Five takeaways from The Post’s ambulance investigation",
+          "entradilla": "Data from 173 million 911 calls shows response times are growing, which can have deadly consequences.",
+          "enlace": "https://www.washingtonpost.com/investigations/2026/12/26/five-takeaways-posts-ambulance-investigation/"
+        },
         {
           "titulo": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
           "entradilla": "The cost of the Iran war and renewed interest in joining the military have taxed the Pentagon’s budget and fueled Democrats’ accusations of mismanagement.",
@@ -134,14 +134,14 @@
           "enlace": "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/"
         },
         {
-          "titulo": "The Christmas truce: When the Western Front broke out in soccer",
-          "entradilla": "For a few hours, British and German soldiers sang carols, exchanged tobacco and chocolate and allegedly enjoyed a kickabout.",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/"
-        },
-        {
           "titulo": "DOJ wants Texas voters’ personal information",
           "entradilla": "Attorneys are seeking the information as part of an inquiry into whether the state illegally disenfranchised voters.",
           "enlace": "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/"
+        },
+        {
+          "titulo": "The Christmas truce: When the Western Front broke out in soccer",
+          "entradilla": "For a few hours, British and German soldiers sang carols, exchanged tobacco and chocolate and allegedly enjoyed a kickabout.",
+          "enlace": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/"
         },
         {
           "titulo": "In Portland, a benevolent curmudgeon collects cans to keep her neighbors fed",
@@ -167,18 +167,13 @@
           "titulo": "I ignored these signs of a detached retina. I could have gone blind.",
           "entradilla": "You might think the dark spots crossing your vision are harmless. But without quick intervention, you could risk blindness.",
           "enlace": "https://www.washingtonpost.com/health/2026/12/25/i-ignored-these-signs-detached-retina-i-could-have-gone-blind/"
-        },
-        {
-          "titulo": "You’ve heard about Elizabeth Holmes, but what happened to her idea?",
-          "entradilla": "The box office hit \"You Can See Everything\" reminded the world why Elizabeth Holmes's vision was so intoxicating to Silicon Valley.",
-          "enlace": "https://www.washingtonpost.com/health/2026/12/26/youve-heard-about-elizabeth-holmes-whatever-happened-her-idea/"
         }
       ],
       "analisis": {
-        "resumen": "- **Pentágono:** el costo de la guerra con Irán y el auge del reclutamiento presionan el presupuesto para pagar a los militares, y los demócratas denuncian mala gestión.\n- **Justicia y derechos:** el Departamento de Justicia pide datos personales de votantes de Texas en una investigación sobre posibles privaciones del derecho al voto. Además, muere a los 85 años Gary Orfield, experto en derechos civiles y desegregación escolar.\n- **Historias humanas y sociedad:** una mujer de Portland sostiene una despensa de alimentos ante los recortes a los cupones, y Dorothy Ridgway, que de niña recibió 500.000 tarjetas navideñas, vuelve a recibirlas a los 75.\n- **Temas navideños:** la tregua de Navidad en el Frente Occidental, las reuniones familiares al abrirse el Muro de Berlín, un cuestionario sobre tradiciones y el guionista de «Hot Frosty».\n- **Tecnología y salud:** una actriz cuenta cómo es ser la imagen de un avatar de IA viral, se repasa qué fue de la idea de Elizabeth Holmes y un testimonio advierte sobre el desprendimiento de retina.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo y narrativo, sin apelaciones al pueblo contra las élites ni descalificaciones propias, y solo hay algunos ganchos emocionales como «I could have gone blind» o «watched her bot go viral».",
-        "sesgo": "Se aprecia un sesgo leve: algunas piezas destacan aspectos problemáticos de la actuación del Gobierno (acusaciones demócratas de mala gestión, recortes a los cupones de alimentos), aunque con redacción contenida y, en el primer caso, atribuyendo la crítica. En conjunto predomina un enfoque de interés humano y navideño, sin una línea política marcada."
+        "resumen": "- **Investigación propia sobre ambulancias:** según datos de 173 millones de llamadas al 911, los tiempos de respuesta aumentan, con posibles consecuencias mortales.\n- **Pentágono y Justicia:** hay dificultades para pagar a todos los reclutas en plena presión presupuestaria por la guerra con Irán, con acusaciones demócratas de mala gestión. El Departamento de Justicia pide datos personales de votantes de Texas.\n- **Historias sociales y personas:** una mujer de Portland alimenta a sus vecinos en un contexto de recortes a los cupones de alimentos, muere el académico de derechos civiles Gary Orfield y una mujer que recibió 500.000 tarjetas navideñas de niña vuelve a recibirlas.\n- **Navidad e historia:** la tregua navideña en el Frente Occidental, las visitas navideñas a través del Muro de Berlín, un guionista de historias románticas navideñas y un cuestionario festivo.\n- **Tecnología y salud:** una actriz cuenta cómo es ser la imagen de un avatar de IA que se hizo viral, y un testimonio advierte de las señales de un desprendimiento de retina.",
+        "populismo": 10,
+        "motivo_populismo": "El tono es mayormente informativo y narrativo, sin apelaciones al pueblo contra las élites ni descalificaciones, y solo hay algunos ganchos emocionales como «deadly consequences», «I could have gone blind» o «watched her bot go viral».",
+        "sesgo": "Se aprecia una ligera inclinación a enfoques críticos con la gestión gubernamental o atentos a sus efectos sociales (las acusaciones demócratas sobre el Pentágono, los recortes a los cupones de alimentos), sin que en los textos aparezca la respuesta oficial. Es un sesgo leve y limitado a pocas piezas, en una portada dominada por reportajes humanos y temas navideños."
       }
     },
     {
@@ -247,10 +242,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Tecnología y regulación:** el fiscal general de Nuevo México, Raúl Torrez, logra miles de millones de Meta; Google acepta restringir la IA para menores en un acuerdo de 1.000 millones de dólares con la FTC; Meta apelará la prohibición de vender sus gafas inteligentes en Países Bajos.\n- **Política y justicia:** Trump firmará a regañadientes la ley sobre exportación de chips; Ken Paxton cierra asuntos pendientes en Texas antes del relevo demócrata.\n- **Educación:** presuntas trampas en una prueba de matemáticas, el declive de las plazas de profesor titular, una clase de Harvard con un problema que la IA no resuelve y una columna sobre las solicitudes universitarias.\n- **Sociedad y sucesos:** jubilados ricos encarecen Naples (Florida), la muerte de un hombre golpeado en el metro de Nueva York se declara homicidio y un escolta demanda al CEO de American Express por presuntos comentarios racistas, que la empresa niega.",
-        "populismo": 22,
-        "motivo_populismo": "Predomina el tono informativo y con atribución de fuentes, aunque hay ganchos sensacionalistas como «Big Tech’s Worst Nightmare», «Rich Retirees Are Flooding», «We’re Dead Persons Walking» o «mathocalypse», y cierto contraste entre ricos y trabajadores, sin apelaciones claras al pueblo contra las élites.",
-        "sesgo": "No se aprecia un sesgo partidista claro: en los casos polémicos suelen recogerse ambas posturas (críticos y defensores de Torrez, demanda y desmentido de Amex). La selección da mucho peso a la tecnología, la educación de élite y los asuntos económicos, y algunas expresiones como «MAGA Legal Movement» o «Reluctantly» añaden un matiz interpretativo."
+        "resumen": "- **Tecnología y regulación:** Google acepta restringir la IA para menores en un acuerdo de 1.000 millones de dólares con la FTC, Meta apelará la prohibición neerlandesa de vender sus gafas inteligentes y se perfila al fiscal de Nuevo México que ganó miles de millones a Meta.\n- **Política y justicia:** Trump firmará a regañadientes una ley sobre exportación de chips, y el fiscal general saliente de Texas, Ken Paxton, se apresura a cerrar sus casos ante un relevo demócrata.\n- **Educación:** Denuncias de trampas en un prestigioso examen de matemáticas, el declive de la titularidad universitaria, una clase de Harvard con un problema que la IA no resuelve y una columna sobre el coste emocional de solicitar plaza en la universidad.\n- **Sucesos y tribunales:** La muerte de un hombre golpeado en el metro de Nueva York se declara homicidio, y un escolta demanda al director de American Express por presuntos comentarios racistas, que la empresa niega.\n- **Sociedad:** La llegada de jubilados ricos a Naples (Florida) encarece la zona y dificulta retener a trabajadores jóvenes.",
+        "populismo": 20,
+        "motivo_populismo": "Predomina un tono informativo que atribuye las afirmaciones y recoge réplicas, aunque hay ganchos sensacionalistas como «Worst Nightmare», «We're Dead Persons Walking», «mathocalypse» o «Rich Retirees Are Flooding», sin apenas apelaciones al pueblo contra las élites ni descalificaciones.",
+        "sesgo": "No se aprecia una inclinación partidista clara: los temas políticos se presentan con atribuciones y, en algún caso, con posturas enfrentadas. La selección sí muestra un enfoque marcado en tecnología e IA, educación de élite y asuntos legales y empresariales."
       }
     },
     {
@@ -263,11 +258,6 @@
           "enlace": "https://www.latimes.com/politics/story/2026-12-26/should-california-lower-drinking-driving-limit"
         },
         {
-          "titulo": "Hollywood, labor unions and trade groups helped bankroll Raman's inauguration events",
-          "entradilla": "Service Employees International Union was the biggest donor to Raman's inauguration with a $100,000 gift. Corporate donors included NBCUniversal and United Airlines.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-25/hollywood-unions-trade-groups-helped-bankroll-ramans-inauguration"
-        },
-        {
           "titulo": "Rain on the Rose Parade is likely again, with major storm expected next week",
           "entradilla": "Three to 6 inches of rain are expected at lower elevations and 6 to 12 inches in the mountains.",
           "enlace": "https://www.latimes.com/california/story/2026-12-25/rain-on-rose-parade-is-likely-again-with-major-storm-expected-next-week"
@@ -276,6 +266,21 @@
           "titulo": "Landslide shuts down Pacific Coast Highway near Malibu",
           "entradilla": "The highway is 'fully closed to all public traffic' between Las Posas Road and Sycamore Canyon Road, near the border of Ventura and Los Angeles counties.",
           "enlace": "https://www.latimes.com/california/story/2026-12-25/landslide-shuts-down-pacific-coast-highway-near-malibu"
+        },
+        {
+          "titulo": "Hollywood, labor unions and trade groups helped bankroll Raman's inauguration events",
+          "entradilla": "Service Employees International Union was the biggest donor to Raman's inauguration with a $100,000 gift. Corporate donors included NBCUniversal and United Airlines.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-25/hollywood-unions-trade-groups-helped-bankroll-ramans-inauguration"
+        },
+        {
+          "titulo": "Hit-and-run Westlake crash sends 3 to hospital; another pedestrian killed on Christmas",
+          "entradilla": "Three people were rushed to trauma centers Saturday with serious injuries after they were struck by a vehicle in Westlake. In a separate incident that occurred on Christmas, a 60-year-old man was fatally struck by a vehicle in Sun Valley.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-26/westlake-hit-and-run-crash"
+        },
+        {
+          "titulo": "Swanson: LeBron wanted to be more appreciated in L.A. Luka Doncic is showing how you earn it",
+          "entradilla": "LeBron James lamented lack of grit and appreciation among Lakers fans before his return, exposing how little he bothered to get to know L.A.",
+          "enlace": "https://www.latimes.com/sports/lakers/story/2026-12-25/lakers-lebron-james-mirjam-swanson"
         },
         {
           "titulo": "Santa Monica could relocate some of its homeless residents to working-class Bell",
@@ -303,26 +308,16 @@
           "enlace": "https://www.latimes.com/california/story/2026-12-25/burglars-smashed-van-through-store-windows-grabbed-merchandise"
         },
         {
-          "titulo": "Man accused of breaking into swank Laguna Beach hotels and racking up fraudulent charges",
-          "entradilla": "He's accused of breaking into swank resorts, squatting in rooms and racking up fraudulent charges in the name of other hotel guests.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-24/cops-nab-man-accused-breaking-in-laguna-beach-resort"
-        },
-        {
-          "titulo": "Pair of hikers plummet 200 feet on SoCal's highest mountain; 20-year-old is killed",
-          "entradilla": "In an advisory this week, the San Bernardino County Sheriff's Department said it had recently conducted six emergency operations on or near Mt. San Gorgonio.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-24/one-hiker-dies-as-he-friend-plummet-200-feet-on-socal-mountain"
-        },
-        {
           "titulo": "The best red carpet looks of 2026",
           "entradilla": "From Teyana Taylor to Zendaya to Bad Bunny and Timothée Chalamet, here are the 20 best looks from awards show red carpets in 2026.",
           "enlace": "https://www.latimes.com/entertainment-arts/story/2026-12-25/red-carpet-looks-best-of-2026"
         }
       ],
       "analisis": {
-        "resumen": "- **Seguridad vial y clima en California:** un proyecto de ley busca bajar el límite de alcohol al volante de 0,08 % a 0,05 %. Se espera una gran tormenta la próxima semana, con lluvia probable en el Desfile de las Rosas, y un derrumbe cerró la Pacific Coast Highway cerca de Malibú.\n- **Política y asuntos locales:** sindicatos, Hollywood y empresas ayudaron a financiar los actos de investidura de Raman. Santa Mónica podría trasladar a algunas personas sin hogar a Bell, donde las autoridades se oponen.\n- **Sucesos:** dos detenidos por un robo de 2,2 millones de dólares en mercancía, un acusado de colarse en hoteles de Laguna Beach y la muerte de un excursionista de 20 años tras una caída en el monte San Gorgonio.\n- **Deportes:** se analiza cómo mejorar la rotación de lanzadores de los Dodgers tras sus resultados en los playoffs.\n- **Sociedad y entretenimiento:** el águila calva Shadow con dos hembras, el pasado mafioso de Youngstown (Ohio) y los mejores atuendos de alfombra roja de 2026.",
+        "resumen": "- **Seguridad vial:** un proyecto de la senadora Caroline Menjivar busca bajar el límite legal de alcohol al volante en California de 0,08 % a 0,05 %. Además, un atropello con fuga en Westlake dejó tres heridos, y en otro incidente, en Navidad, murió un peatón en Sun Valley.\n- **Clima e infraestructura:** se espera una gran tormenta la próxima semana, con probable lluvia en el Desfile de las Rosas, y un deslizamiento de tierra cierra la Pacific Coast Highway cerca de Malibú.\n- **Política y sociedad:** Hollywood, sindicatos y grupos empresariales ayudaron a financiar los actos de investidura de Raman. Santa Mónica podría trasladar a algunas personas sin hogar a Bell, donde las autoridades se oponen.\n- **Deportes:** una columna critica a LeBron James por sus quejas sobre la afición de los Lakers y otra pieza analiza cómo mejorar la rotación de los Dodgers.\n- **Otros:** un robo con furgoneta de 2,2 millones de dólares en mercancía, el águila Shadow, el pasado mafioso de Youngstown y los mejores atuendos de alfombra roja de 2026.",
         "populismo": 12,
-        "motivo_populismo": "Predomina un tono informativo con cifras y fuentes, con algunos toques llamativos como «Crime Town USA», «smashed van through store windows», «plummet 200 feet» o el énfasis en la «working-class Bell», sin apelaciones al pueblo contra las élites ni descalificaciones.",
-        "sesgo": "No se aprecia un sesgo político claro. El enfoque es sobre todo local (sur de California), con peso de sucesos, clima y entretenimiento; en las noticias sobre Raman y Bell se destacan, respectivamente, quiénes financian actos políticos y el carácter obrero de la localidad que se opone al traslado."
+        "motivo_populismo": "El tono es mayormente informativo, con datos y cifras, y solo hay toques leves de dramatismo o contraste, como «Crime Town USA», «smashed van through store windows», la crítica a LeBron James o la mención de la «working-class Bell» frente a Santa Mónica.",
+        "sesgo": "No se aprecia un sesgo político claro; la selección tiene un enfoque local (Los Ángeles y California) y mezcla sucesos, servicio, deportes y entretenimiento. El énfasis en el carácter obrero de Bell y en los donantes de Raman invita a fijarse en las desigualdades y en quién financia la política, y la columna sobre LeBron James es abiertamente opinativa."
       }
     },
     {
@@ -330,71 +325,71 @@
       "web": "https://nypost.com",
       "noticias": [
         {
-          "titulo": "Cardinal Justin Rigali, former Philadelphia archbishop, dies on Christmas Day at 91",
-          "entradilla": "Cardinal Justin Francis Rigali, who served as a papal translator at the Vatican before leading the archdioceses of St. Louis and Philadelphia, died on Christmas Day. He was 91.",
-          "enlace": "https://nypost.com/2026/12/26/us-news/cardinal-justin-rigali-former-archbishop-of-philadelphia-and-st-louis-dead-at-91/"
+          "titulo": "‘Supernanny’ star Jo Frost unleashes scathing takedown of ‘narcissistic’ Nick Cannon over his parenting of 12 children",
+          "entradilla": "Cannon's new reality show, \"Raising the Cannons,\" premiered on Netflix earlier this month.",
+          "enlace": "https://pagesix.com/2026/12/26/parents/supernanny-star-jo-frost-unleashes-scathing-takedown-of-narcissistic-nick-cannon-over-his-parenting-of-12-children/"
         },
         {
-          "titulo": "Florida basketball coach arrested on 47 charges in child pornography case",
-          "entradilla": "He was booked on 47 felony charges, including 42 for alleged possession of images of child pornography, after a week-long investigation across schools in Florida and South Georgia.",
-          "enlace": "https://nypost.com/2026/12/26/sports/florida-coach-justin-trumpet-arrested-on-47-charges-in-child-pornography-case/"
+          "titulo": "‘Supernanny’ star Jo Frost unleashes scathing takedown of ‘narcissistic’ Nick Cannon over his parenting of 12 children",
+          "entradilla": "Cannon's new reality show, \"Raising the Cannons,\" premiered on Netflix earlier this month.",
+          "enlace": "https://pagesix.com/2026/12/26/parents/supernanny-star-jo-frost-unleashes-scathing-takedown-of-narcissistic-nick-cannon-over-his-parenting-of-12-children/"
         },
         {
-          "titulo": "Fighter jets pull off spectacular Christmas tree formation in flyover",
-          "entradilla": "Fighter jets took to the skies over Sweden, Denmark, Finland and Norway in a festive aerial display, forming a giant Christmas tree formation. Footage released by the Swedish Defence Forces shows the aircraft flying in formation as flares illuminate the night sky. The Swedish Air Force carries out t",
-          "enlace": "https://nypost.com/video/fighter-jets-pull-off-spectacular-christmas-tree-formation-in-flyover/"
+          "titulo": "SF tech bro torched for bragging about Christmas Day hustle: ‘What’s it like to be dead inside?’",
+          "entradilla": "\"No day better to work than when your competitors are being lazy with their loved ones!\"",
+          "enlace": "https://nypost.com/2026/12/26/tech/tech-bro-torched-for-bragging-about-working-on-christmas/"
         },
         {
-          "titulo": "16-year-old golden retriever left outside NYC Trader Joe’s in rain",
-          "entradilla": "Video from outside a NYC Trader Joe’s shows a worker holding an umbrella over the 16-year-old retriever out of concern for the dog during the wet weather.",
-          "enlace": "https://nypost.com/video/16-year-old-golden-retriever-left-outside-nyc-trader-joes-in-rain/"
+          "titulo": "Greg McElroy breaks down all the CFP quarterfinals and why Arch Manning is ‘such a hard study’",
+          "entradilla": "Former Jets QB Greg McElroy dishes on all the CFP quarterfinals, Arch Manning's NFL future, and more in Steve Serby's Sunday Q&A.",
+          "enlace": "https://nypost.com/2026/12/26/sports/greg-mcelroy-breaks-down-cfp-quarterfinals-and-why-arch-manning-is-such-a-hard-study/"
         },
         {
-          "titulo": "NASA scrambles after astronauts fail critical spacewalk repair",
-          "entradilla": "NASA’s emergency repair effort aboard the International Space Station hit a setback on Christmas Eve after two astronauts struggled to remove a stubborn connector during a spacewalk. The task was part of an effort to restore one of the station’s two external cooling loops, which shut down unexpected",
-          "enlace": "https://nypost.com/video/nasa-scrambles-after-astronauts-fail-critical-spacewalk-repair/"
+          "titulo": "California’s iconic Rose Parade faces rare second straight soaking as powerful storm threatens New Years chaos",
+          "entradilla": "As another major rain storm looms over California, the state’s iconic New Year’s celebration will likely get soaked — for the second year in a row. With downpours expected as soon as Monday afternoon and heavier rain forecast through New Year’s Day, Los Angeles is bracing for another atmospheric riv",
+          "enlace": "https://nypost.com/2026/12/26/us-news/rose-parade-2027-faces-heavy-rain-as-atmospheric-river-threatens-southern-california/"
         },
         {
-          "titulo": "Kate Middleton sparks speculation with awkward exchange during royal family’s Christmas walk",
-          "entradilla": "Middleton was spotted briefly addressing Peter Phillips’ stepdaughter, Georgina Sperling, and Lena Tindall on Friday.",
-          "enlace": "https://pagesix.com/2026/12/26/royal-family/kate-middleton-sparks-speculation-with-awkward-exchange-during-royal-familys-christmas-walk/"
+          "titulo": "Undersized Bryce Young tells The Post how he turned career around to dominate for Panthers",
+          "entradilla": "Undersized star quarterback Bryce Young has become a force to be reckoned with for the Panthers.",
+          "enlace": "https://nypost.com/2026/12/26/sports/bryce-young-on-how-he-turned-career-around-to-dominate-for-panthers/"
         },
         {
-          "titulo": "Kate Middleton sparks speculation with awkward exchange during royal family’s Christmas walk",
-          "entradilla": "The awkward exchange has left some royal fans in the dark.",
-          "enlace": "https://pagesix.com/2026/12/26/royal-family/kate-middleton-sparks-speculation-with-awkward-exchange-during-royal-familys-christmas-walk/"
+          "titulo": "Luka Doncic plays Santa Claus on Christmas Day, gifts Lakers fans special present",
+          "entradilla": "Luka Doncic wasn’t at Crypto.com Arena for the Lakers’ matchup against the Sixers on Christmas Day. The Lakers superstar was recovering from an illness while also nursing a quad contusion he sustained in Wednesday’s loss to the Nuggets. But Doncic didn’t miss a chance to play Santa Claus for Lakers ",
+          "enlace": "https://nypost.com/2026/12/26/sports/luka-doncic-santa-claus-christmas-day-lakers-fans-special-present/"
         },
         {
-          "titulo": "Actress reveals she got explosive diarrhea parasite three years ago — and her gut still isn’t the same",
-          "entradilla": "Years after catching it, she's still reeling from the damage. \"It completely ruined my stomach.\"",
-          "enlace": "https://nypost.com/2026/12/26/health/actress-reveals-she-got-explosive-diarrhea-parasite-three-years-ago-and-her-gut-still-isnt-the-same/"
+          "titulo": "Rare tornado warning issued for California coast as frightening storm sweeps in",
+          "entradilla": "The warning comes amid a storm bringing rain and chances of major flooding.",
+          "enlace": "https://nypost.com/2026/12/26/us-news/tornado-warning-issued-for-bay-area-as-storm-settles-in/"
         },
         {
-          "titulo": "Trump shares Post column while putting NYC subways on notice in pair of Christmas posts",
-          "entradilla": "Trump shared a Post column on his Truth Social account Friday night that called out the subway for being “dirty, unsafe and frightening – not to mention expensive.”",
-          "enlace": "https://nypost.com/2026/12/26/us-news/trump-put-nyc-subways-on-notice-in-christmas-posts-including-post-column/"
+          "titulo": "‘Evil’ Texas aunt charged with shaking fussy niece to death",
+          "entradilla": "An “evil” Texas caregiver allegedly yanked her 22-month-old niece off a couch and shook her to death after the toddler became fussy, authorities said.",
+          "enlace": "https://nypost.com/2026/12/26/us-news/texas-caregiver-rosemary-rodriguez-accused-of-shaking-22-month-old-niece-to-death/"
         },
         {
-          "titulo": "Bangladesh’s exiled prime minister has a death sentence and a plan to return home",
-          "entradilla": "Return of the queen",
-          "enlace": "https://nypost.com/2026/12/26/world-news/bangladeshs-exiled-prime-minister-has-a-death-sentence-and-a-plan-to-return-home/"
+          "titulo": "Tom Brady rips Sean McVay for controversial play that might end Rams’ season",
+          "entradilla": "The Rams’ season is on life support, and Tom Brady wasn’t a fan of Sean McVay’s decision-making on Christmas night that led to a 20-13 loss to the Seahawks. After the dust settled, Brady gave his postgame thoughts on the Fox broadcast and laid into McVay’s decision to have Matthew Stafford go for a ",
+          "enlace": "https://nypost.com/2026/12/26/sports/tom-brady-calls-out-sean-mcvay-over-controversial-matthew-stafford-sneak/"
         },
         {
-          "titulo": "Novig promo code NYPOST: Deposit $10, get $50 in trade credits for Bengals vs. Colts",
-          "entradilla": "New prediction market traders can use the Novig promo code NYPOST to deposit $10 and get $50 in trade credits to use on this weekend's NFL games.",
-          "enlace": "https://nypost.com/2026/12/26/betting/novig-promo-code-nypost-deposit-10-get-50-in-trade-credits-for-bengals-vs-colts/"
+          "titulo": "Coastal storm set to batter NYC, tri-state area with heavy rain, 50 mph wind gusts before giving way to clear NYE",
+          "entradilla": "Heavy rains will drench NYC this week and then give way to a blizzard — of confetti — on a clear New Year's Eve.",
+          "enlace": "https://nypost.com/2026/12/26/us-news/coastal-storm-set-to-batter-nyc-with-heavy-rain-and-50-mph-wind-gusts-before-dry-nye/"
         },
         {
-          "titulo": "How many episodes of ‘Harry Potter’ are there? When does ‘Harry Potter’ Episode 3 come out?",
-          "entradilla": "Need more Hogwarts ASAP?",
-          "enlace": "https://decider.com/2026/12/26/how-many-episodes-harry-potter-hbo/"
+          "titulo": "The 5 lab tests all women should get — including one that could tell you why you’re exhausted and losing hair",
+          "entradilla": "Routine lab tests could miss vital information that could explain changes that shouldn't be brushed off as aging.",
+          "enlace": "https://nypost.com/2026/12/26/health/the-5-lab-tests-all-women-should-get-and-might-explain-exhaustion-and-hair-loss/"
         }
       ],
       "analisis": {
-        "resumen": "- **Religión y sucesos:** muere a los 91 años el cardenal Justin Rigali, exarzobispo de Filadelfia; en Florida, un entrenador de baloncesto es arrestado con 47 cargos, 42 de ellos por presunta posesión de pornografía infantil.\n- **Espacio y exterior:** la reparación de emergencia en la Estación Espacial Internacional sufre un contratiempo; la primera ministra exiliada de Bangladés, con una condena a muerte, planea regresar; cazas forman un árbol de Navidad sobre los países nórdicos.\n- **Política local:** Trump comparte una columna del Post que critica el estado del metro de Nueva York.\n- **Famosos y curiosidades:** un intercambio incómodo de Kate Middleton (en dos titulares), una actriz con secuelas de un parásito intestinal y un perro anciano bajo la lluvia frente a un Trader Joe’s.\n- **Consumo y entretenimiento:** un código promocional de apuestas sobre la NFL y una guía de episodios de «Harry Potter».",
-        "populismo": 18,
-        "motivo_populismo": "Hay sensacionalismo y gancho emocional («NASA scrambles», «sparks speculation», «explosive diarrhea», «spectacular») y la cita alarmista «dirty, unsafe and frightening» sobre el metro, pero apenas se observa enfrentamiento entre pueblo y élites ni descalificaciones propias del medio.",
-        "sesgo": "Predomina un enfoque de entretenimiento y atracción de clics más que una línea ideológica clara; se aprecia cierta autopromoción al destacar que Trump compartió una columna del propio Post, con su crítica al metro, y se incluye contenido promocional (código de apuestas NYPOST) entre las noticias."
+        "resumen": "- **Temporales:** una tormenta amenaza California, con aviso de tornado poco habitual en la costa, riesgo de inundaciones y un posible Desfile de las Rosas pasado por agua. Nueva York y su área esperan lluvias y rachas de 50 mph antes de una Nochevieja despejada.\n- **Deportes:** Tom Brady critica una decisión de Sean McVay en la derrota de los Rams (20-13). Además, análisis de los cuartos de final del CFP, la remontada en la carrera de Bryce Young y los regalos de Luka Doncic a aficionados de los Lakers.\n- **Famosos y polémicas en redes:** Jo Frost (\"Supernanny\") carga contra Nick Cannon por su forma de criar a sus 12 hijos (la noticia aparece repetida). Un trabajador tecnológico de San Francisco recibe críticas por presumir de trabajar en Navidad.\n- **Sucesos:** una mujer de Texas está acusada de causar la muerte a su sobrina de 22 meses al zarandearla.\n- **Salud:** cinco análisis de laboratorio recomendados para mujeres.",
+        "populismo": 34,
+        "motivo_populismo": "Hay un sensacionalismo y un lenguaje emocional frecuentes (\"unleashes scathing takedown\", \"torched\", \"rips\", \"'Evil' Texas aunt\", \"frightening storm\", \"threatens New Years chaos\"), pero apenas hay apelaciones al pueblo frente a las élites ni un discurso político de 'nosotros contra ellos'.",
+        "sesgo": "No se aprecia un sesgo político claro, ya que no hay noticias de política. El enfoque es de entretenimiento y alto impacto: prioriza conflictos entre personas, famosos, deportes, sucesos y alarma meteorológica, con verbos y adjetivos que dramatizan y a veces juzgan a los protagonistas."
       }
     }
   ]
