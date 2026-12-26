@@ -1,39 +1,39 @@
 {
   "pais": "Brasil",
-  "fecha": "2026-12-25",
-  "turno": 14,
-  "generado": "25/12/2026 23:02",
+  "fecha": "2026-12-26",
+  "turno": 8,
+  "generado": "26/12/2026 17:43",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Lo más repetido es el clima extremo: calor récord en São Paulo y Río, temporales en Rio Grande do Sul y otras zonas, e inundaciones en el exterior. También se repiten la Navidad y las fiestas, el pedido de Paulo Gonet sobre el caso Master, Milei y la inflación, deportes (Raphinha) y entretenimiento (Harry Potter). Solo CartaCapital destaca que el gobierno de Lula desbloqueó la compra de armas a Israel.",
-    "crispacion": 38,
-    "motivo_crispacion": "La tensión es moderada y se concentra en el caso Master: Gonet pide que Fachin lo asuma en lugar de André Mendonça, Gazeta do Povo cuestiona su base legal y Folha considera inevitable investigar a ministros del STF. Se suman la crítica del PL al futuro ministro de Justicia, abogado de Lulinha, y el lenguaje duro contra el PT. Compensan la Navidad, el calor y las lluvias, que ocupan mucho espacio sin conflicto político, además de cultura, deportes y recetas."
+    "temas": "Los temas más repetidos son la formación del nuevo gobierno de Lula, con Kassab en Ciudades y Fátima Bezerra en Mujeres (Folha, O Globo, Estadão, CartaCapital), y el incendio en el hogar de ancianos de Porto Belo, con 14 muertos (los mismos cuatro). También se repiten el regreso de Lula a Davos (Folha, O Globo) y la tensión entre EE. UU. y Cuba (Folha, Gazeta, CartaCapital). Solo CartaCapital destaca el pedido de cambio de relator en el caso Master.",
+    "crispacion": 32,
+    "motivo_crispacion": "La tensión es moderada-baja. En Brasil destacan la disputa en torno al relator del caso Master, con Gonet y Fachin frente a Mendonça, y el tono burlón de Gazeta do Povo hacia Lula. Fuera del país pesan Cuba, las protestas en Líbano, Netanyahu en Israel y los ataques en Gaza y Ucrania. Predominan, sin embargo, los anuncios ministeriales sin choques visibles, el luto por el incendio en Santa Catarina y abundantes notas de Navidad, deportes y ocio."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Navidad con 36,6 ºC en São Paulo, récord en 83 años de mediciones, y en Río más de 41 mil inmuebles a oscuras, hasta el punto de que la Defensoría Pública ha tenido que acudir a los tribunales contra Light. La luz no puede ser una mercancía: un servicio del que dependen la salud y la comida de una familia debe ser público, planificado y controlado por quienes lo usan. El calor cae sobre todos, pero no todos pueden protegerse igual.\n\nMientras tanto, Brasilia crea una empresa estatal para absorber el pasivo que dejó la relación del BRB con el Banco Master. Fíjense: cuando hay ganancias, son privadas; cuando hay agujeros, descubrimos de pronto las virtudes de lo público. Yo quiero propiedad colectiva, sí, pero de la riqueza, no de las pérdidas. Que la factura la paguen los responsables y el gran capital, jamás la clase trabajadora."
+      "texto": "El incendio de Porto Belo, con al menos 14 ancianos muertos la noche de Navidad, nos obliga a preguntarnos quién cuida a nuestros mayores y en qué condiciones. Lula promete reforzar la fiscalización, y bien está, pero inspeccionar no basta: el cuidado en la vejez debe ser un servicio público, digno y con personal suficiente, al que se acceda por derecho y no según el bolsillo de cada familia.\n\nMientras tanto, el presidente anuncia que volverá a Davos y confirma a Kassab en Ciudades. La clase trabajadora sabe que la vivienda, el transporte y el saneamiento se disputan precisamente ahí; entregar esa cartera al presidente del PSD es un precio que habrá que vigilar.\n\nY frente a Cuba, un buque de guerra estadounidense tras meses de corte de combustible. La fruta madura de 1823 sigue en la cabeza de Washington. Defender la soberanía cubana es defender la nuestra."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Navidad, 36,6 grados en São Paulo, temporales en Rio Grande do Sul y más de 41 mil inmuebles sin luz en Río. La Defensoría tiene que ir a los tribunales para pedir que vuelva la electricidad: hasta lo básico depende de una empresa y de la firma de un juez. Mientras tanto, el gobierno del Distrito Federal crea una estatal para absorber el pasivo ligado al Banco Master, y el federal destraba la compra de obuses a Israel. Para las deudas bancarias y los cañones siempre aparece una ventanilla.\n\nLa desaprobación del Congreso sube al 32%. Mi desconfianza va más lejos: cambiar de diputados no cambia quién decide. Propongo asambleas de barrio, cooperativas de energía controladas por quienes la usan y redes de apoyo mutuo ante el calor y las inundaciones. Toquemos la puerta del vecino hoy, sin esperar permiso."
+      "texto": "De todo lo de hoy, me quedo con el vecino de Porto Belo que, según los bomberos, entró unas cinco veces en una residencia de ancianos en llamas para ayudar a sacar gente. No esperó decreto, cargo ni campaña. Eso es apoyo mutuo: la prueba de que sabemos cuidarnos sin que nadie nos lo ordene. Murieron catorce personas, y el presidente promete más fiscalización. La promesa del Estado llega, otra vez, sobre las cenizas. Inspeccionar puede servir, pero el cuidado de nuestros mayores no puede depender de un sello oficial: necesita residencias gobernadas por residentes, trabajadores, familias y barrio, con ojos dentro cada día.\n\nMientras tanto, se reparten ministerios, y el partido de uno de los elegidos ya traza planes para crecer. Arriba se administra el poder; abajo, un hombre se quema por salvar a quien vive enfrente. Yo sé de qué lado está la esperanza."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Mi regalo de Navidad sería que los gobiernos explicaran quién paga sus regalos. Según Gazeta do Povo, Lula reafirmó en su mensaje navideño la promesa de ampliar el gasto social sin explicar cómo controlará la deuda pública. La generosidad con dinero ajeno luce mucho en televisión, pero la factura llega en impuestos, intereses o inflación, y suele golpear con más dureza a quien menos tiene. En el Distrito Federal, además, se crea una empresa estatal para absorber pasivos del BRB ligados al Banco Master. Cuando las pérdidas acaban cerca del contribuyente, la responsabilidad se diluye. Milei, en cambio, anuncia el «fin inevitable» de la inflación argentina. Comparto el rumbo de disciplina, aunque ninguna frase sustituye a los resultados: sin plazo, habrá que juzgarlo por los precios. Gobernar en libertad exige algo poco festivo: gastar menos de lo que se promete y responder por cada peso y cada real."
+      "texto": "Mientras Brasilia reparte sillas, con una veintena de ministros anunciados y la lista aún sin cerrar, la mejor lección del día viene de Porto Belo: un vecino entró varias veces en una residencia en llamas para salvar ancianos. Esa responsabilidad no se decreta. Tras 14 muertes, el presidente promete más fiscalización. Antes de ampliarla, conviene saber qué normas existían, si se cumplieron y quién debía hacerlas cumplir. Un Estado limitado no es un Estado ausente: debe hacer bien lo esencial.\n\nBuena noticia, en cambio, que la electricidad vaya a costar distinto según la hora a partir de 2028. Los precios informan mejor que cualquier sermón: quien pueda desplazar su consumo ahorrará, y la red lo agradecerá. La libertad de elegir funciona cuando cada uno conoce el coste de sus decisiones. Ojalá el Gobierno aplicara ese principio a sus propios gastos."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Mientras las familias celebraban la Navidad, el poder seguía ocupado en protegerse. El fiscal general quiere que el juez Mendonça deje el caso Master y que lo asuma el presidente del Supremo. Según Gazeta do Povo, lo pide sin citar ley ni Constitución. Cuando se discute investigar a magistrados, cambiar de instructor exige razones impecables. Además, el futuro Ministerio de Justicia apunta a manos del abogado del hijo del presidente. Aunque fuera legal, ¿a quién puede parecerle prudente?\n\nEn su mensaje navideño, Lula prometió más gasto social sin explicar cómo controlará la deuda. Esa factura la heredarán nuestros hijos. Y en Río, más de 41.000 inmuebles seguían sin luz. Una nación soberana empieza por lo básico: justicia que no parezca de casta, cuentas en orden y servicios que funcionen. Las élites piden confianza. Que primero la merezcan."
+      "texto": "Mientras Brasil llora a catorce ancianos muertos en la noche de Navidad, me quedo con el vecino que entró una y otra vez en las llamas. Esa es la nación que defiendo: la que no espera un decreto para socorrer a los suyos. El Gobierno promete ahora más fiscalización. ¿Y por qué siempre después?\n\nLula, en cambio, anuncia que vuelve a Davos a explicar la economía brasileña ante la élite global. Preferiría que la explicara aquí, a quienes la pagan. Y en casa, el reparto de siempre: Kassab a Ciudades, con su partido pensando en crecer. Añadan un conductor que dispara contra la policía en plena autopista y verán las prioridades pendientes: orden, familia y autoridad. Un país soberano se gobierna mirando a su gente, no buscando aplausos en los Alpes suizos."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "En una Navidad de calor récord en São Paulo y temporales en Rio Grande do Sul, me preocupa también la temperatura institucional. El caso Master pone a prueba al Supremo. Nadie debe estar por encima de una investigación, pero tampoco por fuera de las reglas: si se quiere apartar a un juez de una causa, el fundamento jurídico tiene que ser claro. La serenidad que pide Fachin es necesaria; la transparencia, también.\n\nAl gobierno le pido la misma vara. Proponer para Justicia al abogado del hijo del presidente es una mala decisión, por capaz que sea el elegido: la confianza pública exige distancia. Y ampliar la protección social es un objetivo noble que se debilita si no se explica cómo controlar la deuda. Defender las instituciones y a los más vulnerables obliga a cuidar las formas y las cuentas."
+      "texto": "Hoy me quedo con Porto Belo: catorce muertos en una casa de reposo la noche de Navidad. El presidente Lula promete reforzar la fiscalización, y hace bien, pero las instituciones se miden por lo que revisan antes del incendio. Cuidar a los mayores exige reglas claras, inspecciones constantes y coordinación entre niveles de gobierno, con apoyo a los centros para que puedan cumplirlas. Menos anuncios de urgencia y más seguimiento.\n\nEn política, sumar a Kassab, presidente del PSD, al futuro gabinete muestra que gobernar pide coaliciones. El consenso es legítimo si se traduce en un programa y resultados, no solo en reparto de carteras. También me parecen sensatos el regreso a Davos y la defensa del Mercosur que hace Alckmin: Brasil gana conversando y comerciando. Y ante la tensión en torno a Cuba, diplomacia y derecho internacional. La fuerza rara vez construye democracia."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://www.folha.uol.com.br",
       "noticias": [
         {
-          "titulo": "Flores para 2027",
-          "entradilla": "Leia mais (12/25/2026 - 19h09)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/flores-para-2027.shtml"
+          "titulo": "Motorista atira contra PMs após acidente na rodovia dos Imigrantes e foge para mata",
+          "entradilla": "Um motorista atirou contra policiais militares rodoviários após se envolver em um acidente de trânsito na rodovia dos Imigrantes , na região da Saúde, zona sul de São Paulo , na manhã deste sábado (26). Ele fugiu para uma área de mata e é procurado pela polícia. Leia mais (12/26/2026 - 13h15)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/motorista-atira-contra-pms-apos-acidente-na-rodovia-dos-imigrantes-e-foge-para-mata.shtml"
         },
         {
-          "titulo": "A quem faremos falta?",
-          "entradilla": "Se, no dia seguinte à minha morte , as empresas que fundei abrirem as portas, atenderem bem aos clientes, venderem, pagarem suas contas e continuarem crescendo sem que a minha ausência altere em nada a rotina, terei feito um excelente trabalho. Leia mais (12/25/2026 - 19h00)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/flavio-augusto/2026/12/a-quem-faremos-falta.shtml"
+          "titulo": "Estradas para o litoral de SP têm 26 km de lentidão neste sábado (26) após o Natal",
+          "entradilla": "Os motoristas que seguem em direção às praias do litoral paulista enfrentam ao menos 26 km de lentidão e congestionamento no sistema Anchieta-Imigrantes no início da tarde deste sábado (26), primeiro dia após o Natal. Leia mais (12/26/2026 - 13h12)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/estradas-para-o-litoral-de-sp-tem-26-km-de-lentidao-neste-sabado-26-apos-o-natal.shtml"
         },
         {
-          "titulo": "Teatro Vivo fecha temporada com 42 mil espectadores e terá Vera Fischer e 'Rent' em 2027",
-          "entradilla": "O Teatro Vivo , em São Paulo, encerra o ano com um balanço de mais de 42 mil espectadores nos 13 espetáculos que sediou. Eduardo Moscovis, com \"O Motociclista no Globo da Morte\", Drica Moraes, Caco Ciocler e Caio Cesar Passos, com \"Inter Alia\" , Denise Stoklos, com \"Mary Stuart\", e Vladimir Brichta,",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/teatro-vivo-fecha-temporada-com-42-mil-espectadores-e-tera-vera-fischer-e-rent-em-2027.shtml"
+          "titulo": "EUA, Cuba e a teoria da fruta madura",
+          "entradilla": "Em 1823, mesmo ano da proclamação da Doutrina Monroe , John Quincy Adams , então secretário de Estado norte-americano, formulou a chamada \"teoria da fruta madura\". Valendo-se de uma metáfora gravitacional, sustentava que Cuba , uma vez separada da Espanha, tenderia naturalmente a cair na órbita dos ",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/eua-cuba-e-a-teoria-da-fruta-madura.shtml"
         },
         {
-          "titulo": "Mulher morre após ser arrastada por correnteza durante fortes chuvas no Rio Grande do Sul",
-          "entradilla": "Uma mulher de 66 anos morreu após ser arrastada nesta quinta-feira (25) por correnteza no município de Rosário do Sul (RS) , a cerca de 390 km de Porto Alegre. Amália Gonçalves Pacheco era professora da rede municipal de ensino da cidade. Leia mais (12/25/2026 - 18h37)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/mulher-morre-apos-ser-arrastada-por-correnteza-durante-fortes-chuvas-no-rio-grande-do-sul.shtml"
+          "titulo": "Série sobre JonBenét Ramsey evita solução e repete fatos conhecidos",
+          "entradilla": "Depois de 30 anos, a morte de JonBenét Ramsey ainda não foi explicada. A menina de seis anos foi encontrada no porão da casa da família, em Boulder, no Colorado, no dia seguinte ao Natal de 1996. Erros policiais e exposição dos parentes transformaram a tragédia em espetáculo da imprensa americana. L",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/serie-sobre-jonbenet-ramsey-evita-solucao-e-repete-fatos-conhecidos.shtml"
         },
         {
-          "titulo": "'Quem Ama Cuida': Ulisses abandona Lyris no Ano Novo e reata casamento com Fábia",
-          "entradilla": "A virada de ano de \" Quem Ama Cuida \", novela das nove da , vai oficializar o fim do romance entre Ulisses ( Alexandre Borges ) e Lyris (Pri Helena) e recolocar Fábia ( Flávia Alessandra ) no centro da história amorosa do personagem. Leia mais (12/25/2026 - 18h35)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/quem-ama-cuida-ulisses-abandona-lyris-no-ano-novo-e-reata-casamento-com-fabia.shtml"
+          "titulo": "Os sete destaques (bons e ruins) das novelas em 2026",
+          "entradilla": "Uma novela das seis apedrejada nas redes pelos seus estereótipos do Nordeste, uma disputa de autoria como não se via há muito tempo e o boom das novelas verticais para serem consumidas no celular. Leia mais (12/26/2026 - 13h00)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/thiagostivaletti/2026/12/os-sete-destaques-bons-e-ruins-das-novelas-em-2026.shtml"
         },
         {
-          "titulo": "Investidores em vinhos comemoram ganhos após três anos no vermelho",
-          "entradilla": "Os investidores em vinhos finos finalmente voltam a brindar a um bom ano, à medida que os preços começam a se recuperar após um brutal mercado de baixa de três anos para os rótulos de alto padrão da Borgonha ( França ) e os champanhes safrados. Leia mais (12/25/2026 - 18h35)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/investidores-em-vinhos-comemoram-ganhos-apos-tres-anos-no-vermelho.shtml"
+          "titulo": "Macaco Punch, pinguim niilista e Pato da Copa; relembre bichos virais de 2026",
+          "entradilla": "Diferentes animais marcaram 2026, seja protagonizando eventos, como a Copa do Mundo, ou por fomentar debate, identificação e conexão interespécie. Leia mais (12/26/2026 - 12h45)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/hashtag/2026/12/macaco-punch-pinguim-niilista-e-pato-da-copa-relembre-bichos-virais-de-2026.shtml"
         },
         {
-          "titulo": "Primeira das três tréguas de fim de ano da Guerra da Ucrânia termina sem grandes ataques",
-          "entradilla": "O primeiro dos três acordos de cessar-fogo da guerra da Ucrânia mediados pelos Estados Unidos terminou nesta sexta-feira (25) sem grandes ataques de longo alcance, proporcionando uma rara calmaria às cidades ucranianas, apesar de ataques com drones perto da linha de frente. Leia mais (12/25/2026 - 1",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/primeira-das-tres-treguas-de-fim-de-ano-da-guerra-da-ucrania-termina-sem-grandes-ataques.shtml"
+          "titulo": "Lula diz que vai voltar a Davos após ausência no terceiro mandato",
+          "entradilla": "O presidente Luiz Inácio Lula da Silva (PT) afirmou que vai voltar a participar do Fórum Econômico Mundial, em Davos , na Suíça, para apresentar sua visão sobre o cenário internacional e a situação econômica brasileira. Leia mais (12/26/2026 - 12h31)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-diz-que-vai-voltar-a-davos-apos-ausencia-no-terceiro-mandato.shtml"
         },
         {
-          "titulo": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
-          "entradilla": "O presidente da Argentina , Javier Milei , diz que previu o \"fim inevitável\" da inflação em uma mensagem de Natal , a dez meses das eleições de outubro, nas quais tentará conquistar um segundo mandato. Leia mais (12/25/2026 - 18h15)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml"
+          "titulo": "'Ele é um verdadeiro herói', diz familiar de idosa salva de incêndio por vizinho em SC",
+          "entradilla": "Um vizinho, que mora em frente à casa de repouso que pegou fogo em Porto Belo, em Santa Catarina , na sexta-feira (25), entrou no imóvel em chamas cerca de cinco vezes para ajudar a salvar alguns dos idosos acolhidos no local, segundo o Corpo de Bombeiros. Leia mais (12/26/2026 - 12h27)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/ele-e-um-verdadeiro-heroi-diz-familiar-de-idosa-salva-de-incendio-por-vizinho-em-sc.shtml"
         },
         {
-          "titulo": "Almir Suruí retorna liderança do movimento indígena após 25 anos",
-          "entradilla": "Após 25 anos, Almir Narayamoga Suruí , liderança do povo Paiter Suruí , retorna à coordenação-geral da Organização dos Povos Indígenas de Rondônia e Noroeste do Mato Grosso ( Opiroma ). Seu retorno marca um novo capítulo na história do movimento indígena regional e carrega um importante significado ",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/txai-surui/2026/12/almir-surui-retorna-lideranca-do-movimento-indigena-apos-25-anos.shtml"
+          "titulo": "Lula adia anúncio de equipe ministerial completa, mas confirma Kassab e Fátima Bezerra",
+          "entradilla": "O presidente Lula ( PT ) afirmou neste sábado (26) que já escolheu quase todos os integrantes de sua equipe ministerial para o próximo mandato, mas disse que pretende adiar parte dos anúncios para o fim do ano. Leia mais (12/26/2026 - 12h25)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml"
         },
         {
-          "titulo": "Homem é suspeito de matar ex-companheira a tiros na véspera de Natal em São Paulo",
-          "entradilla": "Uma mulher de 39 anos morreu após ser baleada na tarde desta quinta-feira (24), véspera de Natal, na região de Sapopemba, na zona leste de São Paulo. O ex-companheiro dela é um dos dois suspeitos de envolvimento no crime, investigado como feminicídio. Leia mais (12/25/2026 - 18h07)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/homem-e-suspeito-de-matar-ex-companheira-a-tiros-na-vespera-de-natal-em-sao-paulo.shtml"
+          "titulo": "Vendas de vinhos sem álcool sobem 25% na Alemanha",
+          "entradilla": "Quando o vinicultor alemão Johannes Leitz começou a vender vinho sem álcool, em 2016, um concorrente apareceu em uma degustação com uma mamadeira e lhe disse que agora ele estava \"fazendo bebidas para crianças\". Leia mais (12/26/2026 - 12h20)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/vendas-de-vinhos-sem-alcool-sobem-25-na-alemanha.shtml"
         },
         {
-          "titulo": "Investigação dos ministros do STF tornou-se inevitável",
-          "entradilla": "O procurador-geral da República, Paulo Gonet , tem na sua mesa pelas próximas semanas a missão mais espinhosa da história do Ministério Público : decidir se pede investigação contra autoridades que nunca foram investigadas no período democrático. Leia mais (12/25/2026 - 18h00)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/investigacao-dos-ministros-do-stf-tornou-se-inevitavel.shtml"
+          "titulo": "Sete idosos recebem atendimento após incêndio em casa de repouso em SC; dois seguem internados",
+          "entradilla": "Sete idosos precisaram de atendimento médico após o incêndio registrado na noite desta sexta-feira (25) na casa de repouso Lírio do Campo , em Porto Belo , no litoral norte de Santa Catarina . A tragédia deixou 14 mortos. Leia mais (12/26/2026 - 12h08)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sete-idosos-recebem-atendimento-apos-incendio-em-casa-de-repouso-em-sc-dois-seguem-internados.shtml"
         },
         {
-          "titulo": "Sesc Pompeia recebe mostra inédita sobre cinco anos do Sertão Negro",
-          "entradilla": "Os cinco anos do Sertão Negro , complexo cultural e escola de arte sediado em um quilombo em Goiás, serão celebrados em uma exposição gratuita no Sesc Pompeia, em São Paulo , a partir de 30 de janeiro. Leia mais (12/25/2026 - 18h00)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/sesc-pompeia-recebe-mostra-inedita-sobre-cinco-anos-do-sertao-negro.shtml"
+          "titulo": "Lula promete fiscalização de casas de repouso após incêndio que matou 14 em SC",
+          "entradilla": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que o governo federal vai reforçar a fiscalização das casas de repouso de idosos no país após o incêndio que deixou ao menos 14 mortos em Porto Belo, no litoral de Santa Catarina , na noite de Natal. Leia mais (12/26/2026 - 12h02)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-promete-fiscalizacao-de-casas-de-repouso-apos-incendio-que-matou-14-em-sc.shtml"
         }
       ],
       "analisis": {
-        "resumen": "- **Justicia y política:** una pieza sostiene que la investigación de ministros del STF se ha vuelto inevitable y que el fiscal general, Paulo Gonet, debe decidir si la pide.\n- **Internacional:** la primera de tres treguas de fin de año en la guerra de Ucrania termina sin grandes ataques. Milei prevé el \"fin inevitable\" de la inflación en Argentina, a diez meses de las elecciones.\n- **Sucesos:** una profesora de 66 años muere arrastrada por la corriente en Rio Grande do Sul, y en São Paulo se investiga como feminicidio la muerte a tiros de una mujer de 39 años.\n- **Cultura y entretenimiento:** balance y programación del Teatro Vivo, exposición sobre Sertão Negro en el Sesc Pompeia y avance de la novela \"Quem Ama Cuida\".\n- **Otros:** recuperación de la inversión en vinos finos, regreso de Almir Suruí a la coordinación de una organización indígena, una reflexión sobre el legado empresarial y \"Flores para 2027\".",
+        "resumen": "- **Incendio en una casa de reposo en Porto Belo (SC):** dejó 14 muertos en la noche de Navidad; siete ancianos recibieron atención médica, dos siguen internados y un vecino ayudó en el rescate. Lula prometió reforzar la fiscalización de estos centros.\n- **Gobierno de Lula:** confirma a Kassab y Fátima Bezerra, aplaza parte de los anuncios ministeriales y dice que volverá al Foro de Davos.\n- **São Paulo:** un conductor disparó contra policías tras un accidente y huyó, y hay al menos 26 km de tráfico lento hacia el litoral.\n- **Internacional y economía:** un texto sobre EE. UU., Cuba y la \"teoría de la fruta madura\", y el alza del 25 % en las ventas de vino sin alcohol en Alemania.\n- **Cultura y balance de 2026:** las telenovelas del año, los animales virales y una serie sobre el caso JonBenét Ramsey.",
         "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo y sobrio, sin apelaciones al pueblo contra las élites ni descalificaciones, y solo hay algún énfasis como \"la misión más espinosa de la historia del Ministerio Público\", \"brutal mercado de baixa\" o los sucesos de muertes violentas.",
-        "sesgo": "No se aprecia un sesgo político claro en la selección, que es variada. La excepción en el enfoque es el texto sobre el STF, que por su redacción parece de opinión y da por \"inevitable\" la investigación de sus ministros."
+        "motivo_populismo": "El tono es mayoritariamente informativo, con datos y atribuciones, sin antagonismo entre pueblo y élites ni descalificaciones; solo aportan algo de carga emocional la cita 'Ele é um verdadeiro herói', la palabra 'tragédia' y sucesos como el tiroteo o el incendio.",
+        "sesgo": "No se aprecia un sesgo político claro: las noticias sobre Lula recogen sus anuncios con verbos neutros ('diz', 'confirma', 'promete'), sin valoraciones ni réplicas en el fragmento disponible. La selección mezcla actualidad, sucesos, política y entretenimiento, propia de un día posterior a Navidad."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://oglobo.globo.com",
       "noticias": [
         {
-          "titulo": "Alagamento em trilhos afeta circulação de trens da Linha Rubi",
-          "entradilla": "As chuvas que atingem a Região Metropolitana de São Paulo nesta sexta-feira (25) já provocam problemas no transporte público. O trecho entre as estações Vila Aurora e Jaraguá, na Linha 7 (Rubi), operada pela TIC Trens, está alagado, e por isso os trens estão circulando em via única e com maiores int",
-          "enlace": "https://oglobo.globo.com/brasil/sao-paulo/noticia/2026/12/25/alagamento-em-trilhos-afeta-circulacao-de-trens-da-linha-rubi.ghtml"
+          "titulo": "Alckmin defende fortalecimento do Mercosul em meio a negociações bilaterais entre Brasil, Canadá e México",
+          "entradilla": "O vice-presidente e ministro do Desenvolvimento, Indústria, Comércio e Serviços, Geraldo Alckmin (PSB), defendeu neste sábado o fortalecimento do Mercosul, união aduaneira que reúne países da América do Sul. A declaração ocorre em um momento em que o presidente Luiz Inácio Lula da Silva (PT) fechou ",
+          "enlace": "https://oglobo.globo.com/economia/noticia/2026/12/26/alckmin-defende-fortalecimento-do-mercosul-em-meio-a-negociacoes-bilaterais-entre-brasil-canada-e-mexico.ghtml"
         },
         {
-          "titulo": "Aos 52 anos, Hilary Swank anuncia nascimento do terceiro filho no Natal",
-          "entradilla": "A atriz americana Hilary Swank anunciou o nascimento de seu terceiro filho, aos 52 anos, nesta sexta-feira (25), dia de Natal. A novidade foi compartilhada nas redes sociais pela artista, que celebrou a chegada do bebê ao lado do marido, o empresário Philip Schneider.\n2026, o ano das grávidas: de Sa",
-          "enlace": "https://oglobo.globo.com/cultura/noticia/2026/12/25/aos-52-anos-hilary-swank-anuncia-nascimento-do-terceiro-filho-no-natal.ghtml"
+          "titulo": "Lula anuncia que voltará a participar do Fórum de Davos após ausências no atual mandato",
+          "entradilla": "O presidente Luiz Inácio Lula Silva anunciou nesta sábado durante live com o deputado André Janones (Rede-MG) que voltará a participar do Fórum Econômico Mundial de Davos, na Suíça, entre 18 e 22 de janeiro. No terceiro mandato, o petista não foi nenhuma vez ao encontro.\n— Eu estou voltando a Davos,",
+          "enlace": "https://oglobo.globo.com/economia/noticia/2026/12/26/lula-anuncia-que-voltara-a-participar-do-forum-de-davos-apos-ausencias-no-atual-mandato.ghtml"
         },
         {
-          "titulo": "Estudo aponta cinco desafios que empresas vão enfrentar para ampliar o uso de IA em 2027; saiba quais",
-          "entradilla": "Em um cenário de transformação tecnológica acelerada, a inteligência artificial (IA) ocupa a agenda de milhares de organizações ao redor do mundo. Já não se trata mais de simples programas-piloto, mas de uma ferramenta que participa de forma cada vez mais ativa de cada processo dos negócios.\nSabotar",
-          "enlace": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/25/ia-nas-empresas-os-cinco-desafios-que-vao-definir-o-rumo-de-2027.ghtml"
+          "titulo": "Polícia já identificou seis idosos mortos no incêndio na casa de repouso em SC",
+          "entradilla": "A Polícia Científica de Santa Catarina divulgou já ter conseguido identificar seis idosos mortos no incêndio em uma casa de repouso de Porto Belo, em Santa Catarina, na noite de Natal. Durante coletiva de imprensa na manhã deste sábado,  o tenente-coronel BM Silva Martins, Comandante do 13ºBBM, afir",
+          "enlace": "https://oglobo.globo.com/brasil/noticia/2026/12/26/policia-ja-identificou-seis-idosos-mortos-no-incendio-na-casa-de-repouso-na-noite-de-natal.ghtml"
         },
         {
-          "titulo": "Defensoria Pública exige que luz seja restabelecida de forma imediata no Rio, que tem mais de 41 mil imóveis às escuras",
-          "entradilla": "A Defensoria Pública do Rio entrou com uma ação civil pública contra a Ligth para o restabelecimento imediato do fornecimento de luz aos 41 mil imóveis que estão às escuras na capital. No pedido de tutela provisória de urgência, assinado nesta sexta-feira, o defensor Lucas Aparecido Alves Nunes refo",
-          "enlace": "https://oglobo.globo.com/rio/noticia/2026/12/25/defensoria-publica-exige-que-luz-seja-restabelecida-de-forma-imediata-no-rio-que-tem-mais-de-41-mil-imoveis-as-escuras.ghtml"
+          "titulo": "Apoiadores do Hezbollah bloqueiam acessos ao aeroporto de Beirute e retomam protestos no Líbano",
+          "entradilla": "Simpatizantes do Hezbollah bloquearam neste sábado (26) as vias de acesso ao aeroporto internacional de Beirute, no Líbano, e retomaram os protestos contra o governo após uma breve suspensão das mobilizações durante o Natal. Dezenas de manifestantes se concentraram nos arredores do terminal, onde qu",
+          "enlace": "https://oglobo.globo.com/mundo/noticia/2026/12/26/apoiadores-do-hezbollah-bloqueiam-acessos-ao-aeroporto-de-beirute-e-retomam-protestos-no-libano.ghtml"
         },
         {
-          "titulo": "Líder do PL na Câmara critica indicação de advogado de Lulinha para o Ministério da Justiça",
-          "entradilla": "O líder do PL na Câmara, Sóstenes Cavalcante (RJ), criticou a futura indicação do advogado Marco Aurélio de Carvalho para chefiar o Ministério da Justiça no novo mandato de Luiz Inácio Lula da Silva (PT). Coordenador do grupo Prerrogativas, Carvalho é advogado de Fábio Luís Lula da Silva, o Lulinha,",
-          "enlace": "https://oglobo.globo.com/politica/noticia/2026/12/25/lider-do-pl-na-camara-critica-indicacao-de-advogado-de-lulinha-para-o-ministerio-da-justica.ghtml"
+          "titulo": "Messi e dupla do Palmeiras disputam prêmio Rei da América de 2026; veja finalistas",
+          "entradilla": "O Palmeiras terá dois representantes na disputa pelo prêmio Rei da América de 2026. O zagueiro Gustavo Gómez e o atacante Flaco López estão entre os quatro finalistas da tradicional eleição organizada pelo jornal uruguaio El País. Lionel Messi, do Inter Miami, e Leandro Paredes, do Boca Juniors, com",
+          "enlace": "https://oglobo.globo.com/esportes/noticia/2026/12/26/messi-e-dupla-do-palmeiras-disputam-premio-rei-da-america-de-2026-veja-finalistas.ghtml"
         },
         {
-          "titulo": "El Niño no Peru: sobe para 73 o número de mortos em avalanche de lama após fortes chuvas",
-          "entradilla": "O número de mortos em uma avalanche de lama registrada a sudeste de Lima, associada ao fenômeno climático El Niño voltou a subir, nesta sexta-feira (25), para 73, segundo uma autoridade municipal.\n'Ápice do El Niño': Verão começa com onda de calor e previsão de temporais; veja o que esperar da estaç",
-          "enlace": "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/el-nino-no-peru-sobe-para-73-o-numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas.ghtml"
+          "titulo": "Vitória encaminha contratação de Samuel Xavier, do Fluminense",
+          "entradilla": "O Vitória encaminhou a contratação do lateral-direito Samuel Xavier, do Fluminense. Nos últimos dias, o jogador de 36 anos recebeu propostas de times da primeira e segunda divisão do Brasileirão, mas optou por seguir jogando na elite do futebol nacional e escolheu o projeto do clube baiano. Falta ap",
+          "enlace": "https://oglobo.globo.com/esportes/futebol/fluminense/noticia/2026/12/26/vitoria-encaminha-contratacao-de-samuel-xavier-do-fluminense.ghtml"
         },
         {
-          "titulo": "Enchentes na América do Sul e na África matam centenas de pessoas em meio a alegações sobre impacto do El Niño",
-          "entradilla": "Quatro dias de chuvas torrenciais provocaram inundações na capital da República Democrática do Congo (RDC), causando a morte de ao menos 115 pessoas. Altos índices de precipitação também provocaram deslizamentos na região andina do Peru, com o número de mortos chegando a 73, em meio a uma contagem a",
-          "enlace": "https://oglobo.globo.com/mundo/noticia/2026/12/25/enchentes-na-america-do-sul-e-na-africa-matam-centenas-de-pessoas-em-meio-a-alegacoes-sobre-impacto-do-el-nino.ghtml"
+          "titulo": "Falha em sistema de inspeção de bagagens provoca filas e tumulto em aeroporto na Alemanha; vídeo",
+          "entradilla": "Centenas de passageiros enfrentaram longas filas e aglomerações no Aeroporto de Düsseldorf, na Alemanha, neste sábado (26), após uma falha técnica no sistema de inspeção de bagagens. O problema, registrado durante o movimento de viagens do período natalino, provocou atrasos no despacho de malas e ob",
+          "enlace": "https://oglobo.globo.com/economia/epoca/noticia/2026/12/26/falha-em-sistema-de-inspecao-de-bagagens-provoca-filas-e-tumulto-em-aeroporto-na-alemanha-video.ghtml"
         },
         {
-          "titulo": "Quem é o único ator dos filmes de 'Harry Potter' a retornar na nova série da HBO",
-          "entradilla": "Passados 25 anos desde que “Harry Potter e a pedra filosofal” (2001) chegou aos cinemas, um rosto familiar aos fãs da saga criada pela escritora britânica J.K. Rowling estará de volta a Hogwarts. Entre os atores escalados para a série homônima da HBO, que estreou nesta sexta-feira (25), um constitui",
-          "enlace": "https://oglobo.globo.com/cultura/noticia/2026/12/25/quem-e-o-unico-ator-dos-filmes-de-harry-potter-a-retornar-na-nova-serie-da-hbo.ghtml"
+          "titulo": "Lula anuncia Fátima Bezerra como ministra das Mulheres de seu quarto mandato",
+          "entradilla": "O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado a escolha da ex-governadora do Rio Grande do Norte Fátima Bezerra (PT) para comandar o Ministério das Mulheres em seu quarto mandato. Aos 71 anos, a petista acumula passagens pela Câmara dos Deputados, pelo Senado e pelo Executivo est",
+          "enlace": "https://oglobo.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres-de-seu-quarto-mandato.ghtml"
         },
         {
-          "titulo": "Milei prevê o 'fim inevitável' da inflação na Argentina, mas não estabelece prazo",
-          "entradilla": "O presidente Javier Milei previu o \"fim inevitável\" da inflação na Argentina em uma mensagem de Natal a dez meses das eleições presidenciais de outubro de 2027, nas quais tentará a reeleição.\nO futuro da economia da Argentina: seis 'balas de prata' para que a aposta de Milei sobreviva às eleições\nVe",
-          "enlace": "https://oglobo.globo.com/economia/noticia/2026/12/25/milei-preve-o-fim-inevitavel-da-inflacao-na-argentina-mas-nao-estabelece-prazo.ghtml"
+          "titulo": "Chuvas associadas ao El Niño deixam ao menos 17 mortos no Equador e forçam retirada de cidade no Paraguai",
+          "entradilla": "Fortes chuvas associadas ao fenômeno climático El Niño deixaram ao menos 17 mortos em deslizamentos de terra no Equador e levaram o governo do Paraguai a ordenar, neste sábado, a retirada preventiva de moradores em uma cidade de 7,5 mil habitantes ameaçada pela cheia do Rio Paraguai. Os dois países ",
+          "enlace": "https://oglobo.globo.com/mundo/noticia/2026/12/26/chuvas-associadas-ao-el-nino-deixam-ao-menos-17-mortos-no-equador-e-forcam-ordem-de-retirada-de-cidade-no-paraguai.ghtml"
         },
         {
-          "titulo": "São Paulo registra Natal mais quente da história, com máxima de 36,6 ºC",
-          "entradilla": "A capital paulista registrou nesta sexta-feira (25) o Natal mais quente da história, desde que as medições começaram há 83 anos na estação meteorológica do Mirante de Santana, na Zona Norte, em 1943. Até as 15h, os termômetros do posto marcaram 36,6 ºC, superando o recorde anterior para a data, de 3",
-          "enlace": "https://oglobo.globo.com/brasil/noticia/2026/12/25/sao-paulo-tem-o-natal-mais-quente-em-83-anos-com-maxima-de-366-oc.ghtml"
+          "titulo": "Kassab é escolhido por Lula para comandar Ministério das Cidades e traça plano para expandir PSD",
+          "entradilla": "O presidente Luiz Inácio Lula da Silva confirmou neste sábado, em transmissão ao vivo da Granja do Torto, que o ministro das Cidades de seu quarto mandato será o presidente do PSD, Gilberto Kassab. O dirigente partidário voltará à Esplanada dos Ministérios após oito anos. A sigla tem planos de aprov",
+          "enlace": "https://oglobo.globo.com/politica/noticia/2026/12/26/com-passagens-pelas-gestoes-dilma-temer-e-tarcisio-kassab-e-escolhido-por-lula-e-sera-ministro-das-cidades.ghtml"
         },
         {
-          "titulo": "Duque de Caxias registra máxima de 39,2°C nesta sexta-feira; na capital, a maior temperatura foi na Barra, com 38,8°C",
-          "entradilla": "A maior temperatura registrada hoje no estado do Rio, segundo o Instituto Nacional de Meteorologia (Inmet), foi de 39,2°C, na estação de Duque de Caxias/Xerém, na Baixada Fluminense. Na capital, os termômetros chegaram a 38,8°C às 9h30, na estação Barra/Riocentro, na Zona Sudoeste, de acordo com o A",
-          "enlace": "https://oglobo.globo.com/rio/noticia/2026/12/25/duque-de-caxias-registra-maxima-de-392c-nesta-sexta-feira-na-capital-a-maior-temperatura-foi-na-barra-com-388c.ghtml"
+          "titulo": "Após fim do casamento de 10 anos, Marcos Veras e atriz passam Natal juntos: 'Dinâmica familiar diferente'",
+          "entradilla": "Separados desde setembro, quando anunciaram publicamente o término, Marcos Veras e Rosanne Mulholland passaram juntos o primeiro Natal depois do fim do casamento de dez anos. O ator postou neste sábado registros da noite em Brasília, onde mora a família da atriz, incluindo uma foto do ex-casal com o",
+          "enlace": "https://oglobo.globo.com/retratos-da-vida/noticia/2026/12/26/apos-fim-de-casamento-de-12-anos-marcos-veras-e-atriz-passam-natal-juntos-dinamica-familiar-diferente.ghtml"
         },
         {
-          "titulo": "Enchentes deixam ao menos 115 mortos e 12 desaparecidos na RD Congo; vídeos mostram carros sendo arrastados",
-          "entradilla": "Pelo menos 115 pessoas morreram e 12 estão desaparecidas após quatro dias de chuvas torrenciais que atingiram Kinshasa, capital da República Democrática do Congo, nos últimos dias, informaram as autoridades.\nVeja regiões: Inmet emite alerta de calor extremo, com temperaturas 5°C acima da média, para",
-          "enlace": "https://oglobo.globo.com/blogs/clima-extremo/post/2026/12/enchentes-deixam-ao-menos-115-mortos-e-12-desaparecidos-na-rd-congo-videos-mostram-carros-sendo-arrastados.ghtml"
+          "titulo": "Nevasca provoca caos no Japão, cancela mais de 200 voos e deixa cidades cobertas de neve; vídeos",
+          "entradilla": "Uma forte nevasca atingiu diferentes regiões do Japão neste sábado (26), provocando o cancelamento de mais de 200 voos e dificuldades no transporte durante o período de deslocamentos para as festas de fim de ano. Na região de Hokkaido, no norte do país, imagens exibidas pela televisão local mostram ",
+          "enlace": "https://oglobo.globo.com/blogs/clima-extremo/noticia/2026/12/26/nevasca-provoca-caos-no-japao-cancela-mais-de-200-voos-e-deixa-cidades-cobertas-de-neve-videos.ghtml"
         }
       ],
       "analisis": {
-        "resumen": "- **Clima extremo en Brasil:** São Paulo registra la Navidad más calurosa desde 1943 (36,6 ºC), Duque de Caxias llega a 39,2 ºC y las lluvias inundan las vías de la Línea 7 (Rubi).\n- **Desastres en el exterior:** las inundaciones dejan al menos 115 muertos en la RD Congo y un alud de lodo en Perú deja 73, con referencias al fenómeno El Niño.\n- **Servicios y política:** la Defensoría Pública de Río exige restablecer la luz en más de 41 mil inmuebles, y el líder del PL en la Cámara critica la futura designación del abogado de Lulinha como ministro de Justicia.\n- **Economía y tecnología:** Milei prevé el \"fin inevitable\" de la inflación argentina sin fijar plazo, y un estudio señala cinco desafíos para ampliar el uso de la IA en 2027.\n- **Entretenimiento:** Hilary Swank anuncia el nacimiento de su tercer hijo y se estrena la serie de \"Harry Potter\" de HBO.",
+        "resumen": "- **Gobierno de Lula:** anuncia a Gilberto Kassab (PSD) en Ciudades y a Fátima Bezerra (PT) en Mujeres para su cuarto mandato, y confirma que volverá al Foro de Davos entre el 18 y el 22 de enero.\n- **Comercio exterior:** Alckmin defiende fortalecer el Mercosur en medio de negociaciones bilaterales entre Brasil, Canadá y México.\n- **Sucesos y clima:** seis ancianos identificados entre los muertos del incendio en una residencia en Santa Catarina; al menos 17 muertos en Ecuador y una evacuación ordenada en Paraguay por las lluvias.\n- **Internacional:** bloqueos de simpatizantes de Hezbollah en Beirut, caos por nevadas en Japón y colas por un fallo técnico en el aeropuerto de Düsseldorf.\n- **Deportes y famosos:** finalistas del premio Rey de América, fichaje encaminado de Samuel Xavier por el Vitória y la Navidad de Marcos Veras con su expareja.",
         "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo, con cifras y atribuciones (\"según una autoridad municipal\", Inmet), y solo hay leves ganchos o énfasis como \"saiba quais\", \"Quem é o único ator\", \"às escuras\" o \"vídeos mostram carros sendo arrastados\", sin apelaciones al pueblo contra las élites ni descalificaciones propias del medio.",
-        "sesgo": "No se aprecia un sesgo político claro: la única noticia de política interna recoge una crítica opositora atribuida a su autor, sin que el fragmento disponible muestre respuesta de la otra parte. La selección da prioridad al clima extremo y sus efectos, combinados con entretenimiento y actualidad internacional."
+        "motivo_populismo": "El tono es informativo y sin apelaciones al pueblo contra las élites ni descalificaciones, con solo leves toques llamativos en expresiones como «provoca caos», «filas e tumulto» o los enlaces a vídeos.",
+        "sesgo": "No se aprecia un sesgo claro: las noticias políticas se presentan de forma descriptiva y atribuida a sus protagonistas. Se centran en anuncios y posiciones del Gobierno, sin recoger reacciones ni voces críticas en los fragmentos disponibles."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.estadao.com.br",
       "noticias": [
         {
-          "titulo": "Big techs buscam profissionais para trabalhar no Brasil; veja vagas abertas",
+          "titulo": "Vídeo: Meia do Leeds marca gol contra bizarro em derrota para o Aston Villa na Premier League",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/tecmundo/big-techs/big-techs-buscam-profissionais-para-trabalhar-no-brasil-veja-vagas-abertas/"
+          "enlace": "https://www.estadao.com.br/esportes/futebol/video-meia-leeds-marca-gol-contra-bizarro-derrota-aston-villa-npres/"
         },
         {
-          "titulo": "Quem morre em Vingadores: ‘Doutor Destino’? Confira",
+          "titulo": "Vizinho que ajudou resgatar vítimas de incêndio em casa de repouso de SC teve 26% do corpo queimado",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/minha-serie/radar-pop/quem-morre-em-vingadores-doutor-destino-confira/"
+          "enlace": "https://www.estadao.com.br/brasil/vizinho-que-ajudou-resgatar-vitimas-de-incendio-em-casa-de-repouso-de-sc-teve-26-do-corpo-queimado-npr/"
         },
         {
-          "titulo": "Carbonara e arroz-doce: o cardápio da Espanha na conquista da Copa do Mundo",
-          "entradilla": "Carbonara, arroz-doce e frango com mel: conheça o cardápio da seleção espanhola campeã da Copa do Mundo de 2026 e a filosofia de sua nutricionista.",
-          "enlace": "https://www.estadao.com.br/paladar/comida/carbonara-e-arroz-doce-o-cardapio-da-espanha-na-conquista-da-copa-do-mundo/"
-        },
-        {
-          "titulo": "Fim de Tarde 1955",
+          "titulo": "Estruturas de madeiras e cilindros de oxigênio podem ter acelerado incêndio em lar de idosos de SC",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/eldorado/programas/fim-de-tarde/fim-de-tarde-1955/"
+          "enlace": "https://www.estadao.com.br/sao-paulo/estruturas-de-madeiras-e-cilindros-de-oxigenio-podem-ter-acelerado-incendio-em-lar-de-idosos-de-sc-npr/"
         },
         {
-          "titulo": "Quem é Lox Pratt, o novo Draco Malfoy de Harry Potter? Saiba mais sobre o ator",
+          "titulo": "‘Last Christmas’ bate recorde no Reino Unido dez anos após a morte de George Michael",
+          "entradilla": "Hit do Wham! lançado em 1984 lidera pela terceira vez a parada britânica de Natal, dez anos após a morte de George Michael. Veja o Top 10.",
+          "enlace": "https://www.estadao.com.br/cultura/musica/last-christmas-bate-recorde-no-reino-unido-dez-anos-apos-a-morte-de-george-michael/"
+        },
+        {
+          "titulo": "Zagueiro do Real Madrid manda recado a Endrick sobre saída e defende Vinícius Júnior",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/minha-serie/play/quem-e-lox-pratt-o-novo-draco-malfoy-de-harry-potter-saiba-mais-sobre-o-ator/"
+          "enlace": "https://www.estadao.com.br/esportes/futebol/zagueiro-real-madrid-manda-recado-endrick-sobre-saida-defende-vini-jr-npres/"
         },
         {
-          "titulo": "SP teve o Natal mais quente da história. Não foi impressão sua",
+          "titulo": "Quem já foi escolhido e quais cargos ainda faltam para compor governo Lula 4? Veja os 20 anunciados",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/sao-paulo/sp-tem-o-natal-mais-quente-da-historia/"
+          "enlace": "https://www.estadao.com.br/politica/cotados-ministerios-estatais-governo-lula-4/"
         },
         {
-          "titulo": "Temporais no Natal causam morte, deixam feridos e espalham danos em 44 cidades no RS",
+          "titulo": "Hull City x Liverpool na Premier League: onde assistir ao vivo, horário e escalação",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/brasil/temporais-no-natal-causam-morte-e-estragos-no-rs/"
+          "enlace": "https://www.estadao.com.br/esportes/futebol/hull-city-x-liverpool-na-premier-league-onde-assistir-ao-vivo-horario-e-escalacao/"
         },
         {
-          "titulo": "Raphinha diz ser possível alcançar recorde de gols de Messi em La Liga: ‘Não é uma loucura’",
+          "titulo": "Lula confirma Kassab em Cidades, anuncia Fátima Bezerra para Mulheres e adia lista final para 31/12",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/esportes/futebol/raphinha-diz-ser-possivel-alcancar-recorde-de-gols-de-messi-em-la-liga-nao-e-uma-loucura/"
+          "enlace": "https://www.estadao.com.br/politica/lula-cita-kassab-em-cidades-anuncia-fatima-bezerra-para-mulheres-e-adia-lista-final-quem-sabe-31/"
         },
         {
-          "titulo": "Flamengo é o clube mais valioso do Brasil e tem Palmeiras no encalço; veja ranking",
+          "titulo": "Flaco López e Gustavo Gómez concorrem contra Messi no Rei da América; veja finalistas e histórico",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/esportes/futebol/flamengo-e-o-clube-mais-valioso-do-brasil-e-tem-palmeiras-no-encalco-veja-ranking/"
+          "enlace": "https://www.estadao.com.br/esportes/futebol/dois-jogadores-do-palmeiras-concorrem-contra-messi-no-rei-da-america-veja-finalistas-e-historico/"
         },
         {
-          "titulo": "Como foi o Natal das estrelas do Esporte?",
+          "titulo": "Da receita de rösti à alta gastronomia, a cozinha de Heiko Nieder em Zurique",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/esportes/como-foi-o-natal-das-estrelas-do-esporte/"
+          "enlace": "https://www.estadao.com.br/paladar/viagem-gastronomica/da-receita-de-rosti-a-alta-gastronomia-a-cozinha-de-heiko-nieder-em-zurique/"
         },
         {
-          "titulo": "Calor: 5 receitas refrescantes para ajudar na hidratação",
-          "entradilla": "Água aromatizada, chá gelado, picolé de frutas, suco com água de coco e gaspacho: confira 5 receitas refrescantes que ajudam na hidratação",
-          "enlace": "https://www.estadao.com.br/paladar/caderno-de-receitas/calor-5-receitas-refrescantes-para-ajudar-na-hidratacao/"
-        },
-        {
-          "titulo": "Calor vai dar trégua em SP? Frente fria pode refrescar algumas regiões; veja detalhes",
+          "titulo": "Alckmin sinaliza que Coaf deve ficar na Fazenda ou no BC, e não na Segurança Pública",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/sao-paulo/calor-vai-dar-tregua-em-sp-frente-fria-pode-refrescar-algumas-regioes-veja-detalhes/"
+          "enlace": "https://www.estadao.com.br/economia/alckmin-sinaliza-que-coaf-deve-ficar-na-fazenda-ou-no-bc-e-nao-na-seguranca-publica/"
+        },
+        {
+          "titulo": "Hits em novelas e música das vitórias de Ayrton Senna: relembre (e escute) os sucessos do Roupa Nova",
+          "entradilla": "",
+          "enlace": "https://www.estadao.com.br/cultura/musica/hits-em-novelas-e-musica-das-vitorias-de-ayrton-senna-relembre-e-escute-os-sucessos-do-roupa-nova/"
         }
       ],
       "analisis": {
-        "resumen": "- **Clima extremo:** temporales en Navidad dejan muertos, heridos y daños en 44 ciudades de Rio Grande do Sul. São Paulo tuvo la Navidad más calurosa de la historia y se plantea si un frente frío dará un respiro.\n- **Deportes:** Flamengo figura como el club más valioso de Brasil, seguido de cerca por Palmeiras. Raphinha ve posible alcanzar el récord de goles de Messi en La Liga, y se repasa la Navidad de las estrellas del deporte.\n- **Entretenimiento:** quién muere en la película de Vengadores sobre el Doctor Doom y quién es Lox Pratt, el nuevo Draco Malfoy de Harry Potter.\n- **Estilo de vida:** el menú de la selección española campeona del Mundial de 2026 y 5 recetas refrescantes contra el calor.\n- **Empleo y otros:** grandes tecnológicas buscan profesionales para trabajar en Brasil; aparece además el titular «Fim de Tarde 1955», sin más contexto.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es mayormente informativo y de servicio, sin enfrentamientos, apelaciones al pueblo ni descalificaciones; solo hay ganchos leves de clic como «Quem morre…? Confira» o «Não foi impressão sua».",
-        "sesgo": "No se aprecia sesgo político en los titulares. El enfoque prioriza contenidos ligeros (deporte, entretenimiento, recetas) y de utilidad, junto con las noticias sobre el clima."
+        "resumen": "- **Incendio en una residencia de ancianos en Santa Catarina:** un vecino que ayudó a rescatar víctimas sufrió quemaduras en el 26% del cuerpo. Estructuras de madera y cilindros de oxígeno pueden haber acelerado el fuego.\n- **Gobierno \"Lula 4\":** Lula confirma a Kassab en Ciudades, anuncia a Fátima Bezerra para Mujeres y aplaza la lista final al 31/12. Se destacan 20 nombres anunciados.\n- **Seguridad y control financiero:** Alckmin señala que el Coaf debe quedar en Hacienda o en el Banco Central, y no en Seguridad Pública.\n- **Deportes:** gol insólito en la Premier League, horario del Hull City-Liverpool, mensaje de un defensa del Real Madrid sobre Endrick y Vinícius Júnior, y finalistas al Rey de América.\n- **Cultura y ocio:** récord de \"Last Christmas\" en Reino Unido, éxitos de Roupa Nova y la cocina de Heiko Nieder en Zúrich.",
+        "populismo": 6,
+        "motivo_populismo": "Los titulares son mayoritariamente informativos, sin apelaciones al pueblo contra las élites ni descalificaciones, y solo hay leves ganchos emocionales o de curiosidad como \"gol contra bizarro\", \"teve 26% do corpo queimado\" o \"manda recado\".",
+        "sesgo": "No se aprecia un sesgo político claro: las noticias sobre el gobierno se redactan de forma descriptiva y sin valoraciones. La selección es generalista, con bastante peso del deporte y el entretenimiento junto a la política y el incendio."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.gazetadopovo.com.br",
       "noticias": [
         {
-          "titulo": "Paulo Gonet evita base legal ao pedir saída de André Mendonça de inquérito",
-          "entradilla": "O procurador-geral Paulo Gonet defende que Edson Fachin assuma o caso Master no lugar de André Mendonça, citando riscos de anulação e precedentes da Lava Jato.",
-          "enlace": "https://www.gazetadopovo.com.br/republica/paulo-gonet-evita-base-legal-ao-pedir-saida-de-andre-mendonca-de-inquerito/"
+          "titulo": "Petro convoca jovens latino-americanos às ruas em defesa de Cuba e pede ponte humanitária na ONU",
+          "entradilla": "Ex-presidente colombiano reagiu à ameaça de intervenção dos EUA. Enquanto isso, o comércio americano com a ilha, sob sanções, bate recorde com o setor privado.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/petro-convoca-jovens-latino-americanos-as-ruas-em-defesa-de-cuba-e-pede-ponte-humanitaria-na-onu/"
         },
         {
-          "titulo": "Quem é Laura Carvalho, a economista indicada por Lula que rivaliza com indicado de Trabuco",
-          "entradilla": "Laura Carvalho defende maior atuação do Estado e tributação dos mais ricos, em contraste com Samuel Pessôa, escolhido por Trabuco.",
-          "enlace": "https://www.gazetadopovo.com.br/economia/quem-e-laura-carvalho-a-economista-indicada-por-lula-que-rivaliza-com-indicado-de-trabuco/"
+          "titulo": "Médicos católicos denunciam técnica de doação de órgãos que pode violar regra do doador morto",
+          "entradilla": "Organizações médicas e de bioética católicas alertam sobre perfusão regional normotérmica, técnica que bloqueia fluxo sanguíneo ao cérebro durante doação de órgãos e pode violar princípio ético fundamental.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/medicos-catolicos-denunciam-tecnica-de-doacao-de-orgaos-que-pode-violar-regra-do-doador-morto/"
         },
         {
-          "titulo": "Bombas, anarquismo e democracia",
-          "entradilla": "Alexandre Garcia relembra histórico da guerrilha urbana e diferencia anarquismo como ideologia da violência praticada por grupos extremistas.",
-          "enlace": "https://www.gazetadopovo.com.br/vozes/alexandre-garcia/bombas-anarquismo-e-democracia/"
+          "titulo": "Menino de 12 anos morre baleado no norte de Gaza; sobe para oito o total de mortos no sábado",
+          "entradilla": "Fontes do hospital Al Shifa dizem que criança foi atingida no peito por tropas israelenses perto de Yabalia. Exército não respondeu de imediato sobre o caso.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/menino-de-12-anos-morre-baleado-no-norte-de-gaza-sobe-para-oito-o-total-de-mortos-no-sabado/"
         },
         {
-          "titulo": "A economia além do curto prazo",
-          "entradilla": "Dar racionalidade à política econômica e colocar o país na rota do crescimento após anos e anos de descalabro petista será um desafio para Trabuco. Leia na Gazeta do Povo.",
-          "enlace": "https://www.gazetadopovo.com.br/opiniao/editoriais/a-economia-alem-do-curto-prazo/"
+          "titulo": "Mosteiro no coração das montanhas do Líbano preserva tradição monástica oriental",
+          "entradilla": "O Mosteiro da Divina Natividade, nas montanhas do Líbano, mantém viva a espiritualidade monástica oriental desde 1994, combinando oração, silêncio e trabalho manual.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/mosteiro-no-coracao-das-montanhas-do-libano-preserva-tradicao-monastica-oriental/"
         },
         {
-          "titulo": "Lideranças brasileiras compartilham rituais e memórias afetivas nas festas de Natal",
-          "entradilla": "Conheça as tradições de Natal de Luciano Hang, Silas Malafaia e outras lideranças. Veja como eles celebram a data com simplicidade, fé e união familiar.",
-          "enlace": "https://www.gazetadopovo.com.br/familia/liderancas-brasileiras-compartilham-rituais-e-memorias-afetivas-nas-festas-de-natal/"
+          "titulo": "A Felicidade não se compra: o filme que pergunta quanto vale uma vida",
+          "entradilla": "Em \"A felicidade não se compra\", clássico de 1946 de Frank Capra, George Bailey descobre o impacto de suas escolhas na vida de todos.",
+          "enlace": "https://www.gazetadopovo.com.br/familia/a-felicidade-nao-se-compra-o-filme-que-pergunta-quanto-vale-uma-vida/"
         },
         {
-          "titulo": "Reprovação ao Congresso chega a 32% após quatro anos de legislatura",
-          "entradilla": "Reprovação ao Congresso sobe de 26% para 32%, aponta Datafolha. Nova legislatura começa com expectativa positiva e PL fortalecido.",
-          "enlace": "https://www.gazetadopovo.com.br/republica/reprovacao-ao-congresso-chega-a-32-apos-quatro-anos-de-legislatura/"
+          "titulo": "Conta de luz terá preço diferente conforme horário de consumo a partir de 2028",
+          "entradilla": "Consumo no início da noite vai levar a conta de luz mais cara em 2028. Saiba quem deve pagar mais e menos com a chamada \"Tarifa Hora Certa\".",
+          "enlace": "https://www.gazetadopovo.com.br/economia/conta-de-luz-horario-tarifa-hora-certa-2028/"
         },
         {
-          "titulo": "Lula reafirma promessa de ampliar gastos sociais em pronunciamento de Natal",
-          "entradilla": "Em pronunciamento de Natal, presidente anunciou novas medidas sociais, mas não apresentou explicações sobre o controle da dívida pública.",
-          "enlace": "https://www.gazetadopovo.com.br/republica/lula-reafirma-promessa-de-ampliar-gastos-sociais-em-pronunciamento-de-natal/"
+          "titulo": "Papa Leão XIV lamenta morte de cardeal que serviu a Igreja por mais de 60 anos",
+          "entradilla": "Papa Leão XIV lamentou o falecimento do cardeal Justin Rigali, ex-arcebispo da Filadélfia que morreu aos 91 anos no dia de Natal. Rigali serviu a Igreja por mais de seis décadas.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/papa-leao-xiv-lamenta-morte-de-cardeal-que-serviu-a-igreja-por-mais-de-60-anos/"
         },
         {
-          "titulo": "Fachin volta a falar em “serenidade” ao abordar pedido de Gonet para assumir o caso Master",
-          "entradilla": "Em nota, presidente do STF disse que \"não reivindica competências\" e que se pronunciará nos autos. Leia na Gazeta do Povo.",
-          "enlace": "https://www.gazetadopovo.com.br/republica/fachin-volta-a-falar-em-serenidade-ao-analisar-pedido-de-gonet-para-assumir-o-caso-master/"
+          "titulo": "Governo Lula encomenda pesquisa sobre saída de governador do Piauí para assumir MEC",
+          "entradilla": "Pesquisas do governo Lula e de aliados de Rafael Fonteles apresentam resultados divergentes sobre possível renúncia para assumir MEC.",
+          "enlace": "https://www.gazetadopovo.com.br/republica/lula-pesquisa-saida-governador-piaui-para-assumir-mec/"
         },
         {
-          "titulo": "Milhares celebram Natal em Belém após anos de guerra e restrições",
-          "entradilla": "Cristãos da Terra Santa e peregrinos se reuniram em Belém para celebrar o Natal com esperança renovada após anos de guerra em Gaza e restrições pela pandemia.",
-          "enlace": "https://www.gazetadopovo.com.br/mundo/milhares-celebram-natal-em-belem-apos-anos-de-guerra-e-restricoes-2/"
+          "titulo": "Trégua de Natal acaba, e ataques russos com drones e mísseis deixam 4 mortos e cerca de 20 feridos na Ucrânia",
+          "entradilla": "Presidente ucraniano diz que Rússia usou 11 mísseis balísticos e dezenas de drones; ao menos 3 mil prédios de Kiev estão sem calefação. Moscou confirma que retomou os ataques.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/tregua-de-natal-acaba-e-ataques-russos-com-drones-e-misseis-deixam-4-mortos-e-cerca-de-20-feridos-na-ucrania/"
         },
         {
-          "titulo": "Minas Gerais pede que Gilmar Mendes relate ação sobre bilhão da dívida",
-          "entradilla": "Minas Gerais pede que Gilmar Mendes relate ação para abater R$ 35,9 bilhões da dívida com a União. Entenda o impasse jurídico e o histórico com Zema.",
-          "enlace": "https://www.gazetadopovo.com.br/republica/minas-gerais-pede-que-gilmar-mendes-relate-acao-sobre-bilhao-da-divida/"
+          "titulo": "Antes do WhatsApp e do cartão vitoriano, as felicitações de Natal já circulavam em cartas de Páscoa",
+          "entradilla": "Alicia Marchant, catedrática da Universidade de Málaga, diz que o costume de felicitar o Natal é bem mais antigo que os cartões postais populares no século XIX.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/antes-do-whatsapp-e-do-cartao-vitoriano-as-felicitacoes-de-natal-ja-circulavam-em-cartas-de-pascoa/"
         },
         {
-          "titulo": "Gonet não cita lei ou Constituição para justificar a saída de Mendonça do caso Master",
-          "entradilla": "Procurador-geral mencionou Lava Jato, livro de Moraes e pediu que Fachin faça \"interpretação teleológica\". Leia na Gazeta do Povo.",
-          "enlace": "https://www.gazetadopovo.com.br/republica/gonet-nao-cita-lei-ou-constituicao-para-justificar-saida-de-mendonca-do-caso-master/"
+          "titulo": "Natal tem um dia, oito, doze ou quarenta? Entenda a polêmica",
+          "entradilla": "Descubra quantos dias dura o Natal segundo a tradição católica: um dia, oito, doze ou até quarenta? Entenda os argumentos litúrgicos e quando retirar a árvore de Natal.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/natal-tem-um-dia-oito-doze-ou-quarenta-entenda-a-polemica/"
         },
         {
-          "titulo": "Míssil russo derrubado em solo finlandês, aviso prévio de Moscou e pressão de Paris: o que se sabe",
-          "entradilla": "Paris promete aumentar a pressão sobre Moscou. UE e Otan também manifestaram solidariedade a Helsinque, e o Eucom diz que a trégua de Natal na Ucrânia foi mantida.",
-          "enlace": "https://www.gazetadopovo.com.br/mundo/missil-russo-derrubado-em-solo-finlandes-aviso-previo-de-moscou-e-pressao-de-paris-o-que-se-sabe/"
+          "titulo": "Entra ano, sai ano e a picanha de Lula continua sendo uma obra inacabada do PAC",
+          "entradilla": "A escalação de \"artistas\" para o show da posse de Lula e a dificuldade de Cleitinho com as vírgulas são destaques do Almanaque desta semana.",
+          "enlace": "https://www.gazetadopovo.com.br/ideias/entra-ano-sai-ano-e-a-picanha-de-lula-continua-sendo-uma-obra-inacabada-do-pac/"
         }
       ],
       "analisis": {
-        "resumen": "- **Caso Master y STF:** el procurador-general Paulo Gonet pide que Edson Fachin asuma el caso en lugar de André Mendonça. Se cuestiona la base legal del pedido y Fachin apela a la “serenidad”.\n- **Economía y política fiscal:** perfil de Laura Carvalho, indicada por Lula, frente a Samuel Pessôa, escogido por Trabuco, y un texto sobre el reto económico ante el “descalabro petista”. Lula promete más gasto social, y Minas Gerais pide que Gilmar Mendes relate su acción sobre la deuda con la Unión.\n- **Congreso:** según Datafolha, la reprobación sube del 26% al 32% tras cuatro años de legislatura. La nueva arranca con expectativa positiva y un PL fortalecido.\n- **Navidad:** tradiciones de líderes brasileños como Luciano Hang y Silas Malafaia, y celebraciones en Belén tras años de guerra y restricciones.\n- **Internacional y opinión:** un misil ruso derribado en suelo finlandés, con reacciones de París, la UE y la OTAN, y una columna de Alexandre Garcia sobre guerrilla urbana y anarquismo.",
-        "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo y sobrio, con excepciones como la descalificación “años y años de descalabro petista” y, en menor medida, el titular llamativo “Bombas, anarquismo e democracia” o el énfasis en que Gonet no cita ley ni Constitución.",
-        "sesgo": "Se aprecia un enfoque crítico hacia el PT, el gobierno de Lula y la actuación de Gonet en el caso Master: se habla de “descalabro petista”, se subraya que Lula no explicó cómo controlará la deuda y se insiste en dos titulares en la falta de base legal del pedido. La selección de líderes en la nota navideña, con figuras como Hang y Malafaia, sugiere además cierta afinidad con sectores conservadores."
+        "resumen": "- **Internacional y conflictos:** ataques rusos en Ucrania tras la tregua navideña (4 muertos y unos 20 heridos), un niño de 12 años muerto por disparos en Gaza y el llamamiento de Petro en defensa de Cuba ante la amenaza de intervención de EE. UU.\n- **Religión y bioética:** alerta de médicos católicos sobre una técnica de donación de órganos, pésame del papa León XIV por el cardenal Rigali y un monasterio en las montañas del Líbano.\n- **Política y economía en Brasil:** encuestas sobre la posible salida del gobernador de Piauí para asumir el Ministerio de Educación y tarifa eléctrica según el horario a partir de 2028.\n- **Navidad y cultura:** cuántos días dura la Navidad, el origen de las felicitaciones y la película de Capra *Qué bello es vivir*.\n- **Sátira política:** una columna ironiza sobre la promesa de la *picanha* de Lula.",
+        "populismo": 12,
+        "motivo_populismo": "Predomina un tono informativo y sobrio, con pocas excepciones, como la burla de \"a picanha de Lula continua sendo uma obra inacabada do PAC\" y cierto gancho en \"Entenda a polêmica\" o en la alerta de que una técnica \"pode violar\" la regla del donante muerto.",
+        "sesgo": "Se aprecia un enfoque cercano al catolicismo, por el peso de temas como la bioética desde organizaciones católicas, el Papa, la vida monástica y la liturgia navideña. También asoma una mirada crítica hacia el gobierno de Lula, visible sobre todo en la pieza satírica sobre la *picanha*, mientras la mayoría de las noticias restantes se redactan de forma descriptiva."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://www.cartacapital.com.br",
       "noticias": [
         {
-          "titulo": "Peru assado sobre cama de arroz: aprenda a servir esse prato clássico de um jeito diferente",
-          "entradilla": "O peru é presença garantida nas ceias de fim de ano, mas a forma de servir pode ganhar um toque especial e surpreender os convidados. Em vez do tradicional acompanhamento à parte, que tal apresentar a ave dourada sobre uma generosa cama de arroz temperado, […]",
-          "enlace": "https://www.cartacapital.com.br/receitas/peru-assado-sobre-cama-de-arroz-aprenda-a-servir-esse-prato-classico-de-um-jeito-diferente/"
+          "titulo": "Lula confirma Kassab e Fátima Bezerra como ministros",
+          "entradilla": "O líder do PSD chefiará a pasta das Cidades e a ex-governadora o Ministério das Mulheres",
+          "enlace": "https://www.cartacapital.com.br/politica/lula-confirma-kassab-e-fatima-bezerra-como-ministros/"
         },
         {
-          "titulo": "7 frutas para consumir no verão e os benefícios de cada uma para a saúde",
-          "entradilla": "Nos dias quentes de verão, as frutas trazem frescor e sabor às refeições e ajudam a complementar a ingestão de água. Elas também fornecem vitaminas, minerais, fibras e compostos antioxidantes que contribuem para o bom funcionamento do organismo. Melancia, melão, abacaxi, manga, goiaba, maracujá e […",
-          "enlace": "https://www.cartacapital.com.br/bem-estar/7-frutas-para-consumir-no-verao-e-os-beneficios-de-cada-uma-para-a-saude/"
+          "titulo": "Lula diz que deixará anúncio de novos ministros para o Ano Novo",
+          "entradilla": "O presidente já confirmou, até o momento, 18 ministros que farão parte de seu quarto mandato",
+          "enlace": "https://www.cartacapital.com.br/politica/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo/"
         },
         {
-          "titulo": "Da prosperidade ao amor: veja qual cor de vela acender para receber 2027",
-          "entradilla": "Acender uma vela é um gesto presente em diversas tradições religiosas e espiritualistas. A chama simboliza a luz, a transformação, a conexão com o sagrado e a força das nossas intenções. Durante a passagem do ano, esse ritual ganha um significado especial, representando o encerramento […]",
-          "enlace": "https://www.cartacapital.com.br/astrologia/da-prosperidade-ao-amor-veja-qual-cor-de-vela-acender-para-receber-2027/"
+          "titulo": "Churrasco vegetariano: aprenda a fazer espetinhos de tofu com molho de amendoim",
+          "entradilla": "O tofu é um ingrediente bastante versátil na cozinha e pode ser utilizado em preparações que vão muito além das refeições do dia a dia. Rico em proteínas vegetais, ele permite criar receitas variadas e é uma alternativa para quem busca reduzir o consumo de […]",
+          "enlace": "https://www.cartacapital.com.br/receitas/churrasco-vegetariano-aprenda-a-fazer-espetinhos-de-tofu-com-molho-de-amendoim/"
         },
         {
-          "titulo": "Após queda de Netanyahu, governo Lula destrava compra de armas de Israel",
-          "entradilla": "Compra de dois obuseiros por US$ 7,96 milhões estava suspensa desde 2024 por pressão de aliados de Lula contrários à ofensiva israelense em Gaza. Contrato foi assinado no último dia 14",
-          "enlace": "https://www.cartacapital.com.br/cartaexpressa/apos-queda-de-netanyahu-governo-lula-destrava-compra-de-armas-de-israel/"
+          "titulo": "Quer atrair prosperidade? Conheça acessórios místicos associados às boas energias",
+          "entradilla": "Quando falamos em prosperidade, é comum associarmos essa energia apenas ao dinheiro e às conquistas materiais. Entretanto, dentro das tradições espiritualistas, prosperar também significa viver com equilíbrio, reconhecer oportunidades, valorizar os próprios talentos e desenvolver uma mentalidade de ",
+          "enlace": "https://www.cartacapital.com.br/astrologia/quer-atrair-prosperidade-conheca-acessorios-misticos-associados-as-boas-energias/"
         },
         {
-          "titulo": "O que muda para as empresas com a NR-1?",
-          "entradilla": "'Do Micro ao Macro' é uma produção de CartaCapital em parceria com o Sebrae",
-          "enlace": "https://www.cartacapital.com.br/do-micro-ao-macro/o-que-muda-para-as-empresas-com-a-nr-1/"
+          "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+          "entradilla": "Uma equipe da Força Nacional do Sistema Único de Saúde será deslocada ao local",
+          "enlace": "https://www.cartacapital.com.br/politica/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao/"
         },
         {
-          "titulo": "Lateral do São Paulo aceita abrir mão de dívida para ficar livre no mercado",
-          "entradilla": "Enzo Díaz está em negociações com o Racing e pode abrir mão de valores para sair do clube paulista.",
-          "enlace": "https://www.cartacapital.com.br/esporte/lateral-do-sao-paulo-aceita-abrir-mao-de-divida-para-ficar-livre-no-mercado/"
+          "titulo": "Fachin dá 5 dias para Mendonça se manifestar sobre pedido de mudança de relatoria do caso Master",
+          "entradilla": "Na quarta-feira 24, Paulo Gonet solicitou o afastamento imediato do relator e a transferência definitiva para a Presidência do STF",
+          "enlace": "https://www.cartacapital.com.br/justica/fachin-da-5-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-de-relatoria-do-caso-master/"
         },
         {
-          "titulo": "Brasil celebra o Natal sufocado por forte onda de calor",
-          "entradilla": "Rio chega a 36,7°C no Natal, e São Paulo registrou na véspera a maior temperatura em três anos",
-          "enlace": "https://www.cartacapital.com.br/sociedade/brasil-celebra-o-natal-sufocado-por-forte-onda-de-calor/"
+          "titulo": "Reforma tributária ganha dois meses, mas créditos de PIS e Cofins já pedem atenção",
+          "entradilla": "CBS e Imposto Seletivo passam para 1º de março, e prazo permite testar notas, conferir saldos de PIS e Cofins e rever preços e contratos",
+          "enlace": "https://www.cartacapital.com.br/do-micro-ao-macro/reforma-tributaria-marco-creditos-pis-cofins/"
         },
         {
-          "titulo": "Finlândia diz que objeto derrubado no centro do país provavelmente é míssil russo",
-          "entradilla": "O incidente não deixou vítimas. A Guarda de Fronteira do país abriu uma investigação por suposta violação do território",
-          "enlace": "https://www.cartacapital.com.br/mundo/finlandia-diz-que-objeto-derrubado-no-centro-do-pais-provavelmente-e-missil-russo/"
+          "titulo": "Navio de guerra dos EUA surge perto de Cuba em meio a tensões",
+          "entradilla": "As relações entre os dois países vêm se deteriorando há meses, desde que Washington cortou o fornecimento de combustível para Cuba",
+          "enlace": "https://www.cartacapital.com.br/mundo/navio-de-guerra-dos-eua-surge-perto-de-cuba-em-meio-a-tensoes/"
         },
         {
-          "titulo": "Raphinha revela objetivo no Barcelona e ousa ultrapassar marca de Messi",
-          "entradilla": "Super artilheiro do Barcelona, Raphinha faz a temporada dos sonhos. O brasileiro sonha com títulos no ápice da carreira.",
-          "enlace": "https://www.cartacapital.com.br/esporte/raphinha-revela-objetivo-no-barcelona-e-ousa-ultrapassar-marca-de-messi/"
+          "titulo": "O que se sabe sobre o incêndio em casa de repouso que deixou 14 mortos em SC",
+          "entradilla": "Vídeos mostram um pequeno imóvel sendo consumido pelas chamas e uma grande coluna de fumaça no céu de Porto Belo",
+          "enlace": "https://www.cartacapital.com.br/sociedade/o-que-se-sabe-sobre-o-incendio-em-casa-de-repouso-que-deixou-14-mortos-em-sc/"
         },
         {
-          "titulo": "Governo do DF cria estatal para administrar reestruturação do BRB",
-          "entradilla": "Empresa vai absorver passivo decorrente da relação com o Banco Master",
-          "enlace": "https://www.cartacapital.com.br/economia/governo-do-df-cria-estatal-para-administrar-reestruturacao-do-brb/"
+          "titulo": "Derrotado nas urnas, Netanyahu convoca protesto contra novo primeiro-ministro",
+          "entradilla": "A tensão política aumentou em Israel desde a posse, em 10 de dezembro, de Gadi Eisenkot",
+          "enlace": "https://www.cartacapital.com.br/mundo/derrotado-nas-urnas-netanyahu-convoca-protesto-contra-novo-primeiro-ministro/"
         },
         {
-          "titulo": "Palmeiras estuda renovar com titular da equipe",
-          "entradilla": "Carlos Miguel está nos planos de renovação de contrato com a diretoria palestrina.",
-          "enlace": "https://www.cartacapital.com.br/esporte/palmeiras-estuda-renovar-com-titular-da-equipe/"
+          "titulo": "MPF fala em ‘prática invasiva’ e quer fim de exames ginecológicos em concursos da UFRRJ",
+          "entradilla": "A recomendação destaca que não há exigência semelhante para os candidatos do sexo masculino",
+          "enlace": "https://www.cartacapital.com.br/justica/mpf-fala-em-pratica-invasiva-e-quer-fim-de-exames-ginecologicos-em-concursos-da-ufrrj/"
         },
         {
-          "titulo": "Terrine de salmão: aprenda a preparar essa entrada sofisticada para as festas de fim de ano",
-          "entradilla": "Para quem deseja impressionar os convidados nas festas de fim de ano, a terrine de salmão é uma excelente opção de entrada. Elegante e cheia de sabor, ela combina a delicadeza do salmão defumado com um recheio cremoso e refrescante, ideal para os dias quentes […]",
-          "enlace": "https://www.cartacapital.com.br/receitas/terrine-de-salmao-aprenda-a-preparar-essa-entrada-sofisticada-para-as-festas-de-fim-de-ano/"
+          "titulo": "São Paulo registra o Natal mais quente da história devido ao El Niño",
+          "entradilla": "O El Niño, fenômeno cíclico provocado pelo aquecimento do Oceano Pacífico, contribui para a situação de calor extremo que afeta o Sudeste do Brasil",
+          "enlace": "https://www.cartacapital.com.br/clima/sao-paulo-registra-o-natal-mais-quente-da-historia-devido-ao-el-nino/"
         }
       ],
       "analisis": {
-        "resumen": "- **Política y defensa:** según el titular, tras la «queda de Netanyahu» el gobierno Lula desbloquea la compra de dos obuses a Israel por 7,96 millones de dólares, suspendida desde 2024.\n- **Clima e internacional:** Brasil celebra la Navidad bajo una fuerte ola de calor (36,7 °C en Río), y Finlandia afirma que un objeto derribado en su territorio es probablemente un misil ruso.\n- **Economía:** el Gobierno del Distrito Federal crea una empresa estatal para la reestructuración del BRB, ligada a su relación con Banco Master; hay además un contenido sobre la NR-1 y las empresas, producido en colaboración con Sebrae.\n- **Fiestas y bienestar:** recetas de pavo y terrina de salmón, velas para recibir 2027 y frutas de verano.\n- **Fútbol:** posible salida de Enzo Díaz del São Paulo, objetivos de Raphinha en el Barcelona y posible renovación de Carlos Miguel en el Palmeiras.",
+        "resumen": "- **Gobierno:** Lula confirma a Kassab (Ciudades) y a Fátima Bezerra (Mujeres) como ministros. Otro titular indica que dejará nuevos anuncios para Año Nuevo, con 18 ministros ya confirmados.\n- **Incendio en Santa Catarina:** el fuego en una residencia de ancianos en Porto Belo dejó 14 muertos. Lula lo lamenta, promete fiscalización y se enviará un equipo de la Fuerza Nacional del SUS.\n- **Justicia y economía:** Fachin da 5 días a Mendonça para pronunciarse sobre el pedido de cambio de relator del caso Master. La reforma tributaria gana dos meses, pero los créditos de PIS y Cofins requieren atención.\n- **Internacional:** un buque de guerra de EE. UU. aparece cerca de Cuba en medio de tensiones, y Netanyahu, derrotado en las urnas, convoca una protesta contra el nuevo primer ministro.\n- **Sociedad y estilo de vida:** São Paulo registra su Navidad más calurosa, el MPF quiere acabar con los exámenes ginecológicos en concursos de la UFRRJ y hay notas sobre espetinhos de tofu y accesorios místicos para la prosperidad.",
         "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo o de servicio, sin apelaciones al pueblo contra las élites ni descalificaciones, y solo hay leves toques emotivos o de gancho como «sufocado por forte onda de calor», «ousa ultrapassar marca de Messi» o «temporada dos sonhos».",
-        "sesgo": "No se aprecia un sesgo político claro en el conjunto, que mezcla actualidad, deporte y estilo de vida. La noticia sobre Israel destaca que la suspensión respondía a la presión de aliados de Lula, un encuadre que subraya el componente político de la decisión, aunque con un solo titular no permite atribuir una línea editorial."
+        "motivo_populismo": "Predomina un lenguaje informativo y sobrio, sin enfrentamiento pueblo-élites ni descalificaciones, y solo hay leves ganchos emocionales o de atracción como «Quer atrair prosperidade?», «Navio de guerra dos EUA surge perto de Cuba» o «Derrotado nas urnas».",
+        "sesgo": "No se aprecia un sesgo político claro: las noticias sobre el Gobierno se redactan de forma descriptiva y la selección combina política, justicia, economía, sucesos, internacional y estilo de vida. Lula aparece en tres titulares, en un caso vinculado a su respuesta a la tragedia, sin elogios ni críticas explícitas."
       }
     }
   ]

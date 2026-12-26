@@ -1,39 +1,39 @@
 {
   "pais": "Rusia",
   "fecha": "2026-12-26",
-  "turno": 8,
-  "generado": "26/12/2026 08:32",
+  "turno": 14,
+  "generado": "26/12/2026 17:41",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Los asuntos compartidos por varios periódicos son los apagones y averías en infraestructuras (Dudinka en Kommersant, Majachkalá en Rossíiskaya Gazeta), la guerra con Ucrania (Rossíiskaya Gazeta, Meduza), las sentencias judiciales (Kommersant, Meduza), la lista de «agentes extranjeros» (Védomosti, Meduza) y «Harry Potter» (Védomosti, Meduza). Solo Meduza destaca el incidente del misil de crucero ruso derribado por Finlandia y la posible violación posterior de su espacio aéreo.",
-    "crispacion": 42,
-    "motivo_crispacion": "La tensión procede sobre todo del fin de la tregua navideña, con nuevos ataques rusos y víctimas en Kiev, y del roce con Finlandia por el misil derribado. En el plano interno pesan las nuevas inclusiones en listas de «agentes extranjeros», la condena por «estrellas» de Telegram y el malestar en Dudinka, sin calefacción ni luz. Compensan estas noticias muchos contenidos tranquilos: economía sectorial, cultura, series, consejos para el Año Nuevo y apenas hay choques entre partidos o insultos."
+    "temas": "Los asuntos compartidos por varios periódicos son la guerra con Ucrania y sus derivaciones (drones, ataque a Kiev, Crimea), la avería de calefacción y servicios en Dudinka (Kommersant y Meduza), la propuesta de imponer IA «soberana» (Védomosti y Meduza), las elecciones presidenciales en Serbia (Védomosti y Meduza) y la economía, justicia y cultura. Solo Rossíiskaya Gazeta destaca el bloqueo de Hezbolá en las carreteras al aeropuerto de Beirut.",
+    "crispacion": 48,
+    "motivo_crispacion": "La tensión es media. Pesan la guerra con Ucrania (ataques con drones, Kiev, daños en el puente de Crimea), la dura retórica de Zajárova contra Kiev y Occidente, la crisis de Dudinka entre vecinos y autoridades, nuevas inclusiones en la lista de «agentes extranjeros» y la posible prohibición del sitio satírico «Gosrasstrel». La compensan abundantes noticias tranquilas sobre economía, cultura, deporte, música, fiestas de Año Nuevo y curiosidades, además de escasos choques abiertos entre partidos rusos."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Hoy, 26 de diciembre, se cumplen 35 años de la certificación del fin de la URSS, y la portada ofrece su balance. Dudinka lleva días sin calor ni luz tras una avería, en Siberia y en pleno invierno; en Majachkalá, un fallo eléctrico deja sin agua. ¿Y qué propone el Ministerio de Economía? Que las suministradoras de calor y agua puedan quedarse durante cinco años con lo ahorrado gracias a mejoras de eficiencia financiadas con las tarifas. Es decir: paga el usuario y retiene el proveedor.\n\nMientras, se estudia cómo apoyar a la metalurgia. Para el gran capital siempre hay una mesa abierta; para la familia trabajadora, tuberías rotas y un coche nuevo a 3,5 millones de rublos de media. Calefacción, agua y luz no son negocio: deben ser propiedad colectiva, con inversión planificada y control de trabajadores y vecinos."
+      "texto": "Hoy se cumplen 35 años del acta que certificó el fin de la Unión Soviética, y la portada parece un balance. En la ártica Dudinka, una avería dejó a la ciudad sin calefacción ni luz, las aguas residuales han anegado el centro y, según Meduza, el gobernador llegó a sugerir a los vecinos que arreglaran ellos las tuberías, aunque luego rectificó. Mientras, el Ministerio de Economía propone que las suministradoras de calor y agua retengan durante cinco años lo ahorrado con mejoras pagadas vía tarifas. Es decir: paga el usuario y el beneficio se lo queda la empresa.\n\nAñadan que los hurtos en tiendas se han multiplicado por seis y que lo que más se roba es comida. Yo ahí no veo una epidemia de maldad, veo necesidad. Los servicios esenciales deben ser propiedad pública, con inversión planificada y control de trabajadores y vecinos. El calor no es una mercancía."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "En Dudinka, sin calor ni luz por una avería, el gobernador y los investigadores aparecieron al cuarto día, con la promesa de arreglarlo antes de que acabe la semana. Mientras, el Consejo de la Federación cerraba la sesión con 87 leyes en el orden del día, aprobadas en su mayoría sin preguntas. He ahí la eficacia estatal: veloz para legislar, lenta para que una casa tenga calefacción.\n\nY miren dónde sí pone empeño: ocho años de cárcel a una mujer por «estrellas» de Telegram valoradas en 173 rublos, consideradas financiación del terrorismo; nuevos «agentes extranjeros»; más de 82.000 personas expulsadas del país. Cambiar de partido no basta, porque el problema es que alguien tenga semejante poder sobre los demás. Redes vecinales contra el frío, cajas de apoyo a los presos, servicios gestionados por quienes los usan y los trabajan: la libertad se organiza desde abajo."
+      "texto": "En Dudinka, en pleno Ártico, llevan días de avería, con cortes de calor y luz, y las aguas residuales han inundado el centro. Según Meduza, el gobernador llegó a sugerir que los vecinos arreglaran las tuberías, aunque luego rectificó. Que nadie se confunda: eso no es autogestión. Autogestión es decidir sobre las tuberías, el presupuesto y las herramientas antes de que revienten, no heredar el desastre cuando el poder se ve desbordado.\n\nMientras, el Consejo de la Federación despachó una sesión con 87 leyes en la agenda, casi todas aprobadas sin preguntas. Para legislar sobre nuestras vidas, al Estado le sobra velocidad; para calentar una casa, pide paciencia. Y añade nombres a su lista de «agentes extranjeros». Frente a eso propongo asambleas de barrio, cajas comunes y cuadrillas propias. El apoyo mutuo abriga más que cualquier decreto."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Hoy las portadas rusas me dejan una pregunta: ¿cuánto espacio le queda al individuo? Meduza informa de que una mujer ha sido condenada a ocho años por financiar el terrorismo con «estrellas» de Telegram por valor de 173 rublos. Con la información del titular, la desproporción estremece. Un Estado limitado castiga daños probados con penas proporcionadas, y no convierte en sospechoso a quien disiente o envía unas monedas digitales.\n\nLa misma tentación de mandar asoma en la economía. Minsifry propone imponer modelos «soberanos» de inteligencia artificial en escuelas, hospitales y administración. Se estudia además un impuesto especial al acero importado, mientras Kommersant señala que el IVA y la tasa de reciclaje presionan el precio de los coches. Proteger a un productor suele significar pasarle la factura a todos los demás. Dejen elegir, compitan y cobren menos. Los ciudadanos saben decidir por sí mismos y responder por ello."
+      "texto": "Hoy veo en la prensa rusa a un Estado que quiere decidir demasiado y cumple mal lo básico. Minpromtorg aparte, el Gobierno estudiará un impuesto especial al acero importado: proteger a la siderurgia significa pasar la factura a quien construye o fabrica. Ya pesan el IVA y la tasa de reciclaje sobre el precio de los coches nuevos. Mintsifry, además, propone imponer la inteligencia artificial «soberana» en escuelas y hospitales, entre otros ámbitos. Si es buena, competirá sin decreto; si no lo es, ¿por qué obligar a usarla?\n\nMientras tanto, Dudinka lleva días sufriendo una avería que la dejó sin calefacción ni luz. Creo en la responsabilidad personal, pero empieza por quien tiene el poder y el presupuesto. Un Estado limitado no es un Estado ausente: debe hacer pocas cosas y hacerlas bien. Bajar impuestos, abrir la competencia y rendir cuentas sería un buen propósito de Año Nuevo."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Miro las portadas rusas y veo una lección que nuestras élites se niegan a aprender. Más de 82.000 extranjeros y apátridas expulsados en lo que va de año: se puede discutir el método, pero un Estado que no decide quién permanece en su territorio ha dejado de mandar en su casa. El ministerio de Desarrollo Digital propone exigir inteligencia artificial soberana en escuelas, hospitales y administración. Sensato: quien alquila el cerebro a otro acaba obedeciéndole. Y se estudia gravar el acero importado, porque sin industria propia la soberanía es pura retórica.\n\nPero cuidado con envolverse en la bandera. En Dudinka, sin calefacción ni luz, el gobernador llegó al cuarto día. La patria no son los discursos ni las estrategias a diez años: es que una familia no pase frío en su propia casa. Un poder que olvida eso pierde el derecho a pedir sacrificios."
+      "texto": "Hoy me quedo con una lección: un Estado existe para proteger a los suyos. Que Rusia haya expulsado por la fuerza a más de 82.000 extranjeros y apátridas en 2026 recuerda que las leyes migratorias solo valen si se hacen cumplir. Sin control sobre quién permanece en casa, la soberanía es papel mojado. Lo mismo vale para la inteligencia artificial: exigir modelos nacionales en escuelas, hospitales y administración es sentido común, aunque proteste una gran tecnológica. Una nación que alquila su cerebro digital acaba obedeciendo al casero.\n\nPero la soberanía empieza por la calefacción. En Dudinka, en pleno Ártico, una avería ha dejado a la gente sin luz ni calor, y las aguas fecales han llegado al árbol de Navidad. ¿Y el gobernador aparece al cuarto día? Las élites adoran hablar de grandeza; yo la mido en tuberías que funcionan. A los compatriotas no se les abandona."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Me quedo con un contraste. La tregua navideña entre Rusia y Ucrania, pactada con mediación estadounidense, terminó, y Meduza informa de nuevos misiles sobre Kiev, con un muerto y trece heridos. Aquella pausa demostró que se puede acordar algo. Ahora hay que convertir lo excepcional en un alto el fuego verificable, con garantías y diplomacia paciente. No es ingenuidad: es la única vía para que la fuerza no dicte las fronteras.\n\nY dentro de Rusia, el mismo medio cuenta que una mujer ha sido condenada a ocho años por financiar el terrorismo con «estrellas» de Telegram por valor de 173 rublos, mientras crecen las listas de «agentes extranjeros». Un Estado fuerte persigue el terrorismo con pruebas y proporción. Cuando el castigo desborda el sentido común y discrepar sale tan caro, las instituciones dejan de proteger y empiezan a intimidar."
+      "texto": "Me quedo con Dudinka: días de avería en pleno Ártico, sin calefacción y con las aguas residuales en el centro. Un Estado se mide por sus tuberías antes que por sus proclamas. La visita del gobernador llega al cuarto día, y la idea de que los vecinos arreglaran ellos mismos las cañerías, aunque luego rectificada, invierte el contrato más básico entre administración y ciudadano. La propuesta de dejar a las suministradoras el ahorro que logren con mejoras de eficiencia va en la buena dirección, siempre que haya control público y el usuario lo note.\n\nY mientras, se amplía la lista de «agentes extranjeros» y un sitio satírico teme acabar declarado extremista. Gobernar es escuchar, incluso las bromas amargas. Sin prensa libre, oposición y jueces independientes, las averías se conocen tarde y se corrigen peor. La paz, además, no puede durar solo lo que una tregua navideña."
     }
   ],
   "periodicos": [
@@ -103,10 +103,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Economía y empresas:** el precio medio de un coche nuevo llegó a 3,5 millones de rublos; se prevén medidas de apoyo a la metalurgia y Economía propone incentivos de eficiencia energética para suministradores de calor y agua; los hoteles de cinco estrellas se abarataron un 5%.\n- **Justicia:** penas de 5 a 7 años por el brote de botulismo de 2024 (2 muertos y unos 300 afectados) y 10 años de colonia por el desfalco de 5.000 millones de rublos a una estructura de Roscosmos.\n- **Emergencia en Dudinka:** tras una gran avería que dejó la ciudad sin calefacción ni luz, llegaron el gobernador y los investigadores.\n- **Política e internacional:** el Consejo de la Federación aprobó casi un centenar de leyes al cierre de la sesión de otoño y EE. UU. adopta una ciberestrategia que abandona la doctrina defensiva.\n- **Cultura y sociedad:** exposición de Konstantín Korovin, estreno teatral de «La ejecución» y felicitación de cumpleaños al empresario y mecenas Vladímir Voronin.",
+        "resumen": "- **Crisis en Dudinka:** tras una gran avería que dejó la ciudad siberiana sin calefacción ni luz, el gobernador de Krasnoyarsk prometió resolver las consecuencias antes del fin de semana.\n- **Tribunales:** penas de 5 a 7 años para cuatro acusados por el brote de botulismo de 2024 (2 muertos y unos 300 afectados) y 10 años para un empresario por el desfalco de 5.000 millones de rublos a una estructura de Roscosmos.\n- **Economía:** el coche nuevo cuesta de media 3,5 millones de rublos, se estudian ayudas a la metalurgia e incentivos de eficiencia energética, y los hoteles de cinco estrellas se abaratan un 5%.\n- **Política e internacional:** el Consejo de la Federación cierra la sesión de otoño aprobando casi un centenar de leyes y EE. UU. adopta una ciberestrategia más ofensiva.\n- **Cultura y sociedad:** exposición teatral de Konstantín Korovin, estreno de «La ejecución» en el Teatro de las Naciones y felicitación de cumpleaños al empresario y mecenas Vladímir Voronin.",
         "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo y con datos, sin apelaciones al pueblo frente a las élites ni descalificaciones; solo hay juegos de palabras en los titulares y alguna expresión algo dramática, como «se caldea la situación» en la helada Dudinka o «los precios se han disparado».",
-        "sesgo": "Predomina un enfoque económico y empresarial, atento a sectores, costes y medidas de gobierno, con un tratamiento institucional de la actividad legislativa; no se aprecia un sesgo político marcado, aunque sí se recogen problemas como la crisis de Dudinka, y la felicitación a un empresario tiene un tono elogioso."
+        "motivo_populismo": "El tono es mayormente informativo y apoyado en cifras, con juegos de palabras y algunas expresiones expresivas («Ценник пошел в разгон», «накаляется обстановка»), pero sin apelaciones al pueblo contra las élites, enfrentamientos «nosotros contra ellos» ni descalificaciones.",
+        "sesgo": "La selección muestra un enfoque centrado en la economía, la empresa y las instituciones, con espacio para la cultura, y una redacción en general factual que también recoge problemas internos como la avería de Dudinka. No se aprecia un sesgo político claro en estos fragmentos, aunque la felicitación elogiosa a un empresario mecenas tiene un tono más promocional que informativo."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://rg.ru",
       "noticias": [
         {
-          "titulo": "В Махачкале из-за аварии на подстанции нет водоснабжения",
-          "entradilla": "26 декабря из-за аварии на подстанции городских электросетей Махачкалы произошло отключение электроэнергии на насосной станции \"Вузовское озеро\".",
-          "enlace": "https://rg.ru/2026/12/26/reg-skfo/v-mahachkale-iz-za-avarii-na-podstancii-net-vodosnabzheniia.html"
+          "titulo": "Прокуратура Израиля запросила рекордные сроки для супругов Гулиевых за шпионаж",
+          "entradilla": "Муж и жена Гулиевы, уроженцы Азербайджана из израильского Лода, были обвинены в шпионаже в интересах Ирана после того, как оба признали себя виновными в рамках соглашения о признании вины, сообщили в офисе государственного прокурора.",
+          "enlace": "https://rg.ru/2026/12/26/prokuratura-izrailia-zaprosila-rekordnye-sroki-dlia-suprugov-gulievyh-za-shpionazh.html"
         },
         {
-          "titulo": "Россиянам напомнили о правилах запуска фейерверков на Новый год",
-          "entradilla": "Запуск фейерверков и бенгальских огней давно стал одной из новогодних традиций, однако всегда важно помнить о правилах безопасности при обращении с пиротехникой. В канале \"Объясняем.рф\" в MAX рассказали, как выбрать безопасные изделия и правильно их использовать",
-          "enlace": "https://rg.ru/2026/12/26/rossiianam-napomnili-o-pravilah-zapuska-fejerverkov-na-novyj-god.html"
+          "titulo": "Онищенко дал разъяснения по поводу мытья мандаринов",
+          "entradilla": "Мандарины перед употреблением можно вымыть, но надо учитывать тот факт, что перед едой мы очищаем их от кожуры. Такие пояснения дал академик РАН, эпидемиолог, заместитель президента Российской академии образования Геннадий Онищенко.",
+          "enlace": "https://rg.ru/2026/12/26/onishchenko-dal-raziasneniia-po-povodu-mytia-mandarinov.html"
         },
         {
-          "titulo": "Российский видеохостинг появился в App Store",
-          "entradilla": "Компания VK выпустила новое приложение VK Видео для iOS, которое доступно в App Store под названием WatchFlow. Его уже можно скачать в магазине приложений.",
-          "enlace": "https://rg.ru/2026/12/26/rossijskij-videohosting-poiavilsia-v-app-store.html"
+          "titulo": "В Ливане \"Хезболла\" заблокировала дороги в аэропорт Бейрута",
+          "entradilla": "В субботу \"Хезболла\" заблокировала дороги, ведущие к аэропорту Бейрута, возобновив мобилизацию против ливанского правительства после кратковременной праздничной приостановки.",
+          "enlace": "https://rg.ru/2026/12/26/v-livane-hezbolla-zablokirovala-dorogi-v-aeroport-bejruta.html"
         },
         {
-          "titulo": "BZ: В Германии детей забросали яйцами во время представления в церкви",
-          "entradilla": "Неизвестные забросали детей яйцами во время рождественского представления в церкви Святой Марии в Гросенхайне (федеральная земля Саксония) в Германии. Об этом сообщила газета Berliner Zeitung (BZ).",
-          "enlace": "https://rg.ru/2026/12/26/bz-v-germanii-detej-zabrosali-iajcami-vo-vremia-predstavleniia-v-cerkvi.html"
+          "titulo": "\"Локомотив\" крупно уступил \"Спартаку\", потерпев второе поражение кряду в КХЛ",
+          "entradilla": "Действующий чемпион КХЛ ярославский \"Локомотив\" крупно проиграл московскому \"Спартаку\" в матче регулярного чемпионата. Встреча на \"Арене-2000\" завершилась со счетом 0:4.",
+          "enlace": "https://rg.ru/2026/12/26/lokomotiv-krupno-ustupil-spartaku-poterpev-vtoroe-porazhenie-kriadu-v-khl.html"
         },
         {
-          "titulo": "ВС России нанесли серию ударов по мосту Преображенского в Запорожье. Видео",
-          "entradilla": "Российская армия нанесла удары по мосту Преображенского в Запорожье, которое временное находится под контролем ВСУ. Об этом сообщило министерство обороны РФ в субботу, опубликовав соответствующее видео .",
-          "enlace": "https://rg.ru/2026/12/26/reg-zaporozhskaya/vs-rossii-nanesli-seriiu-udarov-po-mostu-preobrazhenskogo-v-zaporozhe-video.html"
+          "titulo": "Минск: В 13 лет фигуристка завоевала золото чемпионата страны",
+          "entradilla": "Фигурное катание становится не только еще зрелищнее и азартнее, но и продолжает опускать возрастную планку, признают спортивные обозреватели.",
+          "enlace": "https://rg.ru/2026/12/26/minsk-v-13-let-figuristka-zavoevala-zoloto-chempionata-strany.html"
         },
         {
-          "titulo": "Полиция Филиппин предостерегла сограждан от выставления в соцсети фото с отдыха",
-          "entradilla": "Полиция Филиппин призвала граждан воздержаться от публикации в социальных сетях фотографий и видеозаписей из отпуска в режиме реального времени. Правоохранители предупредили, что подобная информация может быть использована преступниками.",
-          "enlace": "https://rg.ru/2026/12/26/policiia-filippin-predosteregla-sograzhdan-ot-vystavleniia-v-socseti-foto-s-otdyha.html"
+          "titulo": "В зоне СВО ликвидирован идейный нацист, комроты разведки ГУР Воронцов",
+          "entradilla": "Российские военные уничтожили в зоне спецоперации идейного нациста, командира роты разведки ГУР Украины Максима Воронцова. Об этом сообщает связанный с группировкой войск \"Север\" Max -канал \"Северный ветер\".",
+          "enlace": "https://rg.ru/2026/12/26/v-zone-svo-likvidirovan-idejnyj-nacist-komroty-razvedki-gur-voroncov.html"
         },
         {
-          "titulo": "Опубликован проект Стратегии развития образования до 2036 года. Главное",
-          "entradilla": "Минпросвещения опубликовало для общественного обсуждения проект документа , определяющего будущее сферы образования на десять лет вперед.",
-          "enlace": "https://rg.ru/2026/12/26/opublikovan-proekt-strategii-razvitiia-obrazovaniia-do-2036-goda-glavnoe.html"
+          "titulo": "По Крымскому мосту на машине: \"РГ\" увидела, как работает переправа через пролив",
+          "entradilla": "Как возобновили движение автомобилей по Крымскому мосту после атаки ВСУ. Репортаж с переправы: организация проезда, досмотр машин, очереди, восстановительные работы и обстановка на трассе между Крымом и Кубанью.",
+          "enlace": "https://rg.ru/2026/12/26/reg-ufo/po-krymskomu-mostu-na-mashine-rg-uvidela-kak-rabotaet-pereprava-cherez-proliv.html"
         },
         {
-          "titulo": "Поветкин и Александр Емельяненко проведут бой по правилам бокса",
-          "entradilla": "Бывший чемпион мира по боксу в тяжелом весе Александр Поветкин и известный боец смешанных единоборств Александр Емельяненко договорились о проведении выставочного поединка по правилам бокса. Как сообщила в соцсетях пресс-служба промоушена Open FC, встреча пройдет под эгидой этой лиги, а ее ориентиро",
-          "enlace": "https://rg.ru/2026/12/26/povetkin-i-aleksandr-emelianenko-provedut-boj-po-pravilam-boksa.html"
+          "titulo": "Эксперты рассказали, с каких блюд лучше начинать новогоднее застолье",
+          "entradilla": "Эксперты по долголетию назвали оптимальную последовательность продуктов при приеме пищи",
+          "enlace": "https://rg.ru/2026/12/26/s-kakogo-produkta-ili-bliuda-luchshe-nachinat-novogodnee-zastole.html"
         },
         {
-          "titulo": "Режиссер подписал контракт с МО РФ после падения дрона у дома матери на Кубани",
-          "entradilla": "Режиссер из Сургута Кирилл Мировой в беседе с РИА Новости рассказал, что решил подписать контракт с Минобороны РФ после падения беспилотника ВСУ недалеко от дома его матери в Краснодарском крае. Сейчас он служит в зоне СВО в составе 506-го полка 27-й гвардейской дивизии группировки войск \"Центр\".",
-          "enlace": "https://rg.ru/2026/12/26/rezhisser-podpisal-kontrakt-s-mo-rf-posle-padeniia-drona-u-doma-materi-na-kubani.html"
+          "titulo": "В Общественной палате попытались оценить потенциал наземных роботов на поле боя",
+          "entradilla": "Члены Общественной палаты РФ Владимир Рогов, Владимир Лифантьев, Александр Луконин и Максим Григорьев посетили производственный цех и полигон для испытаний наземных робототехнических комплексов (НРТК) ТП-34, \"Омич-2\" и \"Омич-3\". Этот визит стал частью мониторинга по реализации задач, поставленных пр",
+          "enlace": "https://rg.ru/2026/12/26/v-obshchestvennoj-palate-popytalis-ocenit-potencial-nazemnyh-robotov-na-pole-boia.html"
         },
         {
-          "titulo": "Будьте здоровы, дорогие доктора!",
-          "entradilla": "Как важно говорить докторам спасибо, когда ты не пациент, а просто жив и здоров",
-          "enlace": "https://rg.ru/2026/12/26/budte-zdorovy-dorogie-doktora.html"
+          "titulo": "Матвей Сафонов попал в символическую сборную года чемпионата Франции",
+          "entradilla": "Голкипер сборной России и \"ПСЖ\" Матвей Сафонов попал в символическую сборную года чемпионата Франции по версии издания L`Equipe.",
+          "enlace": "https://rg.ru/2026/12/26/matvej-safonov-popal-v-simvolicheskuiu-sbornuiu-goda-chempionata-francii.html"
         },
         {
-          "titulo": "ВАРПЭ: Дефицита красной икры в России перед Новым годом не будет",
-          "entradilla": "В России не ожидается дефицита качественной красной икры в преддверии Нового года. Крупные торговые сети уже объявили о снижении цен и запуске специальных акций, сообщили в пресс-службе Всероссийской ассоциации рыбопромышленников (ВАРПЭ).",
-          "enlace": "https://rg.ru/2026/12/26/varpe-deficita-krasnoj-ikry-v-rossii-pered-novym-godom-ne-budet.html"
+          "titulo": "Захарова: За каждым из украинских политиков всегда стоял кто-то из западников",
+          "entradilla": "Официальный представитель МИД РФ Мария Захарова назвала киевский режим террористической ячейкой, сросшейся с госаппаратом Украины. Основные заявления российского дипломата из интервью ИС \"Вести\" - в материале \"РГ\".",
+          "enlace": "https://rg.ru/2026/12/26/zaharova-za-kazhdym-iz-ukrainskih-politikov-vsegda-stoial-kto-to-iz-zapadnikov.html"
         },
         {
-          "titulo": "Рассуждаем с Федором Лукьяновым о том, как изменится мир в 2027 году",
-          "entradilla": "Политолог Фёдор Лукьянов о возможных конфликтах, урегулировании застарелых споров и отношениях США с Россией и Украиной. Прогнозы на 2027 год.",
-          "enlace": "https://rg.ru/2026/12/26/zelenskij-ne-nravitsia-trampu-po-chelovecheski.html"
+          "titulo": "В США сова оказалась внутри радиатора после неудачной попытки похитить чихуахуа",
+          "entradilla": "Голодная сова из штата Джорджия оказалась зажатой внутри передней решетки бампера припаркованного внедорожника после того, как спустилась, чтобы схватить маленькую собачку чихуахуа и полностью промахнулась мимо цели.",
+          "enlace": "https://rg.ru/2026/12/26/v-ssha-sova-okazalas-vnutri-radiatora-posle-neudachnoj-popytki-pohitit-chihuahua.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Guerra en Ucrania:** Rusia informa de ataques contra el puente Preobrazhenski en Zaporiyia; además, un director de Surgut cuenta que firmó un contrato con el Ministerio de Defensa tras la caída de un dron ucraniano cerca de la casa de su madre en Kubán.\n- **Vísperas de Año Nuevo:** recordatorio de normas de seguridad para los fuegos artificiales y previsión de la asociación pesquera VARPE de que no faltará caviar rojo.\n- **Política y sociedad:** se publica el proyecto de Estrategia de Educación hasta 2036; un corte eléctrico deja sin agua a Majachkalá; Fiódor Lukiánov analiza cómo podría cambiar el mundo en 2027; un texto anima a dar las gracias a los médicos.\n- **Internacional:** en Alemania lanzan huevos contra niños durante una función navideña en una iglesia; la policía filipina desaconseja publicar fotos de vacaciones en tiempo real.\n- **Tecnología y deporte:** VK Video aparece en la App Store con el nombre WatchFlow; Povetkin y Aleksandr Emelianenko pelearán en un combate de boxeo de exhibición.",
-        "populismo": 12,
-        "motivo_populismo": "Predominan titulares informativos y sobrios («Publicado el proyecto de Estrategia», «no habrá déficit de caviar rojo»), sin apelaciones contra élites ni descalificaciones, con solo algún elemento llamativo o emotivo, como los huevos lanzados a niños o la historia del director que se alista tras la caída de un dron.",
-        "sesgo": "Se aprecia un enfoque cercano a la perspectiva oficial rusa: los ataques se presentan según el Ministerio de Defensa, se describe el puente de Zaporiyia como bajo control «temporal» de las fuerzas ucranianas y el alistamiento se narra como respuesta personal a un dron ucraniano. El resto es mayormente de servicio y actualidad, con protagonismo de fuentes oficiales y productos nacionales."
+        "resumen": "- **Guerra en Ucrania:** se informa de la eliminación de un oficial de inteligencia ucraniano (GUR), de la reanudación del paso de coches por el puente de Crimea tras un ataque ucraniano y de las pruebas de robots terrestres para el combate.\n- **Diplomacia rusa:** Zajárova califica al gobierno de Kiev de «célula terrorista» y sostiene que detrás de cada político ucraniano siempre ha habido alguien de Occidente.\n- **Internacional:** la fiscalía israelí pide penas récord para un matrimonio acusado de espiar para Irán, y Hezbolá bloquea los accesos al aeropuerto de Beirut.\n- **Deportes:** el Spartak golea 4:0 al Lokomotiv en la KHL, Safónov entra en el equipo ideal del año de la liga francesa y una patinadora de 13 años gana un oro nacional.\n- **Sociedad y curiosidades:** consejos sobre cómo lavar las mandarinas y por qué platos empezar la cena de Año Nuevo, y un búho atrapado en un coche en EE. UU. al intentar cazar un chihuahua.",
+        "populismo": 25,
+        "motivo_populismo": "La mayoría de los titulares son informativos o de entretenimiento, pero hay descalificaciones y un marco de «nosotros contra ellos» en «идейный нацист», «ликвидирован», la «célula terrorista» atribuida a Zajárova y la alusión a los «западников», sin apelaciones del pueblo frente a las élites.",
+        "sesgo": "Se aprecia un enfoque favorable a la postura oficial rusa en los temas sobre Ucrania: se usa la terminología oficial («СВО», «спецоперация»), se llama «nazi» a un militar ucraniano en el propio titular y se recogen las declaraciones del Ministerio de Exteriores sin contraste en los extractos. El resto de la selección (deportes, consejos festivos, sucesos curiosos e internacional) no muestra un sesgo claro."
       }
     },
     {
@@ -253,10 +253,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Historia postsoviética y región:** repaso de los cambios de fronteras tras la disolución de la URSS en 1991, presidenciales anticipadas en Serbia (27 de diciembre) y apagones cada vez más frecuentes en Kirguistán por el déficit energético.\n- **Política interna rusa:** balance de las paradojas políticas de diciembre y actividades festivas recomendadas a los diputados de Rusia Unida.\n- **Regulación y tecnología:** el Ministerio de Desarrollo Digital propone hacer obligatoria la IA soberana y nacional en cuatro ámbitos, y en la Duma se plantea traspasar a organizaciones autorreguladas la supervisión principal de los asesores de inversión.\n- **Justicia y migración:** el Ministerio de Justicia añade ocho personas, una asociación y un proyecto al registro de «agentes extranjeros», y más de 82.000 extranjeros y apátridas han sido expulsados en 2026.\n- **Cultura y ocio:** nueva serie de «Harry Potter» en HBO, escándalo en torno a la guía Michelin y un test sobre los memes de 2026.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo y basado en fuentes y datos, sin antagonismo entre pueblo y élites ni descalificaciones; solo hay algunos ganchos ligeros, como «новый скандал» (Michelin), «Магия по правилам Роулинг» o el test sobre memes.",
-        "sesgo": "No se aprecia un sesgo marcado en la redacción: las medidas oficiales, como las inclusiones en el registro de «agentes extranjeros» o las expulsiones, se presentan en términos administrativos y atribuidos a sus fuentes, sin valoración ni reacciones de los afectados en los fragmentos disponibles. La selección combina política institucional, regulación, espacio exsoviético y bastante contenido de cultura y ocio."
+        "resumen": "- **Historia y región:** cómo cambiaron las fronteras de la antigua URSS desde diciembre de 1991, las elecciones presidenciales anticipadas en Serbia del 27 de diciembre y el agravamiento de los cortes de electricidad en Kirguistán.\n- **Política rusa:** balance de las paradojas políticas de diciembre, actividades de Año Nuevo de los diputados de Rusia Unida y nuevas inclusiones del Ministerio de Justicia en el registro de «agentes extranjeros» (ocho personas y otras entidades).\n- **Regulación y tecnología:** el Ministerio de Desarrollo Digital propone hacer obligatoria la IA «soberana» y nacional en cuatro ámbitos, y un proyecto de ley plantearía trasladar a organismos autorreguladores la supervisión principal de los asesores de inversión (el titular menciona también a los blogueros).\n- **Migración:** más de 82 000 extranjeros y apátridas expulsados de Rusia en 2026, según el servicio de alguaciles judiciales.\n- **Cultura y ocio:** la nueva serie de «Harry Potter» en HBO, un escándalo en torno a la guía Michelin y otras curiosidades, y un test sobre los memes de 2026.",
+        "populismo": 6,
+        "motivo_populismo": "El tono es informativo y sobrio, con atribución a fuentes oficiales y sin antagonismo entre pueblo y élites ni descalificaciones propias; solo hay ganchos ligeros para atraer al lector, como «новый скандал», «Магия по правилам Роулинг» o la pregunta sobre los memes.",
+        "sesgo": "No se aprecia un sesgo marcado en la redacción. La política interna se presenta en buena parte desde fuentes e iniciativas oficiales o del partido gobernante (ministerios, Duma, Rusia Unida), y términos administrativos como «иноагенты» o «суверенный ИИ» se usan sin cuestionarlos en los fragmentos disponibles, aunque «Приняли что могли» sugiere cierta ironía."
       }
     },
     {
@@ -264,71 +264,71 @@
       "web": "https://meduza.io",
       "noticias": [
         {
-          "titulo": "Финляндия заподозрила российский военный самолет в нарушении своего воздушного пространства. Ранее над территорией страны сбили российскую крылатую ракету",
-          "entradilla": "Вечером 25 декабря российский военный самолет мог нарушить воздушное пространство Финляндии. Об этом заявил министр обороны страны Антти Хяккянен. По его словам, инцидент произошел над Финским заливом в районе города Порвоо.",
-          "enlace": "https://meduza.io/news/2026/12/26/finlyandiya-zapodozrila-rossiyskiy-voennyy-samolet-v-narushenii-svoego-vozdushnogo-prostranstva-ranee-nad-territoriey-strany-sbili-rossiyskuyu-krylatuyu-raketu"
+          "titulo": "«Last Christmas» побила рекорд «Богемской рапсодии». Песня в третий раз возглавила рождественский хит-парад Великобритании (кстати, в год выхода ей это не удалось)",
+          "entradilla": "Песня «Last Christmas» группы Wham! возглавила рождественский хит-парад Великобритании. По данным Official Charts Company, композицию прослушали 19,8 миллиона раз за последние семь дней.",
+          "enlace": "https://meduza.io/news/2026/12/26/last-christmas-pobila-rekord-bogemskoy-rapsodii-pesnya-v-tretiy-raz-vozglavila-rozhdestvenskiy-hit-parad-velikobritanii-kstati-v-god-vyhoda-ey-eto-ne-udalos"
         },
         {
-          "titulo": "Рождественское перемирие закончилось. Россия возобновила ракетные удары. В Киеве — один погибший, 13 раненых. Город частично остался без воды",
-          "entradilla": "Рождественское перемирие, о котором Россия и Украина договорились при посредничестве США, завершилось в полночь 26 декабря по московскому времени.",
-          "enlace": "https://meduza.io/news/2026/12/26/rozhdestvenskoe-peremirie-zakonchilos-rossiya-vozobnovila-raketnye-udary-v-kieve-11-ranenyh-gorod-chastichno-ostalsya-bez-vody"
+          "titulo": "Похоже, мемом про «Госрасстрел» заинтересовались власти. Сайт, где в шутку записываются на расстрел, могут объявить «экстремистским», утверждает его разработчик",
+          "entradilla": "Сатирический сайт «Госрасстрел», где россияне в шутку записываются в электронную очередь на «расстрел 1 января», могут объявить «экстремистской платформой», сообщил его разработчик Данил Беляцкий.",
+          "enlace": "https://meduza.io/feature/2026/12/26/pohozhe-memom-pro-gosrasstrel-zainteresovalis-vlasti-sayt-gde-v-shutku-zapisyvayutsya-na-rasstrel-mogut-ob-yavit-ekstremistskim-utverzhdaet-ego-razrabotchik"
         },
         {
-          "titulo": "«Новогоднее настроение ассоциируется теперь с утренним кофе на пляже. Пока еще нежарко». Как меняются новогодние традиции в эмиграции — истории наших читателей",
-          "entradilla": "Порой за границей бывает сложно встретить Новый год как дома. Привычные продукты найти в магазинах сложнее (и где-то вообще невозможно), снега не предвидится, а местные жители зачастую равнодушны к одному из наших главных праздников. И тем не менее ощутить новогоднее настроение все же хочется. Недав",
-          "enlace": "https://meduza.io/feature/2026/12/26/novogodnee-nastroenie-assotsiiruetsya-teper-s-utrennim-kofe-na-plyazhe-poka-esche-nezharko"
+          "titulo": "В России в шесть раз выросло число магазинных краж — до 328 тысяч в год. Чаще всего воруют еду",
+          "entradilla": "В России участились магазинные кражи, пишет РБК. Издание ссылается на данные исследования компании BIT, которая проанализировала судебную статистику, собственную базу происшествий, а также материалы других исследований.",
+          "enlace": "https://meduza.io/news/2026/12/26/v-rossii-v-shest-raz-vyroslo-chislo-magazinnyh-krazh-do-328-tysyach-v-god-chasche-vsego-voruyut-edu"
         },
         {
-          "titulo": "Жительница Рязанской области получила восемь лет колонии за «звезды» в телеграме на 173 рубля",
-          "entradilla": "Второй Западный окружной военный суд приговорил 34-летнюю жительницу Рязанской области Анну Медведеву к восьми годам колонии общего режима по обвинению в финансировании терроризма.",
-          "enlace": "https://meduza.io/news/2026/12/25/zhitelnitsa-ryazanskoy-oblasti-poluchila-vosem-let-kolonii-za-zvezdy-v-telegrame-na-173-rublya"
+          "titulo": "Над Пермским краем сбили 48 украинских беспилотников. Целью атаки мог стать пороховой завод",
+          "entradilla": "Пермский край подвергся массированной атаке беспилотников, заявил губернатор Дмитрий Махонин. Над регионом сбили 48 дронов, несколько частных домов получили «незначительные повреждения». Никто не пострадал.",
+          "enlace": "https://meduza.io/news/2026/12/26/nad-permskim-kraem-sbili-48-ukrainskih-bespilotnikov-tselyu-ataki-mog-stat-porohovoy-zavod"
         },
         {
-          "titulo": "Финляндия сбила российскую крылатую ракету. Неужели ВС РФ решили ударить по территории страны НАТО? Отдел «Разбор» рассказывает, что известно об инциденте",
-          "entradilla": "Власти Финляндии сообщили, что самолет ВВС страны F/A-18 23 декабря в 11:53 по местному времени сбил российскую крылатую ракету Х-101. К этому моменту ракета, которая пересекла воздушную границу к северо-западу от Ладожского озера, пролетела над территорией Финляндии 285 километров за 35 минут в нап",
-          "enlace": "https://meduza.io/cards/finlyandiya-sbila-rossiyskuyu-krylatuyu-raketu-neuzheli-vs-rf-reshili-udarit-po-territorii-strany-nato"
+          "titulo": "Правительство урежет выплаты уехавшим из России академикам до 1%. Например, академикам РАН будут платить две тысячи — вместо 200 тысяч рублей",
+          "entradilla": "Россия сократит выплаты живущим за границей академикам до 1%. Соответствующее постановление правительства подписал премьер-министр Михаил Мишустин.",
+          "enlace": "https://meduza.io/news/2026/12/26/pravitelstvo-urezhet-vyplaty-uehavshim-iz-rossii-akademikam-do-1-naprimer-akademikam-ran-budut-platit-dve-tysyachi-vmesto-200-tysyach-rubley"
         },
         {
-          "titulo": "В России первые эпизоды сериала «Гарри Поттер» покажут в кинотеатрах",
-          "entradilla": "Российские кинотеатры покажут первые серии нового сериала HBO о Гарри Поттере, несмотря на отсутствие официального проката. Как сообщает «Фонтанка», кинотеатры Петербурга уже начали продажу билетов на сеансы, которые начнутся с 26 декабря.",
-          "enlace": "https://meduza.io/news/2026/12/25/v-rossii-pervye-epizody-seriala-garri-potter-pokazhut-v-kinoteatrah"
+          "titulo": "Лидер президентской гонки в Сербии назвал «аморальными» попытки обвинить Россию во взрыве на оборонном заводе в Бариче",
+          "entradilla": "Кандидат в президенты Сербии, профессор химии Белградского университета Радомир Саичич считает преждевременными обвинения в адрес России о причастности ко взрыву на оборонном заводе в Бариче.",
+          "enlace": "https://meduza.io/news/2026/12/26/lider-prezidentskoy-gonki-v-serbii-nazval-amoralnymi-popytki-obvinit-rossiyu-vo-vzryve-na-oboronnom-zavode-v-bariche"
         },
         {
-          "titulo": "Умерла пострадавшая при пожаре в московском ресторане Butler. Ее муж арестован — пожар начался во время его шоу с пиротехникой",
-          "entradilla": "В больнице умерла жена аниматора Анатолия Садового, обвиняемого по делу о пожаре в ресторане Butler. Об этом агентству РИА Новости сообщили в правоохранительных органах.",
-          "enlace": "https://meduza.io/news/2026/12/25/umerla-postradavshaya-pri-pozhare-v-moskovskom-restorane-butler-ee-muzh-arestovan-pozhar-nachalsya-vo-vremya-ego-shou-s-pirotehnikoy"
+          "titulo": "В заполярной Дудинке, где пятый день устраняют коммунальную аварию, канализацией затопило центр города и новогоднюю елку. Губернатор предлагал местным жителям самим чинить трубы, но затем одумался",
+          "entradilla": "В Дудинке на севере Красноярского края на пятый день коммунальной аварии прорвало канализацию — в результате сточные воды залили центр города и новогоднюю елку. Видео последствий аварии публикуют в местных пабликах.",
+          "enlace": "https://meduza.io/feature/2026/12/26/v-zapolyarnoy-dudinke-gde-pyatyy-den-ustranyayut-kommunalnuyu-avariyu-zatopilo-kanalizatsiey-tsentr-goroda-i-novogodnyuyu-elku"
         },
         {
-          "titulo": "Экономист Максим Миронов обратился в консульство РФ в Аргентине за новым паспортом. Там ответили, что он никогда не был гражданином России",
-          "entradilla": "Экономист Максим Миронов рассказал, что российское консульство в Аргентине отказалось выдать ему новый загранпаспорт, заявив, что он никогда не был гражданином России.",
-          "enlace": "https://meduza.io/news/2026/12/25/ekonomist-maksim-mironov-obratilsya-v-konsulstvo-rf-v-argentine-za-novym-pasportom-tam-otvetili-chto-on-nikogda-ne-byl-grazhdaninom-rossii"
+          "titulo": "Главу Херсонского оккупационного правительства отправили руководить Мурманской областью. Кремль больше месяца искал кандидата на смену арестованному губернатору Чибису",
+          "entradilla": "Владимир Путин своим указом назначил Семена Машкауцана временно исполняющим обязанности губернатора Мурманской области. До этого Машкауцан возглавлял оккупационное правительство той части Херсонской области, которую контролируют российские войска.",
+          "enlace": "https://meduza.io/news/2026/12/26/glavu-hersonskogo-okkupatsionnogo-pravitelstva-otpravili-rukovodit-murmanskoy-oblastyu-kreml-bolshe-mesyatsa-iskal-kandidata-na-smenu-arestovannomu-gubernatoru-chibisu"
         },
         {
-          "titulo": "В Южной Корее сотрудники центрального банка вышли на протест против переноса штаб-квартиры из Сеула. Двое членов профсоюза публично побрились налысо",
-          "entradilla": "Около тысячи сотрудников Банка Кореи (центральный банк Южной Кореи) вышли 23 декабря на акцию протеста в центре Сеула. Профсоюз работников выступает против планов правительства перенести штаб-квартиру банка в город Седжон, расположенный примерно в 120 километрах от южнокорейской столицы, сообщает Yo",
-          "enlace": "https://meduza.io/news/2026/12/25/v-yuzhnoy-koree-sotrudniki-tsentralnogo-banka-vyshli-na-protest-protiv-perenosa-shtab-kvartiry-iz-seula-dvoe-chlenov-profsoyuza-publichno-pobrilis-nalyso"
+          "titulo": "Эльдар Джарахов перечислил миллион рублей на помощь пострадавшим от насилия. До него сделать пожертвование пытался Артемий Лебедев — фонды отказались от денег",
+          "entradilla": "Блогер Эльдар Джарахов сообщил, что перечислил миллион рублей фондам, которые помогают пострадавшим от насилия.",
+          "enlace": "https://meduza.io/news/2026/12/26/eldar-dzharahov-perechislil-million-rubley-na-pomosch-postradavshim-ot-nasiliya-do-nego-sdelat-pozhertvovanie-pytalsya-artemiy-lebedev-fondy-otkazalis-ot-deneg"
         },
         {
-          "titulo": "Минюст РФ внес в реестр «врагов народа» Моргенштерна и Оксимирона",
-          "entradilla": "Министерство юстиции России пополнило реестр граждан, в отношении которых применяются «временные ограничительные меры» (по сути — список «врагов народа»). В него попали 14 человек:",
-          "enlace": "https://meduza.io/news/2026/12/25/minyust-rf-vnes-v-reestr-vragov-naroda-morgenshterna-oksimirona-i-esche-12-chelovek"
+          "titulo": "Всем ли полезно пить молоко — и как понять, что оно скорее вредит? А сколько йогуртов и кефира нужно употреблять? И не лучше ли перейти на растительные альтернативы?",
+          "entradilla": "Кооператив независимых журналистов «Берег» выпустил материал о молоке и молочных продуктах — о том, нужно ли употреблять их всем подряд. Мы решили опубликовать этот текст с небольшими изменениями.",
+          "enlace": "https://meduza.io/cards/vsem-li-polezno-pit-moloko-i-kak-ponyat-chto-ono-skoree-vredit-a-skolko-yogurtov-i-kefira-nuzhno-upotreblyat-i-ne-luchshe-li-pereyti-na-rastitelnye-alternativy"
         },
         {
-          "titulo": "Создатели сериала «Сталин» выпустят байопик о Дзержинском",
-          "entradilla": "Кинокомпания «Триикс Медиа» работает над биографическим сериалом об основателе ВЧК и одном из организаторов красного террора Феликсе Дзержинском, сообщил телеграм-канал «Новости кинопроизводства».",
-          "enlace": "https://meduza.io/news/2026/12/25/sozdateli-seriala-stalin-vypustyat-bayopik-o-dzerzhinskom"
+          "titulo": "Минцифры хочет обязать школы и больницы использовать «суверенный» ИИ. «Яндекс» выступил против",
+          "entradilla": "Минцифры предложило сделать обязательным использование суверенных и национальных ИИ-моделей в четырех сферах: здравоохранении, образовании, госуправлении и на объектах критической информационной инфраструктуры (КИИ). Об этом сообщают «Ведомости».",
+          "enlace": "https://meduza.io/news/2026/12/26/mintsifry-hochet-obyazat-shkoly-i-bolnitsy-ispolzovat-suverennyy-ii-yandeks-vystupil-protiv"
         },
         {
-          "titulo": "Новый «иноагент» — бывший издатель «Медузы» Илья Красильщик",
-          "entradilla": "Минюст РФ обновил реестр «иностранных агентов», включив в него восемь человек.",
-          "enlace": "https://meduza.io/news/2026/12/25/novyy-inoagent-byvshiy-izdatel-meduzy-ilya-krasilschik"
+          "titulo": "Война. 1767-й день. Россия атаковала Киев сразу после завершения первого рождественского перемирия",
+          "entradilla": "Это ежедневная хроника российско-украинской войны. «Медуза» ведет ее с 24 февраля 2022 года. Мы не только рассказываем о событиях, но и публикуем ваши письма.",
+          "enlace": "https://meduza.io/feature/2026/12/26/voyna"
         }
       ],
       "analisis": {
-        "resumen": "- **Incidentes entre Rusia y Finlandia:** Finlandia sospecha que un avión militar ruso violó su espacio aéreo el 25 de diciembre. Antes, el 23, derribó un misil de crucero ruso X-101 que había recorrido 285 km sobre su territorio.\n- **Fin de la tregua navideña:** Rusia reanudó los ataques con misiles. En Kiev hubo un muerto y 13 heridos, y parte de la ciudad quedó sin agua.\n- **Represión y ciudadanía:** una mujer de Riazán fue condenada a ocho años por «estrellas» en Telegram por 173 rublos. El Ministerio de Justicia añadió a Morgenshtern y Oxxxymiron a una lista restrictiva y nombró nuevos «agentes extranjeros», entre ellos Iliá Krasilshchik. El economista Maxim Mirónov afirma que el consulado le negó el pasaporte alegando que nunca fue ciudadano ruso.\n- **Cultura y sociedad:** cines rusos proyectarán la nueva serie de Harry Potter sin distribución oficial, los creadores de «Stalin» preparan una sobre Dzerzhinski y lectores emigrados cuentan cómo celebran el Año Nuevo.\n- **Otros:** murió una herida en el incendio del restaurante Butler, y empleados del banco central surcoreano protestan contra el traslado de su sede.",
+        "resumen": "- **Guerra:** Rusia atacó Kyiv justo al terminar la primera tregua navideña (día 1767 del conflicto); el gobernador de Perm informa del derribo de 48 drones ucranianos, sin víctimas.\n- **Gobierno y poder:** se recortan al 1% los pagos a académicos que viven fuera de Rusia; Semyon Mashkautsan, hasta ahora jefe del gobierno de ocupación de Jersón, dirigirá de forma interina la región de Múrmansk; el Ministerio de Desarrollo Digital quiere imponer una IA «soberana», con la oposición de Yandex.\n- **Problemas sociales:** los hurtos en tiendas se multiplican por seis, hasta 328.000 al año según un estudio citado por RBC; una avería en Dudinka inunda el centro con aguas residuales.\n- **Internet y sociedad:** el sitio satírico «Gosrasstrel» podría ser declarado extremista, según su desarrollador; el bloguero Eldar Dzharakhov dona un millón de rublos a fondos de ayuda a víctimas de violencia.\n- **Otros:** un candidato presidencial serbio rechaza culpar a Rusia de una explosión en Barich; «Last Christmas» lidera la lista navideña británica; reportaje sobre el consumo de lácteos.",
         "populismo": 18,
-        "motivo_populismo": "Predomina un registro informativo con datos, cifras y atribución de fuentes, aunque suben algo la nota la pregunta alarmista «¿Decidieron las Fuerzas Armadas rusas atacar territorio de un país de la OTAN?», la expresión cargada «enemigos del pueblo» y algunos detalles llamativos, como los 173 rublos o los sindicalistas que se rapan.",
-        "sesgo": "Se aprecia un enfoque crítico con las autoridades rusas: destaca la represión judicial y administrativa y las acciones militares de Rusia, describe el registro oficial como lista de «enemigos del pueblo» y entrecomilla «agente extranjero» para marcar distancia. La atención a lectores en la emigración sugiere que se dirige en parte a un público ruso fuera del país."
+        "motivo_populismo": "El tono es mayormente informativo, con cifras y fuentes atribuidas, aunque hay toques llamativos o irónicos («pero luego recapacitó», «inundó el centro y el árbol de Año Nuevo», «en el año de su estreno no lo logró») y sin apelaciones claras al pueblo contra las élites ni descalificaciones.",
+        "sesgo": "Se aprecia un enfoque crítico hacia las autoridades rusas: se destacan sus fallos y medidas restrictivas y se usan expresiones como «gobierno de ocupación» y «Rusia atacó Kyiv». Aun así, la selección es variada e incluye temas ligeros y la versión oficial sobre el ataque con drones."
       }
     }
   ]
