@@ -70,6 +70,7 @@ _limpiar_token()
 
 # Cuentas, para enseñarlas al final de la lectura.
 _USO = {"llamadas": 0, "reintentos": 0, "tokens_entrada": 0, "tokens_salida": 0}
+_SALIDA_POR_MODELO: dict[str, int] = {}
 _BLOQUEO_USO = threading.Lock()
 
 
@@ -95,7 +96,8 @@ def resumen_de_uso() -> str:
     """Una línea con lo que se ha consumido, para el registro del workflow."""
     return (
         f"Claude: {_USO['llamadas']} llamadas ({_USO['reintentos']} reintentos), "
-        f"{_USO['tokens_entrada']:,} tokens de entrada y {_USO['tokens_salida']:,} de salida."
+        f"{_USO['tokens_entrada']:,} tokens de entrada y {_USO['tokens_salida']:,} de salida "
+        f"({', '.join(f'{modelo}: {salida:,}' for modelo, salida in _SALIDA_POR_MODELO.items()) or 'nada'})."
     )
 
 
@@ -130,6 +132,7 @@ class ClaudeCode(BaseChatModel):
 
     model: str = MODELO_POR_DEFECTO
     esquema: Optional[type[BaseModel]] = None  # si se pide salida estructurada
+    razonar: bool = True  # False: responde sin razonar antes (gasta menos; para traducir)
     reintentos: int = 2
     tiempo_maximo: int = 420  # segundos que se espera a cada respuesta
 
@@ -171,6 +174,7 @@ class ClaudeCode(BaseChatModel):
                 proceso = subprocess.run(
                     orden, input=peticion, capture_output=True, text=True,
                     timeout=self.tiempo_maximo, cwd=carpeta,
+                    env=None if self.razonar else {**os.environ, "MAX_THINKING_TOKENS": "0"},
                 )
 
         salida = (proceso.stdout or "").strip()
@@ -215,7 +219,9 @@ class ClaudeCode(BaseChatModel):
                 with _BLOQUEO_USO:
                     _USO["llamadas"] += 1
                     _USO["tokens_entrada"] += int(uso.get("input_tokens", 0) or 0) + int(uso.get("cache_read_input_tokens", 0) or 0) + int(uso.get("cache_creation_input_tokens", 0) or 0)
-                    _USO["tokens_salida"] += int(uso.get("output_tokens", 0) or 0)
+                    salida = int(uso.get("output_tokens", 0) or 0)
+                    _USO["tokens_salida"] += salida
+                    _SALIDA_POR_MODELO[self.model] = _SALIDA_POR_MODELO.get(self.model, 0) + salida
                 return ChatResult(generations=[ChatGeneration(message=AIMessage(content=texto))])
             except (RuntimeError, ValidationError, subprocess.TimeoutExpired, OSError) as error:
                 ultimo_error = error
