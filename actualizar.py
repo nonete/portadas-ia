@@ -125,9 +125,10 @@ PERIODICOS_US = {
 }
 
 PERIODICOS_GB = {
-    "The Guardian": {
-        "web": "https://www.theguardian.com/uk",
-        "rss": ["https://www.theguardian.com/uk/rss"],
+    # The Guardian se quitó (26 dic 2026): responde 403 a las peticiones desde GitHub.
+    "Financial Times": {
+        "web": "https://www.ft.com",
+        "rss": ["https://www.ft.com/rss/home/uk", "https://www.ft.com/rss/home"],
     },
     "The Telegraph": {
         "web": "https://www.telegraph.co.uk",
