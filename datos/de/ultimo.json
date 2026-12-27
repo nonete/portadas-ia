@@ -1,39 +1,39 @@
 {
   "pais": "Alemania",
   "fecha": "2026-12-27",
-  "turno": 8,
-  "generado": "27/12/2026 08:24",
+  "turno": 14,
+  "generado": "27/12/2026 16:36",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Se repiten sobre todo la devolución a Siria de una madre y su hija de cuatro años retenidas en el aeropuerto de Múnich (Süddeutsche, taz), la tensión entre EE. UU. y Cuba (Süddeutsche, Spiegel), la guerra de Ucrania y la actividad militar rusa, la AfD y el gobierno de Sajonia-Anhalt (Welt, taz), los disturbios en Israel (Spiegel, taz) y la despedida del «Tatort» de Viena. Solo Bild destaca el deporte, especialmente el fútbol, con varias noticias.",
-    "crispacion": 58,
-    "motivo_crispacion": "La tensión es apreciable por la devolución de la niña siria y su madre pese al criterio de la ONU, muy criticada por Süddeutsche y taz; el debate sobre la AfD, su posible prohibición y su gobierno en Sajonia-Anhalt; y las amenazas exteriores en torno a Cuba, Rusia e Israel. Compensan el ambiente los mensajes navideños, el deporte, la televisión, la economía doméstica y las historias humanas propias de estas fechas."
+    "temas": "Los temas más repetidos son la presión militar de Estados Unidos sobre Cuba (Süddeutsche, Welt y taz) y la guerra en Ucrania, con la tregua incumplida y relatos desde el frente (Süddeutsche, Spiegel y Bild; Welt aborda la amenaza rusa). También coinciden el documental sobre Uli Hoeneß (Süddeutsche y Spiegel) y el encarecimiento de los coches eléctricos (Spiegel y taz). Solo la taz destaca la expansión de la guerra de Sudán hacia un conflicto con Etiopía.",
+    "crispacion": 46,
+    "motivo_crispacion": "La tensión es media. Pesan la amenaza estadounidense contra Cuba, que divide a la Unión y a su socio de coalición, los ataques en Ucrania pese a la tregua y la caída de un presunto dron ruso en Polonia. En Alemania, Welt polariza con el debate sobre prohibir la AfD y la Linke, y la taz critica la expulsión de una niña siria y su madre. Compensan el clima el acuerdo en la OSCE, el tono navideño y abundantes noticias de deporte, economía y sociedad."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Lo más revelador de hoy es lo que un mismo Estado hace según quién esté delante. Una niña siria de cuatro años, retenida cinco semanas en el aeropuerto de Múnich, acaba devuelta a Damasco pese al Comité de Derechos del Niño de la ONU: la legalidad internacional deja de obligar cuando estorba. Y mientras Washington acerca aviones y barcos a Cuba, conviene llamarlo por su nombre: presión imperial contra un país que se niega a entregar su economía.\n\nEn casa, el guion conocido. Se señala la jubilación anticipada como una «maldición», como si el problema fuera que quien lleva décadas trabajando quiera descansar y no cómo se reparte la riqueza que ha producido. En Föhr peligra la urgencia nocturna; la sanidad no puede medirse como un negocio. La clase trabajadora, alemana o migrante, tiene un interés común: derechos, hospitales públicos y paz. Y organizarse para conquistarlos."
+      "texto": "Mientras Estados Unidos amenaza a Cuba y se informa de posibles planes de ataque, la Unión de la CDU y la CSU encuentra motivos de «esperanza». Quienes tanto invocan el derecho internacional parecen olvidarlo cuando el agredido es un país que no se pliega. Se puede discutir mucho sobre La Habana, pero su futuro le corresponde al pueblo cubano, no a un buque de guerra.\n\nEn casa, la industria prevé seguir destruyendo empleo y muchos miran con angustia a 2027. Y el jefe de Vonovia, según la prensa, ya no ve razones para hablar con La Izquierda, que prometió expropiar a las grandes inmobiliarias. Se entiende: el gran casero conversa con gusto mientras nadie toque la propiedad. Pero un techo es una necesidad, no un activo para repartir dividendos. Berlín tiene ahora ocasión de demostrarlo. Vivienda pública, empleo protegido y organización obrera: ahí está nuestra esperanza."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Una niña de cuatro años pasó más de cinco semanas retenida con su madre en el aeropuerto de Múnich. El Comité de los Derechos del Niño de la ONU pidió que pudieran entrar para reunirse con el padre; la Policía Federal consideró que aquello no la vinculaba, y ambas acabaron en Damasco. He ahí el Estado sin maquillaje: exige obediencia absoluta a cualquiera sin papeles, pero trata sus propios compromisos como sugerencias. Quien confía en que un derecho escrito frene a quien tiene las llaves, que tome nota.\n\nMientras, Washington acerca tropas, aviones y barcos a Cuba. Algunos parlamentarios protestan, pero los pueblos a ambos lados del estrecho no han sido consultados.\n\nFronteras y ejércitos son la misma máquina: deciden quién se mueve y quién puede ser amenazado. Frente a ella, apoyo mutuo: redes vecinales que alojen, acompañen y defiendan sin preguntar pasaportes."
+      "texto": "Cuba resume el día: Washington amenaza, su Marina asoma frente a la isla y La Habana promete el «infierno en la tierra». La democracia cristiana alemana ve en un posible ataque motivo de «esperanza». ¿Esperanza para quién? Las bombas no emancipan a nadie: como mucho, cambian de amo. Y un régimen que reprime en nombre del pueblo tampoco habla por él. Entre el imperio y el partido único, estoy con la gente que quiere decidir su propio destino.\n\nMientras, en Alemania se discute qué partidos habría que prohibir. No quiero que ninguno me gobierne, pero tampoco que el Estado decida qué crítica al sistema es tolerable: la herramienta que hoy apunta a otros mañana apuntará a nosotros. La libertad no llega en buques de guerra ni en sentencias. Se construye desde abajo: en la asamblea, el sindicato, la cooperativa y el apoyo mutuo, sin pedir permiso."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Hoy me quedo con dos noticias que cuentan la misma historia. *Der Spiegel* habla del atasco de las pensiones y de la jubilación anticipada sin recortes, y también de una garantía de cita con el especialista en siete días que las cajas públicas ya consideran insuficiente. En ambos casos la política reparte derechos como si fueran gratis. No lo son: los pagan cotizantes y contribuyentes, sobre todo los jóvenes. Quien quiera retirarse antes debe poder hacerlo, asumiendo el coste de su decisión. Eso es libertad; pasarle la factura al vecino es otra cosa.\n\nTampoco un plazo decretado crea un solo médico. Harían falta competencia, incentivos y libertad para organizar la oferta. El comentario de *Bild* lo apunta bien: una CDU sin ideas para reactivar la economía no sirve de mucho. Prometer es fácil. Gobernar consiste en permitir que se produzca aquello que luego se quiere repartir."
+      "texto": "Me quedo con Berlín, donde Rot-Grün-Rot ultima cómo abaratar la ciudad mientras ahorra. La Linke prometió expropiar a grandes inmobiliarias. Expropiar no levanta un solo piso: cambia el dueño, carga la factura al contribuyente y avisa a quien pensaba construir de que mejor lo haga en otra parte. Si quieren alquileres asequibles, que den licencias rápido, liberen suelo y dejen edificar. La escasez se combate con oferta.\n\nY aplaudo al presidente de los techadores, que pide acabar con la «jubilación a los 63». Es fácil ser generoso con el tiempo y el dinero ajenos. Cada privilegio de retiro lo sostiene alguien que sigue cotizando, y empresas que pierden manos expertas. Quien quiera irse antes debe poder hacerlo, asumiendo el coste de su decisión. La libertad incluye elegir; la responsabilidad, no pasarle la cuenta al vecino."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Hoy Alemania ha recordado, por una vez, que las fronteras las decide el Estado. La madre siria y su hija han aterrizado en Damasco pese a que un comité de la ONU pedía dejarlas entrar. Duele ver a una niña de cuatro años en medio, y precisamente por eso las reglas deben ser claras y rápidas, sin semanas de limbo en un aeropuerto. Pero si cada dictamen internacional pesa más que las autoridades y los tribunales propios, votar sobre inmigración no sirve de nada.\n\nMientras, el secretario general del SPD exige a la CDU que no apoye proyectos del Gobierno de AfD en Sachsen-Anhalt, y en la prensa se especula con cómo sería el país tras prohibir ese partido. Curiosa democracia la que discute a quién aislar antes que qué propone. A los votantes se les convence; no se les pone en cuarentena."
+      "texto": "Cuando en Alemania se vuelve a hablar de prohibir partidos, me pregunto a qué se teme tanto: ¿a unas siglas o a sus votantes? Una democracia segura de sí misma derrota a sus adversarios en las urnas, sean de derecha o de izquierda. Vetarlos es confesar que faltan argumentos.\n\nLas urgencias son otras. La industria planea seguir recortando empleos y muchos ciudadanos miran a 2027 con inquietud. En Polonia cae un dron presuntamente ruso y se advierte de graves carencias europeas ante una retirada militar estadounidense. Una nación que no puede defenderse ni asegurar el trabajo de los suyos solo es soberana sobre el papel.\n\nY en Múnich, las autoridades han sacado del país a una madre siria y a su pequeño pese a una petición de la ONU. Ningún niño me es indiferente, pero quién se queda lo decide el Estado con sus leyes, no un organismo que nadie aquí ha votado."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Hoy me quedo en Múnich. Una niña de cuatro años y su madre han sido devueltas a Siria tras más de cinco semanas en el aeropuerto, pese a que el Comité de los Derechos del Niño de la ONU pedía que se la dejara reunirse con su padre. La policía federal sostiene que esa decisión no era vinculante. Puede discutirse en derecho, y un Estado necesita reglas migratorias que se cumplan; sin ellas, el consenso sobre el asilo se rompe. Pero las instituciones no se legitiman apurando la letra hasta donde alcance. Había margen para una salida ordenada y humana, y se prefirió ganar el pulso.\n\nA quienes defendemos la ley nos toca decirlo: la firmeza sin proporción acaba dando argumentos a los extremos, a unos porque nunca les parece suficiente y a otros porque concluyen que el sistema carece de alma. Gobernar desde el centro es aplicar las normas sin perder de vista a las personas."
+      "texto": "Hoy me quedo con dos noticias que miran en direcciones opuestas. La OSCE, paralizada por la guerra, logra acordar quién la dirigirá hasta 2030, con una Administración Trump sorprendentemente constructiva. Es poco vistoso y muy valioso: así se reconstruye el orden, con reglas y paciencia. En cambio, frente a Cuba se exhibe fuerza militar y la Unión habla de «esperanza». El régimen de La Habana es autoritario y no merece nostalgias, pero un cambio impuesto desde fuera sienta un precedente que mañana invocarán otros. Los cubanos deben decidir su futuro.\n\nY en casa, cuidado con convertir la prohibición de partidos en un trueque: si cae uno, que caiga otro. La Constitución no reparte castigos para equilibrar bandos. Cada caso exige pruebas, el listón más alto y la última palabra de los jueces. La democracia se defiende, sobre todo, convenciendo y gobernando bien."
     }
   ],
   "periodicos": [
@@ -42,44 +42,44 @@
       "web": "https://www.sueddeutsche.de",
       "noticias": [
         {
-          "titulo": "USA: Abgeordnete warnen Trump vor Angriff auf Kuba",
-          "entradilla": "Parlamentarier reagieren besorgt und verärgert auf die Entsendung von Soldaten, Flugzeugen und Schiffen nach Kuba. Das Land stelle keine Gefahr für die USA dar, betonen sie.",
-          "enlace": "https://www.sueddeutsche.de/politik/militaer-drohungen-kriegsschiffe-rhetorik-demokraten-krieg-havanna-kongress-li.3601479"
+          "titulo": "Ukraine: Unfriedliche Weihnachten in Kiew und Charkiw",
+          "entradilla": "Drei Feuerpausen in der Ukraine um Weihnachten und Neujahr hat Russland zugestimmt. Schon die erste wird vielfach gebrochen.",
+          "enlace": "https://www.sueddeutsche.de/politik/ukraine-russland-weihnachten-gebrochene-waffenruhe-li.3601558"
         },
         {
-          "titulo": "USA: Spannungen mit Kuba – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
-          "entradilla": "Die sichtbare Präsenz des US-Militärs in der Region facht Sorgen vor einer Eskalation im Konflikt mit Kuba an.  Jetzt werden Flugzeuge nach Florida verlegt – das nur 140 Kilometer von dem Inselstaat entfernt liegt.",
-          "enlace": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-handelsstreit-kuba-li.3593852"
+          "titulo": "Doku-Serie über Uli Hoeneß: Was alles in ein Leben passt",
+          "entradilla": "Eine ARD-Doku-Serie versucht sich an einer Tiefenrecherche in der Biografie des Uli Hoeneß. Man versteht: Dass beim FC Bayern immer alles gewaltiger als anderswo ist, hat viel mit diesem einen Menschen zu tun.",
+          "enlace": "https://www.sueddeutsche.de/medien/being-uli-hoeness-doku-serie-ard-mediathek-li.3596227"
         },
         {
-          "titulo": "Krieg in der Ukraine: Polnische Luftwaffe fängt russisches Aufklärungsflugzeug ab",
-          "entradilla": "Das Flugzeug sei ohne eingeschaltete Identifikationssignale und ohne Flugplan über die Ostsee geflogen.",
-          "enlace": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-russland-nato-luftraum-verletzt-ostsee-li.3597521"
+          "titulo": "Sport in Indien: Der gefährlichste Gegner: die Luft",
+          "entradilla": "In Indiens Zukunftsplänen spielt der Sport eine große Rolle. Das Problem: In Städten wie Delhi macht die Luftverschmutzung schnelles Atmen zu einer giftigen Angelegenheit. Ein Besuch beim Fußballspiel im Smog.",
+          "enlace": "https://www.sueddeutsche.de/sport/indien-sport-smog-olympia-li.3590044"
         },
         {
-          "titulo": "Rückführung von syrischer Mutter und Tochter: Das ist an Zynismus kaum zu überbieten",
-          "entradilla": "Sechs Wochen lang hat die Bundesregierung einen inhumanen Wettkampf aufgeführt – jetzt hat sie ihn gewonnen. Dabei hätte es eine andere Möglichkeit gegeben, um gesichtswahrend aus der Angelegenheit herauszukommen.",
-          "enlace": "https://www.sueddeutsche.de/meinung/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-bundesregierung-zynismus-kommentar-li.3601303"
+          "titulo": "Sicherheitspolitik in Europa: Der OSZE gelingt ein spektakulärer Durchbruch",
+          "entradilla": "Seit Russland Krieg gegen die Ukraine führt, ist die Organisation gelähmt. Nun beschließen die 57 Mitglieder, welche Länder die OSZE bis 2030 führen. Erstaunlich konstruktiv: die Trump-Regierung.",
+          "enlace": "https://www.sueddeutsche.de/politik/osze-ukraine-russland-trump-sicherheit-europa-li.3586919"
         },
         {
-          "titulo": "Rückführung an Weihnachten: Mutter und vierjährige Tochter wieder in Syrien",
-          "entradilla": "Wochenlang saßen die beiden am Münchner Flughafen fest. Noch an Heiligabend hatte der UN-Kinderrechtsausschuss ihre Einreise gefordert. Nun sind Mutter und Tochter am zweiten Weihnachtsfeiertag in Damaskus gelandet.",
-          "enlace": "https://www.sueddeutsche.de/muenchen/bundespolizei-syrien-abschiebung-un-kinderrechtsausschuss-muenchen-li.3601336"
+          "titulo": "USA: Trump will den Regime Change auf Kuba erzwingen",
+          "entradilla": "Der US-Präsident droht der Karibikinsel, vor der Küste wird ein Landungsschiff der US-Marine gesichtet. Und vielleicht reicht das, um das Regime in Havanna weiter zu destabilisieren. Ein Umsturz aber wäre das Ergebnis skrupelloser Kraftpolitik.",
+          "enlace": "https://www.sueddeutsche.de/meinung/usa-kuba-trump-regime-change-kommentar-li.3601395"
         },
         {
-          "titulo": "Geplante Rückführung von Mutter und Tochter: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
-          "entradilla": "An Heiligabend wird erneut versucht, die syrische Mutter und ihre vierjährige Tochter vom Münchner Flughafen nach Syrien zu fliegen. Zuvor hatte der UN-Kinderrechteausschuss gefordert, sie zum Vater einreisen zu lassen. Die Bundespolizei hält den Beschluss aber für nicht bindend.",
-          "enlace": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203"
+          "titulo": "Leute: Chelsea allein im Kreml",
+          "entradilla": "Die Tochter des ehemaligen Präsidenten Bill Clinton wurde von ihren Eltern vergessen, König Charles dröselt die Vor- und Nachteile des technischen Fortschritts auf, und Aaron Taylor-Johnson überlässt in seinem neuen Film nicht viel der Fantasie.",
+          "enlace": "https://www.sueddeutsche.de/panorama/promi-news-chelsea-clinton-hillary-clinton-kreml-koenig-charles-aaron-taylor-johnson-li.3601525"
         },
         {
-          "titulo": "Kirche: Papst: Friede von Weihnachten soll sich in der Welt ausbreiten",
-          "entradilla": "Leo XIV. sendet eine Botschaft der Hoffnung: Auch in schwierigen Zeiten sei Frieden möglich, jeder Einzelne könne mit Mitmenschlichkeit dazu beitragen.",
-          "enlace": "https://www.sueddeutsche.de/politik/papst-frieden-krieg-rom-weihnachten-botschaft-li.3601078"
+          "titulo": "London: Es stinkt und bröselt am Big Ben",
+          "entradilla": "Der Palace of Westminster in London muss renoviert werden. Über die Kosten wird gestritten. Es gibt schon einen Vorschlag, wohin das Parlament während der Bauarbeiten ausweichen soll.",
+          "enlace": "https://www.sueddeutsche.de/wirtschaft/palace-of-westminster-renovierung-grossbritannien-london-big-ben-li.3596076"
         },
         {
-          "titulo": "Klassische Antike: Mosaik aus der Zeit von Alexander dem Großen in Griechenland entdeckt",
-          "entradilla": "Archäologen entdecken in Nordgriechenland ein 150 Quadratmeter großes Mosaik aus Tausenden farbigen Kieselsteinen. Hier soll Aristoteles vor etwa 2400 Jahren Alexander den Großen unterrichtet haben.",
-          "enlace": "https://www.sueddeutsche.de/wissen/mosaik-alexander-der-grosse-griechenland-aristoteles-archaeologie-li.3601052"
+          "titulo": "Libanon: Ein blockierter Flughafen nährt die Angst vor dem nächsten Krieg",
+          "entradilla": "Die Hisbollah schafft es mit einfachen Mitteln, den Betrieb am Flughafen von Beirut zu sabotieren – und so die libanesische Führung herauszufordern. Nun greifen auch noch weitere Länder ein.",
+          "enlace": "https://www.sueddeutsche.de/politik/libanon-hisbollah-flughafen-beirut-israel-iran-li.3601506"
         },
         {
           "titulo": "Weihnachtsansprache: Aigners Botschaft: Mehr Optimismus und Zuversicht wagen",
@@ -87,26 +87,26 @@
           "enlace": "https://www.sueddeutsche.de/bayern/ilse-aigner-weihnachtsansprache-bundespraesidentin-csu-2026-li.3600607"
         },
         {
-          "titulo": "Münchner Flughafen: Das Mädchen hinter dem Stacheldraht soll nun doch zu seinem Vater dürfen",
-          "entradilla": "Seit mehr als fünf Wochen sitzt eine Syrerin mit ihrer vierjährigen Tochter am Münchner Flughafen fest. Nun macht der UN-Kinderrechtsausschuss den Weg für ein Wiedersehen mit dem Vater frei.",
-          "enlace": "https://www.sueddeutsche.de/muenchen/muenchen-transit-mutter-tochter-syrien-li.3601016"
+          "titulo": "Wettbewerb: Das Kartellamt braucht einen neuen Chef",
+          "entradilla": "17 Jahre lang hat Andreas Mundt das Bundeskartellamt geführt, jetzt geht er in den Ruhestand. Unklar ist, wer ihm an der Spitze der Behörde folgen wird.",
+          "enlace": "https://www.sueddeutsche.de/wirtschaft/bundeskartellamt-andreas-mundt-nachfolge-wettbewerb-2027-li.3600998"
         },
         {
-          "titulo": "Migranten in Deutschland: „Vieles ist alltäglich geworden“",
-          "entradilla": "Als im Frühjahr 2022 Hunderttausende Ukrainer vor dem Krieg flüchteten, brachte das viele Kommunen ans Limit. Der Bürgermeister einer hessischen Kleinstadt und eine Zugewanderte berichten, wie gut Integration funktionieren kann.",
-          "enlace": "https://www.sueddeutsche.de/politik/ukraine-gefluechtete-kommunen-integration-li.3592051"
+          "titulo": "Sportpolitik: Einst die eigenen Athleten betrogen, dann vom Sohn erstochen",
+          "entradilla": "Walentin Balachnitschew, einer der Hauptdarsteller des russischen Dopingskandals, starb im Februar unter grotesk-dramatischen Umständen. Nun hat ein Gericht einen Schuldspruch verhängt: gegen seinen Sohn.",
+          "enlace": "https://www.sueddeutsche.de/sport/russland-doping-funktionaer-balachnitschew-tot-li.3600806"
         },
         {
-          "titulo": "Streaming: Emily kommt, um zu zerstören",
-          "entradilla": "Die Netflix-Serie „Emily in Paris“ ist verschrien als Kitsch und Eskapismus. Aber sie hat einiges zu sagen über Spätkapitalismus und postmoderne Theorie. Eine Ehrenrettung zu Beginn der letzten Staffel.",
-          "enlace": "https://www.sueddeutsche.de/medien/emily-in-paris-sechste-letzte-staffel-philosophie-kritik-li.3587467"
+          "titulo": "Präsident des Dachdecker-Verbands: Er ist gegen die „Rente mit 63“",
+          "entradilla": "Seit fast zehn Jahren schlägt sich Dirk Bollwerk damit herum, dass seine Leute herhalten müssen für ein Lieblingsprojekt der SPD. Nun sagt er: Schafft das ab.",
+          "enlace": "https://www.sueddeutsche.de/politik/rente-mit-63-dachdecker-dirk-bollwerk-spd-li.3596505"
         }
       ],
       "analisis": {
-        "resumen": "- **Cuba y EE. UU.:** parlamentarios advierten a Trump contra un ataque; el envío de tropas, aviones y barcos, incluidos aviones cisterna a Florida, alimenta el temor a una escalada.\n- **Madre e hija sirias:** tras semanas retenidas en el aeropuerto de Múnich, fueron devueltas a Damasco pese a que el Comité de la ONU para los Derechos del Niño había pedido dejarlas entrar; el caso ocupa varias piezas, una de ellas muy crítica con el Gobierno.\n- **Seguridad en Europa:** la fuerza aérea polaca interceptó un avión de reconocimiento ruso sobre el Báltico.\n- **Navidad:** el papa León XIV pide que la paz se extienda por el mundo e Ilse Aigner llama a tener más optimismo y confianza.\n- **Sociedad y cultura:** integración de refugiados ucranianos en Hesse, hallazgo de un mosaico antiguo en el norte de Grecia y una reivindicación de la serie «Emily in Paris».",
+        "resumen": "- **Ucrania y seguridad europea:** Rusia aceptó tres altos el fuego en torno a Navidad y Año Nuevo, pero el primero ya se incumple repetidamente. Los 57 miembros de la OSCE deciden qué países la dirigirán hasta 2030, con una actitud constructiva de la administración Trump.\n- **Internacional:** Trump amenaza a Cuba para forzar un cambio de régimen. En Líbano, Hizbulá sabotea el funcionamiento del aeropuerto de Beirut y aumenta el temor a una nueva guerra. En Londres se discute el coste de renovar el Palacio de Westminster.\n- **Alemania:** Ilse Aigner pide más optimismo en su mensaje navideño, la Oficina Federal de Cárteles necesita nuevo presidente y el jefe de la asociación de techadores pide abolir la «jubilación a los 63».\n- **Deporte:** Serie documental de la ARD sobre Uli Hoeneß, la contaminación del aire como obstáculo para el deporte en India y la condena del hijo de Walentin Balachnitschew, figura del dopaje ruso, por su muerte.\n- **Sociedad:** Breves sobre Chelsea Clinton, el rey Carlos y Aaron Taylor-Johnson.",
         "populismo": 12,
-        "motivo_populismo": "Predomina un tono informativo y sobrio, con algunos rasgos emocionales como «Das ist an Zynismus kaum zu überbieten», «inhumanen Wettkampf» o «Das Mädchen hinter dem Stacheldraht», sin apelaciones al pueblo contra las élites ni un discurso de «nosotros contra ellos».",
-        "sesgo": "Se aprecia un enfoque favorable a la madre y la niña sirias y crítico con la actuación del Gobierno y la Policía Federal, visible en la redacción y en el peso dado a la posición de la ONU. En el tema de Cuba se destacan la preocupación y las críticas al despliegue estadounidense, y la pieza sobre migración subraya un caso de integración que funciona."
+        "motivo_populismo": "El tono es mayormente informativo, con algunos giros llamativos («Es stinkt und bröselt», «vom Sohn erstochen», «spektakulärer Durchbruch») y una valoración contundente («skrupelloser Kraftpolitik»), pero sin apelaciones al pueblo contra las élites ni un marco de «nosotros contra ellos».",
+        "sesgo": "Se aprecia un enfoque valorativo puntual, crítico con la política de Washington hacia Cuba («skrupelloser Kraftpolitik»), aunque también se destaca como constructivo su papel en la OSCE. La pieza sobre la «jubilación a los 63» da voz a un opositor de la medida sin que el titular y la entradilla recojan la postura contraria; con solo estos textos no se aprecia una orientación política clara en el conjunto."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.welt.de",
       "noticias": [
         {
-          "titulo": "Die Republik der letzten Menschen",
-          "entradilla": "Offensichtlich schafft es Deutschland nicht mehr, die großen Fragen zu stellen, geschweige denn sie zu lösen. Kann es sein, dass die liberale Demokratie, der Sozialstaat und die lange Friedensperiode uns gelähmt haben?",
-          "enlace": "https://www.welt.de/debatte/plus6a99627c240b302c8a837f98/deutschland-in-der-krise-die-republik-der-letzten-menschen.html"
+          "titulo": "Ein Salzbad soll Wolle strapazierfähiger machen",
+          "entradilla": "Unbehandelte Wolle hat den Nachteil, beim Waschen leicht zu verfilzen. Forscher verfolgen einen neuen Ansatz, um das zu verhindern.",
+          "enlace": "https://www.welt.de/wissenschaft/article6b30fc04af4ae44d7fcfff9a/naturmaterial-ein-salzbad-soll-wolle-strapazierfaehiger-machen.html"
         },
         {
-          "titulo": "Der Tag, an dem ich meine Angst vor dem Tod verlor",
-          "entradilla": "Zum Totensonntag erschien auf WELT ein persönlicher Text zur Trauer um die Eltern. Nie bekam der Autor so viel Post. Im tröstlichen Austausch mit seinen Lesern stieß er auf eine für alle überraschende Erkenntnis.",
-          "enlace": "https://www.welt.de/kultur/plus6b1184485761721afdd6e47f/trauerarbeit-der-tag-an-dem-ich-meine-angst-vor-dem-tod-verlor.html"
+          "titulo": "Wer für ein AfD-Verbot eintritt, muss auch für ein Verbot der Linken sein",
+          "entradilla": "Falls ernsthaft ein Parteiverbotsverfahren gegen die AfD angestrengt wird, muss zeitgleich ein Verbot der Linkspartei geprüft werden. Angriffe auf die Menschenwürde finden sich hier auch.",
+          "enlace": "https://www.welt.de/debatte/plus6b2a5fb0304ac5b55875ffdf/extremismus-wer-fuer-ein-afd-verbot-eintritt-muss-auch-fuer-ein-verbot-der-linken-sein.html"
         },
         {
-          "titulo": "Dann wird es in Deutschland nur noch eine politische Richtung geben",
-          "entradilla": "Wie könnte das neue Deutschland aussehen, das Deutschland nach dem AfD-Verbot? Am Anfang steht Repression gegen die Opposition. Nach ersten Erfolgen wächst der Appetit auf mehr.",
-          "enlace": "https://www.welt.de/politik/deutschland/harald-martenstein/plus6b2ba458a11b8fcd31846c78/afd-verbot-dann-wird-es-in-deutschland-nur-noch-eine-politische-richtung-geben.html"
+          "titulo": "Wer die Opposition verbietet, schafft die Demokratie ab",
+          "entradilla": "Würde der Staat die Linke so streng beobachten wie die AfD, fände er sofort Argumente für ein Parteiverbot. Aber die Demokratie muss Systemkritik aushalten – von links wie von rechts.",
+          "enlace": "https://www.welt.de/debatte/plus6b2a608e5a25007e0a3676dc/afd-und-linkspartei-wer-die-opposition-verbietet-schafft-die-demokratie-ab.html"
         },
         {
-          "titulo": "Das Szenario für die neue Macht des Donald Trump",
-          "entradilla": "Die Demokraten sollten sich nicht zu früh freuen. Donald Trump steht zwar ab Januar 2027 unter der Kuratel des Kongresses. Warum der 47. Präsident trotzdem weiter das Sagen haben wird.",
-          "enlace": "https://www.welt.de/debatte/plus6b23dabb13d9c2a4b2c3fa50/us-praesident-das-szenario-fuer-die-neue-macht-des-donald-trump.html"
+          "titulo": "USA verstärken Militärpräsenz vor Kuba – US-Medien berichten über mögliche Angriffspläne",
+          "entradilla": "Die USA verlegen Militärflugzeuge nach Florida; vor der Küste Kubas wurde ein schwimmender Stützpunkt gesehen. Zugleich berichten US-Medien über mögliche Angriffsziele. Präsident Díaz-Canel kündigt für diesen Fall bereits die „Hölle auf Erden“ an.",
+          "enlace": "https://www.welt.de/politik/ausland/article6b30cfd1a11b8fcd3184a4a4/us-armee-usa-verstaerken-militaerpraesenz-vor-kuba-us-medien-berichten-ueber-moegliche-angriffsplaene.html"
         },
         {
-          "titulo": "„Wir sind beide Workaholics – gerade an Wochenenden“",
-          "entradilla": "Die „Ehrlich Brothers“ aus Ostwestfalen sind als Illusionskünstler längst internationale Superstars. Ab Weihnachten haben sie monatelang kein arbeitsfreies Wochenende mehr.",
-          "enlace": "https://www.welt.de/iconist/gesellschaft/article6b2baafd5a25007e0a368f53/ehrlich-brothers-wir-sind-beide-workaholics-gerade-am-wochenende.html"
+          "titulo": "Union sieht Grund zur „Hoffnung“ angesichts möglichen US-Schlags gegen Kuba",
+          "entradilla": "Die Bundestagsfraktion von CDU und CSU zieht angesichts eines möglichen US-Angriffs auf Kuba Parallelen zum Schlag gegen Venezuela vor einem Jahr – ein „Positivbeispiel“, sagt die Union. Ihr Koalitionspartner widerspricht.",
+          "enlace": "https://www.welt.de/politik/deutschland/plus6b30fd0aa11b8fcd3184a83f/vorbild-venezuela-union-sieht-grund-zur-hoffnung-angesichts-moeglichen-us-schlags-gegen-kuba.html"
         },
         {
-          "titulo": "Sie waren die Guten",
-          "entradilla": "Sie zauselten sich wie ein altes Ehepaar, ohne dass sie was miteinander hatten. Das Wiener „Tatort“-Team verabschiedet sich mit „Dann sind wir Helden“ in den Ruhestand. Warum man Bibi und Moritz vermissen wird.",
-          "enlace": "https://www.welt.de/kultur/article6b16eed085c5a949b450ca8e/so-wird-der-wiener-tatort-sie-waren-die-guten.html"
+          "titulo": "Vonovia-Chef will nicht mehr mit der Linkspartei sprechen – „Keine gemeinsame Faktenbasis“",
+          "entradilla": "Die Enteignung großer Immobilienkonzerne gehörte zu den Wahlversprechen der Linken. Der Vonovia-Chef sieht nach einem Medienbericht nun keinen Anlass mehr, mit der Partei den Kontakt zu suchen.",
+          "enlace": "https://www.welt.de/wirtschaft/article6b31117074e1f287882e925a/enteignungsvorhaben-vonovia-chef-will-nicht-mehr-mit-der-linkspartei-sprechen-keine-gemeinsame-faktenbasis.html"
         },
         {
-          "titulo": "Ich habe mir einen Föhn für 400 Euro gekauft und das ist die Psychologie dahinter",
-          "entradilla": "Für ein Haus reicht’s eh nicht, also alles egal? Als Mitglied der Gen Z habe ich ein komisches Verhältnis zum Geld. Aber wer braucht schon finanzielle Disziplin, wenn er sich auf den kaputten Wohnungsmarkt berufen kann?",
-          "enlace": "https://www.welt.de/kultur/plus6b2282390a225cf940a845c3/die-gen-z-und-das-geld-ich-habe-mir-einen-foehn-fuer-400-euro-gekauft-und-das-ist-die-psychologie-dahinter.html"
+          "titulo": "„Für amerikanische Tech-Unternehmen gehört die EU zu den feindseligsten Orten“, sagt Michael Moritz",
+          "entradilla": "Michael Moritz hat ein Vermögen damit verdient, Entwicklungen zu erkennen, bevor andere sie kommen sahen. Jetzt warnt der legendäre Investor vor einer Pleitewelle unter KI-Unternehmen. Auch Europa stellt er eine düstere Prognose.",
+          "enlace": "https://www.welt.de/vermischtes/article6b30e76ca11b8fcd3184a644/podcast-md-meets-fuer-amerikanische-tech-unternehmen-gehoert-die-eu-zu-den-feindseligsten-orten-sagt-michael-moritz.html"
         },
         {
-          "titulo": "Der Kreml setzt darauf, dass Europa schneller der Atem ausgeht als Russland",
-          "entradilla": "Russland ist in der Ukraine keineswegs auf der Siegerstraße. Die Verluste sind enorm und die Kosten hoch: Armee, Sicherheitsapparat und Rüstungsproduktion fressen rund die Hälfte des Staatshaushaltes.",
-          "enlace": "https://www.welt.de/debatte/plus6b2b9d3ea11b8fcd31846b4d/ukraine-krieg-der-kreml-setzt-darauf-dass-europa-schneller-der-atem-ausgeht-als-russland.html"
+          "titulo": "Absturz einer Drohne in Polen hinterlässt tiefen Krater – Ermittler finden Hinweise auf Explosion",
+          "entradilla": "Eine mutmaßlich russische Drohne ist in Polen abgestürzt. Nun haben Ermittler Spuren entdeckt, die auf eine Explosion hindeuten. Auch an Gebäuden entstanden leichte Schäden.",
+          "enlace": "https://www.welt.de/politik/ausland/article6b310cd8af4ae44d7fd00083/krieg-in-der-ukraine-absturz-einer-drohne-in-polen-hinterlaesst-tiefen-krater-ermittler-finden-hinweise-auf-explosion.html"
         },
         {
-          "titulo": "Poldi, die Quietschbeus und Galaktika begeisterten einst Kinder – und heute Nostalgiker",
-          "entradilla": "„Ich will dir fressen!“ Wenn Jungdrache Poldi dies einst skandierte, leuchteten Kinderaugen. Am 27. Dezember 1979 lief erstmals „Hallo Spencer“ im deutschen Fernsehen. Hunderte Episoden folgten – die einen bleibenden Eindruck hinterließen.",
-          "enlace": "https://www.welt.de/geschichte/article6afb140f9cd46e5bcae6b58f/hallo-spencer-poldi-die-quietschbeus-und-galaktika-begeisterten-kinder-und-heute-nostalgiker.html"
+          "titulo": "Investor Carl Icahn soll 96 Prozent seines Vermögens verloren haben",
+          "entradilla": "Einst wurde sein Vermögen auf 26 Milliarden Dollar geschätzt, nun kämpft die Investorenlegende Carl Icahn um sein Lebenswerk. Der heute 90-Jährige ging zuletzt sehr verlustreiche Wetten ein.",
+          "enlace": "https://www.welt.de/wirtschaft/article6b30fe35af4ae44d7fcfffc2/26-milliarden-dollar-investor-carl-icahn-soll-96-prozent-seines-vermoegens-verloren-haben.html"
         },
         {
-          "titulo": "„Man versucht, uns zu reizen und aus der Reserve zu locken“",
-          "entradilla": "Hundertschaftsführer Knop erzählt vom Ausmaß der Anfeindungen und Gewalt, denen die Polizei ausgesetzt ist. In der propalästinensischen Szene stellt er eine besondere Taktik fest. Und wie blickt er auf das geplante Linksbündnis?",
-          "enlace": "https://www.welt.de/politik/deutschland/plus6b2a55f266f4895ef19b89b9/polizist-in-berlin-man-versucht-uns-zu-reizen-und-aus-der-reserve-zu-locken.html"
+          "titulo": "„Das macht die Russen ganz verrückt“ – Hier liegen Europas größte Stärken – und Defizite",
+          "entradilla": "Die Auswirkungen des militärischen Rückzugs der Amerikaner aus Europa werden dramatisch sein. In einigen Bereichen gibt es gravierende Fähigkeitslücken, in anderen überraschende Fortschritte. Wie gut können die Europäer auf einen Angriff reagieren?",
+          "enlace": "https://www.welt.de/politik/ausland/plus6b2264402390cebdff15fb22/europas-verteidigung-die-groessten-staerken-und-defizite-auf-dem-weg-zur-nato-3-0.html"
         },
         {
-          "titulo": "„Hier herrscht Chaos“ – Bundesnetzagentur kritisiert Deutsche Bahn für Baustellen-Management",
-          "entradilla": "Die Bahn kündige Baustellen zu spät an, sagt Bundesnetzagentur-Chef Klaus Müller. So könne man Züge nicht rechtzeitig umplanen. Der Konzern müsse die „Misere“ schnellstmöglich in den Griff bekommen.",
-          "enlace": "https://www.welt.de/wirtschaft/article6b306d355a25007e0a36c748/zugverkehr-hier-herrscht-chaos-bundesnetzagentur-kritisiert-deutsche-bahn-fuer-baustellen-management.html"
+          "titulo": "Die Kuba-Frage entlarvt die alte SED-DNA in der Linkspartei",
+          "entradilla": "Im Umgang mit den Kommunisten in Havanna stellt sich die deutsche Linke gegen die Opfer einer repressiven Diktatur. Was für eine verpasste Chance.",
+          "enlace": "https://www.welt.de/debatte/plus6b30c881a11b8fcd3184a444/lateinamerika-die-kuba-frage-entlarvt-die-alte-sed-dna-in-der-linkspartei.html"
         },
         {
-          "titulo": "„Ich erwarte, dass sich die Union sehr klar von der AfD abgrenzt“, sagt der SPD‑Generalsekretär",
-          "entradilla": "Die CDU dürfe in Sachsen-Anhalt keineswegs Vorhaben der AfD-Regierung unterstützen, warnt Tim Klüssendorf. Der SPD-Generalsekretär fordert eine klare Position gegen die Siegmund-Regierung.",
-          "enlace": "https://www.welt.de/politik/deutschland/article6b3047eda11b8fcd3184a0b7/sachsen-anhalt-ich-erwarte-dass-sich-die-union-sehr-klar-von-der-afd-abgrenzt-sagt-der-spdgeneralsekretaer.html"
+          "titulo": "Hausexplosion vermutlich durch Sprengstoff ausgelöst – Nur noch wenig Hoffnung für 18-Jährigen",
+          "entradilla": "Nach der Explosion eines Hauses in Jülich haben die Ermittler Hinweise darauf, dass der 18-jährige Sohn im Keller mit Chemikalien und Sprengmaterialien hantiert haben könnte. Von ihm fehlt weiter jede Spur.",
+          "enlace": "https://www.welt.de/vermischtes/article6b30f1ea74e1f287882e8fd5/juelich-nrw-hausexplosion-vermutlich-durch-sprengstoff-ausgeloest-nur-noch-wenig-hoffnung-fuer-18-jaehrigen.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Política interna:** un texto advierte de que, tras una prohibición de la AfD, habría «solo una dirección política» y represión contra la oposición; el secretario general del SPD exige a la Unión (CDU) distanciarse de la AfD en Sajonia-Anhalt.\n- **Reflexión sobre Alemania y seguridad interior:** un ensayo plantea si la democracia liberal, el Estado social y la larga paz han paralizado al país; un jefe policial relata hostilidad y violencia, con mención a la escena propalestina.\n- **Internacional:** un análisis sobre el poder de Trump a partir de enero de 2027 y otro sobre la apuesta del Kremlin por que Europa se agote antes que Rusia.\n- **Infraestructura:** la Agencia Federal de Redes critica a Deutsche Bahn por el «caos» en la gestión de las obras.\n- **Sociedad y cultura:** duelo y miedo a la muerte, los Ehrlich Brothers, la despedida del equipo vienés de «Tatort», el dinero en la Generación Z y la nostalgia por «Hallo Spencer».",
-        "populismo": 22,
-        "motivo_populismo": "Predomina un tono informativo, analítico o personal, aunque hay dramatismo en «Die Republik der letzten Menschen», un escenario alarmista sobre «represión contra la oposición» tras prohibir la AfD y citas llamativas como «Hier herrscht Chaos», sin apelaciones claras al pueblo contra las élites.",
-        "sesgo": "Se aprecia cierta inclinación liberal-conservadora o crítica con la izquierda en algunas piezas, como el escenario negativo sobre la prohibición de la AfD y el enfoque en la violencia contra la policía vinculada a la escena propalestina. Es moderada, ya que también se recoge la postura del SPD contra la AfD y abundan los temas no políticos."
+        "resumen": "- **Partidos y posibles prohibiciones:** debate sobre ilegalizar la AfD y Die Linke, con un texto que pide examinar ambas a la vez y otro que defiende que la democracia debe tolerar la crítica al sistema, venga de la izquierda o de la derecha.\n- **Cuba:** según medios estadounidenses, EE. UU. refuerza su presencia militar ante la isla y habría posibles planes de ataque. La Unión (CDU/CSU) ve motivo de «esperanza», su socio de coalición discrepa y otro texto critica la postura de Die Linke ante La Habana.\n- **Seguridad en Europa:** un dron presuntamente ruso cae en Polonia con indicios de explosión, y se analizan las fortalezas y carencias defensivas europeas ante la retirada militar estadounidense.\n- **Economía:** el inversor Michael Moritz advierte de quiebras en la IA, Carl Icahn habría perdido el 96 % de su fortuna y el jefe de Vonovia no quiere seguir hablando con Die Linke.\n- **Otros:** una explosión en Jülich, quizá causada por explosivos, con un joven de 18 años desaparecido, y una investigación para evitar que la lana se apelmace al lavarla.",
+        "populismo": 23,
+        "motivo_populismo": "Predomina un tono informativo y argumentativo, aunque hay expresiones cargadas como «entlarvt die alte SED-DNA», «Das macht die Russen ganz verrückt», la cita «Hölle auf Erden» y algún matiz dramático («düstere Prognose», «dramatisch»), sin apelaciones claras al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque notablemente crítico con Die Linke (se plantea examinar su prohibición, se le atribuye «ADN del SED» y se destaca la ruptura del jefe de Vonovia), compatible con una línea liberal-conservadora. Hay cierto contrapunto, ya que otra pieza rechaza prohibir partidos de oposición y se recoge la discrepancia del socio de coalición sobre Cuba."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.spiegel.de",
       "noticias": [
         {
+          "titulo": "Frühgeburt – zwischen Leben und Tod: »Das Herz des Jungen hat einfach weitergeschlagen«",
+          "entradilla": "Extrem frühgeborene Kinder sind dem Tod manchmal näher als dem Leben. Die Neonatologin Katja Schneider erlebt regelmäßig solche Grenzsituationen. Und manchmal Wendungen, die sie nie für möglich gehalten hätte.",
+          "enlace": "https://www.spiegel.de/gesundheit/schwangerschaft/fruehgeburt-zwischen-leben-und-tod-das-herz-des-jungen-hat-einfach-weitergeschlagen-a-e8c184b3-7285-4c07-a330-1018e0a96a74#ref=rss"
+        },
+        {
+          "titulo": "Jeffrey Epstein: Bill Gates, Bill Clinton, Donald Trump - alle wollten zu ihm",
+          "entradilla": "Trump, Clinton, Gates und Royals: Die Epstein-Files zeigen, wie bereitwillig sich die Weltelite mit einem verurteilten Sexualstraftäter einließ. Geschenke, Gefälligkeiten, Geschäfte – und keiner will etwas gewusst haben.",
+          "enlace": "https://www.spiegel.de/ausland/jeffrey-epstein-bill-gates-bill-clinton-donald-trump-alle-wollten-zu-ihm-a-6b66e4bb-c7f9-4d4b-a774-9fb4f385b9ec#ref=rss"
+        },
+        {
           "titulo": "Geldanlage: »Von einer Blase zu sprechen wäre absurd. Die Ausgangslage für ETF-Investoren ist gut«",
           "entradilla": "Auch wenn die Börsen wackeln: Fondsexperte Gerd Kommer glaubt weiter an ordentliche Renditen. Hier erklärt er außerdem, warum 2027 zum Schnäppchenjahr für Immobilienkäufer werden könnte.",
           "enlace": "https://www.spiegel.de/wirtschaft/service/geldanlage-von-einer-blase-zu-sprechen-waere-absurd-die-ausgangslage-fuer-etf-investoren-ist-gut-a-009c9739-c482-420e-899f-203e3237e747#ref=rss"
         },
         {
-          "titulo": "USA erwägen offenbar Angriff auf Kubas Drohnenflotte",
-          "entradilla": "Militärübungen vor Kuba, Kriegsschiffe nahe der Küste, Tankflugzeuge verlegt: Washington verstärkt seine Drohgebärden gegen Havanna. US-Medien berichten über ein mögliches Angriffsziel.",
-          "enlace": "https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss"
+          "titulo": "Ukraine: Ich war in der Stadt, die Russland seit Monaten fast ununterbrochen bombardiert",
+          "entradilla": "Tote, Trümmer, abgemagerte Hunde: Es ist ein Wunder, dass in Slowjansk im Osten der Ukraine der Strom noch funktioniert. Was hält die Bewohner in der Stadt?",
+          "enlace": "https://www.spiegel.de/ausland/ukraine-ich-war-in-der-stadt-die-russland-seit-monaten-fast-ununterbrochen-bombardiert-a-443cb765-f0bc-44aa-af68-6e25e8f16498#ref=rss"
         },
         {
-          "titulo": "Rente: Reformstau in Berlin – warum die Frührente zum Fluch wird",
-          "entradilla": "Die abschlagsfreie Frührente ist eine Liebe der Deutschen gegen alle Vernunft. Das hat dieses Jahr mehr denn je verdeutlicht. Dabei wollte die schwarz-rote Koalition den Durchbruch schaffen. Beinahe wäre er ihr gelungen.",
-          "enlace": "https://www.spiegel.de/wirtschaft/rente-reformstau-in-berlin-warum-die-fruehrente-zum-endgegner-wird-a-c42dc8ed-ae43-48ce-93a0-e675db8e433d#ref=rss"
+          "titulo": "Wolfram Weimer: Ärger um Kulturpolitik und die Frage nach Kunst und Freiheit",
+          "entradilla": "Staatsminister Wolfram Weimer ist konservativ. Der Kulturbetrieb ist es überwiegend nicht. Zu welchen Auffahrunfällen das führt und was das für die Milliarden Euro bedeutet, die es zu verteilen gibt.",
+          "enlace": "https://www.spiegel.de/kultur/wolfram-weimer-aerger-um-kulturpolitik-und-die-frage-nach-kunst-und-freiheit-a-d3f75da2-1669-4ee6-bb48-8f47416db57e#ref=rss"
         },
         {
-          "titulo": "Finnland: Nahm Russland gezielt ein Munitionsdepot ins Visier?",
-          "entradilla": "Ein russischer Marschflugkörper wird mitten in Finnland in der Nähe eines Munitionsdepots abgeschossen. Kann es sich um einen Irrflug gehandelt haben – oder testet der Kreml bewusst die Nerven der Europäer?",
-          "enlace": "https://www.spiegel.de/ausland/finnland-nahm-russland-gezielt-ein-munitionsdepot-ins-visier-a-8f47c84b-7140-431d-a116-9d7ee573d111#ref=rss"
+          "titulo": "Elektroautos: Hohe Nachfrage 2026 lässt Neuwagen deutlich teurer werden",
+          "entradilla": "2026 gilt als »Jahr des Elektroautos«. Doch bedingt durch die starke Nachfrage ist der Preisabstand zu Verbrennern auf durchschnittlich 3327 Euro gestiegen. Auch die Lieferzeiten sind länger.",
+          "enlace": "https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss"
         },
         {
-          "titulo": "Israel: Ausschreitungen bei Protesten gegen neue Regierung in Tel Aviv",
-          "entradilla": "Die Demonstrationen gegen die neue israelische Regierung sind wieder eskaliert. Premier Eisenkot und sein Sicherheitsminister planen eine Dringlichkeitssitzung wegen der steigenden Zahl versuchter Lynchmorde.",
-          "enlace": "https://www.spiegel.de/ausland/israel-ausschreitungen-bei-protesten-gegen-neue-regierung-in-tel-aviv-a-f47d5f41-16a3-40e8-8e7b-9b4f8a512ad6#ref=rss"
+          "titulo": "Abfindung: Wie Sie sie richtig versteuern – und Tausende Euro sparen können",
+          "entradilla": "Hier machen vertragliche Feinheiten den großen Unterschied: Ob Sperre beim Arbeitslosengeld, hohe Steuerlast oder Rentenlücken – darauf sollten Sie bei Aufhebungsvertrag und Abfindung achten, damit Ihnen keine teuren Fehler unterlaufen.",
+          "enlace": "https://www.spiegel.de/karriere/abfindung-wie-sie-sie-richtig-versteuern-und-tausende-euro-sparen-koennen-a-60b4dcc3-a480-4cb1-b3cf-e9345fc715b4#ref=rss"
         },
         {
-          "titulo": "Jobsuche 2026 und Bewerbung: Warum viele Absagen nicht die Schuld der Bewerber sind",
-          "entradilla": "Auf manche Stellen bewerben sich mehr als 500 Menschen. Wie bekommt man den Job? Hier verraten Recruiter, wie Firmen aussortieren – und was Erfolg versprechender ist, als einfach auf Stellenanzeigen zu antworten.",
-          "enlace": "https://www.spiegel.de/karriere/jobsuche-2026-und-bewerbung-warum-viele-absagen-nicht-die-schuld-der-bewerber-sind-a-dfc818f9-13da-438f-b6b3-3c18ace48481#ref=rss"
+          "titulo": "Wirtschaft in Deutschland: Bürger blicken sorgenvoll auf das Jahr 2027",
+          "entradilla": "Zum Jahreswechsel überwiegt in vielen Wirtschaftsbranchen die Zuversicht, es gibt positive Vorzeichen. Doch die Industrie plant den weiteren Abbau von Stellen, und viele Menschen blicken sorgenvoll auf 2027.",
+          "enlace": "https://www.spiegel.de/wirtschaft/unternehmen/wirtschaft-in-deutschland-buerger-blicken-sorgenvoll-auf-das-jahr-2027-a-b9237b1a-6740-422e-ada4-9b596c0a27fa#ref=rss"
         },
         {
-          "titulo": "Krankenkassen halten Sieben-Tage-Garantie für Facharzttermin für unzureichend",
-          "entradilla": "Kassenpatienten sollen schneller an Facharzttermine kommen, Gesundheitsminister Linnemann strebt eine Sieben-Tage-Garantie an. Aus Sicht des GKV-Spitzenverbands reicht das nicht aus.",
-          "enlace": "https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd#ref=rss"
+          "titulo": "Eiskunstlauf: Tatjana Tarassowa – russische Trainerin mit 79 Jahren tot",
+          "entradilla": "Sie brachte Olympiasieger, Welt- und Europameister im Eiskunstlauf hervor und wurde selbst in die »Hall of Fame« des Sports aufgenommen. Nun ist die russische Trainerinnenlegende Tatjana Tarassowa gestorben.",
+          "enlace": "https://www.spiegel.de/sport/wintersport/eiskunstlauf-tatjana-tarassowa-russische-trainerin-mit-79-jahren-tot-a-b5e9fc16-14f1-42a2-bedb-e42bbb96c37d#ref=rss"
         },
         {
-          "titulo": "Gastronomie ohne Alkohol: Was der Verzicht für Restaurants bedeutet",
-          "entradilla": "Weniger Promille, mehr Disziplin: Viele Deutsche verzichten auf Alkohol – zum Leidwesen von Bars und Restaurants. Ein Gastronom rechnet vor, wie teuer sein Essen werden muss, wenn die Deutschen so abstinent bleiben.",
-          "enlace": "https://www.spiegel.de/wirtschaft/gastronomie-ohne-alkohol-was-der-verzicht-fuer-restaurants-bedeutet-a-892c16c7-c082-4af4-a683-00ca08aba2b0#ref=rss"
+          "titulo": "Ernesto Colnago: Gründer des italienischen Radherstellers mit 94 Jahren gestorben",
+          "entradilla": "Fünfmal gewann Tadej Pogačar auf Rädern von Colnago die Tour de France. Nun ist der Gründer des Herstellers gestorben: Ernesto Colnago wurde 94 Jahre alt. Pogačar würdigt ihn als »eine wahre Legende unseres Sports«.",
+          "enlace": "https://www.spiegel.de/sport/radsport/ernesto-colnago-gruender-des-italienischen-radherstellers-mit-94-jahren-gestorben-a-588a2fa2-c04f-4c99-bbb1-a3fcd0676900#ref=rss"
         },
         {
-          "titulo": "»Tatort«-Vote: Wie gefiel Ihnen »Die guten Leute« mit Schenk und Ballauf?",
-          "entradilla": "Ein Geselle liegt erschlagen in der Backstube, eine Tochter kämpft ums Erbe, ein Adoptivkind sucht nach der leiblichen Mutter. Dieser »Tatort« hätte noch einer Feinjustierung bedurft. Oder sind Sie anderer Meinung?",
-          "enlace": "https://www.spiegel.de/kultur/tv/tatort-vote-wie-gefiel-ihnen-die-guten-leute-mit-schenk-und-ballauf-a-a564b075-228d-4bca-86fb-f3098b40cc48#ref=rss"
+          "titulo": "Premier League: Gianluigi Donnarumma nach erneutem Patzer vor Degradierung bei Manchetser City",
+          "entradilla": "Die Geduld von City-Trainer Enzo Maresca mit Gianluigi Donnarumma scheint am Ende zu sein. Nach dem vierten verschuldeten Gegentor der Saison droht dem Torhüter der Platz auf der Bank.",
+          "enlace": "https://www.spiegel.de/sport/fussball/premier-league-gianluigi-donnarumma-nach-erneutem-patzer-vor-degradierung-bei-manchetser-city-a-15387dc8-a425-407b-827f-01c90090119b#ref=rss"
         },
         {
-          "titulo": "Rätsel der Woche: Wie groß ist das Quadrat?",
-          "entradilla": "Wir kennen die Längen von drei Strecken in einem Quadrat: 7, 8 und 30. Die beiden kurzen Strecken stehen senkrecht auf der langen. Welche Fläche hat dieses Quadrat?",
-          "enlace": "https://www.spiegel.de/karriere/raetsel-der-woche-wie-gross-ist-das-quadrat-a-7c3b05fd-aa2a-4ece-9813-a3b0748e7fff#ref=rss"
-        },
-        {
-          "titulo": "Patrice Aminati spricht über Metastasen und Gehirn-OP",
-          "entradilla": "»Ich habe nur noch wenige Asse im Ärmel«: Influencerin Patrice Aminati berichtet in einem Podcast über ihren Kampf gegen den Krebs. Sie bete jeden Morgen.",
-          "enlace": "https://www.spiegel.de/panorama/leute/patrice-aminati-spricht-ueber-metastasen-und-gehirn-op-a-7a4131a9-925b-4172-946a-3b03abae63b1#ref=rss"
-        },
-        {
-          "titulo": "Vermögen und Einkommen: Wie reich Sie wirklich sind? Finden wir es heraus",
-          "entradilla": "Geld ist nicht alles: Wenn es um Vermögen geht, spielen noch ganz andere Kriterien eine Rolle. Ob Sie in Deutschland als reich gelten und wie Sie im Vergleich mit anderen dastehen, erfahren Sie mit unserem interaktiven Rechner.",
-          "enlace": "https://www.spiegel.de/wirtschaft/service/vermoegen-und-einkommen-wie-reich-sie-wirklich-sind-finden-wir-es-heraus-a-762ac689-da1b-4816-89f0-436c71cd2389#ref=rss"
+          "titulo": "ARD-Doku über Uli Hoeneß: Menschenfreund und Steuerhinterzieher, Wüterich und Charmeur",
+          "entradilla": "Eine Dokumentation der ARD widmet sich dem Leben von Bayern-Patriarch Uli Hoeneß. Aber was soll man von einem Mann noch berichten, von dem man schon alles zu wissen glaubt?",
+          "enlace": "https://www.spiegel.de/sport/fussball/ard-doku-ueber-uli-hoeness-menschenfreund-und-steuerhinterzieher-wueterich-und-charmeur-a-dda05d49-b411-4f76-bfff-791186730832#ref=rss"
         }
       ],
       "analisis": {
-        "resumen": "- **Economía y dinero:** un experto en fondos ve buenas perspectivas para los inversores en ETF y posibles gangas inmobiliarias en 2027; además, una calculadora sobre riqueza e ingresos y el efecto de la abstinencia de alcohol en la hostelería.\n- **Internacional:** EE. UU. estaría considerando atacar la flota de drones de Cuba; un misil de crucero ruso es derribado en Finlandia cerca de un depósito de munición; disturbios en Tel Aviv contra el nuevo Gobierno israelí.\n- **Política social:** atasco en la reforma de las pensiones por la jubilación anticipada, y críticas de las cajas de seguro médico a la garantía de cita con especialista en siete días.\n- **Empleo:** reclutadores explican por qué muchos rechazos no son culpa de los candidatos.\n- **Sociedad y entretenimiento:** Patrice Aminati habla de su lucha contra el cáncer, votación sobre el último «Tatort» y el acertijo de la semana.",
+        "resumen": "- **Caso Epstein:** los archivos muestran los vínculos de figuras como Trump, Clinton, Gates y miembros de la realeza con un delincuente sexual condenado.\n- **Economía y dinero:** preocupación ciudadana ante 2027 y recortes de empleo en la industria; consejos sobre ETF, inmuebles e impuestos sobre las indemnizaciones por despido; los coches eléctricos nuevos se encarecen.\n- **Ucrania y sociedad:** reportaje desde Sloviansk, bajo bombardeos rusos, y testimonio de una neonatóloga sobre nacimientos extremadamente prematuros.\n- **Cultura:** tensiones entre el ministro de Estado Wolfram Weimer y el sector cultural, y un documental de la ARD sobre Uli Hoeneß.\n- **Deportes y obituarios:** mueren la entrenadora Tatjana Tarassowa y el fabricante de bicicletas Ernesto Colnago; Donnarumma puede perder la titularidad en el Manchester City.",
         "populismo": 18,
-        "motivo_populismo": "El tono es mayoritariamente informativo, con algunos recursos llamativos o emocionales («la Frührente se convierte en maldición», «amor contra toda razón», «testea los nervios de los europeos», «cuán rico es usted realmente»), pero sin apelaciones al pueblo contra las élites ni descalificaciones de adversarios.",
-        "sesgo": "No se aprecia un sesgo partidista claro, aunque el texto sobre pensiones toma posición al presentar la jubilación anticipada sin recortes como contraria a la razón. La selección combina política y conflictos internacionales con finanzas personales, servicio y entretenimiento, a menudo con ganchos dirigidos al interés directo del lector."
+        "motivo_populismo": "El tono es mayormente informativo, aunque hay recursos emocionales («entre la vida y la muerte», «muertos, escombros, perros demacrados») y un encuadre de élites frente al resto en el titular sobre Epstein («la élite mundial», «nadie dice haber sabido nada»).",
+        "sesgo": "No se aprecia un sesgo partidista claro; predomina un enfoque de interés humano y utilidad práctica para el lector (inversión, impuestos), con cierto tono crítico hacia las élites en el caso Epstein."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.bild.de",
       "noticias": [
         {
-          "titulo": "Trotz Top-Leistungen - Nächstes Zukunfts-Problem für ter Stegen",
-          "entradilla": "Wie geht es für DFB-Torwart Marc-André ter Stegen im Sommer weiter? Nächstes Zukunfts-Problem droht!",
-          "enlace": "https://www.bild.de/sport/fussball/ter-stegen-droht-das-naechste-zukunfts-problem-6b3003195a25007e0a36c397"
+          "titulo": "Bayern erkundigt sich nach Kane-Ersatz - Der große Transfergerüchte-Check",
+          "entradilla": "In fünf Tagen öffnet das Wintertransferfenster in der Bundesliga 2027.",
+          "enlace": "https://www.bild.de/sport/fussball/bayern-erkundigt-sich-nach-ersatz-fuer-harry-kane-6b30d46ca11b8fcd3184a4d6"
         },
         {
-          "titulo": "Brekalos Liebeserklärung - „Dieser Hertha-Erfolg ist für mich das Größte!“",
-          "entradilla": "Josip Brekalo führt seinen Klub ungeschlagen durch die 2. Liga und hofft auf den Aufstieg.",
-          "enlace": "https://www.bild.de/sport/fussball/hertha-bsc-brekalo-dieser-hertha-erfolg-ist-fuer-mich-das-groesste-6b2aa2b15d22e006c25df4e5"
+          "titulo": "Nach Unglück in den Bergen - Toter Vater (53) rettet Sohn (18) das Leben",
+          "entradilla": "Es ist ein tragisches Unglück mit einer beinahe unglaublichen Wendung.",
+          "enlace": "https://www.bild.de/news/ausland/nach-unglueck-in-den-bergen-toter-vater-rettet-sohn-das-leben-6b311a49a11b8fcd3184aa92"
         },
         {
-          "titulo": "Neue Pläne rund ums Stadion - Kommt der nächste Magdeburg-Millionenbau?",
-          "entradilla": "Der 1. FC Magdeburg prüft den nächsten Millionenbau!",
-          "enlace": "https://www.bild.de/sport/fussball/naechster-millionenbau-das-plant-der-1-fc-magdeburg-am-stadion-6b2f69a25a25007e0a36b9aa"
+          "titulo": "9 Monate an der Front - Diese Augen haben den Krieg gesehen",
+          "entradilla": "Ukrainische Soldaten harrten neun Monate nahe Kupjansk in der Todeszone aus.",
+          "enlace": "https://www.bild.de/politik/ausland-und-internationales/ukraine-soldaten-neun-monate-in-der-todeszone-bei-charkiw-6b30bfa15a25007e0a36c9ff"
         },
         {
-          "titulo": "Er schoss sogar mal die Bayern ab - Ex-Bundesliga-Star arbeitet jetzt als Hausmeister",
-          "entradilla": "Nico Patschinski hat seine dreijährige Privatinsolvenz hinter sich gelassen.",
-          "enlace": "https://www.bild.de/sport/fussball/nico-patschinski-vom-bundesliga-star-zum-maedchen-fuer-alles-6b2ba4f7756b1eb7ae8ac8b5"
+          "titulo": "Geheimer Weg durch die Unterwelt - So entkamen fünf Ukrainer der Front-Hölle",
+          "entradilla": "Neun Monate in der Todeszone bei Charkiw! Ukrainische Soldaten kehren von der Front zurück und erzählen vom täglichen Kampf ums Über...",
+          "enlace": "https://www.bild.de/politik/geheimer-weg-durch-die-unterwelt-so-entkamen-fuenf-ukrainer-der-front-hoelle-6b31299aa11b8fcd3184ab77"
         },
         {
-          "titulo": "Star-Torwart patzt bei City-Sieg heftig - Nächster unfassbarer Blackout von Donnarumma!",
-          "entradilla": "Was für ein Torwart-Bock!",
-          "enlace": "https://www.bild.de/sport/fussball/boxing-day-naechster-blackout-von-donnarumma-bei-city-sieg-6b302144a11b8fcd31849f18"
+          "titulo": "„Ein riesiger Meilenstein“ - Revolution bei der Vierschanzentournee",
+          "entradilla": "Skispringerinnen kämpfen erstmals um den Goldenen Adler.",
+          "enlace": "https://www.bild.de/sport/mehr-sport/revolution-bei-der-vierschanzentournee-6b3105cd5a25007e0a36cfa8"
         },
         {
-          "titulo": "Vertrag läuft aus - Erzrivale jagt Bayern-Star",
-          "entradilla": "Alaras Vertrag läuft aus, mehrere Klubs wollen sie verpflichten.",
-          "enlace": "https://www.bild.de/sport/fussball/frauenfussball-vfl-wolfsburg-jagt-alara-vom-fc-bayern-6b2b9b5ae9cfd9da2668e891"
+          "titulo": "Lothar Matthäus - Meine Top-Elf der Bundesliga!",
+          "entradilla": "Lothar Matthäus verzichtet in seiner Auswahl auf Harry Kane und setzt auf Patrik Schick.",
+          "enlace": "https://www.bild.de/sport/fussball/lothar-matthaeus-meine-top-elf-der-bundesliga-6b30d8a35a25007e0a36cbe3"
         },
         {
-          "titulo": "Nach Weihnachts-Vertrag - Fortuna erfüllt ersten Langeneke-Wunsch",
-          "entradilla": "Kurz nach seinem neuen Vertrag gibt es für Jens Langeneke die nächste gute Fortuna-News.",
-          "enlace": "https://www.bild.de/sport/fussball/fortuna-duesseldorf-erfuellt-ersten-wunsch-von-jens-langeneke-6b2fe23e63317b0431e5b124"
+          "titulo": "Privates Foto veröffentlicht - Für diesen Knirps pochert Ollis Herz",
+          "entradilla": "Oliver Pocher widmet seinem Sohn zum sechsten Geburtstag eine rührende Liebeserklärung.",
+          "enlace": "https://www.bild.de/unterhaltung/stars-und-leute/oliver-pocher-ruehrende-liebeserklaerung-zum-geburtstag-seines-sohnes-6b30fbfeaf4ae44d7fcfff94"
         },
         {
-          "titulo": "Kommentar von BILD-Chefredakteur Schneider - Eine CDU ohne Wirtschaftskompetenz braucht niemand",
-          "entradilla": "Eine CDU, die keine Ideen hat, wie die Wirtschaft wieder in Gang kommt, braucht niemand.",
-          "enlace": "https://www.bild.de/politik/meinung-kommentare-kolumnen/kommentar-vom-bild-chef-eine-cdu-ohne-wirtschaftskompetenz-braucht-niemand-6b2fd09fa11b8fcd318499fd"
+          "titulo": "Er spricht von „großem Optimismus“ - Gottschalk meldet sich aus der Reha nach dem Krebs",
+          "entradilla": "Die Feiertage verbringt der Entertainer in der Natur Bayerns. Seinen Fans sendet er Grüße.",
+          "enlace": "https://www.bild.de/unterhaltung/stars-und-leute/thomas-gottschalk-ich-blicke-mit-grossem-optimismus-auf-2027-6b2bfc29e7bd7cb32aadf751"
         },
         {
-          "titulo": "400 Meter Trümmerfeld - Heftiger Crash zerreißt Auto auf der A8",
-          "entradilla": "Leonberg (Baden-Württemberg) – Bei einem schweren Unfall auf der A8 sind am zweiten Weihnachtsfeiertag drei Fahrzeuge zusammengestoß...",
-          "enlace": "https://www.bild.de/news/inland/400-meter-truemmerfeld-heftiger-crash-zerreisst-auto-auf-der-a8-6b30b16ea11b8fcd3184a32e"
+          "titulo": "Vier Trainer, vier Bewertungs-Gespräche - Weinkaufs verrücktes Torwart-Halbjahr",
+          "entradilla": "Dieses Halbjahr bei 96 wird Keeper Leo Weinkauf nicht vergessen. In BILD blickt er zurück.",
+          "enlace": "https://www.bild.de/sport/fussball/hannover-96-vier-trainer-vier-gespraeche-weinkaufs-verruecktes-torwart-halbjahr-6b310494af4ae44d7fd0002b"
         },
         {
-          "titulo": "Sie wäre 125 geworden - Marlene Dietrich sollte unser Vorbild sein",
-          "entradilla": "Sie riskierte alles für ihre Überzeugungen und bezahlte dafür einen hohen Preis.",
-          "enlace": "https://www.bild.de/unterhaltung/stars-und-leute/marlene-dietrich-zum-125-geburtstag-einer-mutigen-nazi-gegnerin-6b2babe9a11b8fcd31846d75"
+          "titulo": "Werders Transfer-Zeugnis - Wer neben Füllkrug noch eine 1 bekommt",
+          "entradilla": "Die Werder-Sommertransfers überzeugen mehrheitlich – zwei von ihnen ganz besonders.",
+          "enlace": "https://www.bild.de/sport/fussball/werder-bremen-das-transfer-zeugnis-wer-neben-fuellkrug-noch-eine-1-bekommt-6b30e269a11b8fcd3184a5c4"
         },
         {
-          "titulo": "Bluttat in den USA - Vater tötet seine Frau und drei Kinder",
-          "entradilla": "In Florida starben vier Menschen; zwei Jungen überlebten schwer verletzt.",
-          "enlace": "https://www.bild.de/news/ausland/bluttat-in-florida-vater-toetet-seine-frau-und-drei-kinder-6b3062d65a25007e0a36c731"
+          "titulo": "Fahndung in Niedersachsen - Mann (38) erschossen, Täter auf der Flucht",
+          "entradilla": "Ein 38-Jähriger stirbt an Heiligabend nach Schüssen in Laatzen.",
+          "enlace": "https://www.bild.de/regional/niedersachsen/laatzen-bei-hannover-mann-an-heiligabend-auf-strasse-erschossen-6b2db6535a25007e0a36a9fd"
         },
         {
-          "titulo": "Sie spielte in „Für eine Handvoll Dollar“ - Marianne Koch nimmt Abschied von Clint Eastwood",
-          "entradilla": "Sergio Leone erkannte früh die natürliche Präsenz des wortkargen Revolverhelden.",
-          "enlace": "https://www.bild.de/unterhaltung/stars-und-leute/clint-eastwood-marianne-koch-nimmt-abschied-6b2fe34c1b54a1fbf46738eb"
+          "titulo": "Neue Akzente - Diese Bad-Trends sind 2027 angesagt",
+          "entradilla": "Wer sein Badezimmer neu gestalten möchte, kann 2027 mutiger werden.",
+          "enlace": "https://www.bild.de/leben-wissen/wohnen-living/trends-im-badezimmer-was-2027-angesagt-ist-6b17f1e331270324766e482b"
         }
       ],
       "analisis": {
-        "resumen": "- **Fútbol, tema dominante:** el futuro de ter Stegen, un fallo grave de Donnarumma pese a la victoria del City, el interés de un «archirrival» y otros clubes por Alara, jugadora del Bayern que termina contrato, y noticias de Brekalo (Hertha), Fortuna y Magdeburgo, que estudia una nueva obra millonaria en torno al estadio.\n- **Sucesos:** un grave choque de tres vehículos en la A8 (Baden-Wurtemberg) y, en Florida, un padre mata a su esposa y a tres hijos; otros dos niños sobreviven con heridas graves.\n- **Opinión política:** un comentario del redactor jefe de BILD sostiene que una CDU sin competencia económica no le hace falta a nadie.\n- **Cultura e historia:** Marianne Koch se despide de Clint Eastwood y se reivindica a Marlene Dietrich como modelo en el 125.º aniversario de su nacimiento.\n- **Historia personal:** Nico Patschinski, exjugador de la Bundesliga, trabaja ahora como conserje tras superar una insolvencia privada de tres años.",
-        "populismo": 28,
-        "motivo_populismo": "Abunda el sensacionalismo («unfassbarer Blackout», «Was für ein Torwart-Bock!», «Heftiger Crash zerreißt Auto», «Problem droht!»), pero casi no hay retórica de pueblo contra élites ni de «nosotros contra ellos», y el único titular político es una crítica tajante y simplificadora a la CDU.",
-        "sesgo": "La selección prioriza el fútbol, los sucesos y las historias de famosos, con un enfoque emocional y de entretenimiento. En política, el único texto es un comentario de opinión que exige a la CDU ideas para reactivar la economía, lo que da prioridad a ese criterio, aunque una sola pieza no basta para atribuir una orientación partidista al conjunto."
+        "resumen": "- **Fútbol:** el Bayern sondea un sustituto para Kane ante la apertura del mercado de invierno; además, el once ideal de Lothar Matthäus, las notas de los fichajes del Werder y el semestre del portero Weinkauf.\n- **Guerra en Ucrania:** soldados ucranianos relatan nueve meses en la «zona de la muerte» cerca de Kupiansk, en la región de Járkov, y cómo salieron del frente.\n- **Sucesos:** un padre de 53 años muerto en la montaña salva la vida de su hijo, y un hombre de 38 años muere a tiros en Laatzen (Baja Sajonia) con el autor huido.\n- **Famosos:** Gottschalk envía saludos optimistas desde la rehabilitación tras un cáncer y Oliver Pocher felicita a su hijo por su sexto cumpleaños.\n- **Otros:** las saltadoras de esquí compiten por primera vez por el Águila Dorada en los Cuatro Trampolines, y tendencias de baño para 2027.",
+        "populismo": 18,
+        "motivo_populismo": "Hay un tono emocional y sensacionalista («Front-Hölle», «Todeszone», «tragisches Unglück», «beinahe unglaublichen Wendung», «verrücktes Torwart-Halbjahr»), pero no se aprecian apelaciones al pueblo contra las élites, enfrentamientos «nosotros contra ellos» ni descalificaciones.",
+        "sesgo": "No se aprecia un sesgo político claro; el enfoque prioriza el deporte, el drama humano, los sucesos y los famosos, y presenta la guerra a través de las vivencias de soldados ucranianos, sin análisis político en los titulares."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://taz.de",
       "noticias": [
         {
-          "titulo": "Zwangsräumungen wegen Brandschutzmängeln: Zu Unrecht geräumt?",
-          "entradilla": "Duisburg setzt eine Taskforce Problemimmobilien ein, um unbewohnbare Häuser zu evakuieren. Will sie so auch Roma-Familien loswerden? Ein Fall ist nun vor Gericht. mehr...",
-          "enlace": "https://taz.de/Zwangsraeumungen-wegen-Brandschutzmaengeln/!6236348/"
+          "titulo": "US-Drohgebärden in der Karibik: Mehr als penetrantes Provozieren Kubas?",
+          "entradilla": "Die USA ziehen alle Register, um Kubas autoritäre Führung zur Kapitulation zu zwingen. Doch die Menschen dort wollen über ihre Zukunft mitentscheiden. mehr...",
+          "enlace": "https://taz.de/US-Drohgebaerden-in-der-Karibik/!6241081/"
         },
         {
-          "titulo": "AfD-Ministerpräsident in Sachsen-Anhalt: Jetzt ist Zeit für Selbstkritik",
-          "entradilla": "Wollen demokratische Kräfte in Deutschland ihre Vision einer Gesellschaft der Vielen verteidigen, müssen sie aufhören, Fehler bei anderen zu suchen. mehr...",
-          "enlace": "https://taz.de/AfD-Ministerpraesident-in-Sachsen-Anhalt/!6235336/"
-        },
-        {
-          "titulo": "Nach fünf Wochen am Flughafen München: Vierjährige trotz UN-Verbot nach Syrien zurückgeschoben",
-          "entradilla": "Wochenlang hielten die Behörden ein syrisches Kleinkind und seine Mutter in München fest. Entgegen einem Beschluss der UN wurden sie nun ausgeflogen. mehr...",
+          "titulo": "Nach fünf Wochen am Flughafen München: Kinderrechte gelten nicht im Einzelfall",
+          "entradilla": "Wochenlang hielten die Behörden ein syrisches Kleinkind und seine Mutter in München fest. Entgegen einem UN-Ersuchen wurden sie nun ausgeflogen. mehr...",
           "enlace": "https://taz.de/Deutsche-Migrationspolitik/!6240966/"
         },
         {
-          "titulo": "Verwüstete Kanzlei: Antifeministischer Angriff auf Anwältin",
-          "entradilla": "In einer Kanzlei, die gewaltbetroffene Frauen vertritt, wurde eingebrochen und alles verwüstet. Wer das war ist noch unklar, doch das Motiv eindeutig. mehr...",
-          "enlace": "https://taz.de/Verwuestete-Kanzlei/!6240944/"
+          "titulo": "Bundeswehrpläne geschrumpft: Kasernenausbau in Aachen wird kleiner als geplant",
+          "entradilla": "Umstrittenes Rüstungsvorhaben wird nach Protest eingedampft: kein Übungsplatz für die Bundeswehr. Die Stadt will trotzdem klagen. mehr...",
+          "enlace": "https://taz.de/Bundeswehrplaene-geschrumpft/!6241000/"
         },
         {
-          "titulo": "Krankenhausreform trifft Inselklinik: Eine Insel, eine Klinik, keine Notaufnahme?",
-          "entradilla": "Auf Föhr droht: nachts, an Feiertagen, am Wochenende keine Notfallversorgung wie bisher. Was, wenn das Wetter zu schlecht ist für den Rettungsheli? mehr...",
-          "enlace": "https://taz.de/Krankenhausreform-trifft-Inselklinik/!6236246/"
+          "titulo": "Schwere Kämpfe im Osten Sudans: Die Kriege in Sudan und Äthiopien werden zum Flächenbrand",
+          "entradilla": "Sudans RSF-Miliz eröffnet von Äthiopien aus eine neue Kriegsfront. Sudan und Äthiopien werfen sich gegenseitig die Unterstützung von Rebellen vor. mehr...",
+          "enlace": "https://taz.de/Schwere-Kaempfe-im-Osten-Sudans/!6241078/"
         },
         {
-          "titulo": "Jahresrückblick auf taz-Recherchen: Was wurde aus …?",
-          "entradilla": "Russische Spionage, chinesische Vergewaltigerchats und lügende Po­lit­ke­r:in­nen in Sachsen-Anhalt – auch 2026 hat die taz wieder Missstände aufgedeckt. Wie es danach weiterging. mehr...",
-          "enlace": "https://taz.de/Jahresrueckblick-auf-taz-Recherchen/!6239169/"
+          "titulo": "Endspurt für Rot-Grün-Rot in Berlin: Zum Erfolg verdammt",
+          "entradilla": "Berlin bezahlbar machen und dabei sparen müssen: Bald wissen wir, wie das Linksbündnis das schaffen will. Und ob die Basis da überhaupt mitspielt. mehr...",
+          "enlace": "https://taz.de/Endspurt-fuer-Rot-Gruen-Rot-in-Berlin/!6240989/"
         },
         {
-          "titulo": "Rechte Gewalt in Israel: Warnung vor dem Bürgerkrieg",
-          "entradilla": "136 frühere Mandatsträger warnen vor einer Eskalation rechter Gewalt. Sie verurteilen rassistische Hetze und Angriffe auf arabische Bürger Israels. mehr...",
-          "enlace": "https://taz.de/Rechte-Gewalt-in-Israel/!6240967/"
+          "titulo": "Böller-Debatte: Stimmen für Öffnungsklausel bei Böllerverbot mehren sich",
+          "entradilla": "Wenn schon kein bundesweites Böllerverbot, dann wenigstens Öffnungsklauseln im Sprengstoffrecht für die Länder: Das fordern Polizei, Ärzte und Nabu. mehr...",
+          "enlace": "https://taz.de/Boeller-Debatte/!6241086/"
         },
         {
-          "titulo": "Verletzte und eine Tote in der Ukraine: Russische Angriffe nach Weihnachtswaffenruhe",
-          "entradilla": "Kaum ist die Weihnachtswaffenruhe vorbei, greift Russland wieder ukrainische Städte an. Eine Frau wird getötet, in Kiew fällt vielerorts das Wasser aus. mehr...",
-          "enlace": "https://taz.de/Verletzte-und-eine-Tote-in-der-Ukraine/!6240965/"
+          "titulo": "Jahresrückblick 2026: „Erschreck Deine Wähler – sei modern“",
+          "entradilla": "Was können wir lernen aus den vergangenen 12 Monaten? Unser Kolumnist lässt einige der wichtigsten Momente Revue passieren. mehr...",
+          "enlace": "https://taz.de/Jahresrueckblick-2026/!6240974/"
         },
         {
-          "titulo": "Letzter Wien-„Tatort“ Fellner und Eisner: Sag zum Abschied gerne Servus",
-          "entradilla": "Die Kommissare von Harald Krassnitzer und Adele Neuhauser verabschieden sich – und das ist auch gut so, wenn vor allem gegrantelt und geseufzt wird. mehr...",
-          "enlace": "https://taz.de/Letzter-Wien-Tatort-Fellner-und-Eisner/!6235419/"
+          "titulo": "Aktivistin über Antifa-Dating-App: „Lasst mal Geld rüberwachsen oder packt an“",
+          "entradilla": "Eine neue App hilft Antifas, die nicht wissen, welche linken Projekte im Osten sie unterstützen sollen. Jaša von Polylux erklärt, wie sie funktioniert. mehr...",
+          "enlace": "https://taz.de/Aktivistin-ueber-Antifa-Dating-App/!6239557/"
         },
         {
-          "titulo": "Neuer Mann zu Weihnachten: Angelika und der Spezialist",
-          "entradilla": "Eine Frau und ein Mann trinken Kaffee zusammen und essen Kuchen. Das ist nicht selbstverständlich, leben beide doch allein. Eine Weihnachtsgeschichte. mehr...",
-          "enlace": "https://taz.de/Neuer-Mann-zu-Weihnachten/!6235382/"
+          "titulo": "Ausstellung William Kentridge und Antike: Ob Eurydike aus der Unterwelt hätte zurückkommen wollen?",
+          "entradilla": "Im Archäologischen Nationalmuseum Athen meditiert William Kentridge mit Rainer Maria Rilke über den Schlaf der Steine. mehr...",
+          "enlace": "https://taz.de/Ausstellung-William-Kentridge-und-Antike/!6240351/"
         },
         {
-          "titulo": "Stadtgespräch aus Härnösand: „Gott ist nicht an Gebäude gebunden“",
-          "entradilla": "In einem Dorf in Schweden ziehen die Menschen zum letzten Gottesdienst in ihrer Kirche. Hätte ihr Betrieb nicht gesichert werden können? mehr...",
-          "enlace": "https://taz.de/Stadtgespraech-aus-Haernoesand/!6235299/"
+          "titulo": "Schwierige Sanierung: Frische Luft unters Kirchendach",
+          "entradilla": "Im Dachstuhl der Schelfkirche in Schwerin hat sich Hausschwamm breit gemacht. Sie muss für zwei Jahre schließen. Ab Januar beginnt eine aufwändige Sanierung. mehr...",
+          "enlace": "https://taz.de/Frische-Luft-unters-Kirchendach/!6235385/"
         },
         {
-          "titulo": "Weihnachten in Sucre: Wenn der Grinch dir auf dem Weg zur Toilette begegnet",
-          "entradilla": "Boliviens Bevölkerung ächzt unter den immer weiter steigenden Lebenshaltungskosten. Begegnungen an einer Busbahnhofstoilette zu Weihnachten. mehr...",
-          "enlace": "https://taz.de/Weihnachten-in-Sucre/!6240479/"
+          "titulo": "Studie zu E-Autos und Verbrennern: Hohe Nachfrage verteuert Elektroautos",
+          "entradilla": "E-Autos waren in den vergangenen Monaten ziemlich stark gefragt. Das hat ihre Preise in die Höhe schießen lassen. mehr...",
+          "enlace": "https://taz.de/Studie-zu-E-Autos-und-Verbrennern/!6241065/"
+        },
+        {
+          "titulo": "Weihnachten mit der Familie: Friendsmas statt Familiendrama",
+          "entradilla": "Weihnachten gilt als Familienfest. Dabei könnten wir mit Freun­d*in­nen feiern. Warum halten wir an einer Lebensform fest, über die wir uns beklagen? mehr...",
+          "enlace": "https://taz.de/Weihnachten-mit-der-Familie/!6239861/"
         }
       ],
       "analisis": {
-        "resumen": "- **Desalojos y migración:** en Duisburg, un caso de desalojo por deficiencias de protección contra incendios llega a juicio y se plantea si se busca expulsar a familias romaníes. En Múnich, una niña siria de cuatro años y su madre fueron devueltas a Siria tras cinco semanas retenidas en el aeropuerto, pese a una decisión de la ONU.\n- **Política y violencia de motivación ideológica:** un texto pide autocrítica a las fuerzas democráticas ante un ministro presidente de AfD en Sajonia-Anhalt. Además, asaltan y destrozan un bufete que defiende a mujeres víctimas de violencia, en un ataque que el periódico califica de antifeminista, aunque se desconoce el autor.\n- **Internacional:** Rusia reanuda los ataques en Ucrania tras la tregua navideña, con una mujer muerta. En Israel, 136 antiguos cargos advierten de una escalada de la violencia de derechas y del riesgo de guerra civil.\n- **Sanidad y balance del año:** la reforma hospitalaria amenaza las urgencias nocturnas y festivas en la isla de Föhr. La taz repasa qué ocurrió después de sus investigaciones de 2026.\n- **Cultura e historias navideñas:** despedida del «Tatort» de Viena, un relato sobre dos personas que viven solas, el último oficio en una iglesia de un pueblo sueco y el coste de la vida en Bolivia.",
-        "populismo": 18,
-        "motivo_populismo": "El tono es mayormente informativo, con algunos recursos emotivos o alarmistas («Zu Unrecht geräumt?», «Warnung vor dem Bürgerkrieg», «lügende Po­lit­ke­r:in­nen», «Motiv eindeutig» sin autor conocido), pero casi sin apelaciones al pueblo contra las élites ni descalificaciones generalizadas.",
-        "sesgo": "Se aprecia un enfoque progresista, visible en la prioridad dada a minorías, migración, feminismo y violencia de derechas, en expresiones como «demokratische Kräfte» frente a AfD o «Gesellschaft der Vielen» y en el lenguaje inclusivo. Algunas piezas mezclan información y valoración, como la que da por «eindeutig» el motivo del asalto pese a no conocerse el autor."
+        "resumen": "- **Internacional:** presión de EE. UU. sobre Cuba, cuya población quiere participar en decidir su futuro, y extensión de las guerras en Sudán y Etiopía, con acusaciones mutuas de apoyo a rebeldes.\n- **Migración y derechos:** una madre siria y su hijo pequeño, retenidos cinco semanas en el aeropuerto de Múnich, fueron expulsados en avión pese a una petición de la ONU.\n- **Política interior:** la alianza de izquierdas en Berlín afronta el reto de abaratar la ciudad con recortes; en Aquisgrán se reduce la ampliación militar tras las protestas, y crecen las voces para que los estados federados puedan restringir los petardos.\n- **Economía y sociedad:** la alta demanda encarece los coches eléctricos, una app ayuda a antifascistas a apoyar proyectos de izquierda en el este y se propone celebrar la Navidad con amigos.\n- **Cultura y otros:** balance satírico o de columnista sobre 2026, exposición de William Kentridge en Atenas y rehabilitación de una iglesia en Schwerin afectada por hongos.",
+        "populismo": 14,
+        "motivo_populismo": "El tono es mayormente informativo, con algunas expresiones emotivas o contundentes como «Flächenbrand», «Zum Erfolg verdammt», «in die Höhe schießen» o «Kinderrechte gelten nicht», pero sin apelaciones claras al pueblo contra las élites ni descalificaciones destacadas.",
+        "sesgo": "Se aprecia un enfoque afín a posiciones progresistas o de izquierda: se subrayan los derechos de la infancia migrante, se da voz a una activista antifascista, se sigue desde cerca la alianza rojo-verde-roja y se cuestiona el modelo familiar tradicional. La redacción incluye valoraciones propias, como «autoritäre Führung» o «Kinderrechte gelten nicht im Einzelfall», que combinan información y opinión."
       }
     }
   ]
