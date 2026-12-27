@@ -1,39 +1,39 @@
 {
   "pais": "Estados Unidos",
   "fecha": "2026-12-27",
-  "turno": 8,
-  "generado": "27/12/2026 16:30",
+  "turno": 14,
+  "generado": "27/12/2026 21:43",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Los temas más repetidos son la inteligencia artificial (riesgos, regulación y efectos en la vida cotidiana), que aparece en NYT, WSJ, Washington Post y Los Angeles Times; la herencia y los límites de la presidencia de Trump ante una mayoría demócrata y en los tribunales; Rusia y su alcance internacional; y la seguridad y la violencia. Solo el Washington Post destaca los presuntos abusos de nuevos agentes de ICE, con detenciones ilegales y uso de fuerza letal.",
+    "temas": "Lo más repetido es la inteligencia artificial: seguridad, regulación, menores y educación (Wall Street Journal, Los Angeles Times, New York Times y Washington Post). También se repiten el relevo hacia un Congreso demócrata y sus efectos sobre Trump, Rusia y la guerra en Ucrania, los gastos y fallos militares ligados a la guerra con Irán, y los sucesos violentos. Solo el Washington Post destaca abusos de nuevos agentes del ICE, incluidos arrestos ilegales y uso de fuerza letal.",
     "crispacion": 48,
-    "motivo_crispacion": "La tensión es moderada. La alimentan los presuntos abusos de agentes de ICE, las acusaciones demócratas de mala gestión contra el Pentágono, el pulso previsto entre Trump y un Congreso demócrata, las críticas a su política científica y los disturbios en Israel contra el nuevo Gobierno. Se suman las demandas por armas en California y las disputas sobre tecnológicas. La compensan abundantes piezas tranquilas: obituarios, deportes, temporales, tradiciones, famosos, promociones de apuestas y reportajes de estilo de vida."
+    "motivo_crispacion": "La tensión es media. Pesan el relevo hacia un Congreso demócrata, que anticipa choques con Trump; las acusaciones contra agentes del ICE; las críticas demócratas al gasto del Pentágono y el informe sobre la impreparación de la Fuerza Aérea ante Irán. Se suman las dudas sobre sabotaje ruso y varios crímenes violentos. Compensan el ambiente los obituarios, reportajes educativos, deportes, consumo y relatos humanos, abundantes en este domingo posnavideño."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Hoy la prensa estadounidense retrata, casi sin querer, una sociedad partida en clases. En Naples, Florida, los jubilados ricos encarecen la vida hasta expulsar a los jóvenes que deben atenderlos. En la costa del sur de California, las ventas de casas de lujo baten récords. Y el último coche nuevo barato está a punto de venderse. El mercado sabe muy bien para quién trabaja.\n\nMientras, The Washington Post advierte de que las ambulancias tardan cada vez más, con consecuencias que pueden ser mortales, y The Wall Street Journal cuenta cómo la plaza fija universitaria se extingue entre recortes. No son desgracias sueltas: cuando el dinero manda, lo común se abandona y el empleo se vuelve desechable.\n\n¿La respuesta? Sanidad, emergencias, vivienda, cuidados y universidad como derechos, financiados gravando las grandes fortunas y gestionados en común. Y organización sindical. Quienes sostienen las ciudades deben poder vivir en ellas y decidir sobre ellas."
+      "texto": "Hoy la prensa estadounidense retrata, casi sin querer, la lucha de clases. Las empresas prevén para 2027 fuertes subidas de precios y cuentan con que nos las traguemos. El último coche nuevo barato está a punto de venderse. En Naples, la afluencia de jubilados ricos expulsa con sus precios a los trabajadores que deben cuidarlos. No son fenómenos meteorológicos: cuando manda la rentabilidad, se produce y se construye para quien más paga.\n\nMientras, las ambulancias tardan cada vez más, la plaza fija universitaria se extingue entre recortes y la guerra de Irán tensiona las cuentas del Pentágono. Que no nos digan que falta dinero: hay que discutir quién decide su destino. Defiendo sanidad de emergencia, vivienda y universidad como derechos, financiados gravando al gran capital, y propiedad colectiva de los sectores estratégicos. Quien sostiene la sociedad debe gobernarla. Para eso hacen falta sindicato, organización y mayoría."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Leo las portadas y veo la misma receta: ante cada problema, más autoridad. Según The Washington Post, agentes de ICE incorporados con prisas habrían hecho detenciones ilegales y usado fuerza letal. No me basta con que los formen mejor: el peligro está en entregar a alguien el poder de encerrar y matar. En México, cuenta Los Angeles Times, hay una generación que no conoce la vida sin la guerra contra las drogas: prohibir y militarizar ha dejado niños reclutados, huérfanos y acostumbrados al miedo. Y ante la inteligencia artificial se nos pide esperar al mismo Washington que lleva un año fallando. ¿Por qué no deciden quienes la programan, la usan y la padecen?\n\nMe quedo con el podador que rescata gatos atrapados en los árboles. Parece poca cosa, pero enseña algo: alguien ve una necesidad y acude. Organicemos eso entre vecinos."
+      "texto": "Hoy la prensa retrata al Estado mejor que cualquier panfleto. Un estudio encargado por la propia Fuerza Aérea concluye que no estaba preparada para la guerra con Irán, y el Pentágono tiene dificultades para pagar a sus reclutas. El Washington Post halla agentes novatos del ICE presuntamente implicados en detenciones ilegales y fuerza letal. Mientras, las ambulancias tardan cada vez más. Para la coerción siempre hay urgencia; para el cuidado, lista de espera.\n\n¿Que llega otra mayoría al Congreso? Cambiará quién manda, no el hecho de que manden sobre nosotros. Y los jueces nombrados seguirán ahí, decidiendo durante décadas sin que podamos revocarlos.\n\nPrefiero mirar a Juan Pacheco, podador que baja gatos atrapados en los árboles. Es un gesto pequeño, sí. Pero ahí hay una pista: saber hacer, vecindad, respuesta directa. Organicemos así los cuidados, entre iguales, federados y sin pedir permiso."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Hojeo las portadas y veo la vieja tentación de gobernarnos por precaución. Los Ángeles empieza a multar con sus nuevas cámaras de velocidad y en California se propone bajar el límite de alcohol al volante de 0,08 a 0,05. Quien pone en peligro a otros debe responder, y con severidad. Pero ampliar la vigilancia y estrechar la norma para todos exige demostrar que así se salvan vidas, y que no basta con perseguir mejor al temerario.\n\nPrefiero otra noticia: el acuerdo con Google permitirá a padres y escuelas usar un buscador sin respuestas de inteligencia artificial para los niños. Elegir es mejor que prohibir.\n\nY ojo al Pentágono, con dificultades para pagar su auge de reclutamiento mientras la guerra con Irán pesa en las cuentas. Un Estado limitado también se mide en defensa: cada promesa la paga un contribuyente."
+      "texto": "Hoy la portada me recuerda por qué desconfío del poder sin contrapesos. El Washington Post informa de que algunos reclutas de ICE, incorporados con prisas, hicieron arrestos ilegales y usaron fuerza letal. Quien defiende un Estado limitado debe ser el primero en alarmarse: la placa no suspende los derechos de nadie. Y si al Pentágono le cuesta pagar a todos sus reclutas, conviene recordar que las guerras también las paga el contribuyente.\n\nEn California se propone bajar el límite de alcohol al volante de 0,08 a 0,05. Conducir poniendo en peligro a otros merece sanción firme, pero quiero pruebas de que la medida ataca a quienes causan las muertes y no solo al adulto que cenó con una copa de vino. La libertad exige responsabilidad, y castigar al responsable, no sospechar de todos. Lo mismo vale ante la inteligencia artificial: antes de pausarla, demuéstrese el daño."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Las portadas de hoy confirman lo que muchos sabemos: una nación que no manda en su casa acaba pagándolo. Según Los Angeles Times, en México hay una generación que no conoce la vida sin la guerra del narco, con niños reclutados como sicarios. Con semejante drama al otro lado, controlar la frontera es pura defensa propia. El Washington Post denuncia abusos de agentes de ICE incorporados con prisas. Que se investiguen y se sancionen, porque la ley obliga también a quien la aplica. Pero la respuesta es formarlos mejor, nunca renunciar a las deportaciones.\n\nMe indigna que cueste pagar a quienes se alistan, con la guerra de Irán tensando el presupuesto. Al soldado se le cumple primero. Y mientras se agotan los últimos coches nuevos baratos, las élites se entretienen con la inteligencia artificial y los grandes tableros mundiales. ¿Quién defiende al trabajador que solo quiere seguridad, un sueldo que alcance y un país reconocible?"
+      "texto": "Abro la prensa y veo a una nación que se juega su soberanía. Un estudio encargado por la propia Fuerza Aérea advierte que no estaba preparada para la guerra con Irán y que, si no corrige sus fallos, seremos vulnerables ante China. Y al Pentágono le cuesta pagar a sus reclutas. Menos aventuras lejanas y más armar, entrenar y pagar a los nuestros. Con el ICE, igual: quiero fronteras firmes y deportaciones, y precisamente por eso exijo agentes bien formados. Reclutar con prisas y tolerar abusos regala munición a quienes desean desmantelar todo control. Al sur, una generación de mexicanos no ha conocido la vida sin la guerra del narco. Esa amenaza está a nuestras puertas. Ahora llega un Congreso demócrata dispuesto a estorbar. Quedan los jueces nombrados por Trump, pero ninguna sentencia sustituye a un pueblo vigilante. La patria se defiende primero en casa."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Hoy las portadas me dejan una idea: las instituciones importan sobre todo cuando cuesta defenderlas. El Washington Post informa de que algunos agentes del ICE, incorporados con prisas, habrían hecho detenciones ilegales y usado fuerza letal. Se puede querer una política migratoria firme y exigir a la vez selección rigurosa, formación y control judicial. Sin ellos, la autoridad pierde legitimidad.\n\nLo mismo vale para la inteligencia artificial. Según Los Angeles Times, Washington ha fallado todo el año en fijar reglas de seguridad. No me convence dejar hacer ni frenarlo todo: necesitamos una ley federal, negociada entre ambos partidos, gradual y revisable. El acuerdo de Google con la FTC protege algo valioso, los niños, pero los pactos caso por caso no sustituyen al Congreso. Legislar es lento y exige ceder. Precisamente por eso produce normas que sobreviven al siguiente cambio de mayoría."
+      "texto": "Si algo me deja la portada de hoy es que las instituciones importan precisamente cuando incomodan. Un informe encargado por la propia Fuerza Aérea señala que no estaba preparada para la guerra con Irán: bien que se haya examinado, mal si queda en un cajón. El Congreso, con la nueva mayoría demócrata, debe fiscalizar con rigor, sin convertir cada audiencia en un mitin. Ganar unas elecciones da un mandato para corregir, no para la revancha.\n\nLo mismo vale para la inteligencia artificial. Que Washington haya fallado todo el año en materia de seguridad no se arregla ni con brazos cruzados ni con prohibiciones improvisadas. Hace falta una ley federal, bipartidista y revisable. Y en ciencia, probar premios ambiciosos como X-Labs tiene sentido, siempre que complementen la investigación básica y no sirvan de coartada para debilitarla. Reformar es más lento que demoler, pero suele durar más."
     }
   ],
   "periodicos": [
@@ -42,14 +42,9 @@
       "web": "https://www.nytimes.com",
       "noticias": [
         {
-          "titulo": "How Ukraine Is Fighting Russia Around the World",
-          "entradilla": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
-          "enlace": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
-        },
-        {
-          "titulo": "Will Serbia’s New Government Take On Russia?",
-          "entradilla": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-          "enlace": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+          "titulo": "Secret Report Found Air Force Was Unprepared for Iran War",
+          "entradilla": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
+          "enlace": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
         },
         {
           "titulo": "The Obscure Federal Program That May Shape the Future of U.S. Science",
@@ -62,9 +57,24 @@
           "enlace": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html"
         },
         {
-          "titulo": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-          "entradilla": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
-          "enlace": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+          "titulo": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+          "entradilla": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+          "enlace": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+        },
+        {
+          "titulo": "How Ukraine Is Fighting Russia Around the World",
+          "entradilla": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+          "enlace": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
+        },
+        {
+          "titulo": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+          "entradilla": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+          "enlace": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+        },
+        {
+          "titulo": "Will Serbia’s New Government Take On Russia?",
+          "entradilla": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+          "enlace": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
         },
         {
           "titulo": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
@@ -82,31 +92,21 @@
           "enlace": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html"
         },
         {
-          "titulo": "The Year 2026, in 10 Charts",
-          "entradilla": "The year’s biggest political and economic trends.",
-          "enlace": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html"
+          "titulo": "What My Anorexia Told Me",
+          "entradilla": "Anorexia was my maladaptive mechanism to try to distinguish myself, to give myself an identity.",
+          "enlace": "https://www.nytimes.com/2026/12/27/opinion/anorexia-teenage-girls-body-image.html"
         },
         {
-          "titulo": "An Ode to Jell-O",
-          "entradilla": "As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.",
-          "enlace": "https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html"
-        },
-        {
-          "titulo": "News in Motion",
-          "entradilla": "We look back on the year in video reporting.",
-          "enlace": "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html"
-        },
-        {
-          "titulo": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
-          "entradilla": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.",
-          "enlace": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html"
+          "titulo": "When Reading the New Testament Is an Act of Rebellion",
+          "entradilla": "When reading the New Testament is an act of rebellion.",
+          "enlace": "https://www.nytimes.com/2026/12/27/opinion/theology-god-justice-love-mark-labberton.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Guerra y geopolítica:** Ucrania abre frentes contra Rusia desde África hasta Oriente Medio; en Serbia, unas elecciones apuntan a un nuevo orden político, con el desafío de las acusaciones de que Moscú bombardeó una fábrica.\n- **Ciencia en EE. UU.:** un reportaje presenta la investigación como \"bajo asedio\" por el presidente Trump, y otro analiza X-Labs, un programa federal de premios para ideas muy ambiciosas.\n- **Israel:** disturbios en una gran manifestación a favor de Netanyahu contra el nuevo Gobierno, con choques con la policía y cánticos antiárabes.\n- **Sociedad y sucesos:** la familia de Nancy Guthrie habla de su dolor y del acoso en internet; hay un arresto 56 años después del asesinato de una animadora en Colorado; también se aborda el cuidado de la demencia y las reformas \"preppers\" en la casa de Sam Altman.\n- **Balance del año y temas ligeros:** 2026 en 10 gráficos, el año en videoperiodismo y una oda a la gelatina Jell-O.",
-        "populismo": 12,
-        "motivo_populismo": "El tono es mayormente informativo y sin apelaciones al pueblo contra las élites, aunque hay algunos toques dramáticos como \"Science Is Under Siege\", \"shaken ... to its core\" o el gancho \"Should We Be Worried?\".",
-        "sesgo": "Se aprecia un enfoque crítico hacia la Administración Trump en materia científica (\"under siege\", \"despite the administration's record\"). En el resto predomina la redacción descriptiva, con una selección que da peso a la actualidad internacional y a los reportajes de interés humano."
+        "resumen": "- **Defensa:** un informe secreto encargado por la Fuerza Aérea halló que no estaba preparada para la guerra con Irán y advirtió de vulnerabilidades ante un posible conflicto con China.\n- **Ciencia en EE. UU.:** se presenta el programa federal X-Labs, con grandes premios a ideas ambiciosas, y una pieza sostiene que la investigación está «bajo asedio» por la acción del presidente Trump.\n- **Internacional:** disturbios liderados por Netanyahu ponen a prueba al nuevo gobierno israelí de Gadi Eisenkot, Ucrania amplía sus frentes contra Rusia y destaca un ataque con misiles balísticos propios, y Serbia celebra elecciones con acusaciones contra Moscú.\n- **Sociedad y salud:** la familia de Nancy Guthrie habla de su duelo y del acoso en internet; hay además textos sobre la atención a la demencia y la anorexia.\n- **Otros:** las obras «prepper» en la casa de Sam Altman y la lectura del Nuevo Testamento como acto de rebelión.",
+        "populismo": 18,
+        "motivo_populismo": "Predomina un tono informativo, con algunos recursos emocionales o alarmistas como «Science Is Under Siege», «shaken... to its core», «Should We Be Worried?» o «Secret Report», pero casi sin apelaciones al pueblo contra las élites ni descalificaciones directas.",
+        "sesgo": "Se aprecia un enfoque crítico hacia la administración Trump, sobre todo en ciencia («under siege», «despite the administration's record»), y la formulación «Netanyahu-Led Unrest» le atribuye directamente la agitación. En el resto de titulares no se aprecia un sesgo claro, aunque la cobertura de Ucrania resalta sus avances frente a Rusia."
       }
     },
     {
@@ -165,16 +165,21 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Poder judicial:** la reconfiguración de los tribunales impulsada por Trump llega a su fase final. Se prevén grandes obstáculos para nuevas nominaciones con mayoría demócrata, pero la juventud de muchos jueces nombrados haría duradero su efecto.\n- **Seguridad y defensa:** The Post identificó casi dos docenas de nuevos agentes de ICE presuntamente implicados en uso excesivo de la fuerza, detenciones ilegales y mentiras bajo juramento, entre otros hechos. Además, el Pentágono tiene dificultades para pagar el auge de reclutamiento que destacó Hegseth.\n- **Emergencias y economía:** una investigación muestra que aumentan los tiempos de respuesta de las ambulancias. Quedan pocas unidades de los únicos coches nuevos por menos de 20.000 dólares.\n- **Tecnología y sociedad:** una bailarina y actriz cuenta su experiencia como rostro de un avatar de IA viral. También hay piezas sobre el Sueño Americano y un hombre que rescata gatos atrapados en árboles.\n- **Obituarios:** recuerdos de seres queridos enviados por lectores y la muerte, a los 85 años, de Gary Orfield, investigador de derechos civiles.",
-        "populismo": 10,
-        "motivo_populismo": "El tono es mayoritariamente informativo y sobrio, con algunos giros llamativos o emotivos como «consecuencias mortales», «usaron fuerza letal» o «el último coche nuevo barato de Estados Unidos», sin apelaciones al pueblo contra las élites ni descalificaciones.",
-        "sesgo": "Se aprecia un leve enfoque fiscalizador hacia la Administración Trump (tribunales, ICE y gestión del Pentágono, donde se recogen acusaciones demócratas), aunque la redacción es contenida y la portada combina estos temas con muchas historias humanas y sociales."
+        "resumen": "- **Justicia:** la remodelación del poder judicial por parte de Trump se acerca a su fin. Una mayoría demócrata dificultará nuevas nominaciones, pero la juventud de muchos de los jueces nombrados prolongará su huella.\n- **Fuerzas de seguridad y ejército:** The Post identificó a casi dos docenas de nuevos agentes de ICE presuntamente implicados en fuerza excesiva, arrestos ilegales o falso testimonio, entre otras conductas. Además, al Pentágono le cuesta pagar el auge de reclutamiento que destacó Hegseth.\n- **Emergencias y economía:** datos de 173 millones de llamadas al 911 muestran que las ambulancias tardan cada vez más. Quedan pocas unidades del último coche nuevo por menos de 20.000 dólares.\n- **Tecnología y sociedad:** una bailarina y actriz cuenta su experiencia tras vender su imagen para un avatar de IA que se hizo viral. También se aborda el «sueño americano» a través de la biblioteca más grande del mundo.\n- **Historias humanas:** obituarios íntimos enviados por lectores, la muerte del investigador de derechos civiles Gary Orfield y un podador que rescata gatos.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente sobrio y apoyado en datos, con solo algunos toques emotivos o llamativos, como «deadly force», «deadly consequences», «The last cheap new car in America» o «watched her bot go viral», sin retórica de pueblo contra élites ni descalificaciones.",
+        "sesgo": "Se aprecia un enfoque moderadamente crítico hacia la administración Trump y sus organismos, visible en la selección y redacción de las piezas sobre ICE, el Pentágono y Hegseth y, en menor medida, los jueces. Las acusaciones se presentan atribuidas o con matices («allegedly», «Democrats’ accusations») y gran parte de la portada trata temas humanos sin carga política."
       }
     },
     {
       "nombre": "The Wall Street Journal",
       "web": "https://www.wsj.com",
       "noticias": [
+        {
+          "titulo": "Bar Exam Scandal Throws Arkansas Into Legal Chaos",
+          "entradilla": "Some 80 young attorneys whose tests were allegedly altered face suspension in a rapidly evolving drama that has rocked the state Supreme Court.",
+          "enlace": "https://www.wsj.com/us-news/law/bar-exam-scandal-throws-arkansas-into-legal-chaos-fb481de1?mod=rss_usnews"
+        },
         {
           "titulo": "The Bitter Breakup That Uprooted Idaho’s Annual Potato Drop",
           "entradilla": "After a feud with city hall, the 3,200-pound GlowTato left Boise for Caldwell—whether the local sheriff likes it or not.",
@@ -199,11 +204,6 @@
           "titulo": "Death of Brooklyn Man Punched in NYC Subway Dispute Ruled a Homicide",
           "entradilla": "Police say the 53-year-old was struck once in the head and later collapsed on a station platform.",
           "enlace": "https://www.wsj.com/us-news/death-of-brooklyn-man-punched-in-nyc-subway-dispute-ruled-a-homicide-f87cc046?mod=rss_usnews"
-        },
-        {
-          "titulo": "Texas Helped Lead the MAGA Legal Movement. Ken Paxton Is Confronting the End.",
-          "entradilla": "The departing Republican attorney general is scrambling to close his portfolio before a Democratic U-turn in a state that was one of President Trump’s top allies in court.",
-          "enlace": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377?mod=rss_usnews"
         },
         {
           "titulo": "The Cheating Allegations Rocking One of America’s Most Prestigious Math Tests",
@@ -231,16 +231,16 @@
           "enlace": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?mod=rss_usnews"
         },
         {
-          "titulo": "Meta to Appeal Dutch Ban on Smartglasses Sale",
-          "entradilla": "The planned appeal follows press reports that a judge at the Amsterdam District Court ordered an immediate halt to sales of the devices. A spokesperson for the court confirmed the decision.",
-          "enlace": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95?mod=rss_usnews"
+          "titulo": "Texas Helped Lead the MAGA Legal Movement. Ken Paxton Is Confronting the End.",
+          "entradilla": "The departing Republican attorney general is scrambling to close his portfolio before a Democratic U-turn in a state that was one of President Trump’s top allies in court.",
+          "enlace": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377?mod=rss_usnews"
         }
       ],
       "analisis": {
-        "resumen": "- **Tecnología e IA:** Google acepta restringir la IA para menores en un acuerdo de 1.000 millones de dólares con la FTC, Meta apelará la prohibición neerlandesa de vender sus gafas inteligentes y se perfila al fiscal general de Nuevo México, Raúl Torrez, frente a las grandes tecnológicas.\n- **Política y justicia:** Trump firmará a regañadientes una ley sobre exportación de chips, Ken Paxton cierra su etapa en Texas y se declara homicidio la muerte de un hombre golpeado en el metro de Nueva York.\n- **Educación:** declive de la plaza de profesor titular, sospechas de trampas en un prestigioso examen de matemáticas, una exigente clase de Harvard que plantea un problema que la IA no resuelve y un relato personal sobre las solicitudes universitarias.\n- **Sociedad y curiosidades:** la llegada de jubilados ricos a Naples (Florida) encarece la vida de los trabajadores y una disputa traslada la caída anual de la patata de Boise a Caldwell, en Idaho.",
-        "populismo": 18,
-        "motivo_populismo": "El tono es en general informativo, con algunos recursos llamativos como «Worst Nightmare», «Flooding», «‘We’re Dead Persons Walking’» (una cita), «Brutal» o «mathocalypse» y el contraste entre jubilados ricos y trabajadores, pero casi no hay descalificaciones ni apelaciones al pueblo frente a las élites.",
-        "sesgo": "No se aprecia un sesgo partidista claro; la selección da bastante peso a la educación, la tecnología y su regulación, con un enfoque narrativo que busca captar la atención mediante el conflicto y la anécdota."
+        "resumen": "- **Justicia y escándalos:** unos 80 abogados jóvenes de Arkansas afrontan la suspensión por exámenes de acceso presuntamente alterados. En Nueva York, la muerte de un hombre golpeado en el metro se declara homicidio.\n- **Tecnología y regulación:** Google acepta restringir la IA para menores en un acuerdo de 1.000 millones de dólares con la FTC, se perfila al fiscal general de Nuevo México frente a las grandes tecnológicas y Trump firmará, a regañadientes, una ley sobre exportación de chips.\n- **Educación:** sospechas de trampas en un prestigioso examen de matemáticas, el declive de las plazas de profesor titular, un problema de Harvard que la IA no resuelve y una columna sobre el coste de solicitar universidad.\n- **Política estatal:** el fiscal general saliente de Texas, Ken Paxton, se apresura a cerrar sus casos antes de un relevo demócrata.\n- **Sociedad y curiosidades:** los jubilados ricos encarecen Naples (Florida) para los trabajadores y una disputa traslada de Boise a Caldwell la tradicional caída de la patata de Idaho.",
+        "populismo": 22,
+        "motivo_populismo": "Predomina la información con datos y posturas contrapuestas, aunque varios titulares usan un lenguaje llamativo o alarmista («Legal Chaos», «Worst Nightmare», «Dead Persons Walking», «Brutal», «mathocalypse») y alguno plantea un contraste entre ricos y trabajadores o frente a las grandes tecnológicas.",
+        "sesgo": "No se aprecia un sesgo partidista claro en la selección ni en la redacción; el perfil sobre Nuevo México recoge tanto críticas como apoyos. El enfoque tiende al interés narrativo, con dramatización de conflictos y peso notable de la educación, la justicia y la tecnología."
       }
     },
     {
@@ -268,6 +268,11 @@
           "enlace": "https://www.latimes.com/california/story/2026-12-26/california-sierra-nevada-mountains-snow-storms"
         },
         {
+          "titulo": "San Clemente priest arrested on suspicion of attempting to meet a minor for sex",
+          "entradilla": "Deputies arrested Father Ed Becker Saturday after the priest allegedly arranged to meet a minor for sex Saturday, officials said.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-26/san-clemente-priest-arrested-on-suspicion-of-attempting-to-meet-minor-for-sex"
+        },
+        {
           "titulo": "Washington failed on AI safety all year. How Californians in Congress want to change that",
           "entradilla": "Representatives from California are poised to take center stage in this effort to establish the first federal safety regulations around artificial intelligence.",
           "enlace": "https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety"
@@ -293,11 +298,6 @@
           "enlace": "https://www.latimes.com/california/story/2026-12-26/california-short-barreled-rifles-ban-lawsuit-challenge"
         },
         {
-          "titulo": "Santa Anita opening day draws big crowd and multiple wins for two trainers",
-          "entradilla": "Trainer John Sadler saw his horses win three races, and trainer Peter Miller earned a pair of wins before an announced crowd of 46,756 at Santa Anita.",
-          "enlace": "https://www.latimes.com/sports/story/2026-12-26/santa-anita-opening-day-draws-big-crowd-wins"
-        },
-        {
           "titulo": "L.A.'s new speed cameras start fining motorists",
           "entradilla": "The first batch of 26 monitors located across Los Angeles began issuing fines Saturday, after a 60-day warning period expired.",
           "enlace": "https://www.latimes.com/california/story/2026-12-26/l-a-s-new-speed-cameras-start-fining-motorists"
@@ -309,10 +309,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Política exterior:** Trump, con menos margen interno, se centra en el exterior, donde un Congreso de mayoría demócrata intentará frenarlo, aunque con poder limitado. Familias y afectados esperan además gestiones por estadounidenses presos en Rusia, entre ellos dos californianos.\n- **Inteligencia artificial:** representantes de California buscan las primeras normas federales de seguridad, y una columna de opinión plantea cómo protegerse, citando que Claude propone una pausa.\n- **Clima y seguridad en California:** fuertes tormentas con hasta 10 pies de nieve en la Sierra y riesgo de inundaciones; nuevas cámaras de velocidad en Los Ángeles, propuesta para bajar el límite de alcohol al volante y demanda contra la prohibición de rifles de cañón corto.\n- **México:** el impacto de la guerra contra las drogas en una generación de jóvenes.\n- **Deportes:** la salida de Don Garber de la MLS, la jugadora Saniyah Hall en USC y la jornada inaugural de Santa Anita.",
+        "resumen": "- **Política exterior:** Trump, con menos margen en casa, se centra en el exterior, donde un Congreso demócrata intentará frenarlo, aunque con poder limitado. Californianos presos en Rusia esperan que interceda por ellos.\n- **Inteligencia artificial:** congresistas de California quieren impulsar las primeras normas federales de seguridad, y una columna advierte de que las leyes quizá no lleguen a tiempo y recoge que Claude propone una pausa.\n- **Clima y sucesos:** fuertes tormentas en California, con hasta 3 metros de nieve en la Sierra y riesgo de inundaciones; un sacerdote de San Clemente es detenido por presuntamente intentar reunirse con un menor para tener sexo.\n- **Leyes y seguridad vial:** demanda contra la prohibición de rifles de cañón corto, multas de las nuevas cámaras de velocidad en Los Ángeles y propuesta para bajar el límite de alcohol al volante.\n- **Otros:** el impacto de la guerra contra las drogas en los jóvenes mexicanos, la salida de Don Garber de la MLS y la estrella universitaria Saniyah Hall.",
         "populismo": 12,
-        "motivo_populismo": "El tono es mayormente informativo, con solo algunos toques emotivos o enfáticos como «Hobbled at home», «Languishing in Russian prisons», «Epic 10 feet of snow» o «Washington failed on AI safety», sin un enfrentamiento claro entre pueblo y élites ni descalificaciones.",
-        "sesgo": "Predomina un enfoque centrado en California y algunas formulaciones son valorativas («Hobbled at home», «Washington failed», «questionable charges»), con cierta mirada crítica hacia Trump y favorable a la regulación de la IA; aun así, en la demanda sobre armas se recogen ambas posturas y el sesgo apreciable es leve."
+        "motivo_populismo": "El tono es mayormente informativo y atribuye las afirmaciones, con solo algunos toques emotivos o llamativos como «Epic 10 feet of snow», «Languishing in Russian prisons», «Hobbled at home» o «Washington failed on AI safety», sin apelaciones al pueblo contra las élites ni descalificaciones claras.",
+        "sesgo": "Predomina un enfoque local centrado en California, y algunas formulaciones son valorativas («Hobbled at home», «Washington failed», «questionable charges») o presentan la regulación de la IA como necesaria y urgente. No se aprecia un sesgo partidista marcado; en la demanda sobre armas se recogen las dos posturas. Nota: un titular cita a Claude, el modelo de IA en el que se basa este análisis."
       }
     },
     {
@@ -320,71 +320,71 @@
       "web": "https://nypost.com",
       "noticias": [
         {
-          "titulo": "Inside Texas A&M’s elite but scandal-plagued Corps of Cadets — where hazing is tradition and Title IX is a punchline",
-          "entradilla": "In Texas A&M’s prestigious but scandal-plagued Corps of Cadets, drunken sex, hazing — and even ensuing sexual-misconduct probes — have become fodder for student memes. A mock game of bingo on one Corps-themed Instagram account features squares devoted to boozy sex, hazing and federal anti-sex-discri",
-          "enlace": "https://nypost.com/2026/12/27/us-news/inside-texas-ams-corps-of-cadets-hazing-sexual-assault-and-a-culture-of-silence/"
+          "titulo": "Democratic ‘blue tsunami’ sends ‘unvetted’ lawmakers to Congress next week — including one who had to Google his salary",
+          "entradilla": "With the swearing-in of the new Congress just one week away, concerns are emerging over the crop of potentially unvetted Democratic lawmakers swept into office by November’s blue tsunami — including one who had to Google how much he’d be paid. Dozens of Democrats pulled off stunning upsets in deep-r",
+          "enlace": "https://nypost.com/2026/12/27/us-news/democratic-blue-tsunami-sends-unvetted-lawmakers-to-congress-next-week-including-one-who-had-to-google-his-salary/"
         },
         {
-          "titulo": "Tee Higgins’ mom loses it over son’s lack of Bengals targets",
-          "entradilla": "The Bengals are being put on notice by a family member.",
-          "enlace": "https://nypost.com/2026/12/27/sports/tee-higgins-mom-loses-it-over-sons-lack-of-bengals-targets/"
+          "titulo": "California mom fighting for her life as boyfriend accused of setting her ablaze in Christmas horror",
+          "entradilla": "“She has severe burns on most of her body including her face!” a fundraiser states.",
+          "enlace": "https://nypost.com/2026/12/27/us-news/california-mom-of-two-in-coma-after-boyfriend-allegedly-sets-her-on-fire-with-kerosene/"
         },
         {
-          "titulo": "Is ‘Tracker’ on tonight? Season 4, Episode 10 release date on CBS",
-          "entradilla": "Here's when Tracker Season 4 returns from hiatus.",
-          "enlace": "https://decider.com/2026/12/27/is-tracker-on-tonight-cbs-tracker-return-date-season-4-episode-10/"
+          "titulo": "Prices are set to skyrocket in 2027 — and companies expect you to just suck it up",
+          "entradilla": "Corporate America is closing out the year with its steepest year-end forecast for price hikes since 2022 — and companies are betting shoppers will just swallow the bigger bills and keep spending.",
+          "enlace": "https://nypost.com/2026/12/27/us-news/prices-are-set-to-skyrocket-in-2027-and-companies-expect-you-to-just-suck-it-up/"
         },
         {
-          "titulo": "‘A contract with the devil’: Inside the Mexican music industry’s relationship with drug cartels",
-          "entradilla": "Gangsta's paradise",
-          "enlace": "https://nypost.com/2026/12/27/world-news/a-contract-with-the-devil-inside-the-mexican-music-industrys-relationship-with-drug-cartels/"
+          "titulo": "Dietitians’ favorite healthy snacks from Trader Joes: revealed",
+          "entradilla": "While the popular store sells cookie butter and mac and cheese bites, there are also some healthier expert-approved options to load your cart up with.",
+          "enlace": "https://nypost.com/2026/12/27/health/dietitians-favorite-healthy-snacks-from-trader-joes-revealed/"
         },
         {
-          "titulo": "Luxury home sales see record-breaking year along SoCal coast",
-          "entradilla": "Most of the buyers remain locals, and they’re competing for a shrinking supply of oceanfront and large-lot homes.",
-          "enlace": "https://nypost.com/2026/12/27/real-estate/orange-county-luxury-home-market-shatters-records-with-110m-sale-and-138-multimillion-dollar-deals/"
+          "titulo": "Nick Cannon proves he’s the ultimate Santa by bringing holiday cheer to plethora of kids, baby mamas for Christmas 2026",
+          "entradilla": "The \"Raising the Cannons\" star documented his busy Christmas day spread along multiple baby mamas and children.",
+          "enlace": "https://pagesix.com/2026/12/27/celebrity-news/nick-cannon-proves-hes-the-ultimate-santa-by-bringing-holiday-cheer-to-plethora-of-kids-baby-mamas-for-christmas-2026/"
         },
         {
-          "titulo": "bet365 bonus code: bet $10, get $200 in bonus bets for Buccaneers vs. Falcons",
-          "entradilla": "Bet $10, get $200 in bonus bets win or lose for Buccaneers vs. Falcons with the bet365 bonus code.",
-          "enlace": "https://nypost.com/2026/12/27/betting/bet365-bonus-code-bet-10-get-200-in-bonus-bets-for-buccaneers-vs-falcons/"
+          "titulo": "Nick Cannon proves he’s the ultimate Santa by bringing holiday cheer to plethora of kids, baby mamas for Christmas 2026",
+          "entradilla": "The \"Raising the Cannons\" star documented his busy Christmas Day spread among multiple baby mamas and children.",
+          "enlace": "https://pagesix.com/2026/12/27/celebrity-news/nick-cannon-proves-hes-the-ultimate-santa-by-bringing-holiday-cheer-to-plethora-of-kids-baby-mamas-for-christmas-2026/"
         },
         {
-          "titulo": "Reclusive musician fuels new album rumors after posting cryptic message",
-          "entradilla": "Frank Ocean shared a cryptic clip of new music, sparking speculation that his first album since 2016's Blonde is on the way.",
-          "enlace": "https://pagesix.com/2026/12/27/entertainment/frank-ocean-fuels-album-rumors-with-cryptic-post/"
+          "titulo": "California poachers busted with staggering haul — but there’s a twist",
+          "entradilla": "Game wardens spotted a boat using hoop nets along the Mission Bay jetties early Dec. 7, leading to a coordinated response, according to the California Department of Fish and Wildlife (CDFW).",
+          "enlace": "https://nypost.com/2026/12/27/us-news/california-poachers-busted-with-staggering-haul-in-san-diego/"
         },
         {
-          "titulo": "Reclusive musician fuels new album rumors after posting cryptic message",
-          "entradilla": "Frank Ocean shared a cryptic clip of new music, sparking speculation that his first album since 2016's Blonde is on the way.",
-          "enlace": "https://pagesix.com/2026/12/27/entertainment/frank-ocean-fuels-album-rumors-with-cryptic-post/"
+          "titulo": "‘Spiteful’ Florida woman kills romantic rival’s 3-month-old son by putting him face-down in toilet: cops",
+          "entradilla": "The suspect also took the infant's onesie because she was afraid her fingerprints would be on it, cops said.",
+          "enlace": "https://nypost.com/2026/12/27/us-news/spiteful-florida-woman-kills-rivals-3-month-old-son-by-putting-him-face-down-in-toilet-cops/"
         },
         {
-          "titulo": "Fanatics Sportsbook promo code NYPOST26: Get up to $1,000 matched in FanCash for Patriots vs. Jets",
-          "entradilla": "Get up to $1,000 matched in FanCash for NFL games with the Fanatics Sportsbook promo code NYPOST26.",
-          "enlace": "https://nypost.com/2026/12/27/betting/fanatics-sportsbook-promo-code-nypost26-get-up-to-1000-matched-in-fancash-for-patriots-vs-jets/"
+          "titulo": "Putin gushes over ‘chemistry’ with Trump — as questions swirl over Russia sabotage",
+          "entradilla": "Russian President Putin boasted Sunday that he shares a special bond with President Trump — claiming the two world leaders have “a certain chemistry” as Washington pushes to end Moscow’s nearly five-year war in Ukraine. “There is a certain chemistry between us. I trust President Trump and hope he tr",
+          "enlace": "https://nypost.com/2026/12/27/us-news/putin-gushes-over-chemistry-with-trump-as-questions-swirl-over-russia-sabotage/"
         },
         {
-          "titulo": "The truth behind Kate Middleton’s viral exchange with teen royal on Christmas walk revealed: body language expert",
-          "entradilla": "Fans speculated that there was royal family drama after the Princess of Wales had an awkward exchange with Georgina Sperling.",
-          "enlace": "https://pagesix.com/2026/12/27/royal-family/the-truth-behind-kate-middletons-viral-exchange-with-teen-royal-on-christmas-walk-revealed-body-language-expert/"
+          "titulo": "Hunter College Art & Art History Department signs 15-year renewal at 205 Hudson St.",
+          "entradilla": "The CUNY division just signed a 15-year, mammoth renewal for 95,000 square feet on floors 2-4 and 5,000 more on the ground for its gallery and event space.",
+          "enlace": "https://nypost.com/2026/12/27/business/hunter-college-art-art-history-department-signs-15-year-renewal-at-205-hudson-st/"
         },
         {
-          "titulo": "The truth behind Kate Middleton’s viral exchange with teen royal on Christmas walk revealed: body language expert",
-          "entradilla": "Fans speculated that there was royal family drama after the Princess of Wales had an awkward exchange with 14-year-old Georgina Sperling.",
-          "enlace": "https://pagesix.com/2026/12/27/royal-family/the-truth-behind-kate-middletons-viral-exchange-with-teen-royal-on-christmas-walk-revealed-body-language-expert/"
+          "titulo": "Marlins prospect Pedro Montero dead at 19 after motorcycle accident",
+          "entradilla": "The 19-year-old pitcher was killed while riding a motorcycle in his hometown.",
+          "enlace": "https://nypost.com/2026/12/27/sports/marlins-prospect-pedro-montero-dead-at-19-after-motorcycle-accident/"
         },
         {
-          "titulo": "Julie Menin’s subway-safety hearing: Letters to the Editor — Dec. 28, 2026",
-          "entradilla": "The Issue: The Post’s editorial on City Council Speaker Julie Menin’s upcoming subway-safety hearing. The editorial on the City Council’s subway safety hearing misses the fundamental point: New York needs more police officers in its subway system (“To Stop Subway Violence,” Dec. 22). Efforts to incr",
-          "enlace": "https://nypost.com/2026/12/27/opinion/julie-menins-subway-safety-hearing-letters/"
+          "titulo": "Packers fan’s brutal beating after Christmas Day loss to Bears sparks police probe",
+          "entradilla": "Christmas Day wasn’t full of cheer for some. The Packers and Bears squared off in an epic holiday showdown Friday with Chicago getting the last laugh in a narrow 21-19 victory. But the deep-seated rivalry seeped outside Soldier Field as a Packers fan was brutally punched by an unidentified Bears sup",
+          "enlace": "https://nypost.com/2026/12/27/sports/police-investigate-packers-fan-attack-at-soldier-field-after-bears-game/"
         }
       ],
       "analisis": {
-        "resumen": "- **Universidad Texas A&M:** un reportaje describe novatadas, sexo entre borracheras e investigaciones por conducta sexual indebida en su Cuerpo de Cadetes, calificado de élite pero salpicado de escándalos.\n- **Entretenimiento y famosos:** rumores de un nuevo álbum de Frank Ocean (titular repetido), el intercambio de Kate Middleton con una joven de la realeza (también repetido) y el regreso de la serie *Tracker*.\n- **Narcotráfico y deporte:** la relación de la industria musical mexicana con los cárteles y la queja de la madre de Tee Higgins por el poco juego que recibe su hijo en los Bengals.\n- **Contenido de apuestas:** códigos promocionales de bet365 y Fanatics para partidos de la NFL.\n- **Otros:** récord de ventas de viviendas de lujo en la costa del sur de California y cartas de lectores sobre la seguridad en el metro de Nueva York.",
-        "populismo": 18,
-        "motivo_populismo": "Hay sensacionalismo en expresiones como «scandal-plagued», «loses it», «A contract with the devil» o «The truth behind... revealed», pero casi no aparecen el enfrentamiento entre pueblo y élites, el «nosotros contra ellos» ni las descalificaciones políticas.",
-        "sesgo": "No se aprecia un sesgo político claro en la selección, orientada sobre todo al entretenimiento, el escándalo, el deporte y contenidos promocionales de apuestas. La única postura explícita sobre política pública, pedir más policías en el metro, aparece en la sección de cartas al director, que menciona un editorial del propio diario."
+        "resumen": "- **Política:** se destacan las dudas sobre nuevos congresistas demócratas \"sin examinar\", a una semana de que asuma el Congreso. Además, Putin afirma tener \"cierta química\" con Trump mientras surgen preguntas sobre sabotaje ruso y Washington impulsa el fin de la guerra en Ucrania.\n- **Sucesos:** una madre de California lucha por su vida tras ser presuntamente incendiada por su novio; en Florida, una mujer mata al bebé de su rival amorosa, según la policía; y un aficionado de los Packers es golpeado tras un partido.\n- **Economía:** las empresas prevén para 2027 el mayor pronóstico de subidas de precios a cierre de año desde 2022 y esperan que los consumidores las asuman.\n- **Entretenimiento y estilo de vida:** la Navidad de Nick Cannon con sus hijos y las madres de estos (noticia repetida) y los aperitivos saludables de Trader Joe's recomendados por dietistas.\n- **Otros:** muere a los 19 años Pedro Montero, promesa de los Marlins, en un accidente de moto; hay un caso de pesca furtiva en California y un departamento de Hunter College renueva su alquiler por 15 años.",
+        "populismo": 48,
+        "motivo_populismo": "Abundan el sensacionalismo y el lenguaje emocional (\"blue tsunami\", \"Christmas horror\", \"skyrocket\", \"brutal beating\") y hay un enfrentamiento entre empresas y consumidores (\"expect you to just suck it up\"), aunque varias piezas son informativas o ligeras y las apelaciones del pueblo contra las élites son escasas.",
+        "sesgo": "En política se aprecia un enfoque crítico hacia los demócratas, al presentar a sus nuevos legisladores como \"sin examinar\" y destacar la anécdota del que buscó su sueldo en Google; la noticia sobre Trump y Putin introduce también un matiz escéptico (\"gushes\", dudas sobre sabotaje). En conjunto, la selección prioriza sucesos violentos, famosos e historias llamativas."
       }
     }
   ]
