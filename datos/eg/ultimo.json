@@ -1,39 +1,39 @@
 {
   "pais": "Egipto",
   "fecha": "2026-12-28",
-  "turno": 8,
-  "generado": "28/12/2026 09:02",
+  "turno": 14,
+  "generado": "28/12/2026 21:24",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Se repiten la ofensiva estadounidense contra Cuba (Youm7, Akhbar El-Yom, Al-Shorouk), la figura de Mohamed Mounir, fallecido según Akhbar El-Yom, el clima invernal, la educación y los exámenes, la economía cotidiana (salarios, subsidios, pan, activos estatales), la guerra en Sudán, la tensión en torno a Irán y el deporte, sobre todo Zamalek, Pyramids y Mohamed Salah. Solo Mada Masr destaca la recusación aceptada del juez en el nuevo juicio contra su redactora jefa, Lina Attalah.",
+    "temas": "Lo que más se repite es la gala Globe Soccer en Dubái y el fútbol egipcio, sobre todo la victoria del Al Ahly (Youm7, Akhbar El-Yom y Al-Shorouk). También coinciden el mensaje del ministro de Sanidad sobre las variantes del coronavirus (Akhbar El-Yom y Al-Shorouk) y las referencias a Mohamed Mounir (Youm7 y Mada Masr). Solo Al-Masry Al-Youm se vuelca en la decoración y el diseño del hogar.",
     "crispacion": 32,
-    "motivo_crispacion": "La tensión es moderada y procede sobre todo del exterior: el ataque de Estados Unidos a Cuba, la guerra en Sudán, la situación de los desplazados en Gaza, Irán y Ucrania. En Egipto, Mada Masr aporta la nota crítica con el proceso contra Lina Attalah y sus titulares sobre pobreza y pan subsidiado. Compensan abundantes noticias tranquilas sobre clima, exámenes, deporte, obras, cultura y recetas, además del aumento del salario mínimo privado, sin apenas choques entre partidos."
+    "motivo_crispacion": "La tensión es moderada-baja. La concentra sobre todo Mada Masr, con el juicio a su directora, Lina Attalah, las demandas de los habitantes de la isla de Warraq, críticas al Gobierno por los datos de pobreza y la guerra en Sudán. Fuera de Egipto pesan los cortes de carreteras en Líbano, Gaza, Irán y Cuba, y en deporte hay una queja arbitral del Zamalek. La compensan el fútbol, los premios, la decoración, el empleo y las previsiones de menor inflación."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Washington anuncia un ataque contra Cuba y lo llama \"preciso\". Yo lo llamo agresión imperialista: ninguna potencia tiene derecho a bombardear un país para imponerle su voluntad, y la solidaridad con el pueblo cubano es hoy una obligación.\n\nEn Egipto, mientras tanto, se buscan \"ideas innovadoras\" para explotar los activos del Estado y se subastan los derechos de explotación de playas en Alejandría. Conviene preguntar quién ganará. Lo público pertenece al pueblo y debe administrarse para sus necesidades, no convertirse en oportunidad de negocio para quien tenga capital. El salario mínimo privado subirá a 8.500 libras: toda mejora cuenta, pero debe cumplirse y medirse frente al coste de la vida. Cuando un ciudadano denuncia agresiones por protestar por el tamaño del pan subvencionado, vemos cuánto pesa cada gramo en la mesa obrera. La clase trabajadora necesita organización y control sobre la riqueza que produce."
+      "texto": "Hoy varias portadas egipcias reparten espacio entre cocinas ordenadas y galas de fútbol. La clase trabajadora tiene otros desórdenes. Goldman Sachs y Fitch prevén que la inflación baje en 2027 al 11,1% y 11,5%: conviene recordar que eso significa precios que siguen subiendo, solo que más despacio. Mientras, se venden letras del Tesoro en dólares por 791,6 millones, deuda a un año que alguien tendrá que pagar, y sospecho que no serán los accionistas.\n\nTras el choque de trenes en Dakahlia, el maquinista queda detenido cuatro días. Investíguese, sí, pero también la inversión, el mantenimiento y las condiciones de trabajo en el ferrocarril público. Un sistema no se arregla mirando solo al último eslabón.\n\nY en la isla de Al-Warraq, los vecinos esperan conocer el plan para sus casas. No basta con mostrárselo: deben poder decidir. La ciudad pertenece a quienes la habitan, no al mejor postor."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Hoy la portada egipcia retrata bien lo que es un Estado. Un ciudadano denuncia que lo agredieron por quejarse del tamaño del pan subvencionado, y el Ministerio asegura que peso y precio no cambian. Alejandría subasta el derecho a explotar cinco playas y el ministro de Finanzas pide ideas para sacar partido a los \"activos del Estado\". ¿Del Estado? Lo común se administra como mercancía ajena. Y la directora de Mada Masr sigue encausada por gestionar una web sin licencia: hasta para contar lo que pasa hay que pedir permiso.\n\nFuera, Washington anuncia bombardeos en La Habana y Sudán suma desplazados. Deciden los de arriba, huyen los de abajo.\n\n¿Alternativa? Panaderías cooperativas controladas por el barrio, playas cuidadas por quienes las disfrutan, prensa sin ventanillas y redes de apoyo mutuo que crucen fronteras. No hace falta un amo más amable. Hace falta organizarnos."
+      "texto": "Hoy la prensa egipcia ofrece cocinas sin desorden, galas de fútbol y gratitud al presidente. El desorden que me importa es otro. En la isla de Al-Warraq, según el movimiento vecinal «Permaneceremos», son mandos de seguridad quienes prometen atender las demandas, mientras una consultora dibuja el futuro de sus casas para consultarlo después. ¿Por qué no lo dibujan desde el principio quienes viven en ellas?\n\nA Lina Atalah, directora de Mada Masr, la vuelven a juzgar por gestionar una web sin licencia: para el Estado, informar requiere permiso. Y ese mismo medio denuncia que el gobierno enterró durante seis años la encuesta de ingresos y gastos. Quien controla las licencias y los datos decide qué podemos saber de nuestra propia pobreza.\n\nNo espero que otro gobierno ni otro partido lo arreglen. Confío en asambleas de barrio, cajas de apoyo mutuo y prensa sostenida por sus lectores. La casa es nuestra; ordenémosla nosotros."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Me quedo con tres noticias. El salario mínimo del sector privado subirá a 8.500 libras desde enero. Suena generoso, pero un sueldo no se crea por decreto: lo paga una empresa que produce y vende. Si no puede asumirlo, quien pierde es el trabajador que no será contratado o que acabará en la informalidad. Mejor menos cargas y más competencia. En cambio, celebro que el ministro de Finanzas pida ideas para aprovechar los activos del Estado. Aquí va una: vender o concesionar, con subastas abiertas y reglas claras, lo que la Administración no necesita, como se anuncia con cinco playas de Alejandría. Y una advertencia: la libertad económica cojea sin libertad de expresión. Que la directora de *Mada Masr* afronte un juicio por «gestionar una web sin licencia» debería inquietarnos. Publicar no tendría que requerir permiso del poder."
+      "texto": "Hoy me quedo con tres noticias que hablan de lo mismo: cuánto espacio deja el Estado al ciudadano. Desarrollo Local aclara que los gobernadores no pueden improvisar con las tasas de licencias comerciales. Bien: quien abre una tienda necesita reglas claras y cobros previsibles, y mejor aún si son bajos. En cambio, una ley destina apoyo en efectivo a un complejo de prótesis, y Mada Masr lo presenta como terreno vedado al mercado. La necesidad es real, pero el dinero público no debería sustituir la competencia, que obliga a mejorar y abaratar.\n\nMientras, se venden letras del Tesoro por 791,6 millones de dólares a un año. La deuda de hoy suele ser el impuesto de mañana. Y que informar en una web pueda acabar en juicio por falta de licencia debería inquietarnos a todos: la libertad no se pide por ventanilla."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Hoy las portadas egipcias recuerdan lo que ciertas élites prefieren olvidar: una nación que no se protege queda a merced de otros. La guerra de Sudán llega desde la frontera etíope, con cinco mil desplazados en un día. La compasión es un deber, pero sin fronteras vigiladas y entradas controladas, el Estado acaba desbordado y paga el ciudadano humilde. Por eso celebro que se hable de fabricar en casa y de reservas básicas para seis meses: soberanía es producir y comer sin pedir permiso. En cambio, ante tanto discurso sobre «aprovechar» activos públicos, exijo cuentas claras: el patrimonio nacional no es mercancía para iniciados. Y Washington anuncia un ataque contra Cuba. Se piense lo que se piense de La Habana, quien aplaude que una potencia golpee a otro país no debería quejarse cuando le toque."
+      "texto": "Repaso las portadas egipcias y veo lo de siempre: galas de fútbol, famosos y consejos para ordenar la cocina, mientras lo decisivo queda arrinconado. Según Mada Masr, las Fuerzas de Apoyo Rápido han atacado Gedaref desde territorio etíope. Cuando una milicia cruza una frontera así, ningún país vecino puede mirar hacia otro lado: la seguridad empieza por controlar quién entra, por dónde y con qué armas. Añadan los cortes de carreteras en Beirut y tendrán una lección sobre lo frágil que es el orden.\n\nY atención a la venta de letras del Tesoro en dólares por 791,6 millones. Una nación que se financia en moneda ajena compromete su margen de decisión, por mucho que Goldman Sachs y Fitch pronostiquen menos inflación. Me quedo con el mueble egipcio hecho por jóvenes egipcios: producir en casa, con manos y tradición propias, también es soberanía."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Hoy me quedo con una buena señal: un tribunal de apelación de El Cairo acepta apartar del nuevo juicio a Lina Atalah, directora de Mada Masr, al juez que ya la había condenado por ese mismo cargo. La imparcialidad no es un tecnicismo, y la prensa no debería jugarse la libertad por una licencia. También celebro que el salario mínimo privado suba a 8.500 libras en enero, aunque su valor real dependerá de que se cumpla, de los precios y de que las empresas puedan sostenerlo. Mercado y protección se necesitan.\n\nMe preocupa, en cambio, el ataque contra Cuba que anuncia Trump. Se puede ser muy crítico con un gobierno y sostener que la fuerza unilateral erosiona las reglas que protegen a todos. Lo mismo vale mirando a Sudán: el Consejo de Seguridad debe pasar de prepararse a actuar, con diplomacia, presión coordinada y protección para los desplazados."
+      "texto": "Hoy me quedo con una idea: las instituciones se prueban en lo concreto. Que un tribunal de apelación acepte recusar a un juez que ya había condenado por el mismo cargo a la directora de Mada Masr es una garantía elemental, y conviene celebrarla sin olvidar la pregunta de fondo: ¿debe el periodismo depender de una licencia con amenaza de cárcel? Creo que no.\n\nTambién es buena noticia que Goldman Sachs y Fitch prevean menos inflación en 2027. Pero una previsión no llena la despensa. La estabilidad necesita mercado, protección social y datos públicos a tiempo; si, como denuncia Mada Masr, las cifras de pobreza estuvieron guardadas, eso daña la confianza.\n\nEn la isla de Al-Warraq, consultar el plan con los vecinos puede abrir un camino, siempre que puedan cambiarlo. Reformar despacio no es escuchar tarde. Es acordar, cumplir y rendir cuentas."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://www.almasryalyoum.com",
       "noticias": [
         {
-          "titulo": "«صناع مصر 2027» ينطلق 3 يناير بمشاركة نخبة من المصنعين ومناقشة توطين صناعة الاسطمبات والمستلزمات الطبية",
-          "entradilla": "أعلن محمد المهندس، رئيس غرفة الصناعات الهندسية باتحاد الصناعات المصرية، إطلاق فعاليات النسخة الرابعة من معرض تعميق التصنيع المحلي «صناع مصر 2027»، خلال الفترة من 3 إلى 5 يناير المق...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449785"
+          "titulo": "ألوان 2020 مثيرة ودافئة",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1451955"
         },
         {
-          "titulo": "مزايدات علنية لاستغلال 5 شواطئ مميزة وسياحية في الإسكندرية (تفاصيل)",
-          "entradilla": "أعلنت محافظة الإسكندرية طرح حق استغلال 5 شواطئ سياحية ومميزة واقتصادية، من خلال مزايدات علنية عامة، وذلك وفق جدول زمني محدد خلال شهر يناير 2027، في إطار تنظيم استغلال الشواطئ بالمح...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449784"
+          "titulo": "دنيا السادات.. إبداع بأيادٍ مصرية",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1368390"
         },
         {
-          "titulo": "جهاز «إدارة الأموال المستردة» يستهدف تحويل الأصول غير المستغلة إلى فرص استثمارية واعدة",
-          "entradilla": "أكد الدكتور محمد سليمان قوره، المدير التنفيذي لجهاز إدارة والتصرف في الأموال المستردة والمتحفظ عليها، أن الجهاز يعمل خلال المرحلة المقبلة على تبني رؤية أكثر تطورًا في إدارة الأصول...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449783"
+          "titulo": "«محلي».. أثاث مصري بشباب محلي",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1368392"
         },
         {
-          "titulo": "ضبط صاحب مخبز وعاملين بالجيزة بتهمة التعدي على مواطن لاعترضه على صغر حجم الرغيف",
-          "entradilla": "كشفت الأجهزة الأمنية بوزارة الداخلية، ملابسات مقطع فيديو متداول على مواقع التواصل الاجتماعي، تضمن تضرر أحد المواطنين من تعرضه للتعدي على يد مالك مخبز بلدي مدعم وعدد من العاملين به،...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449782"
+          "titulo": "مطابخ ترفض «الكركبة»",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1204387"
         },
         {
-          "titulo": "«مطرب السلام» من «مدد يارسول الله» إلى «رباعيات في حب الله».. رحلة محمد منير مع الابتهالات والتراث الصوفي",
-          "entradilla": "لم تقتصر تجربة الفنان محمد منير على الأغاني الوطنية والعاطفية التي شكّلت جانبًا كبيرًا من مشواره الفني، وإنما امتدت أيضًا إلى تقديم مجموعة من الأغنيات الدينية والابتهالات التي حملت...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449781"
+          "titulo": "15 طريقة وفكرة تخلصك من «دوشة الكركبة» في المطبخ",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1204383"
         },
         {
-          "titulo": "وزير المالية: «عاوزين أفكار مبتكرة قابلة للتنفيذ لتحقيق الاستغلال الأمثل لأصول الدولة»",
-          "entradilla": "أكد أحمد كجوك، وزير المالية، أننا نحتاج إلى أفكار مبتكرة قابلة للتنفيذ لتحقيق الاستغلال الأمثل لأصول الدولة، لافتًا إلى أهمية التعاون بشكل أكبر مع كل جهات الدولة والمحافظات لإتاحة...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449780"
+          "titulo": "6 طرق عملية للتخزين",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1204385"
         },
         {
-          "titulo": "حرب السودان تنطلق من حدود إثيوبيا.. 5 آلاف نازح في يوم واحد ومجلس الأمن يستعد للتدخل",
-          "entradilla": "اتسعت تداعيات الحرب السودانية مع انتقال المواجهات العسكرية إلى المناطق المحاذية للحدود الإثيوبية، في تطور يثير مخاوف من تحول الصراع الداخلي، الذي اندلع في أبريل 2023، بين الجيش الس...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449779"
+          "titulo": "اتجاهات جديدة في إضاءة المنزل.. تعرف عليها",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1198300"
         },
         {
-          "titulo": "حقيقة حذف أجزاء من مناهج تانية ثانوي بالبكالوريا المصرية .. مصدر بالتعليم يحسم الجدل",
-          "entradilla": "نفى مصدر مسؤول بوزارة التربية والتعليم والتعليم الفني، صدور أي قرار من محمد عبد اللطيف، وزير التربية والتعليم، بحذف الوحدات الأخيرة من مقررات الصف الثاني الثانوي بنظام البكالوريا ا...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449778"
+          "titulo": "نحو إضاءة ناجحة في منزلك.. «البيت نوّر»",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1198298"
         },
         {
-          "titulo": "«التعليم» تحدد موانع المشاركة في امتحانات الدبلومات الفنية 2027 (تفاصيل)",
-          "entradilla": "حددت وزارة التربية والتعليم، موانع الاشتراك في امتحانات الدبلومات الفنية 2027، مؤكدا أن ألا يكون لديه مانع يحول دون الاشتراك في أعمال امتحانات الدبلومات الفنية، وأن تتوافر به جميع...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449777"
+          "titulo": "تصميمات المداخل والممرات داخل المنزل.. الانطباع الأول",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1195067"
         },
         {
-          "titulo": "جدول امتحانات الشهادة الإعدادية الترم الأول 2027.. المواعيد وتوزيع درجات المواد",
-          "entradilla": "تنطلق امتحانات الشهادة الإعدادية الترم الأول 2027، يوم الخميس 14 يناير 2027، وتستمر حتى الخميس 21 يناير، وفق جدول الامتحانات المعلن، الذي يتضمن المواد غير المضافة للمجموع والمواد ا...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449776"
+          "titulo": "«خرج البيت»..  على مائدة التصميم",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1188359"
         },
         {
-          "titulo": "الجيزة: الانتهاء من رصف ورفع كفاءة نفق كعبيش بالهرم ورفع كفاءة الإنارة",
-          "entradilla": "أكد الدكتور أحمد الأنصاري، محافظ الجيزة، الانتهاء من أعمال تطوير ورفع كفاءة ورصف نفق كعبيش المجاور لمجمع المدارس الجديد بنطاق حي الهرم وذلك في إطار خطة المحافظة للارتقاء بمستوى الط...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449775"
+          "titulo": "الإجازة خلصت!!..  جدد ونظم حياتك",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1185539"
         },
         {
-          "titulo": "بدون فرن.. حضري كيكة الليمون اللذيذة قاعدتها بسكويت مطحون",
-          "entradilla": "معظم الكيكات تحتاج إلى الخبز في الفرن وطلبات كثيرة من المكونات، ولكن هذه الوصفة سهلة التحضير جدا، فقد شاركت صحيفة تايمز أوف إنديا وصفة مميزة لفطيرة الليمون والفكرة بسيطة: قاعدة بسك...",
-          "enlace": "https://www.almasryalyoum.com/news/details/4449774"
+          "titulo": "ساحر يا شرق.. شاهد تصاميم مصنوعة بأيادٍ عربية",
+          "entradilla": "",
+          "enlace": "https://www.almasryalyoum.com/news/details/1182405"
         }
       ],
       "analisis": {
-        "resumen": "- **Economía y activos del Estado:** el ministro de Finanzas, Ahmed Kouchouk, pide ideas innovadoras y aplicables para aprovechar los activos estatales, y el organismo de fondos recuperados busca convertir bienes sin uso en oportunidades de inversión. Además, la feria industrial «Sonaa Misr 2027» se celebrará del 3 al 5 de enero y Alejandría subastará la explotación de 5 playas.\n- **Sudán:** los combates llegan a zonas fronterizas con Etiopía, con 5.000 desplazados en un día y el Consejo de Seguridad preparándose para intervenir.\n- **Educación:** el ministerio desmiente, según una fuente, que se hayan recortado temas del segundo curso de secundaria, fija los impedimentos para los exámenes técnicos de 2027 y se publica el calendario de exámenes preparatorios (14-21 de enero).\n- **Sucesos y servicios:** detenidos en Guiza el dueño y empleados de una panadería subvencionada, acusados de agredir a un ciudadano que se quejó del tamaño del pan. En la misma gobernación concluyen las obras del túnel de Kaabish.\n- **Cultura y estilo de vida:** repaso a los cantos religiosos y sufíes de Mohamed Mounir y receta de tarta de limón sin horno.",
-        "populismo": 10,
-        "motivo_populismo": "El tono es mayoritariamente informativo, sin antagonismo entre pueblo y élites ni descalificaciones, con solo leves recursos de gancho como «حسم الجدل» (zanja la polémica), «(تفاصيل)» (detalles) o el enfoque algo dramático del titular sobre Sudán.",
-        "sesgo": "Se aprecia un enfoque favorable a las instituciones: las noticias de gestión pública recogen sobre todo anuncios, logros y declaraciones de responsables oficiales, sin voces críticas en los extractos. Los fragmentos están truncados, por lo que esta valoración es limitada."
+        "resumen": "- **Decoración y diseño del hogar** domina toda la portada, con los «colores de 2020» descritos como vivos y cálidos.\n- **Diseño y mobiliario local y árabe:** creaciones «con manos egipcias», muebles egipcios hechos por jóvenes del país y diseños artesanales de Oriente.\n- **Cocinas y orden:** ideas para eliminar el «desorden», incluidas 15 formas de lograrlo y 6 métodos prácticos de almacenamiento.\n- **Iluminación y espacios:** nuevas tendencias para iluminar la casa y diseño de entradas y pasillos como «primera impresión».\n- **Vida cotidiana:** consejos para renovar y organizar la vida tras el fin de las vacaciones.",
+        "populismo": 4,
+        "motivo_populismo": "El tono es ligero y promocional, con expresiones coloquiales o entusiastas como «دوشة الكركبة» o «ساحر يا شرق», pero sin alarmismo, descalificaciones, enfrentamientos ni apelaciones al pueblo frente a las élites.",
+        "sesgo": "No se aprecia sesgo político; el enfoque es de estilo de vida y consumo, con cierta valoración positiva de la producción y el talento egipcios y árabes."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.youm7.com",
       "noticias": [
         {
-          "titulo": "طقس شتوي.. الأرصاد تكشف توقعات حالة الطقس ودرجات الحرارة المتوقعة",
+          "titulo": "أسرة الكينج محمد منير توجه الشكر لفخامة الرئيس عبد الفتاح السيسى",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/28/طقس-شتوي-الأرصاد-تكشف-توقعات-حالة-الطقس-ودرجات-الحرارة-المتوقعة/7671114"
+          "enlace": "https://www.youm7.com/story/2026/12/28/أسرة-الكينج-محمد-منير-توجه-الشكر-لفخامة-الرئيس-عبد-الفتاح/7672287"
         },
         {
-          "titulo": "ترامب: الجيش الأمريكى والقيادة الجنوبية وجها ضربة دقيقة إلى كوبا",
+          "titulo": "التنمية المحلية تحسم الجدل بشأن رسوم تراخيص المحال: لا اجتهادات للمحافظات",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/28/ترامب-الجيش-الأمريكى-والقيادة-الجنوبية-وجها-ضربة-دقيقة-إلى-كوبا/7671112"
+          "enlace": "https://www.youm7.com/story/2026/12/28/التنمية-المحلية-تحسم-الجدل-بشأن-رسوم-تراخيص-المحال-لا-اجتهادات/7672248"
         },
         {
-          "titulo": "شاهد كيف كانت الدقائق الأخيرة على بدلاء الزمالك وبيراميدز",
+          "titulo": "جلوب سوكر 2026.. 6 جوائز لنجوم الدورى الإسبانى فى حفل دبى",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/28/شاهد-كيف-كانت-الدقائق-الأخيرة-على-بدلاء-الزمالك-وبيراميدز/7671033"
+          "enlace": "https://www.youm7.com/story/2026/12/28/جلوب-سوكر-2026-6-جوائز-لنجوم-الدورى-الإسبانى-فى-حفل/7672225"
         },
         {
-          "titulo": "وزارة التموين: توفير أرصدة استراتيجية لا تقل عن 6 أشهر من السلع الأساسية",
+          "titulo": "كريستيانو رونالدو يحصد جائزة «الأعظم» في حفل جلوب سوكر 2026",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/27/وزارة-التموين-توفير-أرصدة-استراتيجية-لا-تقل-عن-6-أشهر/7670297"
+          "enlace": "https://www.youm7.com/story/2026/12/28/كريستيانو-رونالدو-يحصد-جائزة-«الأعظم»-في-حفل-جلوب-سوكر-2026/7672215"
         },
         {
-          "titulo": "لا تنخدعوا باعتدال النهار.. مركز المناخ يحذر من البرودة الشديدة صباحا ومساء",
+          "titulo": "جلوب سوكر.. لامين يامال أفضل لاعب في العالم بتصويت الجماهير 2026",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/27/لا-تنخدعوا-باعتدال-النهار-مركز-المناخ-يحذر-من-البرودة-الشديدة/7669997"
+          "enlace": "https://www.youm7.com/story/2026/12/28/جلوب-سوكر-لامين-يامال-أفضل-لاعب-في-العالم-بتصويت-الجماهير/7672208"
         },
         {
-          "titulo": "الجهاز الفنى للمنتخب الوطنى يرصد بيراميدز والزمالك من مقصورة الدفاع الجوى",
+          "titulo": "جلوب سوكر.. كيليان مبابى أفضل مهاجم فى العالم 2026",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/27/الجهاز-الفنى-للمنتخب-الوطنى-يرصد-بيراميدز-والزمالك-من-مقصورة-الدفاع/7670916"
+          "enlace": "https://www.youm7.com/story/2026/12/28/جلوب-سوكر-كيليان-مبابى-أفضل-مهاجم-فى-العالم-2026/7672189"
         },
         {
-          "titulo": "«صفقة الموسم».. طرابزون سبور يحتفى بتألق محمد صلاح (فيديو)",
+          "titulo": "الأهلي يتفوق على ريال مدريد وبرشلونة ويتوج بجائزة «النادي التاريخي»",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/27/«صفقة-الموسم»-طرابزون-سبور-يحتفى-بتألق-محمد-صلاح-فيديو/7670912"
+          "enlace": "https://www.youm7.com/story/2026/12/28/الأهلي-يتفوق-على-ريال-مدريد-وبرشلونة-ويتوج-بجائزة-«النادي-التاريخي»/7672150"
         },
         {
-          "titulo": "محافظ الإسكندرية: ندرس إطلاق اسم الكينج على إحدى محطات المترو.. فيديو",
+          "titulo": "مرموش يعود لقائمة توتنهام فى مباراة برايتون",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/27/محافظ-الإسكندرية-ندرس-إطلاق-اسم-الكينج-على-إحدى-محطات-المترو/7670880"
+          "enlace": "https://www.youm7.com/story/2026/12/28/مرموش-يعود-لقائمة-توتنهام-فى-مباراة-برايتون/7671965"
         },
         {
-          "titulo": "موعد عودة محمد صلاح لتدريبات طرابزون سبور قبل السوبر التركى",
+          "titulo": "الأهلى يصل استاد السلام استعدادًا لمواجهة الاتحاد فى الدورى.. فيديو",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/27/موعد-عودة-محمد-صلاح-لتدريبات-طرابزون-سبور-قبل-السوبر-التركى/7670891"
+          "enlace": "https://www.youm7.com/story/2026/12/28/الأهلى-يصل-استاد-السلام-استعدادًا-لمواجهة-الاتحاد-فى-الدورى-فيديو/7672072"
         },
         {
-          "titulo": "15 دقيقة.. بيراميدز يتقدم والزمالك يبحث عن التعادل",
+          "titulo": "جنات باكية: أقسم بالله محمد منير عمره ما سألنى عن فيديو أصالة",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/27/15-دقيقة-بيراميدز-يتقدم-والزمالك-يبحث-عن-التعادل/7670851"
+          "enlace": "https://www.youm7.com/story/2026/12/28/جنات-باكية-أقسم-بالله-محمد-منير-عمره-ما-سألنى-عن/7672055"
         },
         {
-          "titulo": "لا يزال نادي طرابزون سبور التركي يحصد ثمار تعاقده التاريخي مع محمد صلاح قائد منتخب مصر خلال فترة الانتقالات الصيفية الماضية لمدة موسمين..",
+          "titulo": "حقق الأهلى فوزا كبيرا بثلاثية نظيفة ، على حساب الاتحاد السكندرى فى المباراة التى جرت اليوم الإثنين على استاد السلام، ضمن منافسات الجولة الثالثة عشرة من بطولة الدوري المصري الممتاز.",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/28/تأثير-محمد-صلاح-طرابزون-سبور-يتصدر-مشاهدات-الدوري-التركي-عبر/7670383"
+          "enlace": "https://www.youm7.com/story/2026/12/28/الأهلى-يضرب-الاتحاد-السكندرى-بثلاثية-نظيفة-فى-ليلة-تألق-زيزو/7672177"
         },
         {
-          "titulo": "يتمسك مسئولو نادي الزمالك بالتظلم الذي قرروا التقدم به إلى رابطة الأندية المصرية المحترفة، اعتراضًا على عقوبة إيقاف معتمد جمال ..",
+          "titulo": "أعلنت وزارة العمل، ضمن نشرة التوظيف لشهر ديسمبر 2026 (العدد 41)، عن توافر 3309 فرص عمل جديدة في قطاعات الأمن، والمطاعم والضيافة.",
           "entradilla": "",
-          "enlace": "https://www.youm7.com/story/2026/12/28/الزمالك-يتمسك-بتظلمه-ضد-إيقاف-معتمد-جمال-ويترقب-قرار-رابطة/7670228"
+          "enlace": "https://www.youm7.com/story/2026/12/28/براتب-يصل-لـ-20-ألف-جنيه-3309-فرص-عمل-جديدة/7671223"
         }
       ],
       "analisis": {
-        "resumen": "- **Internacional:** según Trump, el ejército estadounidense y el Comando Sur lanzaron un «ataque de precisión» contra Cuba.\n- **Fútbol:** partido entre Zamalek y Pyramids (Pyramids va por delante en uno de los titulares), seguido por el cuerpo técnico de la selección; Zamalek mantiene su reclamación contra la sanción a Moatamed Gamal.\n- **Mohamed Salah:** el Trabzonspor celebra su rendimiento como el «fichaje de la temporada», y se informa de su vuelta a los entrenamientos antes de la Supercopa turca.\n- **Tiempo:** previsiones invernales y aviso de frío intenso por la mañana y por la noche.\n- **Nacional:** el Ministerio de Abastecimiento asegura reservas de productos básicos para al menos 6 meses, y el gobernador de Alejandría estudia dar el nombre de «El King» a una estación de metro.",
+        "resumen": "- **Gala Globe Soccer 2026 en Dubái (el tema con más titulares):** 6 premios para figuras de la liga española; Cristiano Ronaldo recibe el galardón al «más grande», Mbappé el de mejor delantero del mundo y Lamine Yamal el de mejor jugador por voto del público.\n- **Al Ahly:** gana 3-0 al Al Ittihad de Alejandría en la jornada 13 de la liga egipcia y es premiado como «club histórico», por delante del Real Madrid y el Barcelona. Además, Marmoush vuelve a la convocatoria del Tottenham.\n- **Mohamed Mounir:** la familia del cantante agradece al presidente Abdel Fattah al Sisi, y Jannat asegura entre lágrimas que él nunca le preguntó por el vídeo de Asala.\n- **Administración local:** el Ministerio de Desarrollo Local zanja la polémica sobre las tasas de licencia de comercios y señala que las gobernaciones no pueden hacer interpretaciones propias.\n- **Empleo:** el Ministerio de Trabajo anuncia 3.309 vacantes, entre otros sectores en seguridad, restauración y hostelería.",
         "populismo": 12,
-        "motivo_populismo": "El tono es mayormente informativo, con algunos ganchos de clic o fórmulas enfáticas como «No se dejen engañar por la suavidad del día», «Mira cómo fueron los últimos minutos», «fichaje de la temporada» o «fichaje histórico», sin enfrentamiento entre pueblo y élites ni descalificaciones.",
-        "sesgo": "Predomina claramente el fútbol, con un tono celebratorio hacia Mohamed Salah, junto a noticias de servicio y un mensaje oficial tranquilizador sobre el abastecimiento presentado sin contraste en el titular. No se aprecia un sesgo político claro con solo estos titulares."
+        "motivo_populismo": "Predomina un tono informativo, con algo de carga emocional o exaltación en «جنات باكية: أقسم بالله» (Jannat llorando y jurando), «فخامة الرئيس», «تحسم الجدل» y «فوزا كبيرا», pero sin enfrentamiento entre pueblo y élites, alarmismo ni descalificaciones.",
+        "sesgo": "La selección favorece el fútbol y el entretenimiento, con especial protagonismo del Al Ahly, y no incluye conflictos ni críticas a las autoridades. Las noticias oficiales se presentan de forma favorable o sin contraste, con un tratamiento deferente hacia el presidente («فخامة الرئيس»)."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://akhbarelyom.com",
       "noticias": [
         {
-          "titulo": "ترامب: ضربة أمريكية \"ناجحة بالكامل\" دمّرت منشأة عسكرية وحوض سفن بميناء هافانا",
+          "titulo": "زيزو يحصد جائزة أفضل لاعب في مباراة الأهلي والاتحاد السكندري",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929768/1/ترامب-ضربة-أمريكية-ناجحة-بالكامل-دمّرت-م"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4930173/1/زيزو-يحصد-جائزة-أفضل-لاعب-في-مباراة-الأه"
         },
         {
-          "titulo": "الصحة: زيادة الإصابات التنفسية شتاءً أمر طبيعي نتيجة نشاط فيروسات موسمية ومعتادة",
+          "titulo": "مواصلا مطاردة بيراميدز.. الأهلي يستعيد الانتصارات بثلاثية أمام الاتحاد في الدوري",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929767/1/الصحة-زيادة-الإصابات-التنفسية-شتاءً-أمر-"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4930168/1/مواصلا-مطاردة-بيراميدز-الأهلي-يستعيد-الا"
         },
         {
-          "titulo": "تراجع الذهب عالمياً 25 دولاراً للأوقية.. وعيار 21 يسجل محلياً 5630 جنيهاً",
+          "titulo": "هادي رياض يسجل الهدف الثالث للأهلي أمام الاتحاد السكندري",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929758/1/تراجع-الذهب-عالمياً-25-دولاراً-للأوقية-و"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4930162/1/هادي-رياض-يسجل-الهدف-الثالث-للأهلي-أمام-"
         },
         {
-          "titulo": "سلسلة انفجارات وحريق مبنى يضم ورشة صناعية في الضاحية الجنوبية لبيروت",
+          "titulo": "زيزو يضيف الهدف الثاني للأهلي أمام الاتحاد السكندري",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929739/1/سلسلة-انفجارات-وحريق-مبنى-يضم-ورشة-صناعي"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4930139/1/زيزو-يضيف-الهدف-الثاني-للأهلي-أمام-الاتح"
         },
         {
-          "titulo": "اليوم.. امتحان اللغة العربية للصفوف الثالث والرابع والخامس الابتدائي بالأزهر",
+          "titulo": "وزير الصحة: لا داعي لقلق المواطنين من «متحور كورونا الجديد»",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929757/1/اليوم-امتحان-اللغة-العربية-للصفوف-الثالث"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4930130/1/وزير-الصحة-لا-داعي-لقلق-المواطنين-من-متح"
         },
         {
-          "titulo": "الحصار البحري الأمريكي يخنق الاقتصاد الإيراني.. كيف تناور طهران عبر المسارات البديلة؟",
+          "titulo": "حقيقة زيادة المعاشات 2180 جنيهًا في يناير 2027.. هل يحصل عليها جميع المتقاعدين؟",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929751/1/الحصار-البحري-الأمريكي-يخنق-الاقتصاد-الإ"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4929864/1/حقيقة-زيادة-المعاشات-2180-جنيهًا-في-يناي"
         },
         {
-          "titulo": "إيران في نهاية 2026.. كيف غيرت الحرب موازين القوة داخلها وأعادت تشكيل أوراقها الإقليمية؟",
+          "titulo": "رسالة فانس إلى إيران.. مفاوضات مباشرة دون رفع الحصار",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929750/1/إيران-في-نهاية-2026-كيف-غيرت-الحرب-موازي"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4929838/1/رسالة-فانس-إلى-إيران-مفاوضات-مباشرة-دون-"
         },
         {
-          "titulo": "حصاد الرياضة 2026.. مصر الرابعة بدورة الألعاب الأولمبية وتكسر رقم تاريخي بـ «المتوسط»",
+          "titulo": "«نقوش تقاوم النسيان».. أسرار صناعة الأختام النحاسية في الإسماعيلية",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929549/1/حصاد-الرياضة-2026-مصر-الرابعة-بدورة-الأل"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4929818/1/-نقوش-تقاوم-النسيان--أسرار-صناعة-الأختام"
         },
         {
-          "titulo": "رسميا.. رفع الحد الأدنى لأجور القطاع الخاص إلى 8500 جنيه اعتبارا من يناير 2027",
+          "titulo": "جولدمان ساكس وفيتش يتوقعان تراجع التضخم في مصر إلى 11.1% و11.5% خلال 2027",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929514/1/رسميا-رفع-الحد-الأدنى-لأجور-القطاع-الخاص"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4929817/1/جولدمان-ساكس-وفيتش-يتوقعان-تراجع-التضخم-"
         },
         {
-          "titulo": "موعد مباريات يوم الاثنين 28 ديسمبر 2026 | إنفوجراف",
+          "titulo": "«البحوث الإسلاميَّة» يبرز الدلالات اللُّغويَّة لآيات الإسراء والمعراج ويفنِّد تأويلات الحداثيين",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929720/1/موعد-مباريات-يوم-الاثنين-28-ديسمبر-2026-"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4930129/1/-البحوث-الإسلاميَّة-يبرز-الدلالات-اللُّغ"
         },
         {
-          "titulo": "ننشر الصورة الأولى لضحية نجل زوجها في الخانكة.. خلافات عائلية وراء الواقعة",
+          "titulo": "حصاد منتخب مصر للناشئين في 2026| برونزية أفريقيا.. بطل الخليج.. وتمثيل مشرف بالمونديال",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/newdetails/4929759/1/ننشر-الصورة-الأولى-لضحية-نجل-زوجها-في-ال"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4930181/1/حصاد-منتخب-مصر-للناشئين-في-2026-برونزية-"
         },
         {
-          "titulo": "شاهد| بث مباشر عزاء محمد منير ومحافظ أسوان وأسرة الراحل يستقبلون المعزين",
+          "titulo": "حبس سائق قطار الإسكندرية – دمياط 4 أيام في حادث تصادم قطاري الدقهلية",
           "entradilla": "",
-          "enlace": "https://akhbarelyom.com/news/VideoDisplay/4928655/1/شاهد-بث-مباشر-عزاء-محمد-منير-ومحافظ-أسوا"
+          "enlace": "https://akhbarelyom.com/news/newdetails/4930159/1/حبس-سائق-قطار-الإسكندرية-–-دمياط-4-أيام-"
         }
       ],
       "analisis": {
-        "resumen": "- **Conflictos internacionales:** según un titular, Trump afirma que un ataque estadounidense \"completamente exitoso\" destruyó una instalación militar y un astillero en el puerto de La Habana. Además, se informa de explosiones e incendio en un edificio con un taller industrial en el sur de Beirut.\n- **Irán:** el bloqueo naval estadounidense \"asfixia\" su economía y se analiza cómo la guerra ha cambiado su equilibrio interno y sus bazas regionales.\n- **Economía:** el salario mínimo del sector privado sube oficialmente a 8500 libras desde enero de 2027; el oro cae 25 dólares por onza y el de 21 quilates marca 5630 libras.\n- **Sociedad y servicios:** Sanidad considera normal el aumento invernal de infecciones respiratorias; examen de árabe en primaria de Al-Azhar; primera imagen de una víctima del hijo de su marido en Al Janka; y directo del velatorio de Mohamed Mounir.\n- **Deporte:** balance de 2026, con Egipto cuarto en una competición que el titular llama \"olímpica\" y relaciona con \"el Mediterráneo\", y calendario de partidos del día.",
+        "resumen": "- **Fútbol:** el Al Ahly vence por tres goles al Al Ittihad de Alejandría en la liga y sigue persiguiendo a Pyramids; Zizo, autor del segundo gol, es elegido mejor jugador y Hady Riad marca el tercero. También hay un balance de 2026 de la selección juvenil.\n- **Salud y sociedad:** el ministro de Sanidad afirma que la nueva variante del coronavirus no debe preocupar; el conductor de un tren queda detenido 4 días por un choque de trenes en Dakahlia.\n- **Economía:** Goldman Sachs y Fitch prevén que la inflación baje al 11,1% y 11,5% en 2027; se plantea si es cierta una subida de las pensiones de 2.180 libras en enero de 2027 y si la recibirían todos los jubilados.\n- **Internacional:** mensaje de Vance a Irán sobre negociaciones directas sin levantar el bloqueo.\n- **Cultura y religión:** la fabricación de sellos de cobre en Ismailia y un texto del organismo de Investigaciones Islámicas sobre las aleyas del Viaje Nocturno y la Ascensión, que rebate interpretaciones «modernistas».",
         "populismo": 12,
-        "motivo_populismo": "El tono es mayormente informativo, sin apelaciones al pueblo contra élites ni descalificaciones, y solo hay toques llamativos como \"asfixia la economía iraní\", \"rompe una cifra histórica\", \"publicamos la primera imagen de la víctima\" y el directo del velatorio.",
-        "sesgo": "No se aprecia un sesgo político claro: la selección mezcla actualidad internacional, economía, servicios, sucesos y deporte, con cierto enfoque nacional favorable en el logro deportivo y algo de gancho en sucesos y el velatorio. La cita \"completamente exitoso\" se atribuye a Trump entre comillas, sin que el titular la asuma como propia."
+        "motivo_populismo": "Predomina un tono informativo, con rasgos leves como el gancho interrogativo sobre las pensiones («حقيقة زيادة المعاشات... هل يحصل عليها جميع المتقاعدين؟»), expresiones algo emotivas («تقاوم النسيان», «تمثيل مشرف») y la refutación de los «modernistas», sin apelaciones al pueblo contra las élites ni alarmismo.",
+        "sesgo": "No se aprecia un sesgo político claro, aunque la selección da mucho peso al Al Ahly (cuatro titulares sobre su partido, redactados desde su perspectiva) y recoge en tono tranquilizador o favorable la voz oficial sobre salud y las previsiones de menor inflación. Con solo titulares, no puede valorarse el tratamiento completo de cada noticia."
       }
     },
     {
@@ -258,77 +258,92 @@
       "web": "https://www.shorouknews.com",
       "noticias": [
         {
-          "titulo": "ترامب يعلن شن ضربة دقيقة ضد كوبا: دمرنا منشأة عسكرية في ميناء هافانا",
+          "titulo": "الأرصاد: عدم استقرار بالأحوال الجوية وفرص لسقوط أمطار رعدية",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=b0ff55e4-56e5-4619-8c41-80ee69b191f9"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=37c1953e-0c34-4483-b18a-0b3e3c2d7a6f"
         },
         {
-          "titulo": "وزير الخارجية الألماني يدافع عن صادرات الأسلحة الألمانية إلى إسرائيل",
+          "titulo": "مناصرو حزب الله اللبناني يقطعون طرقا حيوية في بيروت والبقاع",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=649d12ce-e2de-4244-9f9e-6086886736a8"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=7f97be39-1741-41c1-9040-b133fa9ae7f3"
         },
         {
-          "titulo": "بالتزامن مع نوة عيد الميلاد.. أمطار غزيرة تضرب مناطق متفرقة بالإسكندرية",
+          "titulo": "وزير الصحة: لا مؤشرات تدعو للقلق بشأن متحورات فيروس كورونا.. ومعندناش حاجة نخبيها",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=2e1e0470-c725-48bd-bb91-6fd4c1ccda16"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=a39a1f83-f622-497f-8c28-1bae4e40c3f8"
         },
         {
-          "titulo": "مصر للطيران تعتذر عن تأخر بعض الرحلات: بسبب كثافة الحركة الجوية وارتفاع معدلات التشغيل في موسم الأعياد",
+          "titulo": "تامر أمين: الزمالك تعرض لظلم بين أمام بيراميدز وهدف عدي الدباغ صحيح 100%",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=80bf6eff-e4c8-42d7-969b-ad7ed21f1beb"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=ec1d5dbe-e9b1-4e15-a68f-a69160232f50"
         },
         {
-          "titulo": "الخارجية الروسية: مسئولية تعثر المفاوضات النووية لا تقع على عاتق إيران",
+          "titulo": "فيدل كاسترو.. الرجل الذي تحدى الولايات المتحدة لنصف قرن وصنع تاريخ كوبا الاشتراكية",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=5dfbdcec-894d-478d-8250-879b646a1b6e"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=99a69eb0-488d-4afa-ad24-e62da86d9522"
         },
         {
-          "titulo": "هل تعود رئيسة وزراء بنجلاديش المخلوعة الشيخة حسينة من المنفى؟",
+          "titulo": "التضامن الاجتماعي تشارك في احتفالية اليوم العربي لمنظمات المجتمع المدني بجامعة الدول العربية",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=81178c06-c556-43a9-a354-929509865e6e"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=c3675eb8-62ad-4ce7-b5cb-8b357f36e3f7"
         },
         {
-          "titulo": "وزيرة التنمية المحلية والبيئة تتابع جهود تطوير منظومة إدارة المخلفات بالشرقية",
+          "titulo": "بيع أذون خزانة بقيمة 791.6 مليون دولار لأجل عام",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=8e632df5-7499-43ce-802e-05728385ea47"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=61557766-2694-43e0-919a-4b3853132b22"
         },
         {
-          "titulo": "الصحة تنظم تدريبًا للتعامل الإكلينيكي والدعم النفسي لمصابي الحروق بالتعاون مع منظمة الهجرة الدولية",
+          "titulo": "الخارجية عن زيارة وفد مصري لسوريا: نهدف لتبادل المنفعة والتأسيس لعلاقة مربحة للطرفين",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=f834a03a-b988-43f1-b373-98daaa658fbc"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=deefe947-6cb2-4e3b-b0fa-2c06312bd9ae"
         },
         {
-          "titulo": "الأوقاف تنفذ خطة شاملة للحوكمة والرقابة وتطوير مستشفى الدعاة خلال 2026",
+          "titulo": "«أوقفوا الحروب» رونالدو يوجه رسالة لقادة العالم في حفل جلوب سوكر دبي",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=142c97a7-2c04-4d0d-80bf-e0dd7eb3c32f"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=113039f2-437e-4453-be7f-cea0f6b23824"
         },
         {
-          "titulo": "الدفاع الروسية: استهداف بنية تحتية للنقل والطاقة والموانئ في أوكرانيا",
+          "titulo": "كوبا تنفي إجراء محادثات مع أمريكا وتطلب تحركا من الأمم المتحدة",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=21dbde50-496e-4201-981d-6d3a266f2a61"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=6f060d8e-906b-4331-8987-8cb88e137272"
         },
         {
-          "titulo": "وزير التعليم الياباني يقدم استقالة في ظل فضيحة تتعلق بجمع التبرعات",
+          "titulo": "الأهلي يفوز بجائزة أفضل ناد تاريخي بحفل جوائز جلوب سوكر",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=aff2107d-e187-4efc-842e-93dc1fcb12e5"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=c05ad1bd-9f19-4c59-9f80-f072a88d41fd"
         },
         {
-          "titulo": "النفط ينخفض مع انحسار التوتر في الشرق الأوسط",
+          "titulo": "مروة عبد المنعم عن إصابتها بالسرطان: تجاهلت الألم واعتمدت على المسكنات وده أكبر غلط في حياتي",
           "entradilla": "",
-          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=56c8f9c7-d90e-49cf-9f82-dcae84c33ecd"
+          "enlace": "https://www.shorouknews.com/news/view.aspx?cdate=28122026&id=d2d1ef71-6625-41dd-9666-94c824a93627"
         }
       ],
       "analisis": {
-        "resumen": "- **Internacional:** Trump anuncia un «ataque de precisión» contra Cuba y afirma haber destruido una instalación militar en el puerto de La Habana.\n- **Rusia y conflictos:** Defensa rusa informa de ataques a infraestructura de transporte, energía y puertos en Ucrania. Exteriores ruso sostiene que Irán no es responsable del estancamiento de las negociaciones nucleares, y el ministro alemán de Exteriores defiende la venta de armas a Israel.\n- **Egipto:** Fuertes lluvias en Alejandría coinciden con el temporal de Navidad, y EgyptAir se disculpa por retrasos debidos al intenso tráfico de las fiestas.\n- **Gestión pública:** Noticias sobre la gestión de residuos en Sharqia, formación para atender a pacientes con quemaduras y un plan de gobernanza y mejora del hospital Al Doaa durante 2026.\n- **Otros:** Dimisión del ministro de Educación japonés por un escándalo de recaudación de fondos, interrogantes sobre el regreso de Sheikh Hasina y caída del petróleo al reducirse la tensión en Oriente Medio.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es casi siempre informativo y atribuye las afirmaciones a sus fuentes; solo destacan expresiones de impacto como «دمرنا منشأة عسكرية» (cita atribuida a Trump) o «أمطار غزيرة تضرب», sin apelaciones al pueblo contra las élites ni descalificaciones.",
-        "sesgo": "No se aprecia un sesgo marcado en la redacción. En la selección, las noticias sobre organismos egipcios recogen sobre todo sus actividades, planes y explicaciones sin contraste crítico visible en los titulares, y las posturas oficiales rusas aparecen en dos de ellos sin réplica."
+        "resumen": "- **Actualidad y clima:** la meteorología prevé inestabilidad con posibles lluvias tormentosas, y el ministro de Sanidad asegura que no hay motivos de preocupación por las variantes del coronavirus.\n- **Región y diplomacia:** seguidores de Hezbolá cortan vías importantes en Beirut y la Becá, y Exteriores explica que la visita de una delegación egipcia a Siria busca una relación beneficiosa para ambas partes.\n- **Cuba:** un perfil de Fidel Castro, junto a la noticia de que Cuba niega conversaciones con Estados Unidos y pide actuar a la ONU.\n- **Deporte:** Al Ahly es premiado como mejor club histórico en los Globe Soccer, Ronaldo pide allí detener las guerras y Tamer Amin afirma que el Zamalek fue perjudicado ante Pyramids.\n- **Economía y sociedad:** venta de letras del Tesoro a un año por 791,6 millones de dólares, un acto árabe de la sociedad civil y el testimonio de Marwa Abdel Moneim sobre su cáncer.",
+        "populismo": 12,
+        "motivo_populismo": "Predomina un tono informativo y sobrio, con solo algunos rasgos emotivos o enfáticos, como «el hombre que desafió a Estados Unidos», «injusticia clara» y «100%» (en boca de un comentarista) o la confesión personal «el mayor error de mi vida», sin apelaciones al pueblo frente a las élites.",
+        "sesgo": "Se aprecia un enfoque favorable o poco crítico hacia las fuentes oficiales (mensajes tranquilizadores de Sanidad y justificación de Exteriores sin réplica) y un tono elogioso en el perfil de Fidel Castro. Con solo titulares, no se puede afirmar una línea editorial marcada."
       }
     },
     {
       "nombre": "Mada Masr",
       "web": "https://www.madamasr.com/ar/",
       "noticias": [
+        {
+          "titulo": "للعام الرابع.. غزة بلا «كريسماس»: كنائس مدمرة وعائلات مهجّرة",
+          "entradilla": "في نشرة فلسطين هذا الأسبوع: للعام الرابع على التوالي، يستقبل من تبقى من مسيحيي قطاع غزة عيد الميلاد، وسط تداعيات الحرب التي أودت بحياة أحبائهم وشرّدت عائلات وألحقت أضرارًا جسيمة بالكنائس والمرافق المسيحية، لتقتصر مظاهر الاحتفال على الصلوات وإضاءة بعض أشجار عيد الميلاد، في ظل ظروف معيشية قاسية، ونقص ",
+          "enlace": "https://www.madamasr.com/2026/12/28/news/u/%d9%84%d9%84%d8%b9%d8%a7%d9%85-%d8%a7%d9%84%d8%b1%d8%a7%d8%a8%d8%b9-%d8%ba%d8%b2%d8%a9-%d8%a8%d9%84%d8%a7-%d9%83%d8%b1%d9%8a%d8%b3%d9%85%d8%a7%d8%b3-%d9%83%d9%86%d8%a7%d8%a6%d8%b3/"
+        },
+        {
+          "titulo": "«باقون»: وعود «أمنية» بالاستجابة لمطالب أهالي «الوراق».. وعرض مخطط تطوير الكتلة السكنية عليهم",
+          "entradilla": "قالت حركة «باقون في جزيرة الوراق» إن الدولة تعمل حاليًا على إعداد مخطط لتطوير الكتلة السكنية في الجزيرة، موضحة أن إعداد المخطط أُسند إلى مكتب استشاري، على أن يُطرح على الأهالي لمناقشته فور الانتهاء منه، حسبما نقلت عن القيادات الأمنية التي تدير ملف الجزيرة، والتي اجتمع معها ممثلو الحركة السبت الماضي.",
+          "enlace": "https://www.madamasr.com/2026/12/28/news/u/%d8%a8%d8%a7%d9%82%d9%88%d9%86-%d9%88%d8%b9%d9%88%d8%af-%d8%a3%d9%85%d9%86%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%ac%d8%a7%d8%a8%d8%a9-%d9%84%d9%85%d8%b7%d8%a7/"
+        },
+        {
+          "titulo": "اللي يعوزه «مستقبل مصر» يحرَم ع «السوق»",
+          "entradilla": "السيسي يصدر قانونًا بتخصيص دعم نقدي لإنشاء مجمع الأجهزة التعويضية The post اللي يعوزه «مستقبل مصر» يحرَم ع «السوق» first appeared on Mada Masr .",
+          "enlace": "https://www.madamasr.com/2026/12/28/news/u/%d8%a7%d9%84%d9%84%d9%8a-%d9%8a%d8%b9%d9%88%d8%b2%d9%87-%d9%85%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d9%85%d8%b5%d8%b1-%d9%8a%d8%ad%d8%b1%d9%8e%d9%85-%d8%b9-%d8%a7%d9%84%d8%b3%d9%88%d9%82/"
+        },
         {
           "titulo": "«متصدقش».. تأجيل لـ25 يناير",
           "entradilla": "الاستئناف تقبل طلب رد قاضي إعادة محاكمة لينا عطا الله The post «متصدقش».. تأجيل لـ25 يناير first appeared on Mada Masr .",
@@ -363,28 +378,13 @@
           "titulo": "تحوُّل اقتصادي لتحسين معيشة المواطن.. و2 جنيه",
           "entradilla": "صدور أحدث بيانات الفقر، التي تعود لعام 2024، ضمن بحث الدخل والإنفاق الذي دفنته الحكومة لست سنوات The post تحوُّل اقتصادي لتحسين معيشة المواطن.. و2 جنيه first appeared on Mada Masr .",
           "enlace": "https://www.madamasr.com/2026/12/23/news/u/%d8%aa%d8%ad%d9%88%d9%8f%d9%91%d9%84-%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af%d9%8a-%d9%84%d8%aa%d8%ad%d8%b3%d9%8a%d9%86-%d9%85%d8%b9%d9%8a%d8%b4%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b7%d9%86-%d9%882/"
-        },
-        {
-          "titulo": "فقر أحدث.. فقر أكتر",
-          "entradilla": "«نقل ومواصلات النواب» توجه بزيادة مخصصات تطوير الطرق The post فقر أحدث.. فقر أكتر first appeared on Mada Masr .",
-          "enlace": "https://www.madamasr.com/2026/12/22/news/u/%d9%81%d9%82%d8%b1-%d8%a3%d8%ad%d8%af%d8%ab-%d9%81%d9%82%d8%b1-%d8%a3%d9%83%d8%aa%d8%b1/"
-        },
-        {
-          "titulo": "ما وراء انتخابات جنوب السودان المؤجلة؟",
-          "entradilla": "كان من شأن الانتخابات أن تطوي مرحلة انتقالية طال أمدها The post ما وراء انتخابات جنوب السودان المؤجلة؟ first appeared on Mada Masr .",
-          "enlace": "https://www.madamasr.com/2026/12/22/feature/%d8%b3%d9%8a%d8%a7%d8%b3%d8%a9/%d9%85%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a7%d9%84%d9%85%d8%a4%d8%ac%d9%84%d8%a9/"
-        },
-        {
-          "titulo": "النازحون تحت الحصار: مياه ساخنة للبيع.. ولا أنسولين لمرضى السكري",
-          "entradilla": "مع اشتداد البرد في قطاع غزة، لم يعد الحصول على المياه الساخنة أو تدفئة الأطفال من الاحتياجات اليومية البسيطة، بل بات عبئًا إضافيًا على النازحين الذين يواجهون نقصًا حادًا في الغاز وارتفاعًا في أسعار الحطب، وسط تراجع قدرتهم على توفير أبسط مقومات الحياة. وبينما تحولت المياه الساخنة إلى سلعة تُباع بالدل",
-          "enlace": "https://www.madamasr.com/2026/12/21/news/u/%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%88%d9%86-%d8%aa%d8%ad%d8%aa-%d8%a7%d9%84%d8%ad%d8%b5%d8%a7%d8%b1-%d9%85%d9%8a%d8%a7%d9%87-%d8%b3%d8%a7%d8%ae%d9%86%d8%a9-%d9%84%d9%84%d8%a8%d9%8a%d8%b9/"
         }
       ],
       "analisis": {
-        "resumen": "- **Libertad de prensa:** el tribunal de apelación acepta recusar al juez Mohamed Mubarak en el nuevo juicio a Lina Attalah, jefa de redacción de Mada Masr, por «gestionar un sitio web sin licencia». Un titular menciona un aplazamiento al 25 de enero.\n- **Economía y pobreza:** se publican datos de pobreza de 2024, de una encuesta que según el texto el gobierno «enterró» durante seis años. El Ministerio de Suministro confirma que no cambian el peso ni el precio del pan subvencionado, y una comisión parlamentaria pide más fondos para carreteras.\n- **Sudán y Sudán del Sur:** las Fuerzas de Apoyo Rápido lanzan una ofensiva terrestre en Gedaref desde territorio etíope y, según el titular, toman minas de oro en el Nilo Azul. También se analiza el aplazamiento de las elecciones en Sudán del Sur.\n- **Gaza:** los desplazados afrontan frío, escasez de gas, leña cara, venta de agua caliente y falta de insulina para diabéticos.\n- **Cultura y ocio:** una columna sobre el cantante Mounir y la libertad, y una guía para el fin de semana.",
+        "resumen": "- **Gaza:** por cuarto año, los cristianos que quedan afrontan la Navidad entre iglesias dañadas, desplazamiento y penurias, con celebraciones reducidas a rezos y algunos árboles.\n- **Justicia y prensa:** el tribunal de apelación acepta recusar al juez que repetía el juicio a Lina Attalah, jefa de redacción de Mada Masr, por haberla condenado antes por el mismo cargo; el caso se aplaza al 25 de enero.\n- **Sudán:** las Fuerzas de Apoyo Rápido lanzan una ofensiva terrestre sobre Gedaref desde territorio etíope y toman minas de oro en Nilo Azul; hay divisiones políticas y Kabbashi reitera condiciones para acabar la guerra.\n- **Economía y sociedad:** el Ministerio de Abastecimiento asegura que no cambian el precio ni el peso del pan subvencionado; se publican datos de pobreza de 2024, y Sisi emite una ley de apoyo en efectivo para un complejo de prótesis.\n- **Isla de Warraq y cultura:** el movimiento vecinal informa de promesas de las autoridades de seguridad sobre un plan urbanístico que se consultará a los residentes; completan la portada piezas de ocio y lectura.",
         "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo, pero hay titulares irónicos («¡Ciudadano, tú eres la prioridad en esta etapa!», «Transformación económica para mejorar la vida del ciudadano... y 2 libras», «Pobreza más reciente... más pobreza») y la expresión cargada de que el gobierno «enterró» la encuesta, que sugieren un contraste entre el discurso oficial y la realidad de la gente.",
-        "sesgo": "Se aprecia un enfoque crítico con el gobierno, sobre todo en la forma irónica de tratar la economía y la pobreza, además de atención a la libertad de prensa y a las crisis humanitarias y regionales. El caso judicial destacado afecta a la jefa de redacción del propio medio (Mada Masr, según los textos), por lo que este es parte interesada."
+        "motivo_populismo": "Predomina la información con datos y fuentes, pero hay titulares irónicos o coloquiales con carga crítica, como «أيها المواطن.. أنت الأولوية في هذه المرحلة!», «اللي يعوزه «مستقبل مصر» يحرَم ع «السوق»» o la alusión a una investigación que el Gobierno «enterró» seis años, sin llegar al alarmismo ni a una apelación sistemática al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque crítico hacia el Gobierno egipcio, visible en la ironía sobre sus mensajes económicos y en expresiones como «دفنته الحكومة», además de atención a derechos, vecinos afectados y libertad de prensa. El caso judicial de Lina Attalah afecta a la propia redacción de Mada Masr, por lo que el medio es parte interesada en esa noticia."
       }
     }
   ]
