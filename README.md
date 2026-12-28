@@ -86,4 +86,4 @@ En el repositorio → pestaña **Actions** → **Actualizar portadas** → **Run
 - **Cambiar los prompts** que recibe Claude. Los originales están en `config/prompts_originales.json`; los cambios se guardan en `config/prompts.json` y `prompts.py` los junta. Si un prompt cambiado no es válido, se usa el original.
 - **Lanzar una actualización** de todos los países o de uno solo.
 
-La atiende `web/worker/index.js` (un Worker de Cloudflare). Necesita dos Secrets en GitHub: `CLAVE_CONFIGURACION` (la clave para entrar) y `GITHUB_TOKEN_CONFIG` (un token de GitHub con permiso de lectura y escritura en *Contents* y *Actions* de este repositorio).
+La atiende `web/worker/index.js` (un Worker de Cloudflare). Necesita dos Secrets en GitHub: `CLAVE_CONFIGURACION` (la clave para entrar) y `RELOJ_TOKEN` (un token de GitHub con permiso de lectura y escritura en *Contents* y *Actions* de este repositorio).

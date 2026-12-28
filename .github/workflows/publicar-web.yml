@@ -23,7 +23,7 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       # Los dos secretos de la página de configuración (web/worker/index.js).
       CLAVE_CONFIGURACION: ${{ secrets.CLAVE_CONFIGURACION }}
-      GITHUB_TOKEN_CONFIG: ${{ secrets.GITHUB_TOKEN_CONFIG }}
+      RELOJ_TOKEN: ${{ secrets.RELOJ_TOKEN }}
     steps:
       # ref: main → se usa siempre lo último, con los datos recién guardados.
       - uses: actions/checkout@v4
@@ -62,14 +62,14 @@ jobs:
 
       # Copia a Cloudflare los secretos de la página de configuración.
       - name: Guardar en Cloudflare las claves de la página de configuración
-        if: env.CLOUDFLARE_API_TOKEN != '' && (env.CLAVE_CONFIGURACION != '' || env.GITHUB_TOKEN_CONFIG != '')
+        if: env.CLOUDFLARE_API_TOKEN != '' && (env.CLAVE_CONFIGURACION != '' || env.RELOJ_TOKEN != '')
         working-directory: web
         run: |
           python - <<'FIN'
           import json, os
           # Solo se copian los que estén puestos.
           claves = {nombre: os.environ[nombre].strip()
-                    for nombre in ("CLAVE_CONFIGURACION", "GITHUB_TOKEN_CONFIG") if os.environ.get(nombre, "").strip()}
+                    for nombre in ("CLAVE_CONFIGURACION", "RELOJ_TOKEN") if os.environ.get(nombre, "").strip()}
           json.dump(claves, open("claves.json", "w"))
           FIN
           npx --yes wrangler@4 secret bulk claves.json

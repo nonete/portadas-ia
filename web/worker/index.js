@@ -13,7 +13,7 @@
   Usa dos secretos, que se guardan en GitHub y publicar-web.yml copia a
   Cloudflare:
     CLAVE_CONFIGURACION   → la clave para entrar (solo si PEDIR_CLAVE es "si")
-    GITHUB_TOKEN_CONFIG   → un token de GitHub para guardar los prompts y
+    RELOJ_TOKEN           → un token de GitHub para guardar los prompts y
                             lanzar la actualización. Sin él la página se ve,
                             pero no puede guardar ni actualizar. También lo usa
                             el reloj que lanza las lecturas a su hora.
@@ -47,8 +47,8 @@ export default {
   // Si en algún país son las 8 o las 14, lanza "Actualizar portadas"; también una
   // hora después, por si la primera falló. El workflow decide qué países faltan.
   async scheduled(evento, env) {
-    if (!env.GITHUB_TOKEN_CONFIG) {
-      console.log("Falta el secreto GITHUB_TOKEN_CONFIG: no se lanza nada.");
+    if (!env.RELOJ_TOKEN) {
+      console.log("Falta el secreto RELOJ_TOKEN: no se lanza nada.");
       return;
     }
     const toca = ZONAS.some((zona) => {
@@ -108,12 +108,12 @@ async function atender(request, env, url, ruta) {
     return new Response(PAGINA, { headers: { ...PRIVADO, "Content-Type": "text/html; charset=utf-8" } });
   }
   // Sin el token de GitHub la página se puede ver, pero no guardar ni actualizar.
-  if (!env.GITHUB_TOKEN_CONFIG) {
+  if (!env.RELOJ_TOKEN) {
     if (ruta === "/api/config" && request.method === "GET") {
       return json({ prompts: ORIGINALES, cambiados: {}, sha: null, sinToken: true, sinClave: !pedirClave });
     }
     if (ruta === "/api/estado" && request.method === "GET") return json({ ultima: null, sinToken: true });
-    return json({ error: "Falta el secreto GITHUB_TOKEN_CONFIG: sin él no se puede guardar ni actualizar." }, 503);
+    return json({ error: "Falta el secreto RELOJ_TOKEN: sin él no se puede guardar ni actualizar." }, 503);
   }
 
   if (ruta === "/api/config" && request.method === "GET") return leerConfig(env, pedirClave);
@@ -163,7 +163,7 @@ function github(env, camino, opciones = {}) {
   return fetch(`${base}/repos/${env.REPO}${camino}`, {
     ...opciones,
     headers: {
-      Authorization: `Bearer ${env.GITHUB_TOKEN_CONFIG.trim()}`,
+      Authorization: `Bearer ${env.RELOJ_TOKEN.trim()}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
       "User-Agent": "portadas-ia-configuracion",
