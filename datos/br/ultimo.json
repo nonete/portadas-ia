@@ -1,39 +1,39 @@
 {
   "pais": "Brasil",
   "fecha": "2026-12-29",
-  "turno": 8,
-  "generado": "29/12/2026 12:16",
+  "turno": 14,
+  "generado": "29/12/2026 20:10",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "El asunto más repetido es el ataque de Estados Unidos a Cuba y sus reacciones (ONU, Unión Europea, Brasil, mercados), presente en los cinco periódicos. También se repiten el Réveillon y el cambio de año, las series y los famosos, y el fútbol u otros deportes, aunque con menor coincidencia. Solo O Globo destaca la acusación contra Republicanos de São Paulo por presunto fraude en la cuota de género, con petición de casación de seis diputados federales.",
-    "crispacion": 42,
-    "motivo_crispacion": "La tensión procede sobre todo del ataque estadounidense a Cuba: Lula lo repudia y reclama actuación de la ONU, mientras Gazeta do Povo recoge voces que lo ven como esperanza contra el régimen. En el plano interno pesan la acusación contra Republicanos, el hallazgo de la PF sobre un exconsultor del TCE de Mato Grosso, el debate ético en el STF y alguna columna crítica con votantes de Lula. Abundante contenido de ocio, famosos, deportes y fin de año compensa el clima."
+    "temas": "El asunto dominante es el ataque militar de Estados Unidos contra Cuba: debate en la ONU, postura de Brasil, solidaridad y ayuda, repercusión y denuncias de represión en la isla. También se repiten el nuevo gobierno de Lula (presidencia del Banco do Brasil y ministerios), el calor y las celebraciones de fin de año. Solo Gazeta do Povo destaca la espionaje de China y Rusia contra EE. UU. desde Cuba.",
+    "crispacion": 62,
+    "motivo_crispacion": "La tensión se concentra en el ataque estadounidense a Cuba: Brasil lo califica de agresión y «ficción» su justificación, Rusia y China critican a Washington, y Cuba arremete contra Colombia. Dentro de Brasil hay lenguaje polarizador sobre la «dictadura» cubana y hostilidades entre izquierdistas y exiliados. La compensan el relevo en el Banco do Brasil y los nombramientos, tratados en general sin grandes choques, además de abundantes noticias de fiestas, ocio, consumo, deporte y servicios."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Ante el ataque de Estados Unidos contra Cuba no caben equidistancias. Washington habla de instalaciones de drones y de su seguridad; yo veo a la mayor potencia militar del planeta arrogándose el derecho de bombardear a un pueblo que decidió que su país no fuera una finca del capital extranjero. Brasil, México y Canadá defienden la autodeterminación; la Unión Europea pide contención sin condenar al agresor. Esa prudencia tiene dueño. A la clase trabajadora le toca exigir el fin de las agresiones y del embargo.\n\nY la soberanía también se juega en casa. Se nos dice que, con escaso margen fiscal, la inversión en infraestructura debe descansar en el capital privado. Pero el capital no invierte por caridad: cobra peajes, tarifas y garantías. Si el riesgo lo asume el pueblo, que la propiedad y los beneficios sean también del pueblo."
+      "texto": "Hoy la noticia es Cuba. Estados Unidos bombardea instalaciones en el puerto de La Habana, después de sanciones y bloqueo, y pretende que aceptemos sus razones. Brasil las ha llamado en la ONU \"una ficción\", y hace bien. El imperialismo es el brazo armado del gran capital: castiga a quien se atreve a disputarle la propiedad y el mando. Se puede discutir mucho sobre Cuba, pero su futuro no se decide a bombazos desde Washington. La condena diplomática necesita combustible, alimentos y medicinas. Las brigadas de los movimientos sociales señalan el camino.\n\nY en Río, con calor extremo, la Light admite fallos en su preparación. Quienes viven en las favelas no pueden conformarse con disculpas. La electricidad es un derecho y debe estar en manos públicas, bajo control popular, planificada según las necesidades y no según la rentabilidad. Soberanía es eso, allí y aquí."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Estados Unidos bombardea Cuba y enseguida nos piden elegir bando. Me niego. Ningún pueblo se libera con misiles ajenos, decididos por un gobierno que invoca su propia seguridad. Tampoco voy a confundir a los cubanos con el régimen que los manda: su derecho a decidir libremente es frente a Washington y también frente a La Habana. Los gobiernos de Brasil, México y Canadá hablan de autodeterminación; tomémosles la palabra hasta el final, porque autodeterminarse es bastante más que tener bandera y gobernantes propios. ¿Y la ONU? Un Consejo de Seguridad donde unas pocas potencias tienen veto es la jerarquía con sala de reuniones.\n\nMientras los Estados miden fuerzas, médula de un donante de Santa Catarina viaja 9.000 kilómetros hasta un paciente en Escocia. Ahí está mi política: ayudar a un desconocido sin preguntar por su bandera. El apoyo mutuo cruza fronteras para cuidar, no para bombardear."
+      "texto": "Hoy los Estados hacen lo que mejor saben. El de Washington bombardea el puerto de La Habana con una justificación que Brasil llama «ficción». El de Cuba, según denuncian opositores, responde cercando y deteniendo disidentes. Quien me pida elegir entre ambos me pide olvidar a la gente: a los vecinos de Casablanca que aún no duermen y a quienes acaban presos por disentir. Yo me quedo con ellos. La ONU condena y los juristas firman cartas, pero el papel no alimenta ni cura. Las brigadas que preparan los movimientos sociales pueden hacerlo, siempre que la ayuda vaya de pueblo a pueblo, sin peaje oficial ni propaganda para ningún gobierno.\n\nEn Brasil, mientras tanto, se reparten ministerios y se calculan mayorías. Y en Copacabana habrá reconocimiento facial para que festejemos bien vigilados. Arriba administran; abajo, organicémonos."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Hoy me quedo con una cifra: según Folha, el capital privado ya aporta cerca del 80 % de la inversión, al parecer en infraestructura, y Lula quiere llevar la tasa de inversión al 21 % del PIB con escaso margen fiscal. La conclusión me parece evidente: si el dinero lo pone la iniciativa privada, el Gobierno debe ofrecerle reglas estables, contratos que se respeten, menos trabas e impuestos que no castiguen a quien arriesga. La inversión no se decreta.\n\nY mientras falta margen, la alcaldía de Macapá pagará 260.000 reales por un concierto de Año Nuevo, un 62,5 % más de lo que el mismo artista cobra en Arraial do Cabo por la Nochevieja. Las fechas difieren, sí, pero el contribuyente merece una explicación. Celebrar es estupendo; hacerlo con dinero ajeno exige mucha más sobriedad. Cada real público salió antes del bolsillo de alguien."
+      "texto": "Lo que más me inquieta hoy de Brasil es la facilidad con que el Estado se mete en todo. Las ayudas a los combustibles costarán 76.300 millones de reales en 2026, casi todo el ingreso extraordinario del petróleo. Ese dinero pudo aliviar deuda o impuestos de forma general; se usó para que el precio no dijera la verdad. Mientras, el titular anuncia que las letras LCI y LCA pagarán Impuesto sobre la Renta en 2027: al ahorrador, que hizo lo responsable, se le pasa la cuenta.\n\nY el presidente comunica que cambia la jefatura del Banco do Brasil. Un banco cuyo mando depende del Planalto siempre estará expuesto a la política. ¿La salida? Menos subsidios, reglas tributarias estables y bajas, y privatizar. Los ciudadanos saben decidir sobre su dinero bastante mejor de lo que Brasilia supone."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "No voy a llorar por la dictadura cubana. Pero quien cree en la soberanía no aplaude bombardeos con los ojos cerrados: Washington alega una amenaza de drones y debe demostrarla. La libertad de Cuba tienen que conquistarla los cubanos. Lo que no acepto son lecciones selectivas. Lula invoca la autodeterminación; que empiece por exigirla para un pueblo al que su propio régimen se la niega. Y ojo: toda crisis en el Caribe puede acabar en una ola migratoria, y cada país tiene derecho a decidir quién entra.\n\nEn casa, «O Estado» titula que el avance conservador en el Congreso «amenaza» la agenda de la diversidad. ¿Amenaza? Se llama voto. Cuando las urnas complacen a las élites, es democracia; cuando defienden la familia y la tradición, saltan las alarmas. Menos tutela editorial y más respeto al ciudadano."
+      "texto": "No lloraré por el régimen cubano, que, según denuncian los opositores, responde al ataque encarcelando disidentes. Pero un nacionalista no aplaude bombardeos a la ligera: la soberanía que exijo para Brasil no puede depender de la simpatía que me inspire cada gobierno. Que Washington demuestre sus razones; si China y Rusia espían desde la isla, es un asunto serio. Lo que no acepto es la indignación selectiva de una izquierda que se moviliza por La Habana y calla ante sus presos.\n\nY mientras miramos al Caribe, en casa se reparte el poder. Ministerios que pasan de un partido a otro, cambios en el Banco do Brasil y promesas de una mayoría más cómoda en el Congreso. ¿Cómoda para quién? El ciudadano que paga impuestos quiere fronteras protegidas, calles seguras y cuentas claras, no otro banquete de las élites."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Hoy me quedo con Cuba. No tengo ninguna simpatía por un régimen de partido único, y precisamente por eso me inquieta el ataque estadounidense. Washington alega una amenaza de drones: una acusación así debe probarse y discutirse ante la ONU antes de disparar. Si cada potencia decide sola cuándo bombardear a su vecino, ningún país pequeño está seguro. Tampoco me basta con invocar la autodeterminación y callar sobre las libertades que los cubanos no tienen. La salida digna exige contención, diplomacia y apertura política.\n\nEn casa, dos asuntos piden la misma paciencia institucional. El código de ética del Supremo es un paso útil si tiene reglas claras y se cumple. Y elevar la inversión al 21% del PIB requiere capital privado, que necesita previsibilidad, cuentas creíbles y un Estado que regule bien sin desatender a quienes más lo necesitan."
+      "texto": "Si algo me deja el día es preocupación por las reglas. El ataque estadounidense contra instalaciones militares en Cuba merece un rechazo claro, y Brasil hace bien en llevarlo a la ONU: la soberanía no depende de la simpatía que nos inspire un gobierno. Si una potencia decide sola cuándo bombardear, ningún país mediano está a salvo. Pero esa firmeza exige la misma claridad ante las denuncias de detenciones y cercos a opositores cubanos. Los derechos humanos no admiten turnos ideológicos. Brasil debería impulsar, con México y otros vecinos, una salida que contenga la escalada, lleve ayuda a la población y pida libertades.\n\nEn casa, el relevo en el Banco do Brasil y el nuevo gabinete piden algo menos vistoso: criterios técnicos, cuentas claras y mayorías construidas sobre un programa, no solo sobre el reparto de cargos. Gobernar con base amplia es legítimo; explicar para qué, imprescindible."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://www.folha.uol.com.br",
       "noticias": [
         {
-          "titulo": "Andrea Beltrão e Fabio Assunção voltam a interpretar casal em 'Enfim Sós', nova série da Netflix",
-          "entradilla": "Mais de dez anos depois do fim de \"Tapas e Beijos\" ( Globo ), Andrea Beltrão e Fabio Assunção voltam a viver um casal em uma nova comédia: \"Enfim Sós\", da Netflix . Leia mais (12/29/2026 - 08h00)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/andrea-beltrao-e-fabio-assuncao-voltam-a-interpretar-casal-em-enfim-sos-nova-serie-da-netflix.shtml"
+          "titulo": "Movimentos sociais de esquerda organizam envio de ajuda humanitária a Cuba",
+          "entradilla": "Após o ataque militar realizado pelos Estados Unidos contra instalações militares em Cuba nesta segunda-feira (28), brigadas de ajuda humanitária estão sendo organizadas para levar assistência a Havana. A iniciativa é semelhante a mobilização realizada em março , em meio às sanções e ao bloqueio de ",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/movimentos-sociais-de-esquerda-organizam-envio-de-ajuda-humanitaria-a-cuba.shtml"
         },
         {
-          "titulo": "Brasil pode ajudar a redefinir a economia global da conservação",
-          "entradilla": "Existe uma contradição na economia global que a diplomacia climática ainda precisa enfrentar: enquanto a exploração dos recursos naturais movimenta cadeias produtivas e atrai investimentos, manter florestas em pé continua sendo um desafio de financiamento. Leia mais (12/29/2026 - 08h00)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/papo-de-responsa/2026/12/brasil-pode-ajudar-a-redefinir-a-economia-global-da-conservacao.shtml"
+          "titulo": "A indústria do bem-estar não sabe lidar com gente",
+          "entradilla": "Eu havia compartilhado cerca de meia hora da última sombra que restava livre no hotel com aquela senhora elegante que devia ter perto dos 90 anos. Usava chapéu, uma saída de praia branca com estampa azul e óculos escuros marrons. Tinha sido deixada numa cadeira de praia por familiares que avaliaram ",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/assim-como-voce/2026/12/a-industria-do-bem-estar-nao-sabe-lidar-com-gente.shtml"
         },
         {
-          "titulo": "21% do PIB exige outra matriz de risco",
-          "entradilla": "Às vésperas do quarto mandato, o presidente Lula (PT) reafirma a ambição de elevar a taxa de investimento a 21% do PIB (Produto Interno Bruto), com a infraestrutura como peça central. Com escasso espaço fiscal, o desafio recai sobre o capital privado, que já responde por cerca de 80% dos investiment",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/joisa-dutra/2026/12/21-do-pib-exige-outra-matriz-de-risco.shtml"
+          "titulo": "Ncuti Gatwa, ator de 'Sex Education', visita barbearia em Salvador",
+          "entradilla": "O ator Ncuti Gatwa, conhecido pelo personagem Eric Effiong na série britânica \"Sex Education\" ( Netflix ), está no Brasil e aproveitou a passagem em Salvador para mudar o visual. Nesta segunda-feira (28), a barbearia de Leo Santos, localizada no bairro de Brotas e especializada em cabelos crespos e ",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/ncuti-gatwa-ator-de-sex-education-visita-barbearia-em-salvador.shtml"
         },
         {
-          "titulo": "Assassino de Arthur em 'Quem Ama Cuida' causa nova divergência entre Walcyr e Claudia Souto",
-          "entradilla": "Walcyr Carrasco e a equipe de roteiro liderada por Claudia Souto voltaram a divergir nos bastidores de \" Quem Ama Cuida \". Desta vez, o impasse envolve a identidade do assassino de Arthur Brandão ( Antonio Fagundes ). Leia mais (12/29/2026 - 08h00)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/assassino-de-arthur-em-quem-ama-cuida-causa-nova-divergencia-entre-walcyr-e-claudia-souto.shtml"
+          "titulo": "Como se converte a divergência política em cumplicidade moral",
+          "entradilla": "Em 16 de dezembro, o presidente da Câmara anunciou que não seriam votadas em 2026 duas proposições caras a campos políticos distintos -a PEC da redução da maioridade penal e o PL da Misoginia . Leia mais (12/29/2026 - 15h30)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/wilson-gomes/2026/12/como-se-converte-a-divergencia-politica-em-cumplicidade-moral.shtml"
         },
         {
-          "titulo": "Café da amazônia coroa mulheres e combate desmatamento no Amazonas",
-          "entradilla": "A gaúcha Vani de Souza chegou no sul do Amazonas um mês antes das caravanas do Incra (Instituto Nacional de Colonização e Reforma Agrária) em 1983. A expectativa de receber do governo federal um pedaço de terra, casa mobiliada, ferramentas agrícolas, sementes e animais de criação animava agricultore",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/folha-social-mais/2026/12/cafe-da-amazonia-coroa-mulheres-e-combate-desmatamento-no-amazonas.shtml"
+          "titulo": "Prêmio F5 2026: Alvaro é bicampeão na categoria criador de conteúdo",
+          "entradilla": "Saíram mais três resultados da premiação mais bacana da internet . Quem está constantemente conectado provavelmente já deve estar acostumado a votar e a acompanhar os vencedores do Prêmio F5 nas categorias criador de conteúdo, meme e trend , que tiveram presença marcante em 2026. Conheça, então, os ",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/premio-f5/2026/12/premio-f5-2026-alvaro-e-bicampeao-na-categoria-criador-de-conteudo.shtml"
         },
         {
-          "titulo": "Para 2027, vale a pena reavaliar os gostos e preferências",
-          "entradilla": "Para quem já fez o balanço das metas e resoluções cumpridas neste ano e decidiu quais renovar para o próximo, gostaria de propor um exercício adicional. Ao refletir sobre lazer, considere há quanto tempo decidiu que algumas das alternativas à sua disposição não lhe agradavam. Leia mais (12/29/2026 -",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/para-2027-vale-a-pena-reavaliar-os-gostos-e-preferencias.shtml"
+          "titulo": "Torre de igreja histórica em Cuiabá desaba após fortes chuvas",
+          "entradilla": "A torre da Igreja São Gonçalo do Porto, em Cuiabá (MT), desabou após fortes chuvas atingirem a cidade na tarde desta segunda-feira (28). O local é tombado como patrimônio histórico desde 1987. Com a queda da torre, parte do teto e da parede lateral da igreja também ficaram destruídos. Leia mais (12/",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/torre-de-igreja-historica-em-cuiaba-desaba-apos-fortes-chuvas.shtml"
         },
         {
-          "titulo": "Numerologia indica como escolher a cor da virada; 7 em cada 10 não sabem qual usar",
-          "entradilla": "A virada é depois de amanhã e a roupa ainda não tem cor? Essa dúvida já aparecia meses antes da festa. Leia mais (12/29/2026 - 07h00)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/astrologia/2026/12/numerologia-indica-como-escolher-a-cor-da-virada-7-em-cada-10-nao-sabem-qual-usar.shtml"
+          "titulo": "Ivete Sangalo abre Réveillon Ayumar em Trancoso, na Bahia",
+          "entradilla": "A cantora Ivete Sangalo se apresentou na abertura do Réveillon Ayumar Trancoso , na segunda-feira (28), no Fly Club, na Praia dos Nativos, em Trancoso, distrito de Porto Seguro (BA). Leia mais (12/29/2026 - 15h10)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ivete-sangalo-abre-reveillon-ayumar-em-trancoso-na-bahia.shtml"
         },
         {
-          "titulo": "Entre plantões, a residência e o Enamed: entenda como começa a vida profissional do médico",
-          "entradilla": "Após seis anos de graduação, o diploma está próximo, mas a formação médica ainda está longe de terminar. Nos dois últimos anos do curso de medicina , estudantes passam a trocar boa parte da sala de aula por ambulatórios, centros cirúrgicos e prontos-socorros, acompanhando de perto a rotina de hospit",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/entre-plantoes-a-residencia-e-o-enamed-entenda-como-comeca-a-vida-profissional-do-medico.shtml"
+          "titulo": "CNBB se diz solidária a cubanos e fala em 'momento de sofrimento'",
+          "entradilla": "A CNBB (Conferência Nacional dos Bispos do Brasil) evocou um \"momento de sofrimento, apreeensão e incertezas\" ao manifestar solidariedade aos bispos e à população de Cuba após o ataque dos Estados Unidos a instalações no porto de Havana, na madrugada desta segunda (28). Leia mais (12/29/2026 - 15h07",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/cnbb-se-diz-solidaria-a-cubanos-e-fala-em-momento-de-sofrimento.shtml"
         },
         {
-          "titulo": "Prefeitura de Macapá paga cachê 62% maior para show de Arlindinho, que fará Réveillon no RJ",
-          "entradilla": "A prefeitura de Macapá vai pagar R$ 260 mil pelo show do sambista Arlindinho para o dia 1º de janeiro na capital. O valor é 62,5% maior que o pago ao cantor para um show em Arraial do Cabo (RJ), que será na virada do ano. Leia mais (12/29/2026 - 06h00)",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prefeitura-de-macapa-paga-cache-62-maior-para-show-de-arlindinho-que-fara-reveillon-no-rj.shtml"
+          "titulo": "Justificativa dos EUA para ataque a Cuba é ficção, diz Brasil na ONU",
+          "entradilla": "O Brasil classificou nesta terça-feira (29) de \"uma ficção\" a justificativa apresentada pelo governo de Donald Trump para bombardear Cuba e, numa aparente alusão à invasão do Iraque pelos Estados Unidos , em 2003, afirmou que o Conselho de Segurança da ONU já foi palco de afirmações falsas sobre ame",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/justificativa-dos-eua-para-ataque-a-cuba-e-ficcao-diz-brasil-na-onu.shtml"
         },
         {
-          "titulo": "Ano volátil do ouro abala mercado bilionário de empréstimos garantidos pelo metal na Índia",
-          "entradilla": "O ano volátil do ouro provocou estragos no mercado indiano de empréstimos garantidos pelo metal, avaliado em US$ 100 bilhões. A forte queda de preço está forçando milhões de tomadores a reforçar suas garantias e aumenta a pressão sobre os consumidores na economia mais populosa do mundo. Leia mais (1",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ano-volatil-do-ouro-abala-mercado-bilionario-de-emprestimos-garantidos-pelo-metal-na-india.shtml"
+          "titulo": "São Silvestre antecipa largada devido à onda de calor em SP; veja horários e alterações no trânsito",
+          "entradilla": "A organização da 101ª Corrida Internacional de São Silvestre antecipou os horários de largada da prova, que ocorre nesta quinta-feira (31), devido à previsão de onda de calor para a capital paulista. Leia mais (12/29/2026 - 15h02)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/sao-silvestre-antecipa-largada-devido-a-onda-de-calor-em-sp-veja-horarios-e-alteracoes-no-transito.shtml"
         },
         {
-          "titulo": "Cientistas identificam novas e inesperadas propriedades da água",
-          "entradilla": "A fórmula química H?O faz a água parecer um composto simples, com um átomo de oxigênio ligado a dois átomos de hidrogênio. Mas a água pode assumir uma variedade extremamente complexa de formas nos estados sólido, líquido ou gasoso, dependendo do arranjo de suas moléculas em resposta a mudanças de te",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/cientistas-identificam-novas-e-inesperadas-propriedades-da-agua.shtml"
+          "titulo": "Mudança no Estatuto do Aprendiz pode ampliar informalidade e dificultar contratações, diz CIEE",
+          "entradilla": "A sanção da emenda 16 ao Estatuto do Aprendiz pode provocar um apagão de mão de obra, além de empurrar jovens para a informalidade e o crime, segundo Humberto Casagrande, presidente do CIEE (Centro de Integração Empresa-Escola). Leia mais (12/29/2026 - 15h00)",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/mudanca-no-estatuto-do-aprendiz-pode-ampliar-informalidade-e-dificultar-contratacoes-diz-ciee.shtml"
         },
         {
-          "titulo": "Podcast analisa ataque de Trump a Cuba e perspectivas para a crise",
-          "entradilla": "Depois de meses de ameaças e tensões, Donald Trump autorizou um ataque a Cuba na madrugada desta segunda-feira (28). O objetivo, segundo o governo americano, foi destruir instalações militares ligadas ao desenvolvimento de drones, consideradas uma ameaça à segurança dos Estados Unidos . Mas Trump re",
-          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-analisa-ataque-de-trump-a-cuba-e-perspectivas-para-a-crise.shtml"
+          "titulo": "Releitura de 'Um Conto de Natal', de Dickens: o que ver na TV e streaming na quarta",
+          "entradilla": "Johnny Depp volta a protagonizar uma produção hollywoodiana como o avarento Ebenezer Scrooge na releitura de \"Um Conto de Natal\", de Charles Dickens . Na véspera de Natal, a visita do fantasma de seu antigo sócio e de três espíritos representando o passado, o presente e o futuro obriga Scrooge a con",
+          "enlace": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/releitura-de-um-conto-de-natal-de-dickens-o-que-ver-na-tv-e-streaming-na-quarta.shtml"
         }
       ],
       "analisis": {
-        "resumen": "- **Internacional:** un pódcast analiza el ataque a Cuba autorizado por Trump este lunes (28), dirigido, según el gobierno estadounidense, a instalaciones militares de desarrollo de drones.\n- **Economía:** el reto de elevar la inversión al 21% del PIB con escaso margen fiscal y peso del capital privado; la volatilidad del oro presiona los préstamos con garantía en oro en India.\n- **Medio ambiente:** papel posible de Brasil en la economía global de la conservación, y café amazónico que reconoce a mujeres y combate la deforestación.\n- **Cultura y televisión:** Andrea Beltrão y Fabio Assunção vuelven como pareja en una serie de Netflix, hay desacuerdos de guion en 'Quem Ama Cuida' y Macapá paga a Arlindinho un caché un 62% mayor que en otra ciudad.\n- **Sociedad, ciencia y fin de año:** inicio de la carrera médica, nuevas propiedades del agua, color de ropa para Nochevieja según la numerología y revisión de gustos para 2027.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo y sobrio, sin apelaciones al pueblo contra las élites ni descalificaciones; solo hay leves toques llamativos como \"abala mercado bilionário\", \"nova divergência\" o la comparación del caché pagado por la prefectura de Macapá.",
-        "sesgo": "No se aprecia un sesgo político claro en una portada variada; sí cierto enfoque en la economía, la inversión privada y la conservación ambiental, y la noticia sobre el caché municipal pone el acento en el gasto público."
+        "resumen": "- **Ataque de EE. UU. a Cuba:** Brasil afirma en la ONU que la justificación estadounidense es \"una ficción\"; la CNBB (conferencia de obispos) se solidariza con los cubanos y movimientos de izquierda organizan ayuda humanitaria.\n- **Clima:** la torre de una iglesia histórica de Cuiabá se derrumba tras fuertes lluvias, y la carrera de São Silvestre adelanta su salida por una ola de calor en São Paulo.\n- **Política y trabajo:** una columna trata cómo la divergencia política se convierte en complicidad moral, y el CIEE advierte que un cambio en el Estatuto del Aprendiz puede aumentar la informalidad y dificultar las contrataciones.\n- **Cultura y entretenimiento:** Ivete Sangalo abre un Réveillon en Trancoso, el actor Ncuti Gatwa visita una barbería en Salvador, se anuncian resultados del Prêmio F5 y se recomienda una versión de \"Cuento de Navidad\".\n- **Opinión y estilo de vida:** un texto critica que la industria del bienestar no sabe tratar con las personas.",
+        "populismo": 10,
+        "motivo_populismo": "Los titulares son mayoritariamente informativos y atribuyen las afirmaciones fuertes a sus fuentes (\"es ficción, dice Brasil en la ONU\", \"dice CIEE\"), sin apelaciones al pueblo contra las élites ni descalificaciones propias, con solo leves toques promocionales como \"la premiación más chula de internet\".",
+        "sesgo": "No se aprecia un sesgo claro en la redacción. En la cobertura sobre Cuba, las voces presentes en los fragmentos son críticas o solidarias frente al ataque (Gobierno de Brasil, CNBB y movimientos de izquierda) y la postura de EE. UU. aparece solo a través de su cuestionamiento, aunque la muestra es parcial y los textos están truncados."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://oglobo.globo.com",
       "noticias": [
         {
-          "titulo": "Quem são os nomes que movimentam a vida amorosa de Virginia Fonseca e Vini Jr.?",
-          "entradilla": "A temporada de festas de fim de ano em Alagoas tem movimentado as conversas sobre a vida amorosa de Virginia Fonseca e Vini Jr. Pouco mais de dois meses após o término do relacionamento, os dois voltaram a despertar curiosidade por conta de novas aproximações. Enquanto a influenciadora foi vista aos",
-          "enlace": "https://oglobo.globo.com/ela/noticia/2026/12/29/quem-sao-os-nomes-que-movimentam-a-vida-amorosa-de-virginia-fonseca-e-vini-jr.ghtml"
+          "titulo": "Rossano Maranhão será o novo presidente do Banco do Brasil: saiba quem é o executivo",
+          "entradilla": "O ex-presidente do Banco do Brasil (BB) Rossano Maranhão foi escolhido para substituir Tarciana Medeiros, que ocupa o cargo desde o início de 2023. A informação foi confirmada oficialmente pelo Banco do Brasil nesta terça-feira. \nSegundo interlocutores do Palácio do Planalto, o nome foi levado ao pr",
+          "enlace": "https://oglobo.globo.com/economia/noticia/2026/12/29/rossano-maranhao-sera-o-novo-presidente-do-banco-do-brasil-saiba-quem-e-o-executivo.ghtml"
         },
         {
-          "titulo": "Achadinhos de joalheria feminina: 4 peças curingas para 2027",
-          "entradilla": "A renovação do guarda-roupa para 2027 pode começar pela escolha dos acessórios, sem necessariamente envolver a compra de novas roupas. Brincos pequenos e anéis com pedras incolores, por exemplo, podem acompanhar o vestuário de trabalho e também ser combinados com pulseiras e colares em produções par",
-          "enlace": "https://oglobo.globo.com/ela/noticia/2026/12/29/achadinhos-de-joalheria-feminina-4-pecas-curingas-para-2027.ghtml"
+          "titulo": "Morre o professor Carlos Alberto Serpa de Oliveira, que criou a Fundação Cesgranrio",
+          "entradilla": "Acaba de falecer, aos 84 anos, o carioca Carlos Alberto Serpa de Oliveira, que fundou a Fundação Cesgranrio, em 1971. Ficou conhecido pelo seu trabalho nas áreas da Educação e da Cultura, embora fosse formado em Engenharia Industrial e Metalúrgica pela PUC-Rio, em 1964.  Matéria exclusiva para assin",
+          "enlace": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/morre-o-professor-carlos-alberto-serpa-de-oliveira-que-criou-a-fundacao-cesgranrio.ghtml"
         },
         {
-          "titulo": "De livros a muletas: veja o que passageiros esquecem em aviões e aeroportos",
-          "entradilla": "Chaves, garrafas, livros, roupas, carregadores e até muletas. Esses são alguns dos objetos esquecidos por passageiros da Azul em aeronaves e aeroportos entre janeiro e outubro de 2026. Ao todo, foram 8.680 itens deixados para trás, segundo levantamento da companhia. Matéria exclusiva para assinantes",
-          "enlace": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/de-livros-a-muletas-veja-o-que-passageiros-esquecem-em-avioes-e-aeroportos.ghtml"
+          "titulo": "Banco do Brasil confirma troca na presidência",
+          "entradilla": "O Banco do Brasil confirmou a troca de comando na instituição, em comunicado ao mercado.\nComo mostrou O GLOBO mais cedo, o Luiz Inácio Lula da Silva comunicou à atual presidente do Banco do Brasil, Tarciana Medeiros, que decidiu trocar o comando da instituição em seu próximo mandato, que começa dia ",
+          "enlace": "https://oglobo.globo.com/economia/noticia/2026/12/29/banco-do-brasil-confirma-troca-na-presidencia.ghtml"
         },
         {
-          "titulo": "Após polêmica com Vini Jr., Carlinhos Maia revela o que aconteceu em festa",
-          "entradilla": "A permanência de Carlinhos Maia em uma área próxima ao palco durante uma festa de Réveillon em Japaratinga, Alagoas, acabou provocando um desentendimento com equipes de outros convidados. Depois de afirmar que precisou deixar o espaço durante a apresentação do grupo Menos é Mais, supostamente a pedi",
-          "enlace": "https://oglobo.globo.com/ela/noticia/2026/12/29/apos-polemica-com-vini-jr-carlinhos-maia-revela-o-que-aconteceu-em-festa.ghtml"
+          "titulo": "Mais de 120 juristas condenam ataque dos EUA a Cuba e apontam violação da Carta da ONU",
+          "entradilla": "Mais de 120 especialistas jurídicos assinaram uma carta aberta expressando “profunda preocupação” com a ação militar dos Estados Unidos contra Cuba, que consideram “um ato de agressão em manifesta violação da Carta das Nações Unidas”. A carta foi publicada nesta terça-feira no Just Security, um peri",
+          "enlace": "https://oglobo.globo.com/mundo/noticia/2026/12/29/mais-de-120-juristas-condenam-ataque-dos-eua-a-cuba-e-apontam-violacao-da-carta-da-onu.ghtml"
         },
         {
-          "titulo": "Nota 10:  A série documental 'Boom Box: música e traição', na HBO Max",
-          "entradilla": "Para “Boom Box: música e traição”, na HBO Max. A série documental é sobre um estúdio de gravação que envolve jovens rappers e crimes. É uma daquelas histórias reais que parecem ficção. Os episódios terminam com ganchos poderosos e têm várias reviravoltas. As dramatizações são maravilhosas.",
-          "enlace": "https://oglobo.globo.com/play/series/noticia/2026/12/29/nota-10-a-serie-documental-boom-box-musica-e-traicao-na-hbo-max.ghtml"
+          "titulo": "Vendas na semana do Natal crescem 7%, com avanço de 26% nas transações via Pix",
+          "entradilla": "As vendas no período que antecedeu o Natal (de 18 a 24 de dezembro) tiveram alta de 7% em comparação com o mesmo período do ano passado, segundo dados da Getnet, fintech de pagamentos. O comércio eletrônico registrou crescimento de 10%, enquanto as vendas no comércio físico aumentaram 5%. Matéria ex",
+          "enlace": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/vendas-na-semana-do-natal-crescem-7percent-com-avanco-de-26percent-nas-transacoes-via-pix.ghtml"
         },
         {
-          "titulo": "Jovem é morta a tiros por policial durante viagem de Natal nos EUA",
-          "entradilla": "Uma jovem de 26 anos foi morta a tiros por um policial no dia 15 de dezembro, na cidade de Burns, no estado americano do Oregon, enquanto viajava para passar as festas de fim de ano com a família. Katherine “Kate” Timmerman havia deixado a casa da mãe, em Washington, e seguia para Utah, onde encontr",
-          "enlace": "https://oglobo.globo.com/mundo/epoca/noticia/2026/12/29/jovem-e-morta-a-tiros-por-policial-durante-viagem-de-natal-nos-eua.ghtml"
+          "titulo": "Diretor da Light admite 'falha da companhia' na preparação para onda de calor no Rio",
+          "entradilla": "O prefeito do Rio, Eduardo Cavaliere, realizou uma reunião com lideranças comunitárias de favelas cariocas e  representantes da Light e das concessionárias de água, nesta terça-feira, na Cidade Nova. A concessionária de energia foi representada pelo diretor Rodrigo Brandão, que assumiu falha da próp",
+          "enlace": "https://oglobo.globo.com/rio/noticia/2026/12/29/diretor-da-light-admite-falha-da-companhia-na-preparacao-para-onde-de-calor-no-rio.ghtml"
         },
         {
-          "titulo": "Nota 0: A demora recorrente na chegada de novas temporadas de 'Grey's anatomy' ao Brasil",
-          "entradilla": "Para o problema crônico do atraso na chegada de novas temporadas da série “Grey’s anatomy” ao Brasil. A 23ª leva de episódios estreou nos EUA em outubro e, por aqui, não há sinal de lançamento nem no Disney+ nem no canal Sony. O público brasileiro que lide com os spoilers.",
-          "enlace": "https://oglobo.globo.com/play/series/noticia/2026/12/29/nota-0-a-demora-recorrente-na-chegada-de-novas-temporadas-de-greys-anatomy-ao-brasil.ghtml"
+          "titulo": "Custo com subsídios a combustíveis soma R$ 76,3 bi no ano, levemente abaixo de arrecadação extra com petróleo",
+          "entradilla": "As políticas de mitigação dos preços de combustíveis devido à guerra no Oriente Médio devem custar ao governo federal R$ 76,3 bilhões em 2026, considerando as subvenções e a renúncia de receitas. O valor ficou levemente abaixo da arrecadação extraordinária gerada pelo aumento do petróleo no mercado ",
+          "enlace": "https://oglobo.globo.com/economia/noticia/2026/12/29/custo-com-subsidios-a-combustiveis-soma-r-763-bi-no-ano-abaixo-de-arrecadacao-extra-com-petroleo.ghtml"
         },
         {
-          "titulo": "Sabrina Sato revela como tem sido o puerpério após nascimento de Rio",
-          "entradilla": "O período que sucede o nascimento de um filho nem sempre corresponde à imagem idealizada da maternidade. No puerpério, a chegada do bebê vem acompanhada de mudanças físicas, hormonais e emocionais, além de uma nova dinâmica de sono e cuidados. Nas redes sociais, relatos de famosas têm ajudado a traz",
-          "enlace": "https://oglobo.globo.com/ela/noticia/2026/12/29/sabrina-sato-revela-como-tem-sido-o-puerperio-apos-nascimento-de-rio.ghtml"
+          "titulo": "'Snow globing': conheça a tendência de romance de fim de ano que pode deixar você de coração partido",
+          "entradilla": "Psicólogos alertam para uma tendência que pode fazer você começar o ano de coração partido. Trata-se do \"snow globing\" (algo como, “efeito globo de neve”, em tradução livre e literal), que ocorre quando  alguém te envolve em uma avalanche de romance durante a época natalina e depois desaparece compl",
+          "enlace": "https://oglobo.globo.com/saude/noticia/2026/12/29/snow-globing-conheca-a-tendencia-de-romance-de-fim-de-ano-que-pode-deixar-voce-de-coracao-partido.ghtml"
         },
         {
-          "titulo": "Ex-Flamengo, técnico Vítor Pereira pode assumir clube da Premier League",
-          "entradilla": "O técnico português Vítor Pereira está na mira do Fulham como um possível substituto do espanhol Álvaro Arbeloa. O treinador do time inglês vive sob pressão após a queda de rendimento da equipe, que figura na zona de rebaixamento, em 18º lugar, no Campeonato Inglês.\nArbeloa ainda deve comandar o tim",
-          "enlace": "https://oglobo.globo.com/esportes/futebol-internacional/noticia/2026/12/29/ex-flamengo-tecnico-vitor-pereira-pode-assumir-clube-da-premier-league.ghtml"
+          "titulo": "Em dia de calorão, turistas lotam trilha do Morro Dois Irmãos e fazem fila para atração",
+          "entradilla": "Os dias de calor intenso no Rio de Janeiro não afastam os turistas das atrações ao ar livre. Pelo contrário: em meio à alta temporada de verão, com visitantes de diferentes partes do Brasil e do mundo na cidade, a trilha do Morro Dois Irmãos, no Vidigal, tem atraído um grande número de pessoas. Nest",
+          "enlace": "https://oglobo.globo.com/rio/noticia/2026/12/29/em-dia-de-calorao-turistas-lotam-trilha-do-morro-dois-irmaos-e-fazem-fila-para-atracao.ghtml"
         },
         {
-          "titulo": "Republicanos de SP é acusado de burlar cota de gênero em ação que pede seis cassações",
-          "entradilla": "Três candidatas acionaram o Tribunal Regional Eleitoral de São Paulo (TRE-SP) para pedir a cassação dos seis deputados federais eleitos pelo Republicanos no estado em 2026. Na ação, protocolada em 22 de dezembro, elas acusam o partido de fraudar a cota de gênero ao incluir dois homens na chapa com b",
-          "enlace": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/republicanos-de-sp-e-acusado-de-burlar-cota-de-genero-em-acao-que-pede-seis-cassacoes.ghtml"
+          "titulo": "Segurança em Copacabana no Réveillon terá 17 pontos de acesso, monitoramento de tornozeleiras e reconhecimento facial",
+          "entradilla": "A festa de Réveillon deste ano no Rio de Janeiro irá mobilizar mais de 28 mil profissionais — entre policiais militares, civis, bombeiros e outros —, além de contar com drones e equipamentos de reconhecimento facial, anunciou o governo do estado nesta terça-feira. Apenas na praia de Copacabana serão",
+          "enlace": "https://oglobo.globo.com/rio/noticia/2026/12/29/seguranca-em-copacabana-no-reveillon-tera-17-pontos-de-acesso-monitoramento-de-tornozeleiras-e-reconhecimento-facial.ghtml"
         },
         {
-          "titulo": "'Estou me sentindo bastante apreensivo': passageiros de cruzeiros relatam medo ao navegar perto de Cuba após ataque dos EUA",
-          "entradilla": "Passageiros de navios de cruzeiro que navegavam nas proximidades da costa de Cuba relataram momentos de apreensão nesta segunda-feira (28), após o ataque militar dos Estados Unidos contra instalações em Havana. Em meio à alta temporada de viagens pelo Caribe, turistas recorreram às redes sociais par",
-          "enlace": "https://oglobo.globo.com/mundo/epoca/noticia/2026/12/29/estou-me-sentindo-bastante-apreensivo-passageiros-de-cruzeiros-relatam-medo-ao-navegar-perto-de-cuba-apos-ataque-dos-eua.ghtml"
+          "titulo": "Parlamento espanhol vai debater em janeiro a formação do governo do conservador Alberto Núñez Feijóo",
+          "entradilla": "O parlamento espanhol anunciou nesta terça-feira que os deputados debaterão nos dias 12 e 13 de janeiro se devem votar em Alberto Núñez Feijóo como novo premier do país. O Partido Popular venceu as eleições — sem maioria absoluta — há um mês e negocia o apoio do ultradireitista Vox. Uma coalizão ent",
+          "enlace": "https://oglobo.globo.com/mundo/noticia/2026/12/29/parlamento-espanhol-vai-debater-em-janeiro-a-formacao-do-governo-do-conservador-alberto-nunez-feijoo.ghtml"
         },
         {
-          "titulo": "Casamentos entre mulheres batem recorde no Rio; maternidade também é mais tardia",
-          "entradilla": "A cidade do Rio registrou 58,7 mil nascimentos e 60,3 mil mortes em 2025, segundo dados do IBGE compilados pela Prefeitura, por meio da Secretaria Municipal de Desenvolvimento Econômico (SMDE). O número de óbitos foi 3,4% maior que o registrado no ano anterior, enquanto os nascimentos cresceram 1,9%",
-          "enlace": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/casamentos-entre-mulheres-batem-recorde-no-rio-maternidade-tambem-e-mais-tardia.ghtml"
+          "titulo": "O impacto do ataque dos EUA contra Cuba nas redes sociais no Brasil e no mundo",
+          "entradilla": "O ataque dos EUA contra Cuba provocou forte repercussão nas redes sociais no Brasil e no mundo. Um levantamento inédito da Nexus identificou mais de 23 milhões de interações — entre curtidas, comentários, compartilhamentos e reações — em publicações sobre o bombardeio no X, Facebook e Instagram, em ",
+          "enlace": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/o-impacto-do-ataque-dos-eua-contra-cuba-nas-redes-sociais-no-brasil-e-no-mundo.ghtml"
         }
       ],
       "analisis": {
-        "resumen": "- **Celebridades:** la vida amorosa de Virginia Fonseca y Vini Jr., el incidente de Carlinhos Maia en una fiesta de Nochevieja en Alagoas y el puerperio de Sabrina Sato.\n- **Internacional:** pasajeros de cruceros relatan temor cerca de Cuba tras un ataque militar de EE. UU. contra instalaciones en La Habana; una joven de 26 años muere por disparos de un policía en Oregón.\n- **Política y sociedad:** acusación contra Republicanos de São Paulo por presunto fraude a la cuota de género; récord de matrimonios entre mujeres y maternidad más tardía en Río.\n- **Cultura y deporte:** reseñas sobre «Boom Box» y el retraso de «Grey’s Anatomy»; Vítor Pereira, posible técnico del Fulham.\n- **Consumo y curiosidades:** joyas para 2027 y objetos olvidados en aviones y aeropuertos.",
-        "populismo": 12,
-        "motivo_populismo": "Predomina un tono informativo, con algunos ganchos de curiosidad o emoción («Quem são os nomes que movimentam a vida amorosa», «Após polêmica... revela o que aconteceu», «passageiros... relatam medo»), pero sin apelaciones al pueblo contra las élites, enfrentamiento «nosotros contra ellos» ni descalificaciones políticas.",
-        "sesgo": "No se aprecia un sesgo político claro en los textos facilitados. El enfoque da bastante peso a famosos, entretenimiento y estilo de vida, que aparecen mezclados con asuntos de mayor alcance, como el ataque en Cuba o la denuncia electoral."
+        "resumen": "- **Relevo en el Banco do Brasil:** el banco confirma el cambio de presidencia; Rossano Maranhão sustituirá a Tarciana Medeiros, por decisión de Lula para su próximo mandato.\n- **Internacional:** más de 120 juristas condenan el ataque de EE. UU. a Cuba, que genera más de 23 millones de interacciones en redes. El Parlamento español debatirá en enero la investidura de Alberto Núñez Feijóo.\n- **Economía:** los subsidios a los combustibles costarán R$ 76,3 mil millones en 2026, algo menos que la recaudación extra por el petróleo. Las ventas de la semana de Navidad crecieron un 7 %.\n- **Río de Janeiro:** la Light admite fallos ante la ola de calor, se anuncia el dispositivo de seguridad de Nochevieja en Copacabana y los turistas llenan el Morro Dois Irmãos.\n- **Otros:** muere Carlos Alberto Serpa de Oliveira, creador de la Fundação Cesgranrio, y un reportaje aborda la tendencia sentimental del «snow globing».",
+        "populismo": 8,
+        "motivo_populismo": "Predominan titulares informativos con cifras y fuentes, sin apelaciones al pueblo contra las élites ni descalificaciones; solo hay leves toques de gancho, como «saiba quem é o executivo» o «pode deixar você de coração partido».",
+        "sesgo": "No se aprecia un sesgo político claro: la redacción es mayormente descriptiva. La portada mezcla política económica, internacional, local de Río y estilo de vida; la condena al ataque contra Cuba se atribuye a los juristas, y con los textos disponibles (algunos truncados) no puede valorarse si se recogen otras posturas."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.estadao.com.br",
       "noticias": [
         {
-          "titulo": "Sabor regional: proximidade da 99Food com restaurantes aquece delivery no Brasil",
+          "titulo": "Lula escolhe Rossano Maranhão como presidente do BB e comunica decisão a Tarciana Medeiros",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/economia/sabor-regional-proximidade-da-99food-com-restaurantes-aquece-delivery-no-brasil/"
+          "enlace": "https://www.estadao.com.br/economia/lula-escolhe-rossano-maranhao-como-presidente-do-bb-e-comunica-decisao-a-tarciana-medeiros/"
         },
         {
-          "titulo": "Amazon Luna, antigo Prime Gaming, recebe último jogo grátis de dezembro nesta terça (29)",
+          "titulo": "Grupo pró-Cuba pede que artistas falem sobre ataque dos EUA em shows da posse de Lula",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/tecmundo/voxel/amazon-luna-antigo-prime-gaming-recebe-ultimo-jogo-gratis-de-dezembro-nesta-terca-29/"
+          "enlace": "https://www.estadao.com.br/politica/coluna-do-estadao/grupo-pro-cuba-pede-que-artistas-falem-sobre-ataque-dos-eua-em-shows-da-posse-de-lula/"
         },
         {
-          "titulo": "Melancia no sorvete, na salada e no drinque: ideias para variar o consumo da fruta",
-          "entradilla": "Veja diferentes receitas para preparar em casa com melancia",
-          "enlace": "https://www.estadao.com.br/paladar/comida/melancia-no-sorvete-na-salada-e-no-drinque-ideias-para-variar-o-consumo-da-fruta/"
-        },
-        {
-          "titulo": "Qual foi a primeira moto da BMW? Veja 10 modelos que contam a história da marca",
+          "titulo": "CEO da Itaúsa, RH da Lacoste e chefe da WSL: novos membros do Conselho Administrativo do São Paulo",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/jornal-do-carro/motos/qual-foi-a-primeira-moto-da-bmw-veja-10-modelos-que-contam-a-historia-da-marca/"
+          "enlace": "https://www.estadao.com.br/esportes/futebol/ceo-da-itausa-rh-da-lacoste-e-chefe-da-wsl-novos-membros-do-conselho-administrativo-do-sao-paulo/"
         },
         {
-          "titulo": "Bitcoin hoje ganha leve fôlego após Trump sinalizar que não espera novos ataques a Cuba",
-          "entradilla": "",
-          "enlace": "https://www.estadao.com.br/einvestidor/cripto/bitcoin-hoje-ganha-leve-folego-apos-trump-sinalizar-que-nao-espera-novos-ataques-a-cuba/"
-        },
-        {
-          "titulo": "Dow Jones hoje: crise entre EUA e Cuba chega à ONU e mantém Wall Street em alerta",
-          "entradilla": "Dow Jones futuro recua nesta terça-feira (29), com investidores atentos à reunião de emergência da ONU, à alta do petróleo e às perspectivas para os juros americanos.",
+          "titulo": "Dow Jones hoje: temor com juros e conflitos internacionais mantém Wall Street no vermelho",
+          "entradilla": "Bolsas de Nova York recuam nesta terça-feira (29), enquanto investidores monitoram conflitos internacionais e aguardam novos sinais do Fed sobre os juros em 2027.",
           "enlace": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/dow-jones-hoje-crise-entre-eua-e-cuba-chega-a-onu-e-mantem-wall-street-em-alerta/"
         },
         {
-          "titulo": "Mulher do atacante Quiñones, destaque da seleção mexicana na Copa, morre aos 28 anos",
-          "entradilla": "",
-          "enlace": "https://www.estadao.com.br/esportes/futebol/mulher-do-atacante-quinones-destaque-da-selecao-mexicana-na-copa-morre-aos-28-anos/"
+          "titulo": "5 alimentos que dão sorte no Ano Novo e receitas para a ceia",
+          "entradilla": "Lentilha, romã e peixe estão entre os ingredientes associados à prosperidade e às boas energias; veja como incluí-los no cardápio da virada",
+          "enlace": "https://www.estadao.com.br/paladar/comida/5-alimentos-que-dao-sorte-no-ano-novo-e-receitas-para-a-ceia/"
         },
         {
-          "titulo": "Avanço conservador no Congresso Nacional ameaça pautas da diversidade",
+          "titulo": "OpenAI e Anthropic negligenciam regras de segurança, dizem ex-funcionários",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/brasil/vencer-limites/avanco-conservador-no-congresso-nacional-ameaca-pautas-da-diversidade/"
+          "enlace": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/openai-e-anthropic-negligenciam-regras-de-seguranca-dizem-ex-funcionarios/"
         },
         {
-          "titulo": "Millennials seguem os passos dos pais e impulsionam mercado de carros de coleção",
+          "titulo": "‘São Paulo está no radar’, diz Eduardo Leite sobre futuro político",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/jornal-do-carro/millennials-seguem-os-passos-dos-pais-e-impulsionam-mercado-de-carros-de-colecao/"
+          "enlace": "https://www.estadao.com.br/politica/coluna-do-estadao/sao-paulo-esta-no-radar-diz-eduardo-leite-sobre-futuro-politico/"
         },
         {
-          "titulo": "PF acha 78 relógios de grife e R$ 27 milhões na conta de ex-consultor-geral do TCE de Mato Grosso",
-          "entradilla": "",
-          "enlace": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-acha-78-relogios-de-grife-e-r-27-milhoes-na-conta-de-ex-consultor-geral-do-tce-de-mato-grosso/"
+          "titulo": "Air Fryer Britânia Oven por apenas R$275 na Shopee",
+          "entradilla": "Dia dos Cupons Shopee tem desconto especial no modelo de 12 litros",
+          "enlace": "https://www.estadao.com.br/tecmundo/guia-de-compras/415393-shopee-traz-air-fryer-britania-oven-de-12-litros-por-apenas-r275/"
         },
         {
-          "titulo": "Qual é e quanto custa o espumante nº1 do mercado brasileiro?",
-          "entradilla": "Veja também o pódio completo da degustação às cegas do Paladar; confira qual é e quanto custa o espumante nº1 do mercado brasileiro",
-          "enlace": "https://www.estadao.com.br/paladar/bebida/qual-e-e-quanto-custa-o-espumante-n1-do-mercado-brasileiro/"
+          "titulo": "Como ganhar dinheiro com a Shopee",
+          "entradilla": "Guia para quem quer ganhar comissão divulgando produtos da Shopee; ter uma loja na plataforma; ter um ponto de coleta ou ser motorista parceiro",
+          "enlace": "https://www.estadao.com.br/tecmundo/guia-de-compras/como-ganhar-dinheiro-com-a-shopee/"
         },
         {
-          "titulo": "‘Não há evidência crível’ de que Cuba ameace os EUA, diz Kamala sobre ataque à ilha",
+          "titulo": "LCI e LCA terão Imposto de Renda em 2027: como ficam os investimentos em renda fixa?",
           "entradilla": "",
-          "enlace": "https://www.estadao.com.br/internacional/nao-ha-evidencia-crivel-de-que-cuba-ameace-os-eua-diz-kamala-sobre-ataque-a-cuba-npr/"
+          "enlace": "https://www.estadao.com.br/einvestidor/onde-investir/lci-e-lca-terao-imposto-de-renda-em-2027-como-ficam-os-investimentos-em-renda-fixa/"
+        },
+        {
+          "titulo": "Kassab anuncia equipe de ministério das Cidades com ex-prefeitos de Sorocaba e Ribeirão Preto",
+          "entradilla": "",
+          "enlace": "https://www.estadao.com.br/politica/kassab-anuncia-equipe-de-ministerio-das-cidades-com-ex-prefeitos-de-sorocaba-e-ribeirao-preto/"
+        },
+        {
+          "titulo": "Cupom Ri Happy | Até 75% off - Dezembro 2026",
+          "entradilla": "Use um Cupom de Desconto Ri Happy com até 75% off em Bebê Reborn, bonecas e LEGO",
+          "enlace": "https://www.estadao.com.br/tecmundo/guia-de-compras/cupons/cupom-ri-happy/"
         }
       ],
       "analisis": {
-        "resumen": "- **Crisis entre EE. UU. y Cuba:** el asunto llega a la ONU y mantiene a Wall Street en alerta. El bitcoin toma algo de aire tras señalar Trump que no espera nuevos ataques, y Kamala afirma que \"no hay evidencia creíble\" de que Cuba amenace a EE. UU.\n- **Política y justicia en Brasil:** el avance conservador en el Congreso amenaza las agendas de diversidad, y la Policía Federal halla 78 relojes de lujo y 27 millones de reales en la cuenta de un ex consultor general del TCE de Mato Grosso.\n- **Consumo y gastronomía:** delivery de 99Food con restaurantes, recetas con sandía y el espumante número 1 del mercado brasileño.\n- **Motor, ocio y sucesos:** historia de las motos BMW, coches de colección impulsados por los millennials, el último juego gratis de diciembre en Amazon Luna y la muerte, a los 28 años, de la mujer del futbolista mexicano Quiñones.",
-        "populismo": 8,
-        "motivo_populismo": "Predomina un tono informativo y de servicio, sin apelaciones al pueblo contra las élites ni descalificaciones, y solo hay toques leves de alarma o gancho en expresiones como \"amenaza pautas da diversidade\", \"mantém Wall Street em alerta\" o las preguntas sobre el espumante y la primera moto de BMW.",
-        "sesgo": "No se aprecia un sesgo marcado en el conjunto, que mezcla economía, política, consumo y entretenimiento. Como matiz, \"Avanço conservador... ameaça pautas da diversidade\" presenta ese avance como un riesgo, y la única valoración citada sobre el ataque a Cuba es la de Kamala, crítica con su justificación."
+        "resumen": "- **Gobierno y política:** Lula elige a Rossano Maranhão para presidir el Banco do Brasil. Kassab anuncia equipo para el Ministerio de las Ciudades y Eduardo Leite dice que «São Paulo está en el radar» sobre su futuro político.\n- **Posesión de Lula:** un grupo procubano pide que los artistas de los conciertos hablen del ataque de EE. UU.\n- **Economía y mercados:** Wall Street cae por el temor a los tipos de interés y los conflictos internacionales. Se plantea cómo quedarán las inversiones LCI y LCA con el Impuesto sobre la Renta en 2027.\n- **Empresas y tecnología:** exempleados afirman que OpenAI y Anthropic descuidan las normas de seguridad, y el São Paulo suma miembros a su Consejo Administrativo.\n- **Consumo y estilo de vida:** recetas de Año Nuevo, ofertas y cupones (Shopee, Ri Happy) y una guía para ganar dinero con Shopee.",
+        "populismo": 6,
+        "motivo_populismo": "Los titulares son en general informativos, sin apelaciones al pueblo frente a las élites ni descalificaciones; solo hay leves toques emocionales o promocionales, como «temor com juros», «negligenciam regras de segurança», «alimentos que dão sorte» u ofertas de «até 75% off».",
+        "sesgo": "No se aprecia un sesgo político claro, ya que las noticias políticas y económicas se redactan de forma descriptiva y las críticas se atribuyen a sus fuentes. Sí destaca un enfoque mixto, con peso de la economía y los negocios junto a contenidos de consumo y cupones de aspecto comercial."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.gazetadopovo.com.br",
       "noticias": [
         {
-          "titulo": "Filha de Fidel Castro vê “esperança” em ataque dos EUA à ditadura cubana",
-          "entradilla": "A filha de Fidel Castro rejeitou a tese de que o embargo dos EUA seja o único responsável pela crise em Cuba.",
-          "enlace": "https://www.gazetadopovo.com.br/republica/filha-de-fidel-castro-ve-esperanca-em-ataque-dos-eua-a-ditadura-cubana/"
+          "titulo": "Kassab prevê maior base no Congresso e mais tranquilidade para Lula governar",
+          "entradilla": "Futuro ministro das Cidades, Kassab citou o convite a Trabuco para a Fazenda e as negociações com o PSD para projetar maioria no Congresso.",
+          "enlace": "https://www.gazetadopovo.com.br/republica/kassab-preve-maior-base-no-congresso-e-mais-tranquilidade-para-lula-governar/"
         },
         {
-          "titulo": "Ponte de Guaratuba fecha completamente na noite do Réveillon para queima de fogos",
-          "entradilla": "A Praia de Caieiras será o principal ponto de observação da queima de fogos do Réveillon em Guaratuba, no litoral do Paraná.",
-          "enlace": "https://www.gazetadopovo.com.br/parana/ponte-de-guaratuba-fecha-reveillon-queima-de-fogos-litoral-parana/"
+          "titulo": "Opositores cubanos denunciam cercos e prisões após ataque dos EUA; Argentina defende “transição democrática” na ONU",
+          "entradilla": "Ativistas relatam vigilância policial e detenções em Havana e Camagüey. Em Nova York, o representante argentino pediu libertação de presos políticos no Conselho de Segurança.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/opositores-cubanos-denunciam-cercos-e-prisoes-apos-ataque-dos-eua-argentina-defende-transicao-democratica-na-onu/"
         },
         {
-          "titulo": "Código de ética do STF: o que muda na conduta dos ministros em 2027?",
-          "entradilla": "O código de conduta do STF promete estabelecer limite, mas a discrição pode evitar o enfrentamento de privilégios e relações questionáveis.",
-          "enlace": "https://www.gazetadopovo.com.br/vozes/coluna-esplanada/codigo-de-etica-do-stf-o-que-muda-na-conduta-dos-ministros-em-2027/"
+          "titulo": "Ditadura cubana persegue dissidentes e esconde presos políticos após ataque dos EUA",
+          "entradilla": "Governo de Cuba prende opositores e transfere presos políticos para locais secretos após ataque dos EUA. Veja detalhes da repressão na ilha.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/ditadura-cubana-persegue-dissidentes-e-esconde-presos-politicos-apos-ataque-dos-eua/"
         },
         {
-          "titulo": "Será mesmo o fim da ditadura em Cuba?",
-          "entradilla": "Ataques militares não garantem a queda de ditaduras. Em Cuba, apostar em uma revolta popular espontânea é um cálculo arriscado.",
-          "enlace": "https://www.gazetadopovo.com.br/vozes/luciano-trigo/sera-mesmo-o-fim-da-ditadura-em-cuba/"
+          "titulo": "O peso da ofensiva contra Cuba nas chances de Rubio disputar a Casa Branca em 2028",
+          "entradilla": "A ofensiva contra a ditadura cubana pode fortalecer as chances de Marco Rubio disputar a presidência dos Estados Unidos em 2028.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/o-peso-da-ofensiva-contra-cuba-nas-chances-de-rubio-disputar-a-casa-branca-em-2028/"
         },
         {
-          "titulo": "Até quando abusarão da nossa paciência?",
-          "entradilla": "Durante as eleições, ouvi pessoas justificarem seu voto em Lula pelos princípios morais recebidos dos pais. Leia na Gazeta do Povo.",
-          "enlace": "https://www.gazetadopovo.com.br/opiniao/artigos/ate-quando-abusarao-da-nossa-paciencia/"
+          "titulo": "Lula entrega a Luciana Santos, do PCdoB, ministério que ofereceu ao Podemos",
+          "entradilla": "Com a escolha de Luciana Santos, o PCdoB ficará com o Ministério do Empreendedorismo. O Podemos negocia com Lula o comando do Sebrae.",
+          "enlace": "https://www.gazetadopovo.com.br/republica/lula-entrega-a-luciana-santos-do-pcdob-ministerio-que-ofereceu-ao-podemos/"
         },
         {
-          "titulo": "França desaconselha viagens a Cuba, e escritora Zoé Valdés vê ataque dos EUA como “impulso vital”",
-          "entradilla": "Governo francês pede que cidadãos na ilha evitem deslocamentos. A romancista cubana exilada na França diz esperar que os bombardeios levem à queda do regime.",
-          "enlace": "https://www.gazetadopovo.com.br/mundo/franca-desaconselha-viagens-a-cuba-e-escritora-zoe-valdes-ve-ataque-dos-eua-como-impulso-vital/"
+          "titulo": "Cuba diz que governo da Colômbia está na “lata de lixo da história”; México alerta contra veto no Conselho de Segurança",
+          "entradilla": "Em sessão de emergência após o ataque dos EUA a Havana, Bogotá defendeu a ação americana, e o México pediu que o órgão evite uma escalada militar e propôs acordo para levar combustível à ilha.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/cuba-diz-que-governo-da-colombia-esta-na-lata-de-lixo-da-historia-mexico-alerta-contra-veto-no-conselho-de-seguranca/"
         },
         {
-          "titulo": "Ordem dos Advogados de Israel alerta que novo assassinato político é “questão de tempo”",
-          "entradilla": "Amit Becher fez o alerta em evento com a procuradora-geral e o procurador militar. Na mesma terça, o premiê Gadi Eisenkot confirmou que não irá ao Fórum de Davos.",
-          "enlace": "https://www.gazetadopovo.com.br/mundo/ordem-dos-advogados-de-israel-alerta-que-novo-assassinato-politico-e-questao-de-tempo/"
+          "titulo": "A decadência e a repressão que vi em Cuba",
+          "entradilla": "Relato de viagem a Cuba em 2010 revela a decadência, os privilégios do regime e a repressão vivenciada pela população. Leia na Gazeta do Povo",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/a-decadencia-e-a-repressao-que-vi-em-cuba/"
         },
         {
-          "titulo": "Escola de Salamanca completa 500 anos como berço do pensamento liberal moderno",
-          "entradilla": "Conheça o legado da Escola de Salamanca, que há 500 anos criou as bases da liberdade econômica e dos direitos humanos a partir de teólogos católicos.",
-          "enlace": "https://www.gazetadopovo.com.br/ideias/escola-de-salamanca-completa-500-anos-como-berco-do-pensamento-liberal-moderno/"
+          "titulo": "Regimes da China e Rússia ampliam espionagem contra os EUA a partir de Cuba",
+          "entradilla": "Saiba como a China e a Rússia utilizam bases em Cuba para monitorar comunicações militares e lançamentos de satélites dos EUA a partir da ilha.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/regimes-da-china-e-russia-ampliam-espionagem-contra-os-eua-a-partir-de-cuba/"
         },
         {
-          "titulo": "Medula óssea coletada em SC viaja 9 mil quilômetros para paciente na Escócia",
-          "entradilla": "Doador brasileiro foi compatível com paciente na Escócia e a medula viajou 9 mil km de SC. Leia mais na Gazeta do Povo.",
-          "enlace": "https://www.gazetadopovo.com.br/santa-catarina/medula-ossea-sc-escocia-hemosc/"
+          "titulo": "Brasil condena “agressão armada” dos EUA a Cuba e “paralisia” do Conselho de Segurança da ONU",
+          "entradilla": "Embaixador Sérgio Danese falou em sessão de emergência no Conselho de Segurança; Lula enviou carta aberta ao órgão e alertou para o unilateralismo.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/brasil-condena-agressao-armada-dos-eua-a-cuba-e-paralisia-do-conselho-de-seguranca-da-onu/"
         },
         {
-          "titulo": "Sem Shakira, Réveillon de Balneário Camboriú terá 20 minutos de fogos pela primeira vez",
-          "entradilla": "Sem Shakira, Balneário Camboriú terá 20 minutos de fogos no Réveillon, com disparos dos molhes e de arranha-céus. Mais na Gazeta do Povo.",
-          "enlace": "https://www.gazetadopovo.com.br/santa-catarina/balneario-camboriu-reveillon-20-minutos-fogos/"
+          "titulo": "Esquerdistas hostilizam cubanos exilados que contestaram protestos pró-ditadura",
+          "entradilla": "Cubanos que contestaram atos da esquerda em defesa da ditadura cubana foram hostilizados no México, no Chile e no Brasil.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/esquerdistas-hostilizam-cubanos-exilados-que-contestaram-protestos-pro-ditadura/"
         },
         {
-          "titulo": "Ataque a Cuba: as reações e o que vem aí. Fachin propõe mudanças em decisões",
-          "entradilla": "O dia seguinte à ofensiva norte-americana contra o regime cubano. Presidente do STF apresenta proposta. Leia na Gazeta do Povo",
-          "enlace": "https://www.gazetadopovo.com.br/opiniao/bom-dia/ataque-cuba-reacoes-vem-ai-fachin-mudanca-decisoes/"
+          "titulo": "Adolescente de 16 anos morre em operação israelense na Cisjordânia; Exército diz ter matado três do Hamas em Gaza",
+          "entradilla": "Ministério da Saúde palestino afirma que jovem foi morto em Tubas. Militares dizem que ele lançou coquetéis molotov. Em Gaza, Israel detalha ataque aéreo de sábado.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/adolescente-de-16-anos-morre-em-operacao-israelense-na-cisjordania-exercito-diz-ter-matado-tres-do-hamas-em-gaza/"
         },
         {
-          "titulo": "UE expressa preocupação com ataque a Cuba sem condenar os EUA; Kremlin diz que Trump não avisou Putin",
-          "entradilla": "Declaração de Kaja Kallas teve apoio de 26 dos 27 países do bloco; Eslováquia ficou de fora. Em Moscou, Peskov disse que não há conversa Putin-Trump prevista.",
-          "enlace": "https://www.gazetadopovo.com.br/mundo/ue-expressa-preocupacao-com-ataque-a-cuba-sem-condenar-os-eua-kremlin-diz-que-trump-nao-avisou-putin/"
+          "titulo": "Moradores da área atacada pelos EUA no porto de Havana dizem que ainda não dormem",
+          "entradilla": "Um dia após o bombardeio a instalações militares no bairro de Casablanca, vizinhos relataram à EFE medo de novos ataques e de qualquer ruído.",
+          "enlace": "https://www.gazetadopovo.com.br/mundo/moradores-da-area-atacada-pelos-eua-no-porto-de-havana-dizem-que-ainda-nao-dormem/"
         }
       ],
       "analisis": {
-        "resumen": "- **Ataque de EE. UU. a Cuba:** la portada recoge la «esperanza» de una hija de Fidel Castro, dudas sobre si caerá el régimen y un anticipo de lo que puede venir.\n- **Reacciones internacionales:** la UE expresa preocupación sin condenar a EE. UU., el Kremlin dice que Trump no avisó a Putin y Francia desaconseja viajar a la isla, mientras la escritora Zoé Valdés apoya el ataque.\n- **Supremo de Brasil (STF):** se analiza el código de conducta para sus ministros y Fachin propone cambios en las decisiones.\n- **Nochevieja en el sur:** cierre del puente de Guaratuba y 20 minutos de fuegos artificiales en Balneário Camboriú, sin Shakira.\n- **Otros temas:** alerta en Israel sobre un posible asesinato político, los 500 años de la Escuela de Salamanca, una donación de médula de Santa Catarina a Escocia y una columna crítica relacionada con el voto a Lula.",
-        "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo y sobrio, con algunos rasgos emocionales o valorativos como «Até quando abusarão da nossa paciência?», la alusión a «privilégios e relações questionáveis» en el STF y el uso de «ditadura» para referirse al Gobierno cubano.",
-        "sesgo": "Se aprecia un enfoque crítico con el régimen cubano (llamado «ditadura», con protagonismo de voces que ven con esperanza el ataque, aunque también se incluyen cautelas), además de una mirada crítica hacia el STF y el voto a Lula y favorable al liberalismo económico, en línea con una orientación liberal-conservadora."
+        "resumen": "- **Cuba tras el ataque de EE. UU.:** denuncias de detenciones, cercos y traslado de presos políticos; vecinos del puerto de La Habana relatan miedo a nuevos ataques.\n- **Reacción internacional:** en el Consejo de Seguridad de la ONU, Brasil condena la \"agresión armada\", México pide evitar una escalada, Colombia defiende la acción estadounidense y Argentina pide una \"transición democrática\".\n- **Derivaciones sobre Cuba:** posible efecto en las opciones presidenciales de Marco Rubio en 2028, espionaje de China y Rusia desde la isla, hostigamiento a exiliados y un relato de viaje de 2010.\n- **Gobierno de Lula:** Kassab prevé una mayor base en el Congreso y Luciana Santos (PCdoB) recibe el Ministerio de Emprendimiento, antes ofrecido a Podemos.\n- **Oriente Próximo:** un adolescente de 16 años muere en una operación israelí en Cisjordania y el Ejército dice haber matado a tres miembros de Hamás en Gaza.",
+        "populismo": 32,
+        "motivo_populismo": "Predomina el tono informativo, pero algunos titulares usan lenguaje cargado y confrontativo, como \"Ditadura cubana persegue dissidentes e esconde presos políticos\", \"Regimes da China e Rússia\", \"Esquerdistas hostilizam\" o \"A decadência e a repressão que vi em Cuba\", sin apelaciones claras al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque crítico con el gobierno cubano y la izquierda, visible en términos como \"ditadura\", \"regime\" y \"protestos pró-ditadura\" y en varias piezas centradas en la represión y las amenazas ligadas a Cuba. También se recogen la condena de Brasil, la postura de México y el temor de los vecinos bombardeados, y las notas sobre política interna son sobrias."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://www.cartacapital.com.br",
       "noticias": [
         {
-          "titulo": "Tarot do dia 29/12/2026: previsão para os 12 signos na reta final do ano",
-          "entradilla": "As previsões do tarot revelam que a terça-feira será marcada pela revisão dos desejos, pelo amadurecimento das relações e pela necessidade de fazer escolhas mais conscientes. A poucos dias da chegada de 2027, sentimentos relacionados ao passado poderão dividir espaço com o entusiasmo pelas novas […]",
-          "enlace": "https://www.cartacapital.com.br/astrologia/tarot-do-dia-29-12-2026-previsao-para-os-12-signos-na-reta-final-do-ano/"
+          "titulo": "Camilo Santana escolhe aliado e ex-ministro de Lula para equipe da Casa Civil",
+          "entradilla": "Chagas Vieira será secretário-executivo da pasta, enquanto Gilberto Carvalho assumirá a chefia de gabinete",
+          "enlace": "https://www.cartacapital.com.br/politica/camilo-santana-escolhe-aliado-e-ex-ministro-de-lula-para-equipe-da-casa-civil/"
         },
         {
-          "titulo": "Horóscopo do dia: previsão para os 12 signos em 29/12/2026",
-          "entradilla": "As energias desta terça-feira estimularão a produtividade, o fortalecimento dos vínculos afetivos e a busca por desenvolvimento pessoal. Enquanto alguns nativos sentirão mais disposição para resolver pendências e ampliar seus conhecimentos, outros precisarão dedicar maior atenção à organização finan",
-          "enlace": "https://www.cartacapital.com.br/astrologia/horoscopo-do-dia-previsao-para-os-12-signos-em-29-12-2026/"
+          "titulo": "Capricórnio em janeiro: autonomia, amadurecimento e decisões importantes aguardam os nativos",
+          "entradilla": "No início de janeiro, o nativo do signo de Capricórnio sentirá necessidade de assumir o controle da própria vida, rever as prioridades e tomar decisões que representem seus verdadeiros desejos. Será um momento favorável para estabelecer metas, fortalecer a confiança e reconhecer suas capacidades. Co",
+          "enlace": "https://www.cartacapital.com.br/astrologia/capricornio-em-janeiro-autonomia-amadurecimento-e-decisoes-importantes-aguardam-os-nativos/"
         },
         {
-          "titulo": "Cafeterias devem ir além do café para atrair clientes em todos os horários",
-          "entradilla": "Cardápios com mais opções e novos formatos de ponto entram nos planos de quem quer aumentar visitas e receita ao longo do dia",
-          "enlace": "https://www.cartacapital.com.br/do-micro-ao-macro/cafeterias-alem-do-cafe-horarios/"
+          "titulo": "‘Trump pode ter em Cuba uma vitória de Pirro’, avalia professor da UFABC",
+          "entradilla": "Gilberto Maringoni, especialista em Relações Internacionais, fala sobre as motivações e os riscos de Donald Trump ao atacar Cuba",
+          "enlace": "https://www.cartacapital.com.br/mundo/trump-pode-ter-em-cuba-uma-vitoria-de-pirro-avalia-professor-da-ufabc/"
         },
         {
-          "titulo": "Red Bull Bragantino renova contrato da goleira Manu",
-          "entradilla": "Novo contrato da jogadora é válido até o fim de 2027.",
-          "enlace": "https://www.cartacapital.com.br/esporte/red-bull-bragantino-renova-contrato-da-goleira-manu/"
+          "titulo": "Seleção Brasileira: CBF confirma amistosos contra europeus",
+          "entradilla": "Primeiros compromissos da Seleção Brasileira em 2027 estão marcados para março. Será um recomeço para o técnico Carlo Ancelotti.",
+          "enlace": "https://www.cartacapital.com.br/esporte/selecao-brasileira-cbf-confirma-amistosos-contra-europeus/"
         },
         {
-          "titulo": "Palmeiras mantém busca por reforços para fechar elenco de 2027",
-          "entradilla": "Verdão já tem acordo encaminhado por Lucas Barbosa e trabalha para contratar um meio-campista e mais um atacante",
-          "enlace": "https://www.cartacapital.com.br/esporte/palmeiras-mantem-busca-por-reforcos-para-fechar-elenco-de-2027/"
+          "titulo": "Ciência brasileira manifesta apoio à comunidade científica de Cuba",
+          "entradilla": "ABC e SBPC já haviam condenado conjuntamente a operação militar norte-americana na Venezuela e agora denunciam nova 'violação do direito internacional'",
+          "enlace": "https://www.cartacapital.com.br/mundo/ciencia-brasileira-manifesta-apoio-a-comunidade-cientifica-de-cuba/"
         },
         {
-          "titulo": "Alvo de gigante do Brasileirão consegue liminar para rescindir com atual clube",
-          "entradilla": "Melk obteve decisão favorável na CNRD e Ceará tem prazo de 24 horas para formalizar o encerramento do vínculo",
-          "enlace": "https://www.cartacapital.com.br/esporte/alvo-de-gigante-do-brasileirao-consegue-liminar-para-rescindir-com-atual-clube/"
+          "titulo": "ONU condena ataque dos EUA a Cuba e alerta para risco de escalada militar",
+          "entradilla": "Em reunião de emergência do Conselho de Segurança, secretário-geral disse que ofensiva viola o direito internacional; Rússia e China também criticam Washington",
+          "enlace": "https://www.cartacapital.com.br/mundo/onu-condena-ataque-dos-eua-a-cuba-e-alerta-para-risco-de-escalada-militar/"
         },
         {
-          "titulo": "UE apela ‘à máxima contenção’ após agressão dos EUA contra Cuba",
-          "entradilla": "A chefe da diplomacia do bloco afirmou estar à disposição para apoiar o diálogo",
-          "enlace": "https://www.cartacapital.com.br/mundo/ue-apela-a-maxima-contencao-apos-agressao-dos-eua-contra-cuba/"
+          "titulo": "Negociações emperram e Palmeiras terá retorno de atacante em 2027",
+          "entradilla": "Atacante retorna ao Verdão após passagem pelo New York City, mas diretoria avalia possibilidades para o jovem",
+          "enlace": "https://www.cartacapital.com.br/esporte/negociacoes-emperram-e-palmeiras-tera-retorno-de-atacante-em-2027/"
         },
         {
-          "titulo": "Lula repudia ataque de Trump contra Cuba e cobra a ONU",
-          "entradilla": "A paralisia do Conselho de Segurança só beneficia quem deseja dividir o mundo em zonas de influência, criticou o petista",
-          "enlace": "https://www.cartacapital.com.br/politica/lula-repudia-ataque-de-trump-contra-cuba-e-cobra-a-onu/"
+          "titulo": "Brasil e México diante de uma responsabilidade histórica",
+          "entradilla": "Países devem articular ajuda humanitária e mecanismos de cooperação econômica para apoiar Cuba diante da pressão dos Estados Unidos",
+          "enlace": "https://www.cartacapital.com.br/artigo/brasil-e-mexico-diante-de-uma-responsabilidade-historica/"
         },
         {
-          "titulo": "Brasil, México e Canadá cobram respeito à autodeterminação de Cuba",
-          "entradilla": "Cabe ao povo cubano decidir livremente seu próprio futuro, sem ingerências externas, reforçaram os três governos",
-          "enlace": "https://www.cartacapital.com.br/politica/brasil-mexico-e-canada-cobram-respeito-a-autodeterminacao-de-cuba/"
+          "titulo": "Trump anuncia troca de 1.400 prisioneiros de guerra entre Rússia e Ucrânia",
+          "entradilla": "Operação mediada pelos Estados Unidos prevê a libertação de 700 pessoas de cada país, em Belarus, nos dias 30 e 31 de dezembro",
+          "enlace": "https://www.cartacapital.com.br/mundo/trump-anuncia-troca-de-1-400-prisioneiros-de-guerra-entre-russia-e-ucrania/"
         },
         {
-          "titulo": "Elenco se reapresenta na Academia de Futebol e Bertinato renova contrato",
-          "entradilla": "Jovens como Luis Pacheco e Larson voltam as atividades; Bruno Bertinato também já está de volta e com contrato renovado.",
-          "enlace": "https://www.cartacapital.com.br/esporte/elenco-se-reapresenta-na-academia-de-futebol-e-bertinato-renova-contrato/"
+          "titulo": "Lombo assado com bacon: aprenda a preparar essa receita suculenta para a ceia de Ano-Novo",
+          "entradilla": "Se você quer um prato que une sabor, suculência e uma apresentação de dar água na boca, o lombo assado com bacon é a escolha certa para a ceia de Ano-Novo. Envolvido por fatias douradas e crocantes, a carne fica macia por dentro e cheia […]",
+          "enlace": "https://www.cartacapital.com.br/receitas/lombo-assado-com-bacon-aprenda-a-preparar-essa-receita-suculenta-para-a-ceia-de-ano-novo/"
         },
         {
-          "titulo": "Mirassol se reapresenta para a temporada de 2027",
-          "entradilla": "Elenco do Leão já está no início das atividades e priorizou atividades físicas.",
-          "enlace": "https://www.cartacapital.com.br/esporte/mirassol-se-reapresenta-para-a-temporada-de-2027/"
+          "titulo": "Por que o cabelo parece cair mais antes da menstruação? Entenda as possíveis causas",
+          "entradilla": "Nos dias que antecedem a menstruação, muitas mulheres percebem mudanças no corpo, como inchaço, sensibilidade nas mamas e alterações na oleosidade da pele. Além disso, a percepção de cabelos mais oleosos, sem volume ou até de uma queda mais intensa nesse período costuma levantar dúvidas […]",
+          "enlace": "https://www.cartacapital.com.br/bem-estar/por-que-o-cabelo-parece-cair-mais-antes-da-menstruacao-entenda-as-possiveis-causas/"
         },
         {
-          "titulo": "Conselho de Segurança da ONU convoca reunião de emergência sobre ataque dos EUA a Cuba",
-          "entradilla": "O encontro acontecerá às 15h, horário local",
-          "enlace": "https://www.cartacapital.com.br/mundo/conselho-de-seguranca-da-onu-convoca-reuniao-de-emergencia-sobre-ataque-dos-eua-a-cuba/"
+          "titulo": "Veja 7 usos de IA que vão de WhatsApp a estoque e saiba que contas sua empresa precisa fazer antes de investir",
+          "entradilla": "Atendimento, vendas, estoque e qualidade estão entre as frentes em que a tecnologia pode cortar perdas quando há processo definido",
+          "enlace": "https://www.cartacapital.com.br/do-micro-ao-macro/ia-nas-empresas-7-usos-praticos/"
         }
       ],
       "analisis": {
-        "resumen": "- **Tensión internacional:** los titulares hablan de una agresión o ataque de EE. UU. contra Cuba. La UE pide \"máxima contención\" y el Consejo de Seguridad de la ONU convoca una reunión de emergencia.\n- **Reacción diplomática:** Lula repudia el ataque de Trump y reclama la actuación de la ONU. Brasil, México y Canadá exigen respeto a la autodeterminación de Cuba.\n- **Fútbol:** Palmeiras busca refuerzos para 2027 y renueva a Bertinato, Mirassol vuelve a los entrenamientos, Red Bull Bragantino renueva a la goleira Manu y Melk logra una medida cautelar para rescindir su contrato.\n- **Horóscopo y tarot:** previsiones para los 12 signos del 29/12/2026.\n- **Negocios:** las cafeterías buscan ampliar su oferta para atraer clientes durante todo el día.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo y sobrio, con solo algunas expresiones de carga como \"agressão\" o \"ataque\" y la cita de Lula contra quienes quieren \"dividir o mundo em zonas de influência\".",
-        "sesgo": "En el tema de Cuba, la selección recoge solo voces críticas o que piden contención (UE, Lula, Brasil, México y Canadá, ONU) y no aparece la versión de EE. UU. El titular sobre la UE usa además \"agressão dos EUA\" fuera de comillas; en el resto de la portada no se aprecia un sesgo claro."
+        "resumen": "- **Cuba:** la ONU condena el ataque de EE. UU. y alerta de una escalada; Rusia y China critican a Washington.\n- **Reacciones sobre Cuba:** la ciencia brasileña expresa apoyo a la comunidad científica cubana, un texto pide que Brasil y México articulen ayuda, y un profesor advierte de una posible «victoria pírrica» de Trump.\n- **Política:** Camilo Santana elige colaboradores para la Casa Civil; Trump anuncia un canje de 1.400 prisioneros entre Rusia y Ucrania.\n- **Deportes:** la CBF confirma amistosos de la Selección ante europeos en 2027, y el Palmeiras tendrá de vuelta a un atacante.\n- **Servicios y estilo de vida:** horóscopo de Capricornio, receta para Año Nuevo, caída del cabello y usos de la IA en empresas.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo y sobrio, con algo de carga emocional en expresiones como «responsabilidad histórica», «violação do direito internacional» (atribuida a sus fuentes) o «receita suculenta... de dar água na boca», sin apelaciones al pueblo contra élites ni descalificaciones.",
+        "sesgo": "En la cobertura sobre Cuba se aprecia un enfoque crítico hacia la ofensiva de EE. UU.: las voces seleccionadas la cuestionan o piden apoyar a Cuba y no aparece la justificación estadounidense. En el resto de las noticias no se aprecia un sesgo claro."
       }
     }
   ]
