@@ -1,39 +1,39 @@
 {
   "pais": "Alemania",
-  "fecha": "2026-12-28",
-  "turno": 14,
-  "generado": "28/12/2026 21:16",
+  "fecha": "2026-12-29",
+  "turno": 8,
+  "generado": "29/12/2026 08:49",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "El ataque militar de EE. UU. contra Cuba domina Süddeutsche, Welt, Spiegel, Bild y taz, con sus reacciones internacionales y alemanas. También se repiten el derrumbe con explosión en Leverkusen (Süddeutsche, Spiegel, Bild), Rusia y Ucrania (con la llamada de Putin a Stubb en Süddeutsche y Welt) y los debates sobre la AfD y la política hacia Rusia. Solo la taz destaca la propuesta de Vonovia sobre alquileres sociales como alternativa a la socialización de viviendas.",
-    "crispacion": 68,
-    "motivo_crispacion": "La tensión procede sobre todo del ataque estadounidense a Cuba: amenazas de Trump, condenas de Irán y del secretario general de la ONU, petición de Moscú y Pekín de una sesión del Consejo de Seguridad y protestas en Berlín. En Alemania chocan SPD y Verdes con la Unión, y hay disputas sobre la AfD y sobre Rusia. La tragedia de Leverkusen, los deportes, los famosos, la cultura y el consumo rebajan en parte el tono, especialmente en Bild."
+    "temas": "El tema dominante es el ataque de Estados Unidos a Cuba, presente en Süddeutsche Zeitung, Der Spiegel, Bild y taz, con sus reacciones políticas, la respuesta del Congreso estadounidense y la sesión del Consejo de Seguridad de la ONU. También se repite el derrumbe de un edificio en Leverkusen (Süddeutsche, Welt, Spiegel y Bild). Entre los temas exclusivos destaca el análisis de Die Welt sobre el encarecimiento de la electricidad pese al récord de renovables.",
+    "crispacion": 62,
+    "motivo_crispacion": "La tensión procede sobre todo del ataque estadounidense a Cuba: Rusia y China piden una sesión urgente en la ONU, Irán lo condena, republicanos y demócratas lo critican y hay protestas en Berlín. En Alemania, SPD y Verdes chocan con la comprensión mostrada por la Unión, y aparecen debates sobre la elección del canciller, la AfD en Sajonia-Anhalt y la vivienda. La compensan en parte el deporte, el ocio, los consejos prácticos y el derrumbe de Leverkusen, trágico pero sin enfrentamiento político."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Hoy las portadas enseñan cómo actúa el poder cuando se siente con derecho a todo. Estados Unidos ha atacado Cuba, y el propio secretario general de la ONU dice que viola el derecho internacional. Washington invoca una amenaza; yo veo la vieja pretensión de decidir quién puede gobernar a noventa millas de sus costas. Se puede discutir mucho sobre La Habana, pero eso corresponde al pueblo cubano, no a los cazabombarderos. Y las bombas nunca caen sobre los consejos de administración: caen sobre quienes ya sufrían una vida durísima.\n\nAquí, mientras tanto, Vonovia ofrece alquileres según los ingresos como alternativa a la socialización. Cuando un gigante inmobiliario se vuelve generoso, conviene preguntar qué quiere conservar: la propiedad. La vivienda no puede depender de la benevolencia de quien cobra la renta. Socialicemos. La paz y el techo son la misma lucha: que decidan las mayorías trabajadoras."
+      "texto": "Hoy las portadas hablan de bombas sobre La Habana, y conviene llamarlo por su nombre: imperialismo. La mayor potencia militar del planeta ataca a una isla asediada en nombre de su «seguridad». Quien defiende la soberanía de los pueblos no puede mostrar «comprensión», como hace la Unión. Se puede discutir mucho sobre el Gobierno cubano, pero su futuro no lo deciden los misiles de Washington.\n\nLa misma lógica de fuerza opera en casa, sin explosivos. Mercedes impone jornadas más largas, aunque una mediana empresa sajona muestra que trabajar menos puede funcionar. Y Vonovia, gigante inmobiliario, ofrece alquileres según ingresos para esquivar la socialización. Cuando el capital ofrece limosna, es que teme perder la propiedad. La vivienda y el tiempo de vida no se mendigan: se conquistan, organizados. Socializar no es un castigo, es democracia allí donde hoy mandan los accionistas."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Washington ataca el puerto de La Habana y lo llama «éxito»; el jefe de la ONU responde que viola el derecho internacional. Ahí tienen el orden de los Estados: se invoca cuando conviene y se pisotea cuando se puede. No me pidan elegir gobierno. Rechazo el ataque sin matices, y tampoco confundo al pueblo cubano con el partido que lo manda. Un director de orquesta cuenta que la vida en la isla ya era casi insoportable y que muchos de sus músicos se habían marchado. Entre las bombas de fuera y el poder de arriba, la gente pone el cuerpo.\n\nEn Alemania, Vonovia propone alquileres según ingresos como alternativa a la socialización: el casero ofrece portarse bien para seguir siendo casero. Prefiero casas gestionadas en asamblea por quienes las habitan, sin accionistas ni ministros. La libertad también se juega en la puerta de casa."
+      "texto": "Estados Unidos bombardea La Habana y el guion se repite: un gobierno alega seguridad nacional, el Congreso pide explicaciones después, Rusia y China reclaman reunir al Consejo de Seguridad y Berlín emite una advertencia de viaje. Los Estados discuten entre sí quién tiene permiso para matar, mientras el riesgo lo corre la gente corriente. Oponerse a las bombas no obliga a aplaudir al Gobierno cubano: mi solidaridad es con quienes viven en la isla, no con quienes mandan sobre ella.\n\nY en casa, Vonovia ofrece alquileres según ingresos como alternativa a la socialización. El casero propone ser benévolo para seguir siendo casero. No quiero un dueño más amable, ni tampoco cambiarlo por un ministerio: quiero viviendas gestionadas por quienes las habitan. Lo que se concede desde arriba puede retirarse desde arriba. Lo que organizamos juntos, apoyándonos, cuesta mucho más arrebatarlo."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Mientras el mundo mira, con razón, a Cuba, en Berlín se prepara algo menos ruidoso y muy revelador. Según se ha publicado, el futuro gobierno quiere una zweitwohnungssteuer, el impuesto sobre segundas residencias, del 25 % del alquiler neto, y llevar el gravamen a la compraventa de inmuebles a niveles récord. Y sigue sobre la mesa la idea de socializar viviendas.\n\n¿Falta vivienda? Entonces hay que construirla. Encarecer la compra castiga a quien ha ahorrado durante años para dejar de depender de un casero. Expropiar no añade un solo dormitorio y avisa a cualquier inversor de que su propiedad dura lo que aguante la mayoría de turno.\n\nLa alternativa es menos épica: suelo disponible, licencias rápidas, reglas estables e impuestos moderados. Un Estado que quiere ayudar al inquilino debería empezar por dejar de estorbar al que construye y de exprimir al que compra."
+      "texto": "Quien quiere un Estado limitado debe quererlo también cuando ese Estado bombardea. No siento la menor simpatía por el régimen cubano, enemigo de la libertad de los suyos, pero un ataque contra La Habana exige razones muy sólidas y control parlamentario. Que el Congreso llame a declarar a los responsables es lo mínimo.\n\nEn Alemania, según un análisis de Die Welt, la electricidad ha superado en bolsa los 100 euros por megavatio hora en 244 días de 2026; en toda la década de 2010 ocurrió una sola vez. Los récords renovables no abaratan por sí solos la factura, y la política energética dirigida desde arriba tiene costes. En vivienda, socializar no levanta ni un ladrillo: hace falta construir. Prefiero el ejemplo de la empresa sajona que aplica con éxito la semana de cuatro días. Cada empresa probando lo que le funciona, sin imponérselo a las demás."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Hoy la noticia que me reconforta está en el aeropuerto de Múnich: una ciudadana siria y su hija fueron rechazadas, y Die Welt señala que la justificación judicial dibuja un cuadro muy distinto del que difunden la Iglesia y los activistas. Una frontera que solo existe hasta que alguien protesta no es una frontera. La compasión no puede sustituir a la ley.\n\nMientras, Merz pide a su partido cerrar filas contra lo que llaman extrema derecha. ¿Y contra los problemas de los alemanes, cuándo? Kretschmer, desde la propia CDU, plantea volver a comprar gas y petróleo rusos. Se puede discrepar, pero al menos habla del interés nacional.\n\nSobre Cuba: no lloro por un régimen comunista, pero desconfío de las guerras ajenas. La soberanía que exijo para mi país no puedo despreciarla en los demás. Alemania primero significa también no dejarse arrastrar."
+      "texto": "Hoy las portadas miran a La Habana, y conviene decirlo: quien defiende la soberanía no puede aplaudir bombardeos en casa ajena. Pero a los alemanes se nos debe una conversación sobre la nuestra. La luz superó en bolsa los 100 euros por megavatio hora durante 244 días de 2026, pese a los récords renovables que tanto celebran nuestras élites. La factura, como siempre, para quien madruga.\n\nEn inmigración, suspender la reagrupación de los protegidos subsidiarios fue lo correcto: 81 visados por dureza demuestran que una frontera puede tener excepciones sin dejar de ser frontera. Ahora falta que dure.\n\nY casi uno de cada dos encuestados cree que Merz caerá antes de acabar 2027. No me extraña. La confianza se gana cumpliendo, protegiendo lo propio y escuchando al votante, también cuando vota lo que en Berlín y en las redacciones disgusta."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Hoy lo que más me preocupa es el ataque estadounidense contra Cuba. No siento simpatía alguna por un régimen de partido único, pero defender la democracia exige respetar las reglas, sobre todo cuando incomodan. Si había una amenaza directa, la Casa Blanca debe demostrarla ante su Congreso y ante la ONU. El secretario general Guterres considera que la operación vulnera el derecho internacional, y en Washington la critican tanto demócratas como republicanos. Una potencia que actúa así debilita su autoridad para exigir contención a Rusia, justo cuando Ucrania pide defensas antiaéreas.\n\nEuropa debería responder unida: reclamar el fin de la escalada, apoyar el debate en el Consejo de Seguridad y no soltar a Kiev. También desconfío de los atajos, como volver al gas ruso por conveniencia. La prosperidad importa, y mucho, pero una dependencia estratégica acaba saliendo cara. La moderación también requiere firmeza."
+      "texto": "Me preocupa que el año termine con Estados Unidos bombardeando el puerto de La Habana. No tengo ninguna simpatía por el régimen cubano, que ha asfixiado a su pueblo durante décadas, pero rechazar una dictadura no autoriza a saltarse el derecho internacional ni los contrapesos constitucionales. Por eso es una buena noticia que el Congreso quiera escuchar bajo juramento a Rubio y Hegseth: la fuerza exige explicaciones. Alemania y Europa deberían decirlo con claridad y con una sola voz, sin la división que asoma entre los socios de gobierno.\n\nY una advertencia para casa. La propuesta de cuestionar el voto secreto en la elección del canciller suena a transparencia, pero el secreto protege la conciencia del diputado frente a presiones y represalias. Las reglas institucionales se pueden reformar, sí, con calma, amplio consenso y pensando en quién las usará mañana."
     }
   ],
   "periodicos": [
@@ -41,6 +41,31 @@
       "nombre": "Süddeutsche Zeitung",
       "web": "https://www.sueddeutsche.de",
       "noticias": [
+        {
+          "titulo": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage",
+          "entradilla": "Der SPD-Politiker Dirk Wiese findet, dass die Bürger wissen sollten, wie ihre Abgeordneten bei der Wahl des Regierungschefs abstimmen. Das BSW schlägt den früheren General Kujat als Bundespräsident vor.",
+          "enlace": "https://www.sueddeutsche.de/politik/bundesregierung-spd-kanzlerwahl-geheime-abstimmung-li.3600890"
+        },
+        {
+          "titulo": "Angriff auf Kuba: Kongress lädt Rubio nach Kuba-Angriff vor",
+          "entradilla": "Auch Verteidigungsminister Hegseth soll unter Eid befragt werden. Anders als beim Iran-Krieg haben die Abgeordneten dieses Mal Druckmittel in der Hand.",
+          "enlace": "https://www.sueddeutsche.de/politik/havanna-trump-kongress-militaer-luftschlag-resolution-rubio-li.3602161"
+        },
+        {
+          "titulo": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
+          "entradilla": "Nach dem US-Angriff auf kubanische Militäranlagen beantragten Russland und China eine Dringlichkeitssitzung in New York. Die Bundesregierung erlässt eine Reisewarnung.",
+          "enlace": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-li.3593852"
+        },
+        {
+          "titulo": "Weltmeistertrainer Luis de la Fuente im Interview: „Ich dachte: Wie gut wir das gemacht haben, verdammt!“",
+          "entradilla": "Der Welt- und Europameister Luis de la Fuente über das Jahr, in dem er Spanien zum WM-Titel führte, die Lehren aus achtzehnmonatiger Arbeitslosigkeit – und die Perspektiven von Jürgen Klopp als Bundestrainer.",
+          "enlace": "https://www.sueddeutsche.de/sport/luis-de-la-fuente-spanische-nationalmannschaft-wm-wetmeister-interview-li.3592362"
+        },
+        {
+          "titulo": "US-Angriff: „Kuba war nie eine Gefahr für die USA und kann auch keine sein“",
+          "entradilla": "Warum also hat Donald Trump den Hafen von Havanna bombardieren lassen? Der Historiker Rainer Schultz hat elf Jahre in der kubanischen Hauptstadt gelebt und weiß, was US-Politiker mehr als alles andere fürchten.",
+          "enlace": "https://www.sueddeutsche.de/kultur/kuba-interview-rainer-schultz-trump-li.3602117"
+        },
         {
           "titulo": "Kuba: „Wir brauchen nicht noch eine internationale Krise“: Reaktionen auf Trumps Militärschlag",
           "entradilla": "SPD und Grüne reagieren scharf auf Trumps Militärschlag in Kuba, die Union zeigt Verständnis. Iran verurteilt die Vorgehensweise des Weißen Hauses als „Gesetz des Dschungels“.",
@@ -63,7 +88,7 @@
         },
         {
           "titulo": "Krieg in der Ukraine: Finnland: Putin räumt Eindringen russischer Rakete in Luftraum ein",
-          "entradilla": "Der Kremlchef habe dies in einem Telefonat mit seinem Amtskollegen Stubb erklärt, teilt das Präsidialamt in Helsinki mit. Das Gespräch sei auf Initiative Putins zustande gekommen.",
+          "entradilla": "Putin habe sich bei Finnland für das Geschehene entschuldigt, erklärt der finnische Präsident Stubb nach einem Telefonat mit dem Kremlchef.",
           "enlace": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-finnland-luftraum-rakete-russland-putin-li.3597521"
         },
         {
@@ -75,38 +100,13 @@
           "titulo": "Europa: Serbien steht nun auf der richtigen Seite? Von wegen",
           "entradilla": "Das Vučić-Regime ist abgewählt, und es gibt einen neuen Präsidenten. Doch damit sind die vielen Probleme des Landes noch nicht gelöst – und Moskaus Einfluss nicht zurückgedrängt.",
           "enlace": "https://www.sueddeutsche.de/meinung/serbien-saicic-regierungsbildung-soskic-russland-eu-kommentar-li.3600083"
-        },
-        {
-          "titulo": "USA: Trump nennt Angriffe einen „vollen Erfolg“",
-          "entradilla": "Es habe eine „direkte Bedrohung“ für die USA gegeben, sagt der US-Präsident in einer Pressekonferenz. UN-Chef Guterres verurteilt das Vorgehen als völkerrechtswidrig.",
-          "enlace": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-pressekonferenz-li.3593852"
-        },
-        {
-          "titulo": "Kulturpolitik: Gauckeltasche, im Ernst?",
-          "entradilla": "Wolfram Weimer lässt das „Literarische Wort des Jahres“ suchen und findet es im 17. Jahrhundert. Was das mit der Gegenwart zu tun hat? Nichts. Aber über den Kulturbegriff des Staatsministers sagt es einiges.",
-          "enlace": "https://www.sueddeutsche.de/kultur/wolfram-weimer-literatur-grimmelshausen-li.3602125"
-        },
-        {
-          "titulo": "SPD-Generalsekretär Tim Klüssendorf: Und erneut gerät er in einen kleinen Shitstorm",
-          "entradilla": "„Wieder mehr über Friedensperspektiven diskutieren“? Eine  Aussage des Parteimanagers triggert etliche im Land. Ohnehin muss er gerade zeigen, dass er die Fußstapfen ausfüllen kann, die seine Vorgänger hinterließen.",
-          "enlace": "https://www.sueddeutsche.de/politik/tim-kluessendorf-spd-friedensperspektiven-ukraine-shitstorm-li.3601840"
-        },
-        {
-          "titulo": "Gen Z: Kein Wunder, dass sie wütend sind",
-          "entradilla": "Die Gen Z erlebt mehr Krisen als jede Generation zuvor - und sie soll dafür noch dankbar sein? Schriftstellerin Amelie Fried erklärt, warum junge Menschen protestieren dürfen, und warum die Kritik an ihnen oft am Kern vorbeigeht.",
-          "enlace": "https://www.sueddeutsche.de/muenchen/gen-z-amelie-fried-jugendproteste-essay-generationenkonflikt-li.3589288"
-        },
-        {
-          "titulo": "Touchscreens im Auto: Ablenkung ist gefährlicher als 0,8 Promille",
-          "entradilla": "Autos sind mittlerweile zu rollenden Smartphones mutiert, und das hat Folgen: Wenn wichtige Funktionen nur über einen Touchscreen gesteuert werden können, steigt das Unfallrisiko deutlich.",
-          "enlace": "https://www.sueddeutsche.de/wirtschaft/touchscreens-auto-ablenkung-china-verkehrssicherheit-li.3601864"
         }
       ],
       "analisis": {
-        "resumen": "- **Ataque de EE. UU. a Cuba:** Trump ordena un golpe militar contra el puerto de La Habana para desmantelar, según dice, un programa de drones de ataque y misiles; lo califica de «éxito total» y lanza nuevas amenazas.\n- **Reacciones:** SPD y Verdes lo critican duramente, la Unión muestra comprensión, Irán lo condena y el secretario general de la ONU, Guterres, lo declara contrario al derecho internacional. También hay un pódcast y el testimonio de un director de orquesta cubano.\n- **Explosión en Leverkusen:** un edificio de cuatro plantas queda reducido a escombros, con dos muertos y al menos diez desaparecidos.\n- **Europa y Ucrania:** según Finlandia, Putin reconoce la entrada de un misil ruso en su espacio aéreo; un texto advierte de que el relevo presidencial en Serbia no resuelve sus problemas ni frena la influencia rusa.\n- **Otros temas:** política cultural (ministro Weimer), polémica en torno al secretario general del SPD, el malestar de la generación Z y el riesgo de las pantallas táctiles en los coches.",
+        "resumen": "- **Ataque de EE. UU. a Cuba:** Trump ordena un golpe militar contra el puerto de La Habana con el objetivo declarado de destruir el programa de drones de ataque y misiles, y lanza nuevas amenazas.\n- **Reacciones:** El Consejo de Seguridad de la ONU fija una sesión especial a petición de Rusia y China; el Gobierno alemán emite una advertencia de viaje; SPD y Verdes critican con dureza, la Unión muestra comprensión e Irán condena el ataque. El Congreso cita a Rubio y también quiere interrogar a Hegseth.\n- **Política alemana y Europa:** El SPD cuestiona el voto secreto para elegir canciller y el BSW propone al exgeneral Kujat como presidente federal. Sobre Serbia, se advierte que el cambio de gobierno no resuelve sus problemas ni frena la influencia de Moscú.\n- **Sucesos y Rusia:** Una explosión destruye un edificio en Leverkusen, con dos muertos y al menos diez desaparecidos. Según el presidente finlandés, Putin reconoció la entrada de un misil ruso en su espacio aéreo y se disculpó.\n- **Entrevistas y otros:** El seleccionador Luis de la Fuente habla del título mundial de España, y un director de orquesta cubano describe la dura vida en la isla ya antes del ataque.",
         "populismo": 12,
-        "motivo_populismo": "Predomina un tono informativo con citas atribuidas, y solo hay toques emotivos o coloquiales como «Als wäre das Haus weggesprengt worden», «Gauckeltasche, im Ernst?», «Shitstorm» o «Kein Wunder, dass sie wütend sind», sin apelaciones al pueblo contra las élites ni un marco de «nosotros contra ellos».",
-        "sesgo": "Se aprecia una inclinación moderada a cuestionar algunas actuaciones políticas en piezas que parecen de opinión o análisis, como la dura valoración del concepto de cultura del ministro Weimer, el escepticismo sobre Serbia o la defensa de las protestas de la generación Z. La cobertura sobre Cuba recoge posturas diversas, incluidas la versión de Trump y la comprensión de la Unión, aunque las voces críticas tienen más presencia."
+        "motivo_populismo": "El tono es mayormente informativo y atribuye las opiniones a sus fuentes, con solo algunos toques emotivos o coloquiales en citas y titulares («verdammt!», «Als wäre das Haus weggesprengt worden», «Schock», «Von wegen») y sin apelaciones al pueblo contra las élites.",
+        "sesgo": "La selección se centra claramente en el ataque a Cuba, y algunos enfoques sugieren una mirada crítica hacia la actuación de Washington (la cita «Kuba war nie eine Gefahr», la pregunta de por qué Trump mandó bombardear), aunque también se recogen la justificación de Trump, la comprensión de la Unión y las penurias previas en la isla. En el texto sobre Serbia se aprecia además una valoración explícita, que da por negativa la influencia de Moscú."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.welt.de",
       "noticias": [
         {
-          "titulo": "Trump nennt Kuba „Basis ausländischer Mächte“ – und warnt Regime vor Vergeltung",
-          "entradilla": "Nach dem US-Angriff ergreift Kuba diplomatische Gegenmaßnahmen. Trump erklärt sein Vorgehen in einer Pressekonferenz. Mehr im Liveticker.",
-          "enlace": "https://www.welt.de/politik/ausland/article6b3218065a25007e0a36deae/kuba-trump-bezeichnet-kuba-als-basis-auslaendischer-maechte-und-warnt-regime-vor-vergeltung.html"
+          "titulo": "Ein Segensbringer für uns mittelalte, mittelschwere Männer",
+          "entradilla": "Ein Leben ohne Rennrad ist möglich, aber eventuell recht kurz: Warum jeder ein Colnago haben und fahren sollte, nur die grünen Verkehrswender besser nicht.",
+          "enlace": "https://www.welt.de/kultur/stuetzen-der-gesellschaft/plus6b3239f0c4219ced89dc785a/ernesto-colnago-ist-tot-ein-segensbringer-fuer-uns-mittelalte-mittelschwere-maenner.html"
         },
         {
-          "titulo": "Gericht verurteilt Polizisten nach Faustschlägen gegen propalästinensische Demonstrantin",
-          "entradilla": "Ein Polizist schlug einer propalästinensischen Demonstrantin zweimal ins Gesicht und verletzte sie schwer. Das Amtsgericht Tiergarten verhängte sechs Monate Haft auf Bewährung.",
-          "enlace": "https://www.welt.de/vermischtes/kriminalitaet/article6b32a2795a25007e0a36ee14/sicherung-durchgebrannt-gericht-verurteilt-polizisten-nach-faustschlaegen-gegen-propalaestinensische-demonstrantin.html"
+          "titulo": "Das historische Strompreis-Paradoxon liefert den Deutschen jetzt die teure Rechnung",
+          "entradilla": "In den gesamten Zehnerjahren kostete die Megawattstunde Strom an der Börse nur einmal mehr als 100 Euro, 2026 an 244 Tagen. Das zeigt eine WELT‑Auswertung. Auf die Deutschen wartet jetzt – trotz der Ökostrom-Rekorde – eine doppelte Rechnung.",
+          "enlace": "https://www.welt.de/wirtschaft/plus6b3289f2d4ca574e749cc8d2/das-historische-strompreis-paradoxon-liefert-den-deutschen-jetzt-die-teure-rechnung.html"
         },
         {
-          "titulo": "Niederlage für Weidel im Machtkampf der NRW-AfD",
-          "entradilla": "Die AfD-Chefin kassiert im Ausschlussverfahren gegen den Bundestagsabgeordneten Meyer-Soltau eine Schlappe: Ein Schiedsgericht gibt ihm seine Mitgliedsrechte zurück. Er geht jetzt in die Offensive gegen zwei Weidel-Vertraute.",
-          "enlace": "https://www.welt.de/politik/deutschland/plus6b328bd6c4219ced89dc8244/ausschlussverfahren-niederlage-fuer-weidel-im-machtkampf-der-nrw-afd.html"
+          "titulo": "ProSieben ernennt seine Stimme des Darts",
+          "entradilla": "ProSieben wird ab dem kommenden Jahr die Darts-WM übertragen. Nun steht die erste Personalie fest. Der Sender verpflichtet den Kommentator von Sport1.",
+          "enlace": "https://www.welt.de/sport/darts/article6b32723da11b8fcd3184c327/darts-wm-erste-personalie-fix-wer-die-wm-naechstes-jahr-auf-prosieben-kommentiert.html"
         },
         {
-          "titulo": "„Und die kubanische Flugabwehr würde das vermutlich nicht einmal mitbekommen“",
-          "entradilla": "US-Präsident Trump droht mit Gegenschlägen, sollte Kuba tätig werden. „Das Budget der Kubaner liege wohl im unteren einstelligen Milliardenbereich und das der Amerikaner bei 1000 Milliarden“, sagt Sicherheitsexperte Guido Schmidtke.",
-          "enlace": "https://www.welt.de/politik/ausland/video6b3291185a25007e0a36ecde/us-militaerschlag-gegen-kuba-und-die-kubanische-flugabwehr-wuerde-das-vermutlich-nicht-einmal-mitbekommen.html"
+          "titulo": "Fast 16.000 Angehörige wollten nachkommen – Bundesregierung erteilt 81 Migranten Härtefall-Visa",
+          "entradilla": "Der reguläre Familiennachzug für subsidiär Schutzberechtigte ist seit Juli 2025 ausgesetzt. Bis Anfang Dezember erhielten 81 Angehörige ein Härtefall-Visum – bei rund 5800 Härtefallanzeigen.",
+          "enlace": "https://www.welt.de/vermischtes/article6b334db948a23b6fed35b686/migration-rund-5800-angehoerige-wollten-nachkommen-bundesregierung-erteilt-81-migranten-haertefall-visa.html"
         },
         {
-          "titulo": "Einsätze für die U21, aber Bundesliga-Talent entscheidet sich gegen Deutschland",
-          "entradilla": "Arijon Ibrahimovic durchlief diverse Mannschaften des DFB, spielte zuletzt in der U21. Nun aber wechselt der Stürmer den Verband und wird für die Heimat seiner Eltern auflaufen.",
-          "enlace": "https://www.welt.de/sport/fussball/article6b328d74c4219ced89dc8262/dfb-einsaetze-fuer-die-u21-aber-bundesliga-talent-entscheidet-sich-gegen-deutschland.html"
+          "titulo": "„Sie wühlen sich mit bloßen Händen durch die Trümmer“ – Feuerwehr korrigiert Zahl der Vermissten",
+          "entradilla": "Mehr als 200 Rettungskräfte tragen in Leverkusen Trümmer Schicht für Schicht ab. Sechs Personen werden noch vermisst. Ein detailliertes Modell des Hauses richtet den Suchfokus auf einzelne Bereiche.",
+          "enlace": "https://www.welt.de/vermischtes/article6b334cb25a25007e0a36f392/leverkusen-sie-wuehlen-sich-mit-blossen-haenden-durch-die-truemmer-feuerwehr-korrigiert-zahl-der-vermissten-zwei-tote.html"
         },
         {
-          "titulo": "Zweitwohnungssteuer erhöhen, Rekordniveau bei Grunderwerbsteuer – neue Details über Pläne in Berlin",
-          "entradilla": "Die designierte Regierung in Berlin plant laut einem Bericht eine Zweitwohnungssteuer von 25 Prozent der Nettokaltmiete. Nur Konstanz und Überlingen liegen mit 35 Prozent darüber. Auch Immobilienkäufer sollen in der Hauptstadt mehr zahlen.",
-          "enlace": "https://www.welt.de/wirtschaft/article6b3285d75a25007e0a36ebce/rot-gruen-rote-regierung-zweitwohnungssteuer-erhoehen-rekordniveau-bei-grunderwerbsteuer-neue-details-ueber-plaene-in-berlin.html"
+          "titulo": "Warum 2027 das Jahr der analogen Renaissance werden muss",
+          "entradilla": "Der Mensch konnte Jahrtausende offline überleben. Denkt heutzutage noch jemand darüber nach, welche Vorteile es hätte, wenn wir unser Smartphone einfach mal beiseitelegen würden?",
+          "enlace": "https://www.welt.de/debatte/plus6b2234fbf68742fe093f13ee/ki-muell-warum-2027-das-jahr-der-analogen-renaissance-werden-muss.html"
         },
         {
-          "titulo": "Putin telefoniert mit Stubb – und räumt „technischen Fehler“ bei russischer Rakete ein",
-          "entradilla": "Bei dem abgeschossenen Flugkörper in Finnlands Luftraum vergangene Woche handelt es sich um eine russische Rakete. Putin räumt im Telefonat mit seinem Amtskollegen Stubb einen „technischen Fehler“ ein.",
-          "enlace": "https://www.welt.de/politik/ausland/article6b32895dd4ca574e749cc8bd/russland-putin-telefoniert-mit-finnlands-praesident-stubb-und-raeumt-technischen-fehler-bei-russischer-rakete-ein.html"
+          "titulo": "„Wollen Sie etwa die ‚Alle drei Wochen habe ich vielleicht Zeit für dich’-Frau sein?“",
+          "entradilla": "Kann es gutgehen, wenn der Angebetete nur alle Jubeljahre einen Abend Freiraum findet für ein Date? Paarberater Christian Thiel sieht klar rot: Die neue Beziehung sollte mindestens eine so hohe Priorität genießen wie das Arbeitsleben.",
+          "enlace": "https://www.welt.de/iconist/partnerschaft/plus6b326262d4ca574e749cc4fc/dating-wollen-sie-etwa-die-alle-drei-wochen-habe-ich-vielleicht-zeit-fuer-dich-frau-sein.html"
         },
         {
-          "titulo": "„Als Friedenspartei wieder auf dem Platz“ – wie die SPD nach der „Zeitenwende“ den Kurs ändert",
-          "entradilla": "Deutschlands Aufrüstung und das Vorgehen im Russland-Ukraine-Krieg werden in Teilen der SPD scharf kritisiert. Die Führung will die Partei nun mit einem neuen außenpolitischen Kurs einen. Differenzen mit der Union bahnen sich an.",
-          "enlace": "https://www.welt.de/politik/deutschland/plus6b322bd4d4ca574e749cbde9/kuenftige-aussenpolitik-der-spd-als-friedenspartei-wieder-auf-dem-platz-wie-die-spd-nach-der-zeitenwende-den-kurs-aendert.html"
+          "titulo": "„Lohnerhöhung in Lebenszeit“ – wie dieser Mittelständler die 4-Tage-Woche zum Erfolg machte",
+          "entradilla": "Während Konzerne wie Mercedes längere Arbeitszeiten durchsetzen, geht ein sächsischer Mittelständler den umgekehrten Weg. Ein Besuch vor Ort zeigt, warum die 4-Tage-Woche mit zehn Prozent weniger Arbeit hier tatsächlich funktioniert.",
+          "enlace": "https://www.welt.de/wirtschaft/plus6b26666fb95cbfb855acc074/freitags-immer-frei-wie-dieser-mittelstaendler-die-4-tage-woche-zum-erfolg-machte.html"
         },
         {
-          "titulo": "Informationen des Geheimdiensts – Russland bereitet laut Selenskyj „massiven Angriff“ vor",
-          "entradilla": "Die Ukraine erwartet vor Neujahr einen neuen russischen Raketenangriff auf Energie- und Wasserversorgung sowie Verkehrsinfrastruktur. Kiew fordert von westlichen Partnern umgehend Flugabwehr.",
-          "enlace": "https://www.welt.de/politik/article6b327939c4219ced89dc806a/ukraine-krieg-laut-geheimdienst-russland-bereitet-laut-selenskyj-massiven-angriff-vor.html"
+          "titulo": "„Solche Fragen sollen an einem Lehrstuhl erforscht werden“",
+          "entradilla": "Die AfD will „Sachsen-Anhalt zum Musterland der Kulturpolitik“ machen und zum Modell für den „Wandel in ganz Deutschland“. Was also hat die Partei an Schulen und Universitäten konkret vor? Tatsächlich fällt das Programm in zwei Teile.",
+          "enlace": "https://www.welt.de/kultur/plus6b28e5ebb95cbfb855ace4f1/afd-bildungspolitik-solche-fragen-sollen-an-einem-lehrstuhl-erforscht-werden.html"
         },
         {
-          "titulo": "Was Gerichtsunterlagen über die Syrerin vom Münchner Flughafen enthüllen",
-          "entradilla": "Kirche und Aktivisten zeigen sich entrüstet über die Zurückweisung einer Syrerin und ihrer vier Jahre alten Tochter. Die richterliche Begründung zeichnet aber ein völlig anderes Bild als das, was die Unterstützer der beiden verbreiten.",
-          "enlace": "https://www.welt.de/politik/deutschland/plus6b320d7fd4ca574e749cbad6/zurueckweisung-nach-damaskus-was-gerichtsunterlagen-ueber-die-syrerin-vom-muenchner-flughafen-enthuellen.html"
+          "titulo": "Licht und Ton gegen Alzheimer – was hinter der Hoffnung auf fünf gewonnene Monate steckt",
+          "entradilla": "Licht und Töne könnten Alzheimer verlangsamen. Teresa Cramer forscht dazu am MIT in den USA. Die Neurowissenschaftlerin ordnet eine neue Studie ein, die Hoffnung im Kampf gegen Demenz weckt.",
+          "enlace": "https://www.welt.de/gesundheit/plus6b166e0b4c3fcf93ffb14062/demenz-licht-und-ton-gegen-alzheimer-was-hinter-der-hoffnung-auf-fuenf-gewonnene-monate-steckt.html"
         },
         {
-          "titulo": "„Erinnert an einen Gefängnistransporter“ – der erstaunliche Rückschritt des E-Auto-Pioniers",
-          "entradilla": "Mit seinem ersten elektrischen Kleinbus macht Kia dem ID. Buzz von Volkswagen eine Kampfansage: mehr Platz für deutlich weniger Geld. Doch im WELT-Test scheitert der Elektro-Pionier ausgerechnet an dem, was anderen bislang voraus hatte.",
-          "enlace": "https://www.welt.de/finanzen/plus6b31895aa11b8fcd3184b12d/kia-pv5-wie-ein-gefaengnistransporter-der-rueckschritt-des-e-auto-pioniers.html"
+          "titulo": "„Ich kam als Brad Pitt, mittlerweile sehe ich aus wie George Clooney“",
+          "entradilla": "Aufstieg, Absturz, heftige Kritik: Miron Muslic erlebt auf Schalke extreme Monate. Im Interview spricht der Trainer über seine Wutrede nach dem 1:8, den Rückhalt im Verein und die besondere Beziehung zu seinen Spielern.",
+          "enlace": "https://www.welt.de/sport/fussball/bundesliga/fc-schalke-04/article6b30ef3aaf4ae44d7fcffe86/schalke-04-miron-muslic-ich-kam-als-brad-pitt-mittlerweile-sehe-ich-aus-wie-george-clooney.html"
         },
         {
-          "titulo": "Weihnachtsfeier läuft „deutlich aus dem Ruder“ – Bürgermeister will komplette Feuerwehr auflösen",
-          "entradilla": "Bürgermeister Markus Wendel stellt die Feuerwehrabteilung Bad Teinach außer Dienst und plant ihre Auflösung zum Frühjahr 2027. Die Feuerwehr widerspricht seiner Darstellung einer Weihnachtsfeier.",
-          "enlace": "https://www.welt.de/vermischtes/article6b3266895a25007e0a36e88e/bad-teinach-weihnachtsfeier-laeuft-deutlich-aus-dem-ruder-buergermeister-will-komplette-feuerwehr-aufloesen.html"
+          "titulo": "„Ich kann die niedergemetzelten Frauen und Kinder deutlich liegen sehen“",
+          "entradilla": "Mit 9000 Kavalleristen zog die US Army 1890 in die Lakota-Reservate, um den Geistertanz-„Terror“ zu beenden. Das Massaker am Wounded Knee Ende Dezember markierte das Ende der Indianerkriege – und der Frontier.",
+          "enlace": "https://www.welt.de/geschichte/article6b16af2d85c5a949b450c0ba/massaker-am-wounded-knee-ich-kann-die-niedergemetzelten-frauen-und-kinder-deutlich-liegen-sehen.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Cuba y EE. UU.:** tras un ataque estadounidense, Cuba toma contramedidas diplomáticas; Trump la llama «base de potencias extranjeras» y advierte de represalias.\n- **Rusia, Ucrania y Finlandia:** Putin admite ante Stubb un «error técnico» por un misil en el espacio aéreo finlandés; Zelenski avisa de que Rusia prepara un «ataque masivo».\n- **Política alemana:** revés de Weidel en una disputa interna de la AfD en Renania del Norte-Westfalia; el SPD ajusta su rumbo exterior; el futuro Gobierno de Berlín planea, según un informe, subir impuestos a segundas residencias y compra de inmuebles.\n- **Justicia y sociedad:** condena a un policía por golpear a una manifestante propalestina; documentos judiciales sobre el rechazo de una siria en el aeropuerto de Múnich; un alcalde quiere disolver un cuerpo de bomberos tras una fiesta navideña.\n- **Otros:** el futbolista Ibrahimovic deja de representar a Alemania y una prueba crítica del microbús eléctrico de Kia.",
-        "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo, con algunos ganchos llamativos («enthüllen», «erstaunliche Rückschritt», «Gefängnistransporter», «deutlich aus dem Ruder») y la contraposición entre el relato de los «Unterstützer» y el de los documentos judiciales, pero sin apelaciones al pueblo contra las élites ni descalificaciones propias.",
-        "sesgo": "No se aprecia un sesgo marcado, ya que se recogen temas y actores variados; como matiz, el titular sobre la siria cuestiona la versión de la Iglesia y los activistas («ein völlig anderes Bild»), lo que orienta la lectura a favor de la justificación judicial."
+        "resumen": "- **Energía:** un análisis de WELT señala que la electricidad en bolsa superó los 100 euros por megavatio hora en 244 días de 2026, frente a una sola vez en toda la década de 2010, y anuncia una «doble factura» para los alemanes.\n- **Migración:** con la reagrupación familiar ordinaria de los beneficiarios de protección subsidiaria suspendida, se concedieron 81 visados por casos de extrema dificultad, con unas 5.800 solicitudes de este tipo.\n- **Sucesos:** en Leverkusen, más de 200 efectivos retiran escombros y siguen desaparecidas seis personas.\n- **Política y trabajo:** los planes de la AfD para escuelas y universidades en Sajonia-Anhalt, y una empresa mediana sajona donde funciona la semana de 4 días.\n- **Otros temas:** ciclismo, dardos en televisión, desconexión digital, pareja, investigación sobre el alzhéimer, fútbol (Schalke) y la masacre de Wounded Knee.",
+        "populismo": 22,
+        "motivo_populismo": "Predomina un tono informativo o de estilo revista, con algunos ganchos emocionales («teure Rechnung», «mit bloßen Händen durch die Trümmer») y una pulla contra «die grünen Verkehrswender», pero sin apelaciones claras al pueblo frente a las élites.",
+        "sesgo": "Se aprecia cierta inclinación crítica hacia las políticas ecologistas, visible en la mofa a los defensores del giro en la movilidad y en el énfasis en el coste eléctrico «pese a» los récords de renovables. El resto no muestra una orientación clara: la semana de 4 días se presenta en positivo y los titulares sobre migración y la AfD son mayormente descriptivos."
       }
     },
     {
@@ -186,19 +186,29 @@
       "web": "https://www.spiegel.de",
       "noticias": [
         {
-          "titulo": "USA greifen Ziele in Kuba an: Drei Erkenntnisse aus Donald Trumps Pressekonferenz",
-          "entradilla": "In seinem Privatclub Mar-a-Lago erklärt US-Präsident Trump seine Entscheidung, militärische Ziele in Kuba anzugreifen. Doch wie belastbar sind die Rechtfertigungen der Regierung? Die drei wichtigsten Erkenntnisse.",
-          "enlace": "https://www.spiegel.de/ausland/usa-greifen-ziele-in-kuba-an-drei-erkenntnisse-aus-donald-trumps-pressekonferenz-a-d07a944a-f6e4-4323-b113-9f7e2f47878a#ref=rss"
+          "titulo": "Donald Trump geht es um sein Vermächtnis. Der Kongress könnte es ihm vermasseln",
+          "entradilla": "Seine eigenen Versprechungen, das Völkerrecht, die Verfassung: Mit dem Angriff auf Kuba macht US-Präsident Trump noch einmal deutlich, dass er darauf nichts gibt. Doch in wenigen Tagen ändern sich die Mehrheitsverhältnisse im Kongress. Was das bedeutet.",
+          "enlace": "https://www.spiegel.de/ausland/donald-trump-geht-es-um-sein-vermaechtnis-der-kongress-koennte-es-ihm-vermasseln-a-8a0d5c5b-679a-4e40-9ddc-bcaa43258d54#ref=rss"
         },
         {
-          "titulo": "Kuba-News: Moskau und Peking fordern Sondersitzung des Uno-Sicherheitsrats",
-          "entradilla": "Die Ajatollahs in Iran solidarisieren sich mit der Kommunistischen Partei in Kuba. Donald Trump erhält derweil Unterstützung aus Argentinien – und ätzt gegen Emmanuel Macron. Alle Entwicklungen in der Liveanalyse.",
-          "enlace": "https://www.spiegel.de/ausland/kuba-news-moskau-und-peking-fordern-sondersitzung-des-uno-sicherheitsrats-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss"
+          "titulo": "News: USA greifen Ziele in Kuba an, Geschäfte mit KI-Apokalypse, Last-Minute-Erledigungen",
+          "entradilla": "Mit dem Angriff auf Havanna hat Trump die Annäherung an Kuba zerstört – und Putin und Xi ein Argument geliefert. Mit der KI-Apokalypse lässt sich gut abkassieren. Und: zehn digitale Last-minute-Erledigungen. Das ist die Lage am Dienstagmorgen.",
+          "enlace": "https://www.spiegel.de/politik/deutschland/news-usa-greifen-ziele-in-kuba-an-geschaefte-mit-ki-apokalypse-last-minute-erledigungen-a-d4d738ed-84e8-4a59-8ca1-f80fc70fb474#ref=rss"
         },
         {
-          "titulo": "News des Tages: Angriff der USA auf Kuba, Hauseinsturz in Leverkusen, WWF-Artenliste zu Gewinnern und Verlierern 2026",
-          "entradilla": "Mit dem Schlag gegen Kuba will Trump von eigener Schwäche ablenken. In Leverkusen suchen Retter in den Trümmern eines Hauses nach Überlebenden. Und: Numbat und Kākāpō machen Tierschützern Hoffnung. Das ist die Lage am Montagabend.",
-          "enlace": "https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472#ref=rss"
+          "titulo": "Leverkusen: Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
+          "entradilla": "Die ganze Nacht haben Rettungskräfte in Leverkusen unter den Trümmern des eingestürzten Hauses nach Überlebenden gesucht. Die Polizei ermittelt in alle Richtungen, auch Vorsatz oder Fahrlässigkeit werden nicht ausgeschlossen.",
+          "enlace": "https://www.spiegel.de/panorama/leverkusen-noch-sechs-vermisste-nach-hauseinsturz-in-leverkusen-a-5764b1bb-ae17-45e5-b60f-85a238dc6185#ref=rss"
+        },
+        {
+          "titulo": "Apple ist der wertvollste Konzern – deutsche Unternehmen fallen zurück",
+          "entradilla": "Wenn man die Bewertung an den Börsen als Maßstab nimmt, war es kein gutes Jahr für die deutsche Wirtschaft. Im Ranking der wertvollsten Konzerne verlieren heimische Unternehmen deutlich.",
+          "enlace": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss"
+        },
+        {
+          "titulo": "Schwarzwald: Jäger sollen den Hornisgrinde-Wolf töten",
+          "entradilla": "Im Nationalpark Schwarzwald ist ein Wolf den Menschen immer wieder gefährlich nahe gekommen. Mitte Dezember verfügte die zuständige Ministerin, dass der Rüde GW2672m getötet werden soll. Wie denken Anwohner darüber?",
+          "enlace": "https://www.spiegel.de/panorama/gesellschaft/schwarzwald-jaeger-sollen-den-hornisgrinde-wolf-toeten-a-ab07a6e1-c5f5-4c43-a03e-ab31e9ef69ce#ref=rss"
         },
         {
           "titulo": "Ukraine: Spezialeinheiten sollen beim Sturm auf Aleppo in Syrien mitgekämpft haben",
@@ -206,51 +216,41 @@
           "enlace": "https://www.spiegel.de/ausland/ukraine-spezialeinheiten-sollen-beim-sturm-auf-aleppo-in-syrien-mitgekaempft-haben-a-5363be6e-bec3-41ee-8cfe-4b34e0ef41f5#ref=rss"
         },
         {
-          "titulo": "Michael Kretschmer will wieder Gas und Öl aus Russland beziehen",
-          "entradilla": "Sachsens Ministerpräsident Kretschmer spricht sich dafür aus, im Umgang mit Moskau wirtschaftliche Interessen stärker zu gewichten. Dazu gehört für ihn auch eine Wiederaufnahme von Energielieferungen.",
-          "enlace": "https://www.spiegel.de/politik/michael-kretschmer-will-aus-russland-wieder-gas-und-oel-beziehen-a-150089f2-f5be-40ee-a33a-1294fbe9d769#ref=rss"
-        },
-        {
-          "titulo": "Friedrich Merz: Diese Fragen zum Umgang mit der AfD müssen der Kanzler und seine CDU jetzt klären",
-          "entradilla": "Kanzler Merz drängt die CDU zu Geschlossenheit gegen die extreme Rechte. Er will die politische Auseinandersetzung forcieren. Doch die Union ist sich alles andere als einig.",
-          "enlace": "https://www.spiegel.de/politik/deutschland/friedrich-merz-diese-fragen-zum-umgang-mit-der-afd-muessen-der-kanzler-und-seine-cdu-jetzt-klaeren-a-8a00dee3-df50-408d-a1b2-6aa9b6aff77b#ref=rss"
-        },
-        {
-          "titulo": "Hormus-Krise: Wie die Blockade die globalen Machtverhältnisse verändert",
-          "entradilla": "Die Blockade der Hormus-Meerenge hat die Energiewelt für immer verändert. Die USA sind vollends zur fossilen Supermacht geworden, China läutet die postfossile Ära ein. Was aber wird aus Europa?",
-          "enlace": "https://www.spiegel.de/wirtschaft/soziales/hormus-krise-wie-die-blockade-die-globalen-machtverhaeltnisse-veraendert-a-f2574d50-0c4f-4060-a51e-c1f4069049a3#ref=rss"
-        },
-        {
-          "titulo": "KI-Probleme in der Arbeitswelt: Warum Firmen von KI ernüchtert sind",
-          "entradilla": "Künstliche Intelligenz soll die Wirtschaft revolutionieren. Doch in den Unternehmen breitet sich Enttäuschung aus. Die neue Technologie hält oft nicht, was sie verspricht. Manchmal macht sie alles nur noch schlimmer.",
-          "enlace": "https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3#ref=rss"
-        },
-        {
-          "titulo": "Christina Block: Ein Urteil ist nahe (und für die Angeklagte sieht es schlecht aus)",
-          "entradilla": "Eine Mutter, die ihre Kinder mutmaßlich entführen ließ: Der Block-Prozess machte 2026 Schlagzeilen – ein Ende aber wurde immer wieder verschoben. Was dahintersteckt und was jetzt passiert.",
-          "enlace": "https://www.spiegel.de/panorama/justiz/christina-block-ein-urteil-ist-nahe-und-fuer-die-angeklagte-sieht-es-schlecht-aus-a-61274dfd-5199-4763-bb84-2af6a0fc882d#ref=rss"
-        },
-        {
-          "titulo": "Leverkusen: Anwohner berichten vom Einsturz des Mehrfamilienhauses",
-          "entradilla": "Nachbarn berichten von einem »Mörderknall«: Nach SPIEGEL-Informationen gibt es Hinweise, dass es im Keller des eingestürzten Hauses in Leverkusen zu einer Explosion kam. Ans Gasnetz angeschlossen war das Haus nicht.",
-          "enlace": "https://www.spiegel.de/panorama/leverkusen-anwohner-berichten-vom-einsturz-des-mehrfamilienhauses-a-c06b88a5-134f-4a5a-8260-aa8b972f78ae#ref=rss"
-        },
-        {
           "titulo": "Immobilien: Sie wollen dieses Jahr ein Haus kaufen? Mit diesen drei Tipps können Sie Geld sparen",
           "entradilla": "Die eigene Immobilie kann sich lohnen. Aber was ist mit Solarpflicht, Heizungsgesetz und womöglich steigenden Zinsen? Was dafür spricht, in diesem Jahr zu kaufen.",
           "enlace": "https://www.spiegel.de/wirtschaft/service/immobilien-sie-wollen-dieses-jahr-ein-haus-kaufen-mit-diesen-drei-tipps-koennen-sie-geld-sparen-a-4d816597-e6bb-4568-92f0-818fc571b98c#ref=rss"
         },
         {
-          "titulo": "Neujahrsvorsätze 2027: Deutsche wollen kommendes Jahr Stress abbauen",
-          "entradilla": "Mehr Zeit mit der Familie, mehr Sport, weniger Handy: Die Menschen in Deutschland haben sich für das neue Jahr viel vorgenommen. Vor allem Frauen wünschen sich mehr Ruhe.",
-          "enlace": "https://www.spiegel.de/panorama/neujahrsvorsaetze-2027-deutsche-wollen-kommendes-jahr-stress-abbauen-a-260c6610-57a8-4986-b895-25e4896307ee#ref=rss"
+          "titulo": "Beliebteste Vornamen in Deutschland: Das sind die Newcomer unter den Top Ten",
+          "entradilla": "In Deutschland sind Eltern beständig, wenn es um die Wahl der Vornamen für ihr Kinder geht: An der Spitze des aktuellen Rankings hat sich wenig getan, aber es gibt interessante Neuzugänge.",
+          "enlace": "https://www.spiegel.de/panorama/beliebteste-vornamen-in-deutschland-das-sind-die-newcomer-unter-den-top-ten-a-c11a7185-e084-4426-96c6-1c5f917ef4a0#ref=rss"
+        },
+        {
+          "titulo": "Alexander Zverev verpasst Finale beim \"Six Kings Slam\"",
+          "entradilla": "Novak Djokovic war stärker: Alexander Zverev kann sich das Jahresende nicht vergolden. Das lukrative Turnier hätte eigentlich im Oktober stattfinden sollen, musste wegen der Huthi-Angriffe auf das saudische Königreich aber verschoben werden.",
+          "enlace": "https://www.spiegel.de/sport/alexander-zverev-verpasst-finale-beim-six-kings-slam-a-49bfab77-a412-468e-8f43-2d7de0e33abd#ref=rss"
+        },
+        {
+          "titulo": "»Breaking Bad«, »Fargo« und Co.: Das sind die besten Serien des 21. Jahrhunderts",
+          "entradilla": "»Breaking Bad«, »Fargo« und »Fleabag«: Die SPIEGEL-Jury hat die 100 besten Serien gekürt. Welche Produktionen der vergangenen 27 Jahre sind noch immer herausragend? Stellen Sie hier Ihre Top Ten zusammen – und entdecken Sie, was Sie verpasst haben.",
+          "enlace": "https://www.spiegel.de/kultur/tv/breaking-bad-fargo-und-co-das-sind-die-besten-serien-des-21-jahrhunderts-a-4eafcee9-c221-4c8d-a114-8de63e9404ac#ref=rss"
+        },
+        {
+          "titulo": "Silvester: Zehn Last-Minute-Erledigungen rund ums Handy und Internet",
+          "entradilla": "Fotos sichern, auf dem Smartphone ausmisten, Newsletter um- oder abbestellen: Zehn Anregungen aus dem Netzwelt-Ressort, was Sie in Sachen Technik zum Jahresende schnell noch erledigen könnten.",
+          "enlace": "https://www.spiegel.de/netzwelt/web/silvester-zehn-last-minute-erledigungen-rund-ums-handy-und-internet-a-6825b641-6245-4f1a-aab7-a15d4c32533e#ref=rss"
+        },
+        {
+          "titulo": "Kanye West: Rapper zeigt neue Bilder seiner Hochzeit mit Bianca Censori",
+          "entradilla": "Weiße Kleider, Rosenblätter, eingeblendete Gebetszeilen: Kanye West und Bianca Censori zeigen jüngste Bilder ihrer Hochzeitsfeier. Verheiratet sind die beiden aber schon länger.",
+          "enlace": "https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss"
         }
       ],
       "analisis": {
-        "resumen": "- **Ataque de EE. UU. a Cuba:** Trump justifica los bombardeos sobre objetivos militares; Moscú y Pekín piden una reunión extraordinaria del Consejo de Seguridad de la ONU, mientras Trump recibe apoyo de Argentina.\n- **Política alemana:** Merz pide a la CDU unidad frente a la AfD, aunque la Unión está dividida; el primer ministro de Sajonia, Kretschmer, quiere volver a comprar gas y petróleo a Rusia.\n- **Derrumbe en Leverkusen:** se buscan supervivientes en un edificio de viviendas y hay indicios de una explosión en el sótano.\n- **Internacional y economía:** según el «New York Times», Ucrania participó en la caída de Asad en Siria; se analizan los efectos del bloqueo de Ormuz y la decepción de las empresas con la IA.\n- **Sociedad y servicio:** se acerca la sentencia del caso Christina Block, además de consejos para comprar vivienda y los propósitos de los alemanes para 2027.",
-        "populismo": 18,
-        "motivo_populismo": "El tono es mayoritariamente informativo y analítico, con pocos toques emocionales o coloquiales, como «Mörderknall» (cita de vecinos), «ätzt gegen Emmanuel Macron», «macht alles nur noch schlimmer» o los ganchos del tipo «Diese Fragen…» y «für die Angeklagte sieht es schlecht aus», sin apelaciones al pueblo frente a las élites.",
-        "sesgo": "Se aprecia cierto enfoque crítico hacia Trump, al cuestionar la solidez de sus justificaciones y afirmar como hecho que el ataque a Cuba busca distraer de su propia debilidad. También se usa la etiqueta «extrema derecha» en el contexto de la AfD, mientras el resto de la selección es en general variada y descriptiva."
+        "resumen": "- **EE. UU. ataca objetivos en Cuba:** se plantea que el cambio de mayorías en el Congreso, en pocos días, podría complicar el legado de Trump. El ataque habría roto el acercamiento con Cuba y dado un argumento a Putin y Xi.\n- **Sucesos y Alemania:** seis desaparecidos tras el derrumbe de una casa en Leverkusen; orden de abatir a un lobo en la Selva Negra que se ha acercado repetidamente a personas.\n- **Internacional:** según el «New York Times», fuerzas especiales ucranianas habrían participado en Siria en el asalto a Alepo y en la caída de Asad.\n- **Economía y consumo:** Apple encabeza las empresas más valiosas y las alemanas retroceden; consejos para comprar una vivienda este año.\n- **Sociedad, ocio y deporte:** nombres más populares, mejores series del siglo, tareas digitales de fin de año, fotos de la boda de Kanye West y Zverev fuera de la final del «Six Kings Slam».",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo, con algunos giros coloquiales o llamativos como «Der Kongress könnte es ihm vermasseln», «KI-Apokalypse» o la afirmación de que a Trump no le importan sus promesas, el derecho internacional ni la Constitución, pero sin apelaciones al pueblo contra las élites ni un marco de «nosotros contra ellos».",
+        "sesgo": "Se aprecia un enfoque claramente crítico hacia Trump, con valoraciones dentro del texto informativo (que desprecia sus promesas, el derecho internacional y la Constitución, y que el ataque favorece el argumentario de Putin y Xi). En el resto de la portada, que mezcla actualidad con servicio y entretenimiento, no se aprecia un sesgo marcado."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.bild.de",
       "noticias": [
         {
-          "titulo": "Trump bombardiert Havanna - Wie gefährlich sind die Kuba-Drohnen wirklich?",
-          "entradilla": "US-Präsident Donald Trump lässt Kuba mit F-35-Kampfjets angreifen. Als Begründung nennt er eine angebliche Bedrohung durch kubanisch...",
-          "enlace": "https://www.bild.de/politik/trump-greift-kuba-an-wie-gefaehrlich-sind-die-drohnen-wirklich-6b329413a11b8fcd3184c69f"
+          "titulo": "Zauberhaftes Wellenspiel in China - Magischer Moment auf dem Wasser",
+          "entradilla": "Zwei Gezeitenwellen treffen aufeinander und formen ein Muster wie ein riesiges Auge.",
+          "enlace": "https://www.bild.de/news/ausland/zauberhaftes-wellenspiel-in-china-magischer-moment-auf-dem-wasser-6b3362d1a4f50cb842f6b88c"
         },
         {
-          "titulo": "Rabea Rogge im BILD-Interview - Erste deutsche Frau im All: Raumfahrt kann uns vereinen",
-          "entradilla": "Astronautin Rabea Rogge will Robotern Intuition geben und mahnt zu mehr ethischen Werten.",
-          "enlace": "https://www.bild.de/leben-wissen/menschen-schicksale/rabea-rogge-erste-deutsche-im-all-ueber-die-zukunft-der-raumfahrt-6b1173a35dd56e60f2c8bb72"
+          "titulo": "„RAW“ exklusiv bei BILD - Hier sehen Sie jetzt die letzte WWE-Schlacht des Jahres",
+          "entradilla": "Montez Cruz und Carmelo Hayes kämpfen bei „RAW“ um die Tag-Team-Titel.",
+          "enlace": "https://www.bild.de/bild-plus/sport/mehr-sport/wrestling/hier-gibt-es-wwe-raw-live-bei-bild-86588196.bild.html"
         },
         {
-          "titulo": "230.000-Euro-Bescherung - Kardashian-Stieftochter zeigt ihre Luxusgeschenke",
-          "entradilla": "Kadashian-Stieftochter Alabama zeigt die Nobelgeschenke, die sie zu Weihnachten bekam.",
-          "enlace": "https://www.bild.de/unterhaltung/stars-und-leute/alabama-barker-luxusgeschenke-im-wert-von-mehr-als-230-000-euro-6b320ee4a11b8fcd3184b6c5"
+          "titulo": "Angst vor US-Gefangenschaft - Raúl Castro gibt Tötungsbefehl an seine Familie",
+          "entradilla": "Kubas Ex-Präsident will offenbar nicht lebend in amerikanische Gefangenschaft geraten.",
+          "enlace": "https://www.bild.de/politik/ausland-und-internationales/raul-castro-soll-familie-angewiesen-haben-ihn-zu-toeten-6b334da5a11b8fcd3184ce84"
         },
         {
-          "titulo": "Gracie Cochrane steigt aus - Schauspieler-Wechsel bei „Harry Potter“",
-          "entradilla": "Die „Harry Potter“-Serie ist gerade erst gestartet, schon gibt es den ersten Abschied.",
-          "enlace": "https://www.bild.de/unterhaltung/film-kino/fans-muessen-sich-von-beliebter-gracie-cochrane-verabschieden-ueberraschender-schauspieler-wechsel-bei-harry-potter-6b328997c4219ced89dc821d"
+          "titulo": "„RAW“ vom 29. Dezember - Die letzte WWE-Schlacht des Jahres",
+          "entradilla": "946 wollen das Tag-Team-Gold und treffen auf Penta und Je’Von Evans. Das alles und noch viel mehr gibt es exklusiv bei BILD!",
+          "enlace": "https://www.bild.de/sport/mehr-sport/wwe-hier-gibt-es-die-neue-folge-raw-aus-tampa-6b335abb48a23b6fed35b72b"
         },
         {
-          "titulo": "Niko Springer scheitert an Feuerwehrmann - Große deutsche Darts-Enttäuschung!",
-          "entradilla": "Niko Springer scheidet nach 1:4 gegen Feuerwehrmann Alan Soutar aus der WM aus.",
-          "enlace": "https://www.bild.de/sport/mehr-sport/darts-wm-deutsche-enttaeuschung-niko-springer-scheitert-an-feuerwehrmann-6b324ad7d4ca574e749cc25a"
+          "titulo": "Schwerer Schicksalsschlag - Hertha-Star trauert um Halbbruder",
+          "entradilla": "Änis Ben-Hatira nimmt Abschied von seinem Bruder, den er erst spät kennenlernte.",
+          "enlace": "https://www.bild.de/sport/fussball/schwerer-schicksalsschlag-hertha-star-trauert-um-halbbruder-6b335e9da4f50cb842f6b835"
         },
         {
-          "titulo": "Niko Springer scheitert an Feuerwehrmann - Große deutsche Darts-Enttäuschung!",
-          "entradilla": "Niko Springer (26) wird in der 3. Runde kalt erwischt, geht als Favorit gegen Alan Soutar (48) mit 1:4 unter. Es ist eine große Entt...",
-          "enlace": "https://www.bild.de/sport/mehr-sport/niko-springer-scheitert-an-feuerwehrmann-grosse-deutsche-darts-enttaeuschung-6b32badea11b8fcd3184c9f4"
+          "titulo": "Er war ein Kandidat für den Ballon d'Or - Frau von Mexikos WM-Held (29) gestorben",
+          "entradilla": "Julian Quiñones erlebt eine Tragödie.",
+          "enlace": "https://www.bild.de/sport/fussball/wm-star-quinones-trauert-um-seine-frau-ana-gabriela-6b334f01a11b8fcd3184cead"
         },
         {
-          "titulo": "Drama in Leverkusen - Haus eingestürzt! Mindestens zwei Menschen gestorben",
-          "entradilla": "Umliegende Gebäude werden evakuiert, während die Ursache unklar ist.",
+          "titulo": "Schnee, Sturm und Überschwemmungen - 3 Tote bei Wetterchaos in den USA",
+          "entradilla": "Ein Wintersturm legte den Osten lahm und ließ mehr als 1.750 Flüge ausfallen.",
+          "enlace": "https://www.bild.de/news/ausland/schnee-sturm-und-ueberschwemmungen-3-tote-bei-wetterchaos-in-den-usa-6b335dfca4f50cb842f6b82e"
+        },
+        {
+          "titulo": "15 Jahre Kim Jong-un - Wie Nordkorea mit Angst und Schrecken regiert",
+          "entradilla": "Seit nun 15 Jahren regiert Kim Jong-un Nordkorea. Die BILD-Analyse seiner bisherigen Ära.",
+          "enlace": "https://www.bild.de/politik/ausland-und-internationales/15-jahre-kim-jong-un-wie-nordkorea-mit-angst-und-schrecken-politik-macht-6b0ecaf4741a4ef947858934"
+        },
+        {
+          "titulo": "Umfrage - Fast jeder Zweite glaubt an Merz-Aus bis Ende 2027",
+          "entradilla": "Bundeskanzler Friedrich Merz muss sich das Vertrauen der Bürger wieder erarbeiten.",
+          "enlace": "https://www.bild.de/politik/inland/friedrich-merz-48-prozent-sehen-ihn-ende-2027-nicht-mehr-im-amt-6b3353d95a25007e0a36f436"
+        },
+        {
+          "titulo": "Mega-Comeback bei Darts-WM - Vizeweltmeister scheitert dramatisch",
+          "entradilla": "Daryl Gurney wirft Gian van Veen nach einem furiosen Comeback aus der Darts-WM.",
+          "enlace": "https://www.bild.de/sport/mehr-sport/mega-comeback-bei-darts-wm-vizeweltmeister-scheitert-dramatisch-6b32e98ca11b8fcd3184cbb9"
+        },
+        {
+          "titulo": "Bayer sucht Abnehmer - Wie es mit Boniface und Ben Seghir weitergeht",
+          "entradilla": "Die Stars sollen Leverkusen im Januar verlassen, aber es herrscht Transfer-Stillstand",
+          "enlace": "https://www.bild.de/sport/fussball/bayer-leverkusen-wie-es-mit-boniface-und-ben-seghir-weitergeht-6b327645a11b8fcd3184c3b2"
+        },
+        {
+          "titulo": "Hauseinsturz in Leverkusen - Retter hoffen weiter, Überlebende zu finden",
+          "entradilla": "In Leverkusen wurden nach dem Hauseinsturz mehrere Bewohner gerettet, zwei Tote geborgen.",
           "enlace": "https://www.bild.de/regional/nordrhein-westfalen/drama-in-nrw-haus-in-leverkusen-eingestuerzt-10-menschen-vermisst-6b31df7ea11b8fcd3184b2d1"
-        },
-        {
-          "titulo": "Ein Bundesliga-Star war eingeladen - DFB-Torhüter heiratet seine Polina",
-          "entradilla": "Augsburg-Keeper Finn Dahmen und seine Polina haben geheiratet!",
-          "enlace": "https://www.bild.de/sport/fussball/dfb-torhueter-dahmen-hat-geheiratet-6b323716a11b8fcd3184bc33"
-        },
-        {
-          "titulo": "Rettung in Leverkusen - „Definitiv spielt die Zeit gegen uns“",
-          "entradilla": "Nach dem Hauseinsturz in Leverkusen suchen Retter weiter nach zehn Vermissten.",
-          "enlace": "https://www.bild.de/regional/nordrhein-westfalen/hauseinsturz-in-leverkusen-definitiv-spielt-die-zeit-gegen-uns-6b3282b5a11b8fcd3184c4d4"
-        },
-        {
-          "titulo": "Besondere Reise - BVB-Star pilgert nach Mekka",
-          "entradilla": "BVB-Stürmer Serhou Guirassy (30) nutzt die Winterpause für einen besonderen Trip.",
-          "enlace": "https://www.bild.de/sport/fussball/warum-dortmunds-guirassy-nach-mekka-pilgert-6b3227fea11b8fcd3184ba15"
-        },
-        {
-          "titulo": "Außenseiter gewinnt WM - Schach-König Carlsen entthront",
-          "entradilla": "Schach-Superstar Magnus Carlsen hat das WM-Finale im Schnellschach überraschend verloren.",
-          "enlace": "https://www.bild.de/sport/mehr-sport/schach-magnus-carlsen-entthront-aussenseiter-gewinnt-schnellschach-wm-6b32aa5ea11b8fcd3184c908"
-        },
-        {
-          "titulo": "„Grober Undank“ - Cora Schumacher enterbt ihren Sohn",
-          "entradilla": "Nach jahrelanger Entfremdung regelt die 50-Jährige ihr Testament. Und enterbt ihr einziges Kind.",
-          "enlace": "https://www.bild.de/unterhaltung/stars-und-leute/cora-schumacher-enterbt-sohn-david-was-hinter-dem-testament-steckt-6b320f8ed399633283cfa010"
         }
       ],
       "analisis": {
-        "resumen": "- **Internacional:** según la portada, Trump ordena atacar La Habana (Cuba) con cazas F-35, alegando una supuesta amenaza cubana; el titular pregunta por el peligro de los drones cubanos.\n- **Suceso en Leverkusen:** se derrumba una casa, con al menos dos muertos; hay edificios evacuados, la causa no está clara y se sigue buscando a diez desaparecidos.\n- **Deporte:** el alemán Niko Springer queda eliminado del Mundial de dardos (1:4 ante Alan Soutar) y Magnus Carlsen pierde por sorpresa la final del Mundial de ajedrez rápido.\n- **Famosos:** regalos de lujo de la hijastra de una Kardashian, boda del portero Finn Dahmen, Cora Schumacher deshereda a su hijo y Serhou Guirassy peregrina a La Meca.\n- **Otros:** entrevista con la astronauta Rabea Rogge y primer cambio de reparto en la serie de «Harry Potter».",
-        "populismo": 25,
-        "motivo_populismo": "Hay sensacionalismo y tono emocional («Drama in Leverkusen», «Große deutsche Darts-Enttäuschung!», «Haus eingestürzt!», «Wie gefährlich sind die Kuba-Drohnen wirklich?»), pero no se aprecian apelaciones al pueblo contra las élites, enfrentamiento «nosotros contra ellos» ni descalificaciones políticas.",
-        "sesgo": "No se aprecia un sesgo político claro; el enfoque prioriza el entretenimiento, los famosos, el deporte y el drama humano, con redacción llamativa y cierto énfasis en lo alemán. En la noticia sobre Cuba, la justificación del ataque se presenta como «supuesta» («angebliche»), lo que marca distancia respecto a la versión oficial estadounidense."
+        "resumen": "- **Sucesos:** un derrumbe en Leverkusen deja varios rescatados y dos muertos, mientras siguen buscando supervivientes; un temporal en EE. UU. causa 3 muertos y más de 1.750 vuelos cancelados.\n- **Política:** según una encuesta, casi uno de cada dos cree que Merz dejará el cargo antes de finales de 2027.\n- **Internacional:** Raúl Castro habría dado a su familia la orden de matarlo para no caer en manos de EE. UU.; análisis de los 15 años de Kim Jong-un en el poder.\n- **Deportes:** eliminación del subcampeón en el Mundial de dardos, fichajes estancados en el Bayer Leverkusen y promoción de la lucha libre WWE en exclusiva.\n- **Sociedad y curiosidades:** duelos personales de futbolistas (Ben-Hatira y Julián Quiñones) y un fenómeno de olas de marea en China.",
+        "populismo": 38,
+        "motivo_populismo": "Predomina el lenguaje sensacionalista y emocional («Tötungsbefehl», «Schwerer Schicksalsschlag», «Wetterchaos», «mit Angst und Schrecken», «Schlacht»), pero apenas hay enfrentamiento entre pueblo y élites ni descalificaciones directas.",
+        "sesgo": "Se aprecia un enfoque sensacionalista y de entretenimiento, con mucho peso de tragedias, deportes y autopromoción de contenidos exclusivos de BILD. No se ve una orientación política clara, aunque el titular sobre Merz destaca un escenario desfavorable para el canciller."
       }
     },
     {
@@ -335,7 +335,7 @@
           "enlace": "https://taz.de/US-Angriff-auf-Kuba/!6241225/"
         },
         {
-          "titulo": "US-Angriff auf Kuba: Angriff ohne Not",
+          "titulo": "US-Militärschlag gegen Kuba: Angriff ohne Not",
           "entradilla": "Donald Trump rechtfertigt den US-Schlag gegen Kuba mit herbeifantasierten Gründen. Eine Strategie für die Zukunft haben weder Washington noch Havanna. mehr...",
           "enlace": "https://taz.de/US-Angriff-auf-Kuba/!6235541/"
         },
@@ -391,10 +391,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Ataque de EE. UU. contra Cuba:** tema dominante. Informa de la reacción cubana (con mucha retórica y pocos hechos), de las críticas internacionales y de republicanos y demócratas, y de una protesta en Berlín con más de 1.000 personas. Un experto advierte de posibles nuevos ataques.\n- **Vivienda:** la inmobiliaria Vonovia propone alquileres según ingresos como alternativa a la socialización de viviendas. El texto lo califica de mal trato para los inquilinos.\n- **Política alemana y medio ambiente:** la comisionada federal contra el racismo contradice a Merz tras la elección de un jefe de gobierno de la AfD en Sajonia-Anhalt. Además, una entrevista trata el origen del veto de la Agencia de Medio Ambiente en la autorización de pesticidas.\n- **Cultura e historia:** el regreso del músico Frank Ocean, el retrato de Mascha Naumann (arte queer) y la historia de una clase de niños judíos de Múnich fotografiada en 1937.\n- **Fútbol:** un «diario» del presidente de la FIFA, Infantino, que por su tono parece satírico.",
+        "resumen": "- **Ataque de EE. UU. contra Cuba:** tema dominante. La Habana reacciona con palabras contundentes, pero actúa poco; la sociedad civil espera un cambio y un experto no descarta nuevos ataques.\n- **Reacciones:** hay críticas en todo el mundo y de republicanos y demócratas en EE. UU. En Berlín protestan más de 1.000 personas, mientras el gobierno de Trump alega seguridad nacional.\n- **Vivienda y medio ambiente:** Vonovia propone alquileres según ingresos como alternativa a la socialización, oferta que el titular califica de «envenenada». También se explica el origen del veto de la Agencia Federal de Medio Ambiente sobre pesticidas.\n- **Política y memoria:** la comisionada de Migración y Antirracismo contradice a Merz sobre cómo responder a un ministro presidente de AfD en Sajonia-Anhalt. Una exposición y un libro reconstruyen el destino de niños judíos de Múnich.\n- **Cultura y deporte:** regreso de Frank Ocean, retrato de Mascha Naumann y un «diario del presidente de la FIFA» sobre Infantino, de aparente tono satírico.",
         "populismo": 28,
-        "motivo_populismo": "Predominan las entrevistas y los textos explicativos, pero hay expresiones valorativas y emocionales como «Angriff ohne Not», «herbeifantasierten Gründen», «Ein vergiftetes Angebot» y «mieser Deal», esta última dentro de un marco de inquilinos frente a una gran inmobiliaria, sin apelaciones explícitas al pueblo contra las élites.",
-        "sesgo": "Se aprecia un enfoque progresista o de izquierda: crítica abierta al ataque estadounidense y a Trump, defensa de los inquilinos frente a Vonovia y atención destacada al antirracismo, las protestas y la cultura queer. La redacción mezcla a veces información y valoración, aunque también recoge que la reacción del gobierno cubano es más verbal que efectiva."
+        "motivo_populismo": "Predomina un tono informativo, con entrevistas y contexto, aunque hay expresiones valorativas y emocionales como «herbeifantasierten Gründen» (motivos inventados), «vergiftetes Angebot», «mieser Deal» o el enfoque de inquilinos frente a un gigante inmobiliario, sin apelaciones claras al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque progresista o de izquierda: es crítico con el ataque estadounidense, con Trump y con Vonovia, adopta la perspectiva de los inquilinos y da espacio al antirracismo, la cultura queer y la crítica al neoliberalismo. Varios textos mezclan información y opinión en la redacción."
       }
     }
   ]
