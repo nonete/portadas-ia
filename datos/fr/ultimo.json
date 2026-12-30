@@ -1,39 +1,39 @@
 {
   "pais": "Francia",
   "fecha": "2026-12-30",
-  "turno": 8,
-  "generado": "30/12/2026 08:47",
+  "turno": 14,
+  "generado": "30/12/2026 17:17",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Los temas que más se repiten son los bombardeos estadounidenses contra Cuba y sus repercusiones (Le Monde, Le Figaro, Libération), los ciberataques contra la Asamblea Nacional y otros organismos (Le Monde, Le Figaro, Ouest-France) y la guerra en Ucrania (Le Monde, Le Figaro, Le Parisien). También reaparecen la campaña presidencial de 2027, el reglamento europeo contra la deforestación y el documental sobre Elizabeth Holmes. Solo Ouest-France destaca los contaminantes hallados en bebidas alcohólicas.",
-    "crispacion": 56,
-    "motivo_crispacion": "La tensión es sobre todo internacional: los bombardeos de Estados Unidos en Cuba enfrentan a Washington con La Habana, China, Rusia y los demócratas, y continúan los ataques rusos en Ucrania. En Francia inquietan los ciberataques, los recortes en reembolsos de medicamentos y la disputa sobre subvenciones a asociaciones, con la extrema derecha implicada. Compensan en parte las noticias de cultura, deporte y sociedad, abundantes en Libération, Le Parisien y Ouest-France, además de la entrada en vigor de la norma contra la deforestación."
+    "temas": "Domina la oleada de ciberataques contra la Administración francesa y la respuesta del primer ministro Lecornu (Le Monde, Le Figaro, Libération y Le Parisien). Le siguen los bombardeos estadounidenses en Cuba (Le Monde, Le Figaro y Libération), el canje de prisioneros entre Rusia y Ucrania (Le Monde y Le Parisien), la campaña presidencial de 2027 (Le Monde y Libération) y la ley europea antideforestación (Libération y Ouest-France). Solo Libération destaca el menor reembolso de cientos de medicamentos desde el 1 de enero.",
+    "crispacion": 52,
+    "motivo_crispacion": "La tensión procede de los bombardeos estadounidenses en Cuba, las críticas a La France insoumise por un supuesto doble rasero con Ucrania y los ciberataques que exponen fallos del Estado. También pesan las propuestas de Le Pen, Lisnard y Mélenchon contra el marco constitucional y las amenazas a las subvenciones de asociaciones. Compensan en parte el canje de prisioneros, el repunte del cine, la ley antideforestación y numerosas noticias de fiestas, cultura, deporte y sucesos."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Las portadas de hoy enseñan cómo se ejerce el poder. Washington bombardea Cuba y después habla de democracia, pero ningún pueblo decide libremente su destino bajo las bombas. El futuro de la isla corresponde a los cubanos, no a la mayor potencia militar del planeta. Y cuando pone en el punto de mira al conglomerado que controla buena parte de su economía, conviene preguntarse en qué manos quiere que acabe.\n\nEn Francia la ofensiva es más silenciosa. Desde el viernes se reembolsarán peor cientos de medicamentos: el ahorro lo pagarán los enfermos, directamente o mediante sus mutuas. Corbeil-Essonnes pone fin a la acogida nocturna de personas sin techo en pleno invierno. Y acceder a una vivienda en propiedad está más difícil que nunca. Sanidad cubierta, vivienda pública y soberanía forman parte de una misma lucha: que la vida no dependa de la cartera ni de la ley del más fuerte."
+      "texto": "Hoy las portadas enseñan de qué va la lucha de clases. Washington bombardea La Habana y, según USA Today, citado por Le Figaro, Trump dio la orden después de que Cuba se negara a privatizar sectores estratégicos. Si se confirma, el mensaje es brutal: o vendes lo que es de tu pueblo o te caen las bombas. Se puede discutir mucho sobre el sistema cubano, pero quien decide su futuro son los cubanos, no los misiles ni los inversores.\n\nEn Francia, mientras, la austeridad llega a la farmacia: desde el viernes se reembolsarán peor cientos de medicamentos. A los municipios que incumplen con la vivienda social, en cambio, se les rebajan las sanciones. Rigor para el enfermo, indulgencia para quien no construye. Y ante los ciberataques al Estado, la respuesta debe ser clara: informática pública, con personal propio y presupuesto suficiente. Lo común se defiende invirtiendo en ello."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Hoy las portadas retratan bien al Estado. Washington bombardea Cuba y habla de democracia; La Habana denuncia la agresión mientras defiende su monopolio del poder. Ninguna bomba libera a un pueblo y ningún partido único lo representa. Los cubanos no necesitan tutores, ni de uniforme ni de Mar-a-Lago.\n\nEn Francia, un pirata reivindica el robo de millones de datos del catastro: nos exigen entregarlo todo a cambio de una protección que no garantizan. Mientras, se recortan reembolsos de medicamentos y Corbeil-Essonnes cierra la acogida nocturna para personas sin techo. En pleno invierno. Se llama \"prioridades\".\n\n¿Alternativa? No esperarla de la campaña de 2027. Cajas solidarias, asambleas de barrio, locales abiertos por los propios vecinos y gestionados con quienes duermen en la calle. El apoyo mutuo no pide permiso ni promete para abril: empieza esta noche."
+      "texto": "La prensa de hoy retrata al Estado. Washington bombardea La Habana y, según USA Today, porque el régimen cubano se negó a privatizar sectores de su economía. No me pidan elegir entre las bombas de un imperio y un partido único apoyado en militares: la libertad de los cubanos no saldrá de un arsenal ni de un comité central.\n\nEn Francia, el Estado que acumula nuestros datos no consigue protegerlos. Desde el viernes cubrirá peor cientos de medicamentos, mientras sus prefectos alivian las sanciones a municipios rezagados en vivienda social. Austeridad para el enfermo, indulgencia para el poder local. ¿La salida? Menos ficheros centralizados y más control desde abajo: mutuas gobernadas de verdad por sus afiliados, cooperativas de vivienda, redes de apoyo mutuo. Ningún candidato de 2027 lo hará por nosotros."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Lo que más me inquieta hoy es que un pirata asegure haber robado millones de registros del catastro francés y que las webs de la Asamblea Nacional y de las legislativas amanezcan caídas. El Estado nos exige entregarle nuestros datos sin posibilidad de negarnos. Lo mínimo es que sepa custodiarlos. Antes de ampliar sus funciones, debería cumplir bien las esenciales, y recoger solo la información imprescindible.\n\nY miro a Cuba, donde un conglomerado militar, GAESA, controla sectores enteros de la economía. Ahí se ve que sin libertad económica la libertad política se asfixia: quien manda en los bancos, el comercio y el turismo manda también sobre las vidas. Los cubanos merecen elegir gobierno y ganarse el pan sin permiso del poder. Desearlo no obliga a aplaudir las bombas: un liberal desconfía también de la fuerza sin contrapesos, venga de donde venga."
+      "texto": "Hoy me quedo con una paradoja francesa. El Estado que nos pide cada vez más datos no logra protegerlos: según *Le Figaro*, casi una de cada tres cibertacadas recensadas entre 2024 y 2026 apuntó a la administración pública. Han caído desde el pago de multas hasta la web de la Asamblea Nacional. Que el Gobierno anteponga ahora la seguridad a nuevas funciones es sensato. Más sensato aún sería preguntarse cuánta información necesita acumular. El dato que no se recoge no se puede robar.\n\nUn Estado limitado no es un Estado débil: es uno que hace pocas cosas y las hace bien. Mientras tanto, Europa añade obligaciones a las empresas con su ley contra la deforestación. El fin es noble, pero algunos productores ya denuncian burocracia. A quien gobierna le pediría la misma exigencia que impone a los demás: responda primero de su propia casa."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Hoy las portadas retratan un Estado que ha olvidado para qué existe. Los sitios de la Asamblea Nacional y de las elecciones, inaccesibles; un pirata asegura haber robado millones de registros del catastro. ¿Y quieren que confiemos en quienes ni siquiera saben guardar las llaves de casa? La primera soberanía es proteger a los ciudadanos, también sus datos.\n\nMientras tanto, acceder a una vivienda propia nunca ha sido tan complicado y cientos de medicamentos se reembolsarán peor desde el viernes. Al francés que trabaja siempre le piden otro esfuerzo. Europa, en cambio, estrena nuevas barreras en nombre de los bosques lejanos, y cierta prensa lo celebra. Cuidar la naturaleza es muy conservador; legislar sin mirar el bolsillo de las familias, no. Una nación no es una ventanilla de recortes ni una sucursal de Bruselas: es un hogar que se defiende."
+      "texto": "Un Estado que no puede proteger sus propias puertas no es soberano. Han pirateado las webs de la Asamblea Nacional, los ministerios fallan y el Gobierno pide ahora aceptar interrupciones de los servicios. Los franceses pagan, entregan sus datos porque se les exige y después descubren que nadie los guardaba como debía. La seguridad, también la digital, es el primer deber del poder, y debe ir antes que cualquier otro gasto.\n\nMientras tanto, *Le Monde* ve una «regresión democrática» en quienes cuestionan la Constitución de 1958 y la labor de sus jueces. ¿Desde cuándo proponer que el pueblo tenga la última palabra amenaza la democracia? Lo inquietante es que ciertas élites consideren intocable todo aquello que limita al votante.\n\nY sobre Cuba: detesto el comunismo, pero la soberanía no puede valer solo para los gobiernos que nos gustan. El futuro cubano corresponde a los cubanos, no a los bombarderos de Washington."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Lo que más me inquieta hoy es que se normalice la fuerza como atajo. La dictadura cubana merece una condena sin matices y los cubanos merecen elegir a sus gobernantes, pero bombardear una isla con justificaciones que convencen poco no construye una democracia. Las causas justas necesitan legalidad, aliados y controles parlamentarios, y quien defiende el orden internacional frente a Rusia en Ucrania o en el Báltico no puede aplicarlo a ratos.\n\nEuropa, mientras, demuestra con el reglamento contra la deforestación que el método lento, con aplazamientos y concesiones irritantes, también produce resultados. Prefiero una norma imperfecta que entra en vigor a una pura que nunca llega. En casa toca la misma seriedad: proteger de verdad las administraciones atacadas por piratas y explicar con franqueza qué medicamentos dejan de cubrirse, a quién perjudica y cómo se compensa a los más frágiles. Cuidar las cuentas y cuidar a las personas forman parte del mismo contrato."
+      "texto": "Hoy me preocupa la facilidad con que se desprecian las reglas. En Francia, Le Monde alerta de propuestas para sortear la Constitución y cuestionar a sus jueces. Quien cree tener razón puede convencer y reformar por los cauces previstos; los atajos acaban sirviendo también al adversario. Lo mismo vale fuera: la dictadura cubana no merece indulgencia, pero bombardear La Habana no construye una transición democrática. Se puede condenar el partido único y exigir a Washington respeto al derecho internacional.\n\nLa oleada de ciberataques recuerda, además, que defender las instituciones también es una tarea modesta: proteger servidores, fijar prioridades y pagar la factura, aun con presupuestos estrechos. Y cumplir las leyes sociales. Aliviar las sanciones a los municipios más rezagados en vivienda social envía una mala señal. Se puede ser flexible con quien tropieza, siempre que avance. El consenso necesita compromisos que se cumplan."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://www.lemonde.fr",
       "noticias": [
         {
-          "titulo": "Bombardements américains à Cuba : au Conseil de sécurité de l’ONU, les Etats-Unis rejouent, de manière peu crédible, la crise des missiles de 1962",
-          "entradilla": "Au cours d’une réunion d’urgence convoquée à la demande de La Havane par la Chine et la Russie, Washington a tenté de justifier, mardi, ses frappes contre l’île communiste. Une mise en scène qui évoque un remake désolant d’un célèbre épisode de la guerre froide.",
-          "enlace": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html"
+          "titulo": "Bombardements américains à Cuba : un pouvoir cubain centralisé qui laisse peu d’espace à l’émergence d’une figure de transition",
+          "entradilla": "Le régime cubain au pouvoir depuis soixante-huit ans reste organisé autour du Parti communiste de Cuba, le parti unique, et des militaires. Si Miguel Diaz-Canel, désigné par Raul Castro, occupe le poste de président jusqu’en 2028, les noms de plusieurs membres de la famille Castro circulent pour sa ",
+          "enlace": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-un-pouvoir-cubain-centralise-qui-laisse-peu-d-espace-a-l-emergence-d-une-figure-de-transition_6826600_3210.html"
         },
         {
-          "titulo": "La France à l’heure du déclassement : le logement, pierre angulaire du sentiment de relégation",
-          "entradilla": "« La peur du déclassement français » (4/10). Taux d’intérêt, coût des constructions, fin des niches fiscales… il n’a jamais été aussi compliqué d’accéder à la propriété en France.",
-          "enlace": "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html"
+          "titulo": "EN DIRECT, guerre en Ukraine : Kiev et Moscou ont procédé à un échange de 350 prisonniers ; un nouvel échange de 500 prisonniers est prévu le 7 janvier, selon Kiev",
+          "entradilla": "Trois cent cinquante prisonniers de guerre russes « ont été rapatriés » d’Ukraine et « se trouvent actuellement » en Biélorussie, a annoncé le ministère de la défense russe, ce qu’a confirmé le président ukrainien, Volodymyr Zelensky. La Russie et l’Ukraine doivent échanger chacune 700 prisonniers d",
+          "enlace": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html"
         },
         {
-          "titulo": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
-          "entradilla": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.",
-          "enlace": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html"
+          "titulo": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
+          "entradilla": "Le premier ministre, Sébastien Lecornu, a demandé à l’Anssi de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».",
+          "enlace": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html"
         },
         {
-          "titulo": "Pourquoi la Russie lorgne la Lettonie, l’Estonie et la Lituanie : « Dans le narratif russe, quand vous lui avez appartenu une fois, vous devez encore lui appartenir »",
-          "entradilla": "« Les Baltes dans le viseur de Moscou » (1/3). Riga, Tallinn et Vilnius sont les plus exposés aux menaces et attaques hybrides russes parmi les membres de l’UE et de l’OTAN. Pour avoir été occupés par l’Union soviétique et s’en être libérés dès la fin des années 1980, ces trois Etats occupent une pl",
-          "enlace": "https://www.lemonde.fr/international/article/2026/12/30/pourquoi-la-russie-lorgne-la-lettonie-l-estonie-et-la-lituanie-dans-le-narratif-russe-quand-vous-lui-avez-appartenu-une-fois-vous-devez-encore-lui-appartenir_6826553_3210.html"
+          "titulo": "Création de logements sociaux : des sanctions allégées pour les communes les plus en retard",
+          "entradilla": "Les préfets ont répondu à la demande du ministre du logement, Vincent Jeanbrun, en réduisant les pénalités infligées aux communes urbaines ayant le moins respecté les critères fixés par la loi Solidarité et renouvellement urbain.",
+          "enlace": "https://www.lemonde.fr/societe/article/2026/12/30/creation-de-logements-sociaux-des-sanctions-allegees-pour-les-communes-les-plus-en-retard_6826603_3224.html"
         },
         {
-          "titulo": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
-          "entradilla": "Une pause de quarante-huit heures dans les combats – la deuxième des trois trêves de Noël et du Nouvel An négociées sous l’égide des Etats-Unis – doit entrer en vigueur mercredi soir.",
-          "enlace": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html"
+          "titulo": "Le difficile retour sur terre des licornes de la tech française",
+          "entradilla": "La fin de l’argent facile a rebattu les cartes de la French Tech. Certaines « pépites » pourraient ne plus valoir qu’une fraction de leur valorisation passée.",
+          "enlace": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html"
         },
         {
-          "titulo": "Un suspect interpellé après l’assassinat de José Menconi, figure du banditisme et « Roi de l’évasion », à Cannes, en plein centre-ville",
-          "entradilla": "Le sexagénaire à l’abondante chevelure poivre et sel, proche de la bande criminelle de La Brise de mer, a été tué par balles, mardi, au volant de sa voiture.",
-          "enlace": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html"
+          "titulo": "Les bandes dessinées et mangas préférés des lecteurs du « Monde » en 2026",
+          "entradilla": "« Terre ou Lune », de Jade Khoo, « L’Insensé », de Manu Larcenet, « Le Clan de Walden », de Catherine Meurisse… Voici les œuvres qui vous ont le plus marqués cette année.",
+          "enlace": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/les-bandes-dessinees-et-mangas-preferes-des-lecteurs-du-monde-en-2026_6826586_4355770.html"
         },
         {
-          "titulo": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
-          "entradilla": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la Direction générale des Finances publiques lors d’un autre piratage dans la nuit du 23 au 24 décembre.",
-          "enlace": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html"
+          "titulo": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
+          "entradilla": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
+          "enlace": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html"
         },
         {
-          "titulo": "Présidentielle 2027 : les contraintes que créent les nouvelles dates du scrutin",
-          "entradilla": "Au-delà des difficultés logistiques, l’avancement d’une semaine des dates du scrutin présidentiel, aux 11 et 25 avril, allonge le délai qui devrait séparer l’élection du successeur d’Emmanuel Macron de sa prise officielle de fonctions.",
-          "enlace": "https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html"
+          "titulo": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
+          "entradilla": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression démocratique.",
+          "enlace": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html"
         },
         {
-          "titulo": "En Egypte, l’heure de vérité pour le site d’information « Mada Masr », épine dans le pied du régime Al-Sissi",
-          "entradilla": "Rare média indépendant encore en activité en Egypte, le site joue sa survie, mercredi 30 décembre, lors d’un procès en appel. En première instance, la justice avait ordonné sa fermeture pour défaut de licence. Depuis sa création en 2013, l’organe d’informations, à l’origine de nombreux scoops retent",
-          "enlace": "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html"
+          "titulo": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie",
+          "entradilla": "Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.",
+          "enlace": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html"
         },
         {
-          "titulo": "Google victime du vol de secrets de fabrication de ses modèles d’IA Gemini 4",
-          "entradilla": "Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests.",
-          "enlace": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html"
+          "titulo": "Quel champagne choisir pour les fêtes ? Notre sélection de bouteilles de 22 à 60 euros",
+          "entradilla": "De belles cuvées non millésimées à un prix attractif, dont certaines à une vingtaine d’euros, ont été sélectionnées par les journalistes Rémi Barroux, Stéphane Davet, Laure Gasparotto et Sébastien Jenvrin.",
+          "enlace": "https://www.lemonde.fr/m-styles/article/2026/12/05/quel-champagne-choisir-pour-les-fetes-notre-selection-de-bouteilles-de-22-a-60-euros_6818520_4497319.html"
         },
         {
-          "titulo": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île",
-          "entradilla": "La répétition des rencontres entre le président chinois, Xi Jinping, et son homologue américain en 2026 a porté ses fruits pour Pékin. En décembre, Donald Trump a affirmé à plusieurs reprises que l’île faisait partie de la Chine, soit exactement le discours que le pouvoir chinois cherche à imposer a",
-          "enlace": "https://www.lemonde.fr/international/article/2026/12/29/taiwan-une-petite-phrase-apres-l-autre-donald-trump-cede-a-la-chine-sur-le-statut-de-l-ile_6826272_3210.html"
+          "titulo": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
+          "entradilla": "Le journaliste, devenu une figure populaire du petit écran en animant l’émission de débat de 1967 à 1995, est mort le 29 décembre, à l’âge de 90 ans.",
+          "enlace": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html"
         },
         {
-          "titulo": "Mort de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
-          "entradilla": "Auteur de nombreux essais, Paul Jorion a d’abord enseigné l’anthropologie sociale à Bruxelles et à Cambridge avant de s’intéresser à la finance.",
-          "enlace": "https://www.lemonde.fr/disparitions/article/2026/12/30/deces-de-paul-jorion-anthropologue-et-economiste-belge-qui-avait-anticipe-la-crise-des-subprimes_6826450_3382.html"
+          "titulo": "« Quand il voit les hôpitaux, il s’agite, il y a passé trop de temps » : Handiconsult, une solution quand le handicap entrave le parcours de soins",
+          "entradilla": "Expérimentées depuis 2015 dans près de 60 départements, ces consultations spécialisées dans le handicap devraient être généralisées progressivement à partir de 2027. Au centre hospitalier de Ville-Evrard, le dispositif Handiconsult permet aux patients d’avoir à leurs côtés une équipe médicale attent",
+          "enlace": "https://www.lemonde.fr/societe/article/2026/12/30/quand-il-voit-les-hopitaux-il-s-agite-il-y-a-passe-trop-de-temps-handiconsult-une-solution-quand-le-handicap-entrave-le-parcours-de-soins_6826584_3224.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Internacional:** Estados Unidos justifica en el Consejo de Seguridad de la ONU sus bombardeos contra Cuba. El periódico también señala que Trump cede ante China sobre el estatus de Taiwán.\n- **Rusia y Ucrania:** nuevos ataques contra Kiev dejan un muerto y un herido antes de una tregua de 48 horas. Una serie aborda la amenaza rusa sobre los países bálticos.\n- **Francia:** la dificultad de acceder a la vivienda dentro del sentimiento de declive, las nuevas fechas de las presidenciales de 2027 (11 y 25 de abril), un ciberataque a las webs de la Asamblea Nacional y las legislativas, y un detenido tras el asesinato de José Menconi en Cannes.\n- **Europa y tecnología:** entra en vigor el reglamento europeo contra la deforestación importada. Google sufre el robo de secretos de sus modelos de IA Gemini.\n- **Otros:** el juicio en apelación contra el medio egipcio «Mada Masr» y la muerte del antropólogo y economista Paul Jorion.",
-        "populismo": 12,
-        "motivo_populismo": "El tono es mayormente informativo y explicativo, sin apelaciones al pueblo contra las élites, con solo algunos giros valorativos o dramáticos como «de manière peu crédible», «remake désolant», «La peur du déclassement français», «l'heure de vérité» o el apodo «Roi de l'évasion».",
-        "sesgo": "Se aprecia un enfoque crítico hacia la política exterior de Washington (justificación «peu crédible» de los bombardeos, Trump que «cède à la Chine») y hacia Rusia, presentada como amenaza para los bálticos. La redacción sobre los «allègements arrachés» por la derecha europea y la defensa implícita de «Mada Masr» como medio independiente sugieren además sensibilidad hacia el medio ambiente y la libertad de prensa."
+        "resumen": "- **Internacional:** bombardeos estadounidenses en Cuba, con un análisis sobre el poder centralizado y el escaso margen para una figura de transición; en Ucrania, Kiev y Moscú intercambian 350 prisioneros y, según Kiev, prevén otro de 500 el 7 de enero.\n- **Política e instituciones francesas:** el Gobierno quiere acelerar la protección informática tras una ola de ciberataques; se advierte de una ofensiva contra la Constitución y el Consejo Constitucional de cara a las presidenciales de 2027; se suavizan las sanciones a municipios rezagados en vivienda social.\n- **Economía y empresa:** dificultades de los «unicornios» tecnológicos franceses; la familia Pinault mantiene su confianza en el director general de Kering, filmado llamando «vacas» lecheras a clientes importantes.\n- **Salud:** la Alta Autoridad de Salud apoya reembolsar un medicamento contra el cáncer de páncreas; Handiconsult facilita la atención médica a personas con discapacidad.\n- **Cultura y sociedad:** muere el presentador Alain Jérôme a los 90 años; cómics y mangas preferidos por los lectores y selección de champanes para las fiestas.",
+        "populismo": 8,
+        "motivo_populismo": "El tono es mayoritariamente informativo, con datos y fuentes atribuidas, y solo aparecen expresiones valorativas puntuales como «l’inquiétante offensive», «régression démocratique» o la cita «d’une intensité sans précédent», sin apelaciones al pueblo contra las élites.",
+        "sesgo": "La mayoría de las noticias se presentan de forma sobria, pero la pieza sobre las presidenciales de 2027 adopta una postura explícita en defensa de la Constitución de 1958 y del Consejo Constitucional, y crítica con las propuestas de Marine Le Pen, David Lisnard y, en menor medida, Jean-Luc Mélenchon. Con la información dada no se puede saber si es un editorial o un artículo informativo."
       }
     },
     {
@@ -114,44 +114,44 @@
       "web": "https://www.lefigaro.fr",
       "noticias": [
         {
+          "titulo": "«La tendance ne va pas s’inverser» : après l’explosion des cyberattaques en 2026, l’IA fait craindre le pire pour 2027",
+          "entradilla": "L’année 2026 s’achève sur une vague inédite de cyberattaques. Si l’IA ne fait pour l’heure que les «massifier», les progrès attendus en matière de chiffrement en 2027 pourraient poser une menace bien plus redoutable.",
+          "enlace": "https://www.lefigaro.fr/secteur/high-tech/la-tendance-ne-va-pas-s-inverser-apres-l-explosion-des-cyberattaques-en-2026-l-ia-fait-craindre-le-pire-pour-2027-20261230"
+        },
+        {
+          "titulo": "Impôts, comptes bancaires… Pourquoi l’État peine-t-il à protéger les données des Français ?",
+          "entradilla": "INFOGRAPHIE – Entre 2024 et 2026, près d’une cyberattaque sur trois recensée en France visait l’administration publique, une proportion supérieure à celles observées en Allemagne et au Royaume-Uni.",
+          "enlace": "https://www.lefigaro.fr/secteur/high-tech/impots-comptes-bancaires-pourquoi-l-etat-peine-t-il-a-proteger-les-donnees-des-francais-20261208"
+        },
+        {
+          "titulo": "«Peu de ministères sont au niveau requis» : face à l’intensification des cyberattaques, les inquiétantes failles de l’État",
+          "entradilla": "DÉCRYPTAGE - Plan d’investissement, loi spécifique, unité de cyberdéfense… Alors que les intrusions se multiplient, et que les ministères sont trop souvent visés, le gouvernement cherche la parade dans un contexte budgétaire tendu.",
+          "enlace": "https://www.lefigaro.fr/conjoncture/l-etat-a-la-peine-pour-proteger-ses-administrations-contre-les-cyberattaques-20261229"
+        },
+        {
+          "titulo": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
+          "entradilla": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doivent désormais passer avant le développement de nouvelles fonctionnalités.",
+          "enlace": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230"
+        },
+        {
+          "titulo": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
+          "entradilla": "Suspendu pendant plusieurs jours, le service de paiement en ligne des amendes et des forfaits de post-stationnement est de nouveau accessible depuis ce mercredi 30 décembre à minuit.",
+          "enlace": "https://www.lefigaro.fr/conjoncture/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230"
+        },
+        {
           "titulo": "Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés",
           "entradilla": "Les deux sites officiels sont inaccessibles. Le pirate serait le même que celui qui a revendiqué mardi le vol de données au cadastre français, selon le site spécialisé FrenchBreaches.",
           "enlace": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230"
         },
         {
-          "titulo": "Trente-cinq millions de propriétaires pourraient avoir été piratés après la cyberattaque des services du cadastre",
-          "entradilla": "Selon «un document technique» obtenu par le site spécialisé FrenchBreaches, un pirate a revendiqué le vol de 81 millions d’enregistrements du cadastre, parmi lesquels 35 millions «d’identifiants associés à des personnes physiques».",
-          "enlace": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229"
-        },
-        {
-          "titulo": "L’État à la peine pour protéger ses administrations contre les cyberattaques",
-          "entradilla": "DÉCRYPTAGE - Plan d’investissement, loi spécifique, unité de cyberdéfense… Dans un contexte budgétaire tendu, le gouvernement cherche la parade face aux intrusions qui se multiplient.",
-          "enlace": "https://www.lefigaro.fr/conjoncture/l-etat-a-la-peine-pour-proteger-ses-administrations-contre-les-cyberattaques-20261229"
-        },
-        {
-          "titulo": "Guerre en Ukraine : 223 mineurs bloqués sous terre après des frappes russes sur le réseau électrique",
-          "entradilla": "Des frappes russes contre les infrastructures énergétiques ukrainiennes ont provoqué d’importantes coupures d’électricité, notamment à Kryvy Rig et à Kharkiv.",
-          "enlace": "https://www.lefigaro.fr/international/guerre-en-ukraine-223-mineurs-bloques-sous-terre-apres-des-frappes-russes-sur-le-reseau-electrique-20261230"
-        },
-        {
-          "titulo": "« Dans quelques mois, Kramatorsk sera entièrement rasée » : dans le Donbass, les Ukrainiens s’accrochent aux villes-forteresses pilonnées par les Russes",
-          "entradilla": "REPORTAGE - L’armée ukrainienne tient le front, mais, à coups de bombes, de missiles et de drones, la Russie étend de plus en plus loin les ravages de la guerre. Elle cherche à faire plier la population civile.",
-          "enlace": "https://www.lefigaro.fr/international/dans-quelques-mois-kramatorsk-sera-entierement-rasee-dans-le-donbass-les-ukrainiens-s-accrochent-aux-villes-forteresses-pilonnees-par-les-russes-20261229"
-        },
-        {
-          "titulo": "EN DIRECT - Cuba : «Le peuple cubain mérite […] de pouvoir déterminer qui le dirige et quelle direction son pays peut prendre», affirme Marco Rubio",
-          "entradilla": "Lors du dîner dans la résidence de Donald Trump à Mar-a-Lago en Floride, le secrétaire d’État américain Marco Rubio a assuré que Washington cherchait à favoriser une évolution vers la démocratie à Cuba, jugeant «inacceptable» que les citoyens de l’île ne puissent pas choisir leurs dirigeants.",
+          "titulo": "EN DIRECT - Frappes à Cuba : Poutine a évoqué les attaques américaines lors de son échange téléphonique avec Trump",
+          "entradilla": "Le président russe et son homologue américain ont évoqué ce mercredi les frappes américaines qui ont touché des entrepôts militaires situés sur le port de La Havane lundi 28 décembre.",
           "enlace": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230"
         },
         {
-          "titulo": "Stations d’écoute, drones, bases aériennes… Ces possibles prochaines cibles à Cuba dans le viseur de Washington",
-          "entradilla": "DÉCRYPTAGE - Les équipements militaires cubains sont vétustes et ne devraient pas gêner d’éventuelles opérations aériennes américaines. Mais les États-Unis soupçonnent l’île d’abriter des armements plus modernes.",
-          "enlace": "https://www.lefigaro.fr/international/stations-d-ecoute-drones-bases-aeriennes-ces-possibles-prochaines-cibles-a-cuba-dans-le-viseur-de-washington-20261229"
-        },
-        {
-          "titulo": "Qu’est-ce que le «GAESA», ce puissant conglomérat militaire qui contrôle des pans entiers de l’économie cubaine ?",
-          "entradilla": "Du tourisme aux banques en passant par le commerce et la logistique, ce conglomérat contrôlé par l’armée cubaine est dans le viseur de Donald Trump depuis plusieurs mois.",
-          "enlace": "https://www.lefigaro.fr/conjoncture/qu-est-ce-que-le-gaesa-ce-puissant-conglomerat-militaire-qui-controle-des-pans-entiers-de-l-economie-cubaine-20261229"
+          "titulo": "Israël aurait alerté Trump en 2025 sur l’envoi de drones iraniens à Cuba pour frapper les États-Unis",
+          "entradilla": "Selon Reuters, ces renseignements auraient été transmis au président américain plus d’un an avant les frappes américaines menées lundi contre des installations militaires cubaines",
+          "enlace": "https://www.lefigaro.fr/international/israel-aurait-alerte-trump-en-2025-sur-l-envoi-de-drones-iraniens-a-cuba-pour-frapper-les-etats-unis-20261230"
         },
         {
           "titulo": "« Nous souhaitons voir, dans l’idéal, un Cuba libre » : ces nombreuses zones d’ombre autour de l’opération américaine",
@@ -159,26 +159,26 @@
           "enlace": "https://www.lefigaro.fr/international/nous-souhaitons-voir-dans-l-ideal-un-cuba-libre-ces-nombreuses-zones-d-ombre-autour-de-l-operation-americaine-20261229"
         },
         {
-          "titulo": "«Nous n’avons pas de bouton d’arrêt» : les options limitées des démocrates pour empêcher une nouvelle attaque contre Cuba",
-          "entradilla": "DÉCRYPTAGE - Les démocrates espèrent contrecarrer l’offensive de Trump contre la dictature castriste dès la prise de serment du nouveau Congrès dimanche.",
-          "enlace": "https://www.lefigaro.fr/international/nous-n-avons-pas-de-bouton-d-arret-les-options-limitees-des-democrates-pour-empecher-une-nouvelle-attaque-contre-cuba-20261229"
+          "titulo": "Stéphane Azihari : «Les fantômes vivants du communisme»",
+          "entradilla": "CHRONIQUE - L’attaque d’une base militaire cubaine par les États-Unis a été l’occasion de voir combien le totalitarisme rouge bénéficie d’une étonnante mansuétude mémorielle en France.",
+          "enlace": "https://www.lefigaro.fr/vox/monde/stephane-azihari-les-fantomes-vivants-du-communisme-20261230"
         },
         {
-          "titulo": "Qui est Miguel Diaz-Canel, le président cubain propulsé au premier plan après les frappes américaines ?",
-          "entradilla": "PORTRAIT - Le dirigeant a condamné des attaques «injustifiées» après la frappe menée par Washington à La Havane. Au pouvoir depuis 2018, il est directement visé par des sanctions américaines depuis 2025.",
-          "enlace": "https://www.lefigaro.fr/international/qui-est-miguel-diaz-canel-le-president-cubain-propulse-au-premier-plan-apres-les-frappes-americaines-20261229"
+          "titulo": "Trump aurait ordonné les frappes sur Cuba après le refus du régime de privatiser des pans entiers de son économie, selon USA Today",
+          "entradilla": "Selon le quotidien américain, Washington exigeait depuis des mois que l’État cubain privatise un certain nombre de secteurs stratégiques de son économie.",
+          "enlace": "https://www.lefigaro.fr/international/trump-aurait-ordonne-les-frappes-sur-cuba-apres-le-refus-du-regime-de-privatiser-des-pans-entiers-de-son-economie-selon-usa-today-20261230"
         },
         {
-          "titulo": "Après les frappes américaines, la diaspora cubaine en France partagée entre «soulagement» et rejet de l’«ingérence» de Trump",
-          "entradilla": "RÉCIT - Entre peur pour la sécurité de leurs proches, espoir de voir la situation de l’île s’améliorer et condamnation de l’attaque américaine, les membres de la communauté cubaine en France aspirent tous à un changement.",
-          "enlace": "https://www.lefigaro.fr/international/apres-les-frappes-americaines-la-diaspora-cubaine-en-france-partagee-entre-soulagement-et-rejet-de-l-ingerence-de-trump-20261229"
+          "titulo": "Frappes américaines à Cuba: qu’est-ce que le «Bouclier des Amériques», qui s’est réuni en soutien autour de Donald Trump ?",
+          "entradilla": "DÉCRYPTAGE - Mardi soir, au lendemain des attaques contre La Havane, le président américain a signé une déclaration commune sur Cuba avec plusieurs chefs d’État des Caraïbes et latino-américains.",
+          "enlace": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-qu-est-ce-que-le-bouclier-des-ameriques-qui-s-est-reuni-en-soutien-autour-de-donald-trump-20261230"
         }
       ],
       "analisis": {
-        "resumen": "- **Cuba:** es el tema dominante. Tras ataques estadounidenses contra la isla, Marco Rubio defiende que el pueblo cubano pueda elegir a sus dirigentes y Miguel Díaz-Canel condena la ofensiva como «injustificada».\n- **Contexto de la operación:** se analizan posibles objetivos militares, el conglomerado militar GAESA, las dudas sobre los motivos alegados por Trump, el limitado margen de los demócratas y la división de la diáspora cubana en Francia.\n- **Ciberataques:** han sido pirateadas las webs de la Asamblea Nacional y de las legislativas. Se informa además de un posible robo de datos del catastro que podría afectar a 35 millones de propietarios, y de las dificultades del Estado para proteger sus administraciones.\n- **Ucrania:** 223 mineros quedan bloqueados bajo tierra tras ataques rusos a la red eléctrica, y un reportaje describe la destrucción en el Donbás, incluida la amenaza sobre Kramatorsk.",
-        "populismo": 12,
-        "motivo_populismo": "Los titulares son en general informativos, atribuyen y condicionan las afirmaciones («pourraient», «selon», citas entrecomilladas), con solo algunos toques dramáticos como «entièrement rasée» (en una cita), «pilonnées» o la cifra de 35 millones de afectados, sin apelaciones al pueblo contra las élites ni descalificaciones propias destacadas.",
-        "sesgo": "Se aprecia un enfoque mayormente explicativo, que recoge las dudas sobre la operación estadounidense y las posturas divididas, aunque con cierta carga valorativa en expresiones como «dictature castriste» o «ravages de la guerre» y un encuadre crítico hacia Rusia, centrado en el daño a civiles; en ciberseguridad se subrayan las dificultades del Estado."
+        "resumen": "- **Ciberataques en Francia:** la portada destaca una ola «inédita» en 2026, el temor a que la IA y los avances en cifrado agraven la amenaza en 2027 y las webs de la Asamblea Nacional y de las elecciones legislativas pirateadas.\n- **Fallos del Estado:** se cuestiona la protección de los datos por la administración; Sébastien Lecornu va a exigir a sus ministros que aceleren la seguridad informática. El pago en línea de multas (Antai) ya ha reabierto.\n- **Ataques de EE. UU. a Cuba:** Putin los abordó en una llamada con Trump, y se señalan las zonas de sombra de la operación y las críticas de los demócratas.\n- **Motivos y apoyos:** según USA Today, Trump habría ordenado los ataques tras negarse Cuba a privatizar sectores; según Reuters, Israel habría alertado en 2025 sobre drones iraníes. Varios líderes caribeños y latinoamericanos respaldan a Washington.\n- **Opinión:** una crónica critica la indulgencia memorial que, según su autor, existe en Francia hacia el comunismo.",
+        "populismo": 18,
+        "motivo_populismo": "El tono es mayormente informativo y con atribuciones («selon Reuters», «aurait»), aunque hay toques alarmistas («fait craindre le pire», «vague inédite», «inquiétantes failles») y una columna con lenguaje cargado («totalitarisme rouge», «fantômes vivants du communisme»), sin apelaciones claras al pueblo contra las élites.",
+        "sesgo": "La selección insiste en las deficiencias del Estado ante los ciberataques, y la columna de opinión adopta una postura claramente anticomunista. La cobertura informativa sobre Cuba, en cambio, incluye dudas sobre la justificación estadounidense y versiones de distintas fuentes, sin una toma de partido evidente."
       }
     },
     {
@@ -186,19 +186,39 @@
       "web": "https://www.liberation.fr",
       "noticias": [
         {
+          "titulo": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
+          "entradilla": "Le candidat insoumis à la présidentielle, Jean-Luc Mélenchon, très actif après les bombardements américains sur La Havane, lundi 28 décembre, s’expose aux critiques et aux comparaisons avec sa position sur l’invasion russe de l’Ukraine.",
+          "enlace": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/"
+        },
+        {
+          "titulo": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
+          "entradilla": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements.",
+          "enlace": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/"
+        },
+        {
+          "titulo": "Vœux du président : imaginons plutôt les «avœux» d’Emmanuel Macron",
+          "entradilla": "Le chef de l’Etat doit prononcer, jeudi 31 décembre au soir, sa dernière allocution de fin d’année. Notre chroniqueur l’a devancé.",
+          "enlace": "https://www.liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ/"
+        },
+        {
+          "titulo": "En 2026, la fréquentation des cinémas a connu sa meilleure année depuis 2019",
+          "entradilla": "En progression de 18,9 % par rapport à 2025, la fréquentation des salles en France a bénéficié d’une année de forte reprise, avec 190 millions de spectateurs au rendez-vous.",
+          "enlace": "https://www.liberation.fr/culture/cinema/en-2026-la-frequentation-des-cinemas-a-connu-sa-meilleure-annee-depuis-2019-20261230_TGNVJCPKQBBW5POYE3UB4TYDBU/"
+        },
+        {
+          "titulo": "Ni juges ni shérifs, les conciliateurs de justice, ces experts de la résolution amiable : «On apprend beaucoup de choses sur l’être humain»",
+          "entradilla": "Sollicités pour les litiges inférieurs à 5 000 euros de manière obligatoire depuis 2023, ces bénévoles cherchent des compromis pour les petits conflits du quotidien liés à la consommation, l’habitation ou encore le voisinage. Rencontre avec l’un d’eux, Gérard Cuzin, qui officie en Savoie.",
+          "enlace": "https://www.liberation.fr/societe/on-apprend-beaucoup-de-choses-sur-letre-humain-ni-juges-ni-sherifs-les-conciliateurs-de-justice-ces-experts-de-la-resolution-amiable-20261230_KZUZKJUXJZBZPPXO6VTVDJ764Q/"
+        },
+        {
           "titulo": "«Personne ne veut aller sur un lieu de malheur» : un an après l’incendie, la ville de Crans-Montana entre devoir de mémoire et envie de «tourner la page»",
           "entradilla": "Dans la station de ski suisse, endeuillée par la mort de 41 personnes, la tragédie de la Saint-Sylvestre reste dans toutes les têtes. Les établissements, moins prisés qu’à leur habitude, veulent avancer, «mais sans jamais oublier». Plusieurs hommages sont prévus le 31 décembre.",
           "enlace": "https://www.liberation.fr/international/europe/personne-ne-veut-aller-sur-un-lieu-de-malheur-un-an-apres-lincendie-la-ville-de-crans-montana-entre-devoir-de-memoire-et-envie-de-tourner-la-page-20261230_BP4OEMKKEVGFJISYAJSQ6WPOC4/"
         },
         {
-          "titulo": "«You Can See Everything» : après son carton aux Etats-Unis, le documentaire sur l’arnaqueuse Elizabeth Holmes nous donne le vertige",
-          "entradilla": "Invités à suivre l’entrepreneuse déchue Elizabeth Holmes avant son incarcération pour fraude en 2023, Nathan Fielder et Lance Oppenheim signent un film hybride sur la psyché techno libérale américaine, fascinant et fasciné par les puissances du faux.",
-          "enlace": "https://www.liberation.fr/culture/cinema/you-can-see-everything-apres-son-carton-aux-etats-unis-le-docu-sur-larnaqueuse-elizabeth-holmes-nous-donne-le-vertige-20261228_Q2GBRMFPA5HKFAV64GAUTKRA4A/"
-        },
-        {
-          "titulo": "«You Can See Everything» : Elizabeth Holmes peut-elle vraiment affirmer n’avoir jamais sciemment menti ?",
-          "entradilla": "Dans le documentaire de Nathan Fielder et Lance Oppenheim, en salles en France ce mercredi 30 décembre, la fondatrice de Theranos assure avoir toujours «essayé de dire ce qu’elle croit». Son procès a pourtant permis de documenter plusieurs de ses mensonges.",
-          "enlace": "https://www.liberation.fr/checknews/you-can-see-everything-elizabeth-holmes-peut-elle-vraiment-affirmer-navoir-jamais-sciemment-menti-20261230_UNA6JIA5TNA5RNN6ASHLYZL4TM/"
+          "titulo": "Clint Eastwood, l’hérétique, par Jean-Baptiste Thoret",
+          "entradilla": "De film en film, le réalisateur américain a décapé les questions fondatrices, de la violence nationale, de la communauté, de la figure du héros, en les débarrassant de leur religiosité, rappelle l’historien du cinéma.",
+          "enlace": "https://www.liberation.fr/idees-et-debats/tribunes/clint-eastwood-lheretique-par-jean-baptiste-thoret-20261230_YOFQSB6PQ5EPNBB3XJVJ3AG3ME/"
         },
         {
           "titulo": "Spasfon, Gaviscon, Ozempic… Des centaines de médicaments seront moins bien remboursés à partir du 1er janvier",
@@ -211,9 +231,9 @@
           "enlace": "https://www.liberation.fr/lifestyle/intimites/le-baiser-dune-vie-une-fois-la-douche-terminee-il-eprouve-des-remords-il-a-trompe-sa-copine-20261230_USKJDT2POJBEDHGJQEFYQ44DG4/"
         },
         {
-          "titulo": "«9 Temples vers le ciel», un road-trip familial entre satire et émerveillement contemplatif",
-          "entradilla": "Le beau film du cinéaste thaïlandais suit une famille en plein marathon de pèlerinage.",
-          "enlace": "https://www.liberation.fr/culture/9-temples-vers-le-ciel-un-road-trip-familial-entre-satire-et-emerveillement-contemplatif-20261229_EAWOE6ZRPFCS3O65454SQTL6JI/"
+          "titulo": "Après des années de labeur, le règlement européen anti-déforestation entre en vigueur : «Une formidable avancée pour les forêts et les populations autochtones»",
+          "entradilla": "Ce texte pionnier, qui interdit l’importation de cacao, de café ou d’huile de palme issus de terres déforestées, pourrait permettre de protéger chaque année plus de 200 000 hectares boisés.",
+          "enlace": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/"
         },
         {
           "titulo": "Campagne présidentielle : face à l’extrême droite, les influenceurs à la rescousse des associations",
@@ -221,36 +241,16 @@
           "enlace": "https://www.liberation.fr/politique/elections/campagne-presidentielle-face-a-lextreme-droite-les-influenceurs-a-la-rescousse-des-associations-20261230_PQTA5R2AL5BEXAE7HSW4NE2THY/"
         },
         {
-          "titulo": "Après des années de labeur, le règlement européen anti-déforestation entre en vigueur : «Une formidable avancée pour les forêts et les populations autochtones»",
-          "entradilla": "La législation européenne pour protéger les forêts entre enfin en vigueur ce mercredi. Ce texte pionnier, qui interdit l’importation de cacao, de café ou d’huile de palme issus de terres déforestées, pourrait permettre de protéger chaque année plus de 200 000 hectares boisés.",
-          "enlace": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/"
-        },
-        {
-          "titulo": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
-          "entradilla": "L’association, qui a célébré ses 70 ans cette année dans un contexte de coupes budgétaires et d’attaques de l’extrême droite, n’offre pas seulement aux femmes l’accès à l’IVG : c’est un espace de confiance où elles peuvent parler sans crainte, partager les savoirs, et casser la solitude.",
-          "enlace": "https://www.liberation.fr/societe/droits-des-femmes/cest-laccueil-le-plus-doux-qui-soit-pour-une-femme-trentenaires-ou-octogenaires-elles-racontent-leur-planning-familial-20261229_NCKBHZEHHNAMLMXFRGZQWTVVCA/"
-        },
-        {
-          "titulo": "«Ici, je peux me débrouiller tout seul» : en Bretagne, le handicap fait maison commune",
-          "entradilla": "A Pommeret, un habitat inclusif accueillant des personnes atteintes de troubles du spectre autistique est plébiscité par les habitants et leur famille. Une structure plus souple et moins coûteuse que les établissements spécialisés.",
-          "enlace": "https://www.liberation.fr/societe/logement/ici-je-peux-me-debrouiller-tout-seul-en-bretagne-le-handicap-fait-maison-commune-20261229_353SHRLZCZFKZCSXNWKNFTV6YM/"
-        },
-        {
-          "titulo": "Frappes sur La Havane : «Trump veut le scalp de la révolution cubaine»",
-          "entradilla": "Après les bombardements américains du lundi 28 décembre, Washington espère faire tomber le régime communiste. Mais pour le politiste Thomas Posado, les dirigeants de l’île sont prêts à faire des concessions économiques, pas à abandonner leur monopole politique.",
-          "enlace": "https://www.liberation.fr/international/amerique/frappes-sur-la-havane-trump-veut-le-scalp-de-la-revolution-cubaine-20261229_7H2YTTKFYJCAVP2DMP3AVYKP7A/"
-        },
-        {
-          "titulo": "En Libye, un Haftar peut en cacher un autre",
-          "entradilla": "Saddam, le fils cadet du maréchal Khalifa Haftar, a prêté serment lundi 28 décembre comme commandant en chef de l’Armée nationale libyenne. Un poste qui donne à cet officier redouté les clés de la moitié du pays.",
-          "enlace": "https://www.liberation.fr/international/afrique/en-libye-un-haftar-peut-en-cacher-un-autre-20261229_5HAWLR3K7VHTFD5S4W4B4XSKVA/"
+          "titulo": "«António Guterres porte une part de responsabilité dans l’affaiblissement de l’ONU»",
+          "entradilla": "Alors que le mandat du secrétaire général des Nations unies s’achève ce jeudi 31 décembre, le chercheur Richard Gowan en dresse un bilan sans concession, entre priorité climatique, conflits armés délaissés et diplomatie sous tension avec Trump, Poutine et Xi.",
+          "enlace": "https://www.liberation.fr/international/antonio-guterres-porte-une-part-de-responsabilite-dans-laffaiblissement-de-lonu-20261230_BWITIPTCJJH5BD5Q5LRXMPLHVY/"
         }
       ],
       "analisis": {
-        "resumen": "- **Aniversario de Crans-Montana:** un año después del incendio que causó 41 muertos, la estación suiza se debate entre el recuerdo y el deseo de «pasar página»; hay homenajes previstos el 31 de diciembre.\n- **Sanidad y bolsillo:** desde el 1 de enero, el seguro de enfermedad reembolsará menos cientos de medicamentos (Spasfon, Gaviscon, Ozempic…).\n- **Política y sociedad:** asociaciones amenazadas de perder subvenciones recurren a influencers ante la campaña presidencial; el Planning familial, tras su 70.º aniversario, y una vivienda inclusiva en Bretaña para personas con autismo.\n- **Internacional y medio ambiente:** bombardeos estadounidenses sobre Cuba, ascenso de Saddam Haftar en Libia y entrada en vigor del reglamento europeo contra la deforestación.\n- **Cultura y relatos:** el documentario sobre Elizabeth Holmes (dos piezas), la película tailandesa «9 Temples vers le ciel» y una serie sobre besos.",
+        "resumen": "- **Política y presidenciales:** La France insoumise es acusada de aplicar un «doble rasero» entre Cuba y Ucrania; asociaciones amenazadas con perder subvenciones, ante la extrema derecha, recurren a influencers.\n- **Gobierno y Estado:** Lecornu advierte de interrupciones temporales en servicios públicos por una ola de ciberataques; una crónica imagina las «confesiones» de Macron antes de su último discurso de fin de año.\n- **Sanidad y medio ambiente:** cientos de medicamentos tendrán menor reembolso desde el 1 de enero; entra en vigor el reglamento europeo contra la deforestación.\n- **Internacional y sociedad:** Crans-Montana, un año después del incendio que causó 41 muertes; balance crítico de António Guterres en la ONU; los conciliadores de justicia.\n- **Cultura y vida:** el cine logra en 2026 su mejor año desde 2019 en Francia; tribuna sobre Clint Eastwood y un relato de la serie sobre besos.",
         "populismo": 12,
-        "motivo_populismo": "El tono es mayoritariamente informativo y matizado, con solo algunos recursos emotivos o combativos, como «lieu de malheur», «Trump veut le scalp de la révolution cubaine» (ambos en citas), «à la rescousse» o «face à l'extrême droite», que plantea cierto enfrentamiento entre bandos, sin apelaciones al pueblo contra las élites ni descalificaciones generalizadas.",
-        "sesgo": "Se aprecia un enfoque de sensibilidad progresista: se presenta favorablemente a las asociaciones, al Planning familial y a la norma contra la deforestación, y la «extrema derecha» aparece como amenaza. En las piezas sobre las subvenciones y el Planning familial, los titulares y entradillas no recogen la posición de quienes critican o proponen recortar esas ayudas."
+        "motivo_populismo": "El tono es mayormente informativo y con matices, con pocos rasgos emotivos o de confrontación, como «ola de ciberataques de una amplitud sin precedentes» (en cita), «lugar de desgracia», «La France insoumise accusée» o «face à l’extrême droite», sin apelaciones al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque moderado, con cierta mirada crítica hacia La France insoumise y hacia la «extrema derecha», presentada como amenaza frente a la que las asociaciones organizan la respuesta. La cita elogiosa sobre el reglamento antideforestación en el titular sugiere además una valoración favorable de la medida, aunque con solo estos textos no puede afirmarse una línea partidista clara."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.leparisien.fr",
       "noticias": [
         {
-          "titulo": "Présidentielle 2027 : La France Insoumise a enregistré « 4 000 signataires supplémentaires » sur son site depuis Noël, affirme Antoine Léaument",
+          "titulo": "« Cette incarcération devait cesser ! » : pourquoi l’ex-maire de Saint-Étienne condamné dans l’affaire de la sextape a été libéré",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-a-enregistre-4-000-signataires-supplementaires-sur-son-site-depuis-noel-affirme-antoine-leaument-30-12-2026-HI5UADZ6IBAGXPP23GEFYKT2TA.php"
+          "enlace": "https://www.leparisien.fr/faits-divers/cette-incarceration-devait-cesser-pourquoi-lex-maire-de-saint-etienne-condamne-dans-laffaire-de-la-sextape-a-ete-libere-30-12-2026-J2VYR5JBHFAENH7ZB3ASJ5RYMY.php"
         },
         {
-          "titulo": "Hippolyte Girardot dans « Les Cœurs affamés » : « Tourner avec Nanni Moretti en Italie, c’est la crème de la crème ! »",
+          "titulo": "Guerre en Ukraine : Kiev et Moscou échangeront de nouveau 500 prisonniers de guerre de chaque camp autour du 7 janvier",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/culture-loisirs/cinema/hippolyte-girardot-dans-les-coeurs-affames-tourner-avec-nanni-moretti-en-italie-cest-la-creme-de-la-creme-30-12-2026-SCAJ3JXNYNHYTI7ZABV32MM7JA.php"
+          "enlace": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-kiev-et-moscou-echangeront-de-nouveau-500-prisonniers-de-guerre-de-chaque-camp-autour-du-7-janvier-30-12-2026-FGNXGH6ETFEWXCM4ZF7BC34VQQ.php"
         },
         {
-          "titulo": "Jean-Jacques Goldman, Léon Marchand, Jordan Bardella… Découvrez qui sont les personnalités préférées des Français selon un nouveau classement",
+          "titulo": "Quinté du jeudi 31 décembre à Paris-Vincennes : avec Jaflosa Girl, Yves Dreux espère poursuivre sa bonne dynamique en plein meeting d’hiver",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/culture-loisirs/jean-jacques-goldman-leon-marchand-jordan-bardella-decouvrez-qui-sont-les-personnalites-preferees-des-francais-selon-un-nouveau-classement-30-12-2026-6QHPFCQU5FCELP4VPXI5YUV47M.php"
+          "enlace": "https://www.leparisien.fr/sports/hippisme/quinte-du-jeudi-31-decembre-a-paris-vincennes-yves-dreux-toujours-redoutable-lors-du-meeting-dhiver-30-12-2026-GD34Q63W3BCGHJSYAMQ7LHVTKA.php"
         },
         {
-          "titulo": "Dans les Yvelines, cette troupe de théâtre ravive les souvenirs de guerre de Jacques, 96 ans, et ses colocataires d’Ehpad",
+          "titulo": "Logements, musée… Vendu 5 millions d’euros par la Ville de Paris, ce somptueux hôtel particulier va changer de vie",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/yvelines-78/dans-les-yvelines-cette-troupe-de-theatre-ravive-les-souvenirs-de-guerre-de-jacques-96-ans-et-ses-colocataires-dehpad-30-12-2026-FVZPAOYFPZCHLMSOITSRVCMKRI.php"
+          "enlace": "https://www.leparisien.fr/paris-75/logements-musee-vendu-5-millions-deuros-par-la-ville-de-paris-ce-somptueux-hotel-particulier-va-changer-de-vie-30-12-2026-4X7JDCWWQ5DMDGZKTO5H4FNUII.php"
         },
         {
-          "titulo": "« On savait que ça allait être dur, mais pas à ce point » : à Paris, le parcours du combattant d’une librairie indépendante",
+          "titulo": "Cyberattaque : le parquet ouvre une enquête après le piratage des sites de l’Assemblée nationale",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/culture-loisirs/livres/on-savait-que-ca-allait-etre-dur-mais-pas-a-ce-point-a-paris-le-parcours-du-combattant-dune-librairie-independante-30-12-2026-VFD377YY4BBIHLAYNQWDIKRTRQ.php"
+          "enlace": "https://www.leparisien.fr/high-tech/cyberattaque-le-parquet-ouvre-une-enquete-apres-le-piratage-des-sites-de-lassemblee-nationale-30-12-2026-M6DX3T333VAAZB5AUFKUO6GBKU.php"
         },
         {
-          "titulo": "Arabie saoudite : un tanker frappé « par un projectile non identifié » dans une raffinerie",
+          "titulo": "Le Parc Astérix mise tout sur la Grèce en 2027 : deux nouvelles attractions, un restaurant géant et un hôtel inédit",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/international/arabie-saoudite-un-tanker-frappe-par-un-projectile-non-identifie-dans-une-raffinerie-30-12-2026-JHWZGXWJ6NHI3JF44WD4DR7WBY.php"
+          "enlace": "https://www.leparisien.fr/oise-60/le-parc-asterix-mise-tout-sur-la-grece-en-2027-deux-nouvelles-attractions-un-restaurant-geant-et-un-hotel-inedit-30-12-2026-W5A6P6O7N5HO5KA2NTTU37R4SQ.php"
         },
         {
-          "titulo": "« Je me voyais mort » : un père de 27 ans roué de coups devant sa fille après une altercation sur le parking de Carré-Sénart",
+          "titulo": "« On est complet de chez complet » : pistes bondées, accidents en série… les stations de ski européennes au bord de la saturation",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/seine-et-marne-77/je-me-voyais-mort-un-pere-de-27-ans-roue-de-coups-devant-sa-fille-apres-une-altercation-sur-le-parking-de-carre-senart-30-12-2026-6MZMOPSRZFGRPMORFRXMEHL3ZU.php"
+          "enlace": "https://www.leparisien.fr/societe/on-est-complet-de-chez-complet-pistes-bondees-accidents-en-serie-les-stations-de-ski-europeennes-au-bord-de-la-saturation-30-12-2026-QDGZT7NFQNFA5JN5ZYGS62F4ZE.php"
         },
         {
-          "titulo": "Guerre en Ukraine : panne d’électricité totale dans le centre du pays, 223 mineurs bloqués sous terre",
+          "titulo": "Huawei a mis en vente son site alsacien flambant neuf de plus de 50 000 m2, sa première usine hors de Chine",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-panne-delectricite-totale-dans-le-centre-du-pays-223-mineurs-bloques-sous-terre-30-12-2026-NIDJFXBGDNDETNEJQC4OHSJP2Y.php"
+          "enlace": "https://www.leparisien.fr/high-tech/huawei-a-mis-en-vente-son-site-alsacien-flambant-neuf-de-plus-de-50-000-m2-sa-premiere-usine-hors-de-chine-30-12-2026-6V4YDLI4TVDKLG35A5FW753XHI.php"
         },
         {
-          "titulo": "« On ne voyait pas trop comment ça pouvait tourner » : dans les coulisses de « You Can See Everything », le doc phénomène",
+          "titulo": "Il saute en parachute du haut de la tour de Pise puis prend la fuite : un homme de 32 ans arrêté",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/culture-loisirs/cinema/on-ne-voyait-pas-trop-comment-ca-pouvait-tourner-dans-les-coulisses-de-you-can-see-everything-le-doc-phenomene-30-12-2026-PGIHSFPJP5CHVAYRDQQL4TBG7M.php"
+          "enlace": "https://www.leparisien.fr/international/italie/il-saute-en-parachute-du-haut-de-la-tour-de-pise-puis-prend-la-fuite-un-homme-de-32-ans-arrete-30-12-2026-5QDH37KM4VAX3L65NZNV4PY6NE.php"
         },
         {
-          "titulo": "« Dune 3 » : malgré la polémique liée au dalaï-lama, la superproduction américaine sortira bien dans les salles de cinéma en Chine",
+          "titulo": "« Mon genou va bien » : deux mois après sa blessure, Khvicha Kvaratskhelia donne des nouvelles rassurantes",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/culture-loisirs/cinema/dune-3-malgre-la-polemique-liee-au-dalai-lama-la-superproduction-americaine-sortira-bien-dans-les-salles-de-cinema-en-chine-30-12-2026-5DNB6KQNYBEWRLX7Z4OUBGFE5Q.php"
+          "enlace": "https://www.leparisien.fr/sports/football/psg/mon-genou-va-bien-deux-mois-apres-sa-blessure-khvicha-kvaratskhelia-donne-des-nouvelles-rassurantes-30-12-2026-ODMEBPYE6ZCBNE62LHE2YATVQE.php"
         },
         {
-          "titulo": "À Corbeil-Essonnes, la ville met fin à l’accueil de nuit pour les sans-abri : « nous n’avons pas les mêmes priorités », dénonce l’ancien maire",
+          "titulo": "« Une opportunité comme Kvaratskhelia, cela arrive tous les 30 ans » : le PSG en quête de l’oiseau rare au mercato d’hiver",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/essonne-91/a-corbeil-essonnes-la-ville-met-fin-a-laccueil-de-nuit-pour-les-sans-abri-nous-navons-pas-les-memes-priorites-denonce-lancien-maire-30-12-2026-AYCV4DM42ZADLIF5TAPSOHN2W4.php"
+          "enlace": "https://www.leparisien.fr/sports/football/psg/une-opportunite-comme-kvaratskhelia-cela-arrive-tous-les-30-ans-le-psg-en-quete-de-loiseau-rare-au-mercato-dhiver-30-12-2026-EA52IKTSLVBKHMXHKP2PL6AHBE.php"
         },
         {
-          "titulo": "« Pourquoi a-t-il fallu cinq mois ? » : la Ligue des droits de l’Homme demande des comptes à l’école des officiers après le scandale raciste",
+          "titulo": "Guerre en Ukraine : Moscou souhaite envoyer jusqu’à 4 000 soldats supplémentaires dans l’exclave russe de Kaliningrad",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/paris-75/pourquoi-a-t-il-fallu-cinq-mois-la-ligue-des-droits-de-lhomme-demande-des-comptes-a-lecole-des-officiers-apres-le-scandale-raciste-30-12-2026-LRFBE7DGKZAN3O3ILZMDT3ZXOU.php"
+          "enlace": "https://www.leparisien.fr/international/guerre-en-ukraine-moscou-souhaite-envoyer-jusqua-4-000-soldats-supplementaires-dans-lexclave-russe-de-kaliningrad-30-12-2026-HYFUAXQV2ZAYXATH5JI7JFDXLU.php"
         }
       ],
       "analisis": {
-        "resumen": "- **Política:** según Antoine Léaument, La France Insoumise ha sumado «4.000 firmantes adicionales» en su web desde Navidad, de cara a las presidenciales de 2027. Un nuevo ranking de personalidades favoritas de los franceses menciona a Jean-Jacques Goldman, Léon Marchand y Jordan Bardella.\n- **Internacional:** un petrolero fue alcanzado por un «proyectil no identificado» en una refinería de Arabia Saudí. En Ucrania, un apagón total en el centro del país deja a 223 mineros bloqueados bajo tierra.\n- **Sucesos y sociedad:** un padre de 27 años fue golpeado delante de su hija en un aparcamiento de Carré-Sénart. Corbeil-Essonnes pone fin a la acogida nocturna de personas sin hogar, y la Liga de Derechos Humanos pide explicaciones a la escuela de oficiales tras un escándalo racista.\n- **Cultura:** «Dune 3» se estrenará en China pese a la polémica sobre el Dalái Lama. Hay además una entrevista con Hippolyte Girardot y los entresijos del documental «You Can See Everything».\n- **Local y humano:** una compañía de teatro de Yvelines reaviva los recuerdos de guerra de residentes mayores, y una librería independiente de París relata sus dificultades.",
+        "resumen": "- **Justicia y ciberseguridad:** el exalcalde de Saint-Étienne, condenado en el caso del vídeo sexual, sale en libertad, y la fiscalía investiga el pirateo de las webs de la Asamblea Nacional.\n- **Guerra en Ucrania:** Kiev y Moscú canjearán otros 500 prisioneros por bando en torno al 7 de enero, y Moscú quiere enviar hasta 4.000 soldados más a Kaliningrado.\n- **Economía y patrimonio:** París vende por 5 millones de euros un palacete que cambiará de uso, y Huawei pone en venta su fábrica de Alsacia.\n- **Deportes:** Kvaratskhelia da noticias tranquilizadoras sobre su rodilla, el PSG busca fichajes en invierno y se presenta el Quinté hípico del 31 de diciembre en Vincennes.\n- **Ocio y sucesos:** novedades del Parc Astérix para 2027, saturación y accidentes en las estaciones de esquí europeas, y un arresto tras un salto en paracaídas desde la torre de Pisa.",
         "populismo": 12,
-        "motivo_populismo": "Predominan los titulares informativos y con atribución, sin apelaciones al pueblo contra las élites ni descalificaciones propias, aunque hay algunos ganchos emocionales en citas como «Je me voyais mort» o «le parcours du combattant» y fórmulas de atracción como «Découvrez qui sont».",
-        "sesgo": "No se aprecia un sesgo político claro: la portada mezcla política, internacional, sucesos, cultura e historias locales, y las posturas críticas aparecen atribuidas a sus autores. Se nota cierta atención a la región parisina y a las historias de interés humano, y en algunos temas sociales solo figura en el titular la voz crítica (el exalcalde o la Liga de Derechos Humanos)."
+        "motivo_populismo": "Predomina un tono informativo, con algún gancho sensacionalista o emotivo («¡Este encarcelamiento debía cesar!», «la sextape», «accidentes en serie», «al borde de la saturación», «somptueux»), pero sin enfrentamiento entre pueblo y élites ni descalificaciones del propio medio.",
+        "sesgo": "No se aprecia un sesgo político claro: la redacción es mayoritariamente descriptiva y las citas llamativas aparecen entrecomilladas. La selección es generalista y combina actualidad con deporte, sucesos, ocio y curiosidades, con cierta preferencia por ganchos que invitan a hacer clic."
       }
     },
     {
@@ -330,61 +330,61 @@
       "web": "https://www.ouest-france.fr",
       "noticias": [
         {
-          "titulo": "Pesticides, PFAS… Des contaminants ont été retrouvés dans certaines boissons alcoolisées et spiritueux : faut‑il s’en inquiéter ?",
-          "entradilla": "Des pesticides dans du rhum vieilli, un PFAS dans du gin… Des traces de contaminants ont été retrouvés dans des spiritueux, à la suite d’analyses menées par l’Agence nationale de sécurité sanitaire (Anses). Pour les pesticides, l’exposition estimée restait largement inférieure aux valeurs toxicologi",
-          "enlace": "https://sante.ouest-france.fr/nutrition/pesticides-pfas-des-contaminants-ont-ete-retrouves-dans-certaines-boissons-alcoolisees-et-spiritueux-fautil-sen-inquieter-042d6368-02c6-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Tempête Eric : rafales jusqu’à 130 km/h, « intensités pluvieuses »… À quoi s’attendre pour le Nouvel an ?",
+          "entradilla": "Météo France prévoit pour cette première tempête de l’année 2027 des rafales atteignant 100 à 120 km/h sur les côtes, voire 130 km/h, notamment entre la Bretagne et le Cotentin, ainsi que des cumuls de pluie de l’ordre de 10 à 20 mm, et jusqu’à 40 à 60 mm dans certains endroits.",
+          "enlace": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-rafales-jusqua-130-km-h-intensites-pluvieuses-a-quoi-sattendre-pour-le-nouvel-an-3661b9b2-045e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Cyberattaque : les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs",
-          "entradilla": "Les sites internet de l’Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre 2026. Ils sont actuellement inaccessibles. Selon le site spécialisé French Breaches, il s’agirait du même hacker que celui ayant revendiqué, quelques heures plus tôt,",
-          "enlace": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Influencés par des avis sur Google au Royaume-Uni, des touristes se précipitent pour admirer une cascade… qui était en réalité une flaque",
+          "entradilla": "Des touristes venus du monde entier ont été piégés par des avis positifs publiés sur Google Maps. Les internautes y présentaient la cascade de Levenshulme à Manchester (Angleterre) comme un endroit incroyable, alors qu’il s’agissait d’une plaisanterie.",
+          "enlace": "https://www.ouest-france.fr/europe/angleterre/influences-par-des-avis-sur-google-au-royaume-uni-des-touristes-se-precipitent-pour-admirer-une-cascade-qui-etait-en-realite-une-flaque-02756dca-0462-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "À la veille des derniers vœux d’Emmanuel Macron, France 5 offre une plongée dans les coulisses de l’Élysée",
-          "entradilla": "Le palais présidentiel a ouvert ses portes à France 5 et à Sophie Jovillard. L’occasion d’un documentaire intéressant sous les ors de la République, à découvrir ce mercredi 30 décembre à 21 h 05.",
-          "enlace": "https://programmetv.ouest-france.fr/chaines/programme-tv-france-5-47/a-la-veille-des-derniers-vux-demmanuel-macron-france-5-offre-une-plongee-dans-les-coulisses-de-lelysee-762d1dc2-02d1-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "L’avion qui devait le ramener s’est crashé dans un accident mortel : ancienne gloire du PSG, Jay-Jay Okocha échappe au drame",
+          "entradilla": "Ce lundi 28 décembre, un avion s’est écrasé en tentant d’atterrir à l’aéroport d’Owerri, dans le sud-est du Nigeria. Les cinq membres de l’équipage sont décédés. L’appareil venait récupérer un groupe d’amis dont faisait partie Jay-Jay Okocha, ancien capitaine des Super Eagles et ex-joueur du PSG.",
+          "enlace": "https://www.ouest-france.fr/sport/lavion-qui-devait-le-ramener-sest-crashe-dans-un-accident-mortel-ancienne-gloire-du-psg-jay-jay-okocha-echappe-au-drame-ec67f594-0460-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "EN IMAGES. Neige, inondations et épisodes caniculaires : une année de tous les extrêmes sur le plan climatique en Maine-et-Loire",
-          "entradilla": "À l’image du pays tout entier, le Maine-et-Loire n’aura pas échappé en cette année 2026 à des événements météorologues extrêmes. Le Courrier de l’Ouest vous propose une rétrospective des temps forts liés à ces épisodes climatiques intenses, qui ont frappé le département.",
-          "enlace": "https://www.ouest-france.fr/meteo/en-images-neige-inondations-et-episodes-caniculaires-une-annee-de-tous-les-extremes-sur-le-plan-climatique-en-maine-et-loire-031f39fa-037b-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« Monter sur scène est un rêve de petite fille »: artiste et professeure de mathématiques, elle jouera dans l’émission Le Piano sur France 2",
+          "entradilla": "Hélène Rose, dont la famille vit près d’Angers, a été choisie pour participer à l’émission Le Piano, diffusée le 2 janvier 2027 en prime time sur France 2 avec Natasha St-Pier.",
+          "enlace": "https://programmetv.ouest-france.fr/france-televisions-b1000/monter-sur-scene-est-un-reve-de-petite-fille-artiste-et-professeure-de-mathematiques-elle-jouera-dans-lemission-le-piano-sur-france-2-74ec5788-fdeb-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Une panne provoque des retards dans le réseau de trains régionaux entre Rennes, Vannes, Quimper, Nantes et Redon",
-          "entradilla": "Sur ses réseaux sociaux, TER Breizh Go fait état d’une panne à un passage à niveau en Bretagne ce matin du mercredi 30 décembre 2026. Ce qui a pour conséquence des retards et des suppressions de trains dans le sud de l’Ille-et-Vilaine et le Morbihan.",
-          "enlace": "https://www.ouest-france.fr/economie/transports/train/une-panne-provoque-des-retards-dans-le-reseau-de-trains-regionaux-entre-rennes-vannes-nantes-et-redon-fa1b49ca-041a-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Laine blanche, velours et broderies : ce créateur breton revisite l’histoire de Pontivy à travers une collection masculine originale",
+          "entradilla": "Le créateur de 40 ans, passionné de couture dès l’adolescence, vit de sa passion depuis deux ans, dans son atelier de Mûr-de-Bretagne. Le magazine Bretons l’a rencontré.",
+          "enlace": "https://www.ouest-france.fr/societe/laine-blanche-velours-et-broderies-ce-createur-breton-revisite-lhistoire-de-pontivy-a-travers-une-collection-masculine-originale-caa22032-fb88-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "NBA. Retour gagnant pour Wembanyama, triple-double pour Flagg et les 40 points de Gilgeous-Alexander… Le résumé de ce mercredi 30 décembre",
-          "entradilla": "Neuf rencontres étaient au programme de la nuit en NBA ce mercredi 30 décembre 2026. De retour de blessure à une cheville, Victor Wembanyama (25 pts) a grandement participé à la victoire des Spurs à Memphis (104-123). Retour gagnant également pour Shai Gilgeous-Alexander (40 pts) lors de la victoire",
-          "enlace": "https://www.ouest-france.fr/sport/basket/nba/nba-retour-gagnant-pour-wembanyama-triple-double-pour-flagg-et-les-40-points-de-gilgeous-alexander-le-resume-de-ce-mercredi-30-decembre-c580c05e-041b-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« J’étais sous le choc » : Paul Pogba confie avoir été récemment victime de racisme sur une aire d’autoroute en Italie",
+          "entradilla": "Paul Pogba a récemment été victime de racisme, alors qu’il se trouvait sur une aire d’autoroute en Italie. Le champion du monde l’a révélé mardi 29 décembre lors d’un sommet sur le football organisé à Dubaï. Il a confié avoir été « sous le choc ».",
+          "enlace": "https://www.ouest-france.fr/sport/football/paul-pogba/jetais-sous-le-choc-paul-pogba-confie-avoir-ete-recemment-victime-de-racisme-sur-une-aire-dautoroute-en-italie-cea82bba-045a-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "« Montre-toi mon grand » : un coéquipier de Neymar à Santos porté disparu en mer, des membres de sa famille retrouvés morts",
-          "entradilla": "Le club de Santos retient son souffle après la disparition de l’un de ses joueurs. Gardien de but, Diógenes (25 ans) est porté disparu depuis un accident de bateau survenu mardi 29 décembre au large d’Armação de Búzios, à proximité de Rio de Janeiro. Le drame a déjà causé la mort de sa mère, son béb",
-          "enlace": "https://www.ouest-france.fr/sport/football/montre-toi-mon-grand-un-coequipier-de-neymar-a-santos-porte-disparu-en-mer-des-membres-de-sa-famille-retrouves-morts-283ff0f2-0417-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Son beau-père tente d’étrangler sa mère, un ado de 12 ans s’interpose : « Il lui tapait dessus dans le couloir »",
+          "entradilla": "Un homme âgé de 56 ans a été jugé en comparution immédiate devant le tribunal du Mans (Sarthe), ce mercredi 30 décembre 2026. Il a agressé sa compagne, devant son fils, à leur domicile. Il a été condamné.",
+          "enlace": "https://www.ouest-france.fr/societe/justice/son-beau-pere-tente-detrangler-sa-mere-un-ado-de-12-ans-sinterpose-il-lui-tapait-dessus-dans-le-couloir-a50f4092-045d-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Records, rival désigné de Wembanyama… Nouveau visage du basket américain, Cooper Flagg peut-il être le successeur de LeBron James ?",
-          "entradilla": "Plus jeune joueur de l’histoire de la NBA à réaliser un match à plus de 35 points et 15 passes décisives le 24 décembre face à Sacramento (117-111), Cooper Flagg a récidivé, samedi 26 décembre, face à Phoenix (117-109), en offrant une victoire renversante à Dallas, grâce à 41 points et de nouveau 15",
-          "enlace": "https://www.ouest-france.fr/sport/basket/nba/records-rival-designe-de-wembanyama-nouveau-visage-du-basket-americain-cooper-flagg-peut-il-etre-le-successeur-de-lebron-james-c76c0cbe-0067-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« On a de quoi être fiers » : la loi anti-déforestation de l’Union européenne entre partiellement en vigueur ce mercredi",
+          "entradilla": "Avec une nouvelle loi européenne qui entre en vigueur ce 30 décembre 2026, les entreprises du continent ne peuvent plus fermer les yeux sur les abus dans les chaînes d’approvisionnement en huile de palme. Certains producteurs dénoncent des contraintes bureaucratiques, tandis que les défenseurs de l’",
+          "enlace": "https://www.ouest-france.fr/europe/ue/on-a-de-quoi-etre-fiers-la-loi-anti-deforestation-de-lunion-europeenne-entre-partiellement-en-vigueur-ce-mercredi-62afff5e-043d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Quelle est cette étrange ville fantôme qui abrite plusieurs centaines de châteaux abandonnés ?",
-          "entradilla": "En Turquie, dans une province de l’ouest du pays, des centaines de villas ressemblant à des châteaux ont été construites pour accueillir de riches clients étrangers. Mais Burj al Babas, nom donné à cet étrange et ambitieux projet immobilier, a fait les frais de la crise économique qui a frappé la Tu",
-          "enlace": "https://www.ouest-france.fr/leditiondusoir/2026-12-29/quelle-est-cette-etrange-ville-fantome-qui-abrite-plusieurs-centaines-de-chateaux-abandonnes-eda7a4d9-0212-4b62-809a-6b96b5ac4826?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Une caméra découverte dans le vestiaire féminin d’un club de hockey en Espagne, un dirigeant immédiatement suspendu",
+          "entradilla": "Après qu’une caméra a été installée sans autorisation dans le vestiaire femmes de ses installations sportives, le club espagnol de hockey sur glace de Jaca a annoncé, mercredi 30 décembre, l’éviction d’un membre du conseil d’administration. Ce dernier est soupçonné d’être à l’origine de cette instal",
+          "enlace": "https://www.ouest-france.fr/sport/hockey-sur-glace/une-camera-decouverte-dans-le-vestiaire-feminin-dun-club-de-hockey-sur-glace-en-espagne-un-dirigeant-immediatement-suspendu-11c6d666-045c-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Savez-vous quels pays possèdent la plus petite armée du monde… et la plus grande ?",
-          "entradilla": "Les différentes puissances mondiales ne semblent pas prêtes à se mettre d’accord pour déterminer qui a la plus grande armée au monde. En revanche, on ne s’intéresse que trop peu à la dernière place du classement. L’occasion pour l’édition du soir de s’y pencher, dans son podcast quotidien « La quest",
-          "enlace": "https://www.ouest-france.fr/leditiondusoir/2026-12-29/savez-vous-quels-pays-possedent-la-plus-petite-armee-du-monde-et-la-plus-grande-334be596-671b-49f0-bb96-99e399c25714?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Une femme de 62 ans atteinte d’un cancer meurt après un incident durant une opération chirurgicale dans un hôpital italien",
+          "entradilla": "Une femme de 62 ans est décédée le 18 décembre dernier à Venise (Italie) après un problème survenu lors d’une opération. Alors qu’elle devait se faire opérer d’un cancer du sein détecté précocement, un dysfonctionnement du tube d’oxygène l’a plongée dans le coma pendant plusieurs semaines avant son ",
+          "enlace": "https://www.ouest-france.fr/societe/faits-divers/une-femme-de-62-ans-atteinte-dun-cancer-meurt-apres-un-incident-durant-une-operation-chirurgicale-dans-un-hopital-italien-cced0b78-0456-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         }
       ],
       "analisis": {
-        "resumen": "- **Salud:** análisis de la Anses hallaron trazas de pesticidas y PFAS en algunas bebidas alcohólicas; en el caso de los pesticidas, la exposición estimada queda muy por debajo de los valores toxicológicos (el texto aparece cortado).\n- **Ciberataque:** las webs de la Asamblea Nacional y de las elecciones legislativas fueron pirateadas y están inaccesibles.\n- **Actualidad francesa:** documental de France 5 sobre el Elíseo en vísperas de los últimos saludos de fin de año de Macron, balance de fenómenos climáticos extremos en Maine-et-Loire y retrasos en trenes regionales de Bretaña y alrededores.\n- **Deporte:** regreso victorioso de Wembanyama, auge de Cooper Flagg en la NBA y desaparición en el mar de un portero del Santos, con familiares fallecidos.\n- **Curiosidades:** una ciudad fantasma de castillos abandonados en Turquía y los países con los ejércitos más pequeño y más grande del mundo.",
-        "populismo": 6,
-        "motivo_populismo": "El tono es mayoritariamente informativo, sin oposición entre pueblo y élites ni descalificaciones; solo hay algunos ganchos de curiosidad o emoción, como «faut-il s’en inquiéter ?», «cette étrange ville fantôme» o «Montre-toi mon grand».",
-        "sesgo": "No se aprecia un sesgo político claro: la selección mezcla salud, sucesos, información local del oeste de Francia, deporte y curiosidades, con un enfoque de servicio y entretenimiento."
+        "resumen": "- **Temporal Eric:** Météo France prevé para la primera tormenta de 2027 rachas de 100 a 120 km/h en las costas, e incluso 130 km/h, además de lluvias intensas en Nochevieja.\n- **Deporte:** Jay-Jay Okocha, ex del PSG, no llegó a subir al avión que debía recogerlo y que se estrelló en Nigeria (5 tripulantes muertos). Paul Pogba cuenta que sufrió racismo en una autopista de Italia.\n- **Sucesos y justicia:** condena en Le Mans a un hombre que agredió a su pareja delante del hijo de ella; cámara oculta en un vestuario femenino en España; muerte de una paciente tras un fallo durante una operación en Italia.\n- **Europa y medio ambiente:** entra parcialmente en vigor la ley de la UE contra la deforestación, con apoyos y críticas por la burocracia.\n- **Sociedad y cultura:** turistas engañados por una falsa cascada en Mánchester, una profesora de matemáticas en el programa *Le Piano* y un creador bretón inspirado en la historia de Pontivy.",
+        "populismo": 12,
+        "motivo_populismo": "Hay recursos emotivos y de enganche («échappe au drame», «J'étais sous le choc», «Il lui tapait dessus dans le couloir», los puntos suspensivos de la falsa cascada), pero no se aprecian apelaciones al pueblo contra las élites, enfrentamiento de «nosotros contra ellos» ni descalificaciones, y la ley europea se presenta con posturas a favor y en contra.",
+        "sesgo": "No se aprecia un sesgo político claro; la selección se inclina hacia sucesos, historias humanas, famosos y curiosidades, con cierta atención al oeste de Francia (Bretaña, Angers, Le Mans) y titulares pensados para despertar curiosidad o emoción."
       }
     }
   ]
