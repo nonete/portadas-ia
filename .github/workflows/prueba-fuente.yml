@@ -1,0 +1,27 @@
+name: Prueba de fuente
+on:
+  push:
+    branches: [claude/prueba-ipaper]
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: |
+          python - <<'FIN'
+          import requests
+          from actualizar import leer_rss, leer_web, CABECERAS
+          for f, u in [(leer_rss,"https://inews.co.uk/feed"),(leer_rss,"https://inews.co.uk/category/news/feed"),(leer_rss,"https://theipaper.com/feed"),(leer_web,"https://inews.co.uk"),(leer_web,"https://theipaper.com"),(leer_rss,"https://www.mirror.co.uk/news/?service=rss"),(leer_rss,"https://www.mirror.co.uk/news/rss.xml"),(leer_web,"https://www.mirror.co.uk")]:
+              try:
+                  n = f(u); r = requests.get(u, headers=CABECERAS, timeout=15)
+                  print("RES", f.__name__, u, len(n), r.status_code, r.url, len(r.content), r.headers.get("content-type"))
+                  for x in n[:12]: print("   RES", x["titulo"][:90], "|", x["entradilla"][:50], "|", x["enlace"][:70])
+              except Exception as e: print("RES", f.__name__, u, "ERROR", str(e)[:150])
+          FIN
