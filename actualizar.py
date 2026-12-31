@@ -143,9 +143,10 @@ PERIODICOS_GB = {
         "web": "https://www.dailymail.co.uk",
         "rss": ["https://www.dailymail.co.uk/news/index.rss", "https://www.dailymail.co.uk/home/index.rss"],
     },
-    "Daily Mirror": {
-        "web": "https://www.mirror.co.uk",
-        "rss": ["https://www.mirror.co.uk/news/?service=rss", "https://www.mirror.co.uk/?service=rss"],
+    # Daily Mirror se quitó (31 dic 2026): desde GitHub responde con páginas vacías.
+    "The i Paper": {
+        "web": "https://inews.co.uk",
+        "rss": ["https://inews.co.uk/category/news/feed", "https://inews.co.uk/feed"],
     },
 }
 
