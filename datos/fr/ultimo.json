@@ -1,39 +1,39 @@
 {
   "pais": "Francia",
-  "fecha": "2026-12-30",
-  "turno": 14,
-  "generado": "30/12/2026 17:17",
+  "fecha": "2026-12-31",
+  "turno": 8,
+  "generado": "31/12/2026 08:46",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Domina la oleada de ciberataques contra la Administración francesa y la respuesta del primer ministro Lecornu (Le Monde, Le Figaro, Libération y Le Parisien). Le siguen los bombardeos estadounidenses en Cuba (Le Monde, Le Figaro y Libération), el canje de prisioneros entre Rusia y Ucrania (Le Monde y Le Parisien), la campaña presidencial de 2027 (Le Monde y Libération) y la ley europea antideforestación (Libération y Ouest-France). Solo Libération destaca el menor reembolso de cientos de medicamentos desde el 1 de enero.",
+    "temas": "Entre los periódicos se repiten la política nacional (vísperas de 2027, los últimos votos de Año Nuevo de Macron y la carrera presidencial), el presupuesto de 2027 tras el fallo del Consejo Constitucional, la tormenta Eric, la dimisión de la ministra Sabrina Roubache, el clima y los océanos, el incendio de Crans-Montana y el accidente del portero Diógenes. Solo Le Figaro destaca de forma insistente la ola de ciberataques y filtraciones de datos en Francia.",
     "crispacion": 52,
-    "motivo_crispacion": "La tensión procede de los bombardeos estadounidenses en Cuba, las críticas a La France insoumise por un supuesto doble rasero con Ucrania y los ciberataques que exponen fallos del Estado. También pesan las propuestas de Le Pen, Lisnard y Mélenchon contra el marco constitucional y las amenazas a las subvenciones de asociaciones. Compensan en parte el canje de prisioneros, el repunte del cine, la ley antideforestación y numerosas noticias de fiestas, cultura, deporte y sucesos."
+    "motivo_crispacion": "La tensión es media. Pesan el recuerdo de las violentas revueltas del 17 de octubre, las amenazas de muerte a un portavoz del movimiento estudiantil, el polémico nombramiento de Lallement y los balances críticos de Macron en plena precampaña presidencial. En el exterior destacan el bombardeo estadounidense de Cuba, Gaza y las expulsiones de migrantes. Lo compensan la promulgación del presupuesto, la tregua en Ucrania y numerosas noticias de fiestas, ocio, deporte y servicio."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Hoy las portadas enseñan de qué va la lucha de clases. Washington bombardea La Habana y, según USA Today, citado por Le Figaro, Trump dio la orden después de que Cuba se negara a privatizar sectores estratégicos. Si se confirma, el mensaje es brutal: o vendes lo que es de tu pueblo o te caen las bombas. Se puede discutir mucho sobre el sistema cubano, pero quien decide su futuro son los cubanos, no los misiles ni los inversores.\n\nEn Francia, mientras, la austeridad llega a la farmacia: desde el viernes se reembolsarán peor cientos de medicamentos. A los municipios que incumplen con la vivienda social, en cambio, se les rebajan las sanciones. Rigor para el enfermo, indulgencia para quien no construye. Y ante los ciberataques al Estado, la respuesta debe ser clara: informática pública, con personal propio y presupuesto suficiente. Lo común se defiende invirtiendo en ello."
+      "texto": "Cierra 2026 y Francia estrena presupuesto. El Consejo Constitucional ha validado casi todo, también lo esencial de las cuentas de la Seguridad Social, pese al recurso de la izquierda. Al otro lado del Atlántico se ve adónde lleva tratar la salud como un gasto: estadounidenses renunciando a pruebas médicas porque no pueden pagarlas. Un derecho que depende del bolsillo es un privilegio. Por eso la sanidad pública se defiende antes de que la troceen.\n\nEl mismo día leemos sobre expulsados a África despojados de derechos, sobre los bombardeos de La Habana y sobre una Gaza donde el «alto el fuego» sigue matando. Es la ley del más fuerte: la potencia que descarta trabajadores extranjeros también se arroga el derecho de castigar a un pueblo que quiso ser dueño de lo suyo.\n\nPara 2027, menos esperar salvadores en las urnas y más organización en el trabajo, el barrio y el instituto."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "La prensa de hoy retrata al Estado. Washington bombardea La Habana y, según USA Today, porque el régimen cubano se negó a privatizar sectores de su economía. No me pidan elegir entre las bombas de un imperio y un partido único apoyado en militares: la libertad de los cubanos no saldrá de un arsenal ni de un comité central.\n\nEn Francia, el Estado que acumula nuestros datos no consigue protegerlos. Desde el viernes cubrirá peor cientos de medicamentos, mientras sus prefectos alivian las sanciones a municipios rezagados en vivienda social. Austeridad para el enfermo, indulgencia para el poder local. ¿La salida? Menos ficheros centralizados y más control desde abajo: mutuas gobernadas de verdad por sus afiliados, cooperativas de vivienda, redes de apoyo mutuo. Ningún candidato de 2027 lo hará por nosotros."
+      "texto": "Último día del año y el poder se felicita: Francia estrena presupuesto a tiempo, Macron se despide por televisión y ya nos invitan a elegir relevo para 2027. Cambiará el rostro, no la ventanilla. Mientras, Didier Lallement, cuya responsabilidad penal en la mutilación de un manifestante la justicia pidió examinar, es nombrado experto en la comisión sobre los disturbios. El Estado se consulta a sí mismo sobre cómo golpear y llama a eso seguridad. Y Washington expulsa a personas a países que no son los suyos, despojándolas de derechos: las fronteras fabrican a sus propios parias.\n\nYo me quedo con otra noticia. Doulé Sylla y otros padres vuelven a sacrificar su Nochevieja para apaciguar su barrio. Sin escaño, sin porra, sin discurso solemne. Ahí veo política de verdad: vecinos que se organizan y se cuidan. Mi voto de Año Nuevo es que no esperemos permiso."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Hoy me quedo con una paradoja francesa. El Estado que nos pide cada vez más datos no logra protegerlos: según *Le Figaro*, casi una de cada tres cibertacadas recensadas entre 2024 y 2026 apuntó a la administración pública. Han caído desde el pago de multas hasta la web de la Asamblea Nacional. Que el Gobierno anteponga ahora la seguridad a nuevas funciones es sensato. Más sensato aún sería preguntarse cuánta información necesita acumular. El dato que no se recoge no se puede robar.\n\nUn Estado limitado no es un Estado débil: es uno que hace pocas cosas y las hace bien. Mientras tanto, Europa añade obligaciones a las empresas con su ley contra la deforestación. El fin es noble, pero algunos productores ya denuncian burocracia. A quien gobierna le pediría la misma exigencia que impone a los demás: responda primero de su propia casa."
+      "texto": "Francia tendrá presupuesto el 1 de enero, por primera vez en dos años. Bien por la certidumbre, pero llegar a tiempo no equivale a gastar bien. El Consejo Constitucional ha validado casi todo y ha tumbado la «taxe lapin», la penalización por las citas médicas. Se podrá discutir su diseño, pero la idea de fondo es justa: faltar sin avisar tiene un coste, y alguien lo paga. La libertad sin responsabilidad acaba en la factura del vecino.\n\nLo mismo vale para la ciencia, que ha caído del sexto al decimotercer puesto en publicaciones. Antes de pedir más dinero al contribuyente, reformemos: autonomía, competencia y evaluación por resultados.\n\nY tras el pirateo del catastro, una lección: el Estado que acumula nuestros datos debe saber protegerlos. Mi deseo para 2027 es un poder público que haga menos cosas y las haga mejor."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Un Estado que no puede proteger sus propias puertas no es soberano. Han pirateado las webs de la Asamblea Nacional, los ministerios fallan y el Gobierno pide ahora aceptar interrupciones de los servicios. Los franceses pagan, entregan sus datos porque se les exige y después descubren que nadie los guardaba como debía. La seguridad, también la digital, es el primer deber del poder, y debe ir antes que cualquier otro gasto.\n\nMientras tanto, *Le Monde* ve una «regresión democrática» en quienes cuestionan la Constitución de 1958 y la labor de sus jueces. ¿Desde cuándo proponer que el pueblo tenga la última palabra amenaza la democracia? Lo inquietante es que ciertas élites consideren intocable todo aquello que limita al votante.\n\nY sobre Cuba: detesto el comunismo, pero la soberanía no puede valer solo para los gobiernos que nos gustan. El futuro cubano corresponde a los cubanos, no a los bombarderos de Washington."
+      "texto": "Para mí, lo más revelador del día es que, según el sondeo que publica Le Figaro, los franceses cierran un mal año pidiendo que se recupere el control sobre el poder adquisitivo, la seguridad y la inmigración. No piden discursos. Sin embargo, esta noche escucharán los décimos y últimos votos de un presidente que defenderá el balance de una década marcada, todavía en octubre, por violentas revueltas.\n\nCelebran además que, por primera vez en dos años, haya presupuesto el 1 de enero. ¿Ese es el listón? Un Estado serio también protege los datos de sus propietarios, hoy expuestos tras el pirateo del catastro, y detiene la caída científica del país, del sexto al decimotercer puesto en publicaciones.\n\nSoberanía significa mandar en casa: en las fronteras, en la calle y en las redes. En 2027 no bastará con cambiar de rostro; habrá que cambiar de rumbo."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Hoy me preocupa la facilidad con que se desprecian las reglas. En Francia, Le Monde alerta de propuestas para sortear la Constitución y cuestionar a sus jueces. Quien cree tener razón puede convencer y reformar por los cauces previstos; los atajos acaban sirviendo también al adversario. Lo mismo vale fuera: la dictadura cubana no merece indulgencia, pero bombardear La Habana no construye una transición democrática. Se puede condenar el partido único y exigir a Washington respeto al derecho internacional.\n\nLa oleada de ciberataques recuerda, además, que defender las instituciones también es una tarea modesta: proteger servidores, fijar prioridades y pagar la factura, aun con presupuestos estrechos. Y cumplir las leyes sociales. Aliviar las sanciones a los municipios más rezagados en vivienda social envía una mala señal. Se puede ser flexible con quien tropieza, siempre que avance. El consenso necesita compromisos que se cumplan."
+      "texto": "Me quedo con una buena noticia poco vistosa: Francia tendrá presupuesto el 1 de enero, algo que no ocurría desde hace dos años. No es épica, pero la estabilidad de las cuentas es la primera protección social. Se podrá discutir cada partida, y para eso están el Parlamento, el Consejo Constitucional, que ha validado casi todo, y las urnas.\n\nLa campaña de 2027 debería aprender de ello. Quien se sienta huérfano ante un duelo entre extremos necesita algo más que un nombre: un programa que responda al poder adquisitivo y a la seguridad sin romper las reglas, y que atienda a la investigación, donde Francia ha caído del sexto al decimotercer puesto en publicaciones. Harán falta dinero y reformas, no una cosa contra la otra. Y firmeza común frente a amenazas como las sufridas por un líder estudiantil. El adversario se rebate; no se intimida."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://www.lemonde.fr",
       "noticias": [
         {
-          "titulo": "Bombardements américains à Cuba : un pouvoir cubain centralisé qui laisse peu d’espace à l’émergence d’une figure de transition",
-          "entradilla": "Le régime cubain au pouvoir depuis soixante-huit ans reste organisé autour du Parti communiste de Cuba, le parti unique, et des militaires. Si Miguel Diaz-Canel, désigné par Raul Castro, occupe le poste de président jusqu’en 2028, les noms de plusieurs membres de la famille Castro circulent pour sa ",
-          "enlace": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-un-pouvoir-cubain-centralise-qui-laisse-peu-d-espace-a-l-emergence-d-une-figure-de-transition_6826600_3210.html"
+          "titulo": "« C’est presque de l’esclavage à rebours » : enquête sur les expulsions de migrants en Afrique par l’administration Trump",
+          "entradilla": "« Afrique, les expulsés de Trump » (1/4). En renvoyant des ressortissants étrangers vers des « pays tiers », Washington fabrique des clandestins d’Etat, privés de droits et dépouillés de leur identité. Objectif : décourager les candidats à l’immigration vers les Etats-Unis.",
+          "enlace": "https://www.lemonde.fr/afrique/article/2026/12/31/c-est-presque-de-l-esclavage-a-rebours-enquete-sur-les-expulsions-de-migrants-en-afrique-par-l-administration-trump_6826780_3212.html"
         },
         {
-          "titulo": "EN DIRECT, guerre en Ukraine : Kiev et Moscou ont procédé à un échange de 350 prisonniers ; un nouvel échange de 500 prisonniers est prévu le 7 janvier, selon Kiev",
-          "entradilla": "Trois cent cinquante prisonniers de guerre russes « ont été rapatriés » d’Ukraine et « se trouvent actuellement » en Biélorussie, a annoncé le ministère de la défense russe, ce qu’a confirmé le président ukrainien, Volodymyr Zelensky. La Russie et l’Ukraine doivent échanger chacune 700 prisonniers d",
-          "enlace": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-premier-echange-de-350-prisonniers-de-guerre-russes-et-ukrainiens-a-eu-lieu-en-bielorrusie-selon-moscou_6825724_3210.html"
+          "titulo": "« L’attaque américaine contre Cuba est une parfaite illustration de l’effondrement de l’ordre international et de l’hypocrisie de ses acteurs »",
+          "entradilla": "Au lendemain des bombardements de La Havane, la crise s’est déplacée à l’ONU, où la Russie, la Chine et les Etats-Unis se sont livrés à un festival de duplicité. C’était la force contre le droit et c’est la force qui l’a emporté, explique Sylvie Kauffmann, chroniqueuse au « Monde ».",
+          "enlace": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html"
         },
         {
-          "titulo": "Après « une vague de cyberattaques d’une intensité sans précédent », le gouvernement veut « accélérer » la sécurisation des systèmes informatiques",
-          "entradilla": "Le premier ministre, Sébastien Lecornu, a demandé à l’Anssi de « renforcer ses capacités d’intervention auprès des ministères » et fixera, dès janvier, « à chaque ministre ses priorités en matière de cybersécurité ».",
-          "enlace": "https://www.lemonde.fr/politique/article/2026/12/30/pour-lutter-contre-la-vague-de-cyberattaques-sans-precedent-et-les-menaces-de-l-ia-sebastien-lecornu-veut-accelerer-la-securisation-des-systemes-informatiques_6826594_823448.html"
+          "titulo": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+          "entradilla": "En 2024 et 2025, faute de budget voté à temps, le Parlement avait dû adopter en fin d’année une loi spéciale, et les lois de finances n’avaient été promulguées qu’en février 2025 et 2026.",
+          "enlace": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html"
         },
         {
-          "titulo": "Création de logements sociaux : des sanctions allégées pour les communes les plus en retard",
-          "entradilla": "Les préfets ont répondu à la demande du ministre du logement, Vincent Jeanbrun, en réduisant les pénalités infligées aux communes urbaines ayant le moins respecté les critères fixés par la loi Solidarité et renouvellement urbain.",
-          "enlace": "https://www.lemonde.fr/societe/article/2026/12/30/creation-de-logements-sociaux-des-sanctions-allegees-pour-les-communes-les-plus-en-retard_6826603_3224.html"
+          "titulo": "La France à l’heure du déclassement : les scientifiques à la recherche d’un nouveau souffle",
+          "entradilla": "« La peur du déclassement français » (6/10). En nombre d’articles publiés, la France a chuté de la sixième à la treizième place entre 2005 et 2024. Pour améliorer la situation, les spécialistes hésitent entre un approfondissement des réformes ou une augmentation des budgets.",
+          "enlace": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html"
         },
         {
-          "titulo": "Le difficile retour sur terre des licornes de la tech française",
-          "entradilla": "La fin de l’argent facile a rebattu les cartes de la French Tech. Certaines « pépites » pourraient ne plus valoir qu’une fraction de leur valorisation passée.",
-          "enlace": "https://www.lemonde.fr/economie/article/2026/12/30/dans-la-tech-le-difficile-retour-sur-terre-des-licornes-francaises_6826555_3234.html"
+          "titulo": "En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
+          "entradilla": "Reflets de la crise climatique et aggravées par le phénomène « super El Niño » en cours depuis mai, les anomalies de température à la surface de l’océan ont grimpé durant l’année, affectant à la fois les écosystèmes marins et les sociétés humaines.",
+          "enlace": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html"
         },
         {
-          "titulo": "Les bandes dessinées et mangas préférés des lecteurs du « Monde » en 2026",
-          "entradilla": "« Terre ou Lune », de Jade Khoo, « L’Insensé », de Manu Larcenet, « Le Clan de Walden », de Catherine Meurisse… Voici les œuvres qui vous ont le plus marqués cette année.",
-          "enlace": "https://www.lemonde.fr/les-decodeurs/article/2026/12/30/les-bandes-dessinees-et-mangas-preferes-des-lecteurs-du-monde-en-2026_6826586_4355770.html"
+          "titulo": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+          "entradilla": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays » tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.",
+          "enlace": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html"
         },
         {
-          "titulo": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
-          "entradilla": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».",
-          "enlace": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html"
+          "titulo": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
+          "entradilla": "Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Il couvre « l’entièreté du territoire ukrainien et les eaux de la mer Noire », selon l’état-major ukrainien.",
+          "enlace": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html"
         },
         {
-          "titulo": "Présidentielle 2027 : l’inquiétante offensive contre la Constitution et le Conseil constitutionnel",
-          "entradilla": "Marine Le Pen et David Lisnard – et, dans une moindre mesure, Jean-Luc Mélenchon – multiplient les propositions pour passer outre le texte de 1958 et contestent le travail des juges constitutionnels. Un combat qui signe une régression démocratique.",
-          "enlace": "https://www.lemonde.fr/idees/article/2026/12/30/presidentielle-2027-l-inquietante-offensive-contre-la-constitution-et-le-conseil-constitutionnel_6826577_3232.html"
+          "titulo": "Mouvement lycéen : après les menaces de mort adressées à Nathanaël Combary, visage médiatique de la mobilisation, plusieurs enquêtes ouvertes",
+          "entradilla": "L’étudiant de 18 ans, ancien président de Renouveau lycéen, est devenu une figure des manifestations lycéennes. Courriers de menaces lui reprochant de se « gauchiser »,  cyberharcèlement, injures racistes et homophobes en ligne… Son cas est un exemple de la violence à laquelle ont été confrontés plu",
+          "enlace": "https://www.lemonde.fr/societe/article/2026/12/30/mouvement-lyceen-apres-les-menaces-de-mort-adressees-a-nathanael-combary-visage-mediatique-de-la-mobilisation-plusieurs-enquetes-ouvertes_6826613_3224.html"
         },
         {
-          "titulo": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie",
-          "entradilla": "Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.",
-          "enlace": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html"
+          "titulo": "Paula Jacques, les livres, la radio et l’Egypte au cœur",
+          "entradilla": "Elle avait obtenu le prix Femina en 1991 pour son roman « Deborah et les anges dissipés ». Elle est morte le 29 décembre à l’âge de 77 ans.",
+          "enlace": "https://www.lemonde.fr/disparitions/article/2026/12/30/paula-jacques-les-livres-la-radio-et-l-egypte-au-c-ur_6826646_3382.html"
         },
         {
-          "titulo": "Quel champagne choisir pour les fêtes ? Notre sélection de bouteilles de 22 à 60 euros",
-          "entradilla": "De belles cuvées non millésimées à un prix attractif, dont certaines à une vingtaine d’euros, ont été sélectionnées par les journalistes Rémi Barroux, Stéphane Davet, Laure Gasparotto et Sébastien Jenvrin.",
-          "enlace": "https://www.lemonde.fr/m-styles/article/2026/12/05/quel-champagne-choisir-pour-les-fetes-notre-selection-de-bouteilles-de-22-a-60-euros_6818520_4497319.html"
+          "titulo": "A Gaza, le « cessez-le-feu » meurtrier perdure, malgré l’arrivée de Gadi Eisenkot à la tête du gouvernement israélien",
+          "entradilla": "Les assassinats se poursuivent dans l’enclave palestinienne depuis l’investiture du successeur de Benyamin Nétanyahou, le 10 décembre. Plus de 75 000 Palestiniens y ont été tués depuis le 7 octobre 2023.",
+          "enlace": "https://www.lemonde.fr/international/article/2026/12/30/a-gaza-le-cessez-le-feu-meurtrier-perdure-malgre-l-arrivee-de-gadi-eisenkot-a-la-tete-du-gouvernement-israelien_6826631_3210.html"
         },
         {
-          "titulo": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
-          "entradilla": "Le journaliste, devenu une figure populaire du petit écran en animant l’émission de débat de 1967 à 1995, est mort le 29 décembre, à l’âge de 90 ans.",
-          "enlace": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html"
+          "titulo": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers »",
+          "entradilla": "Une réforme de Medicaid est prévue pour 2027, et la fin des subventions au système de l’Obamacare est, elle, effective depuis 2026. Une situation que les démocrates, forts de leur nouvelle majorité au Congrès, espèrent faire évoluer.",
+          "enlace": "https://www.lemonde.fr/international/article/2026/12/30/aux-etats-unis-la-sante-de-millions-d-americains-menacee-par-les-nouvelles-reformes-j-ai-du-renoncer-a-des-examens-medicaux-devenus-trop-chers_6826551_3210.html"
         },
         {
-          "titulo": "« Quand il voit les hôpitaux, il s’agite, il y a passé trop de temps » : Handiconsult, une solution quand le handicap entrave le parcours de soins",
-          "entradilla": "Expérimentées depuis 2015 dans près de 60 départements, ces consultations spécialisées dans le handicap devraient être généralisées progressivement à partir de 2027. Au centre hospitalier de Ville-Evrard, le dispositif Handiconsult permet aux patients d’avoir à leurs côtés une équipe médicale attent",
-          "enlace": "https://www.lemonde.fr/societe/article/2026/12/30/quand-il-voit-les-hopitaux-il-s-agite-il-y-a-passe-trop-de-temps-handiconsult-une-solution-quand-le-handicap-entrave-le-parcours-de-soins_6826584_3224.html"
+          "titulo": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission ; vers un remaniement du gouvernement au cours des prochaines semaines",
+          "entradilla": "Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman ».",
+          "enlace": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Internacional:** bombardeos estadounidenses en Cuba, con un análisis sobre el poder centralizado y el escaso margen para una figura de transición; en Ucrania, Kiev y Moscú intercambian 350 prisioneros y, según Kiev, prevén otro de 500 el 7 de enero.\n- **Política e instituciones francesas:** el Gobierno quiere acelerar la protección informática tras una ola de ciberataques; se advierte de una ofensiva contra la Constitución y el Consejo Constitucional de cara a las presidenciales de 2027; se suavizan las sanciones a municipios rezagados en vivienda social.\n- **Economía y empresa:** dificultades de los «unicornios» tecnológicos franceses; la familia Pinault mantiene su confianza en el director general de Kering, filmado llamando «vacas» lecheras a clientes importantes.\n- **Salud:** la Alta Autoridad de Salud apoya reembolsar un medicamento contra el cáncer de páncreas; Handiconsult facilita la atención médica a personas con discapacidad.\n- **Cultura y sociedad:** muere el presentador Alain Jérôme a los 90 años; cómics y mangas preferidos por los lectores y selección de champanes para las fiestas.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo, con datos y fuentes atribuidas, y solo aparecen expresiones valorativas puntuales como «l’inquiétante offensive», «régression démocratique» o la cita «d’une intensité sans précédent», sin apelaciones al pueblo contra las élites.",
-        "sesgo": "La mayoría de las noticias se presentan de forma sobria, pero la pieza sobre las presidenciales de 2027 adopta una postura explícita en defensa de la Constitución de 1958 y del Consejo Constitucional, y crítica con las propuestas de Marine Le Pen, David Lisnard y, en menor medida, Jean-Luc Mélenchon. Con la información dada no se puede saber si es un editorial o un artículo informativo."
+        "resumen": "- **Internacional y EE. UU.:** investigación sobre las expulsiones de migrantes a «terceros países» de África por el Gobierno de Trump; columna sobre el ataque estadounidense a Cuba y el choque en la ONU; reformas que afectan a la sanidad de millones de estadounidenses.\n- **Conflictos:** entra en vigor en Ucrania la tregua de 48 horas por Año Nuevo; en Gaza continúan las muertes pese al «alto el fuego», ya con Gadi Eisenkot al frente del Gobierno israelí.\n- **Política y sociedad en Francia:** publicado el presupuesto de 2027; dimite la ministra delegada de Aprendizaje y se apunta a una remodelación del Gobierno; investigaciones por amenazas de muerte a un portavoz del movimiento estudiantil de secundaria.\n- **Ciencia y clima:** serie sobre el «desclasamiento» científico de Francia; temperaturas oceánicas inéditas en 2026; seis departamentos en alerta naranja por la tormenta Eric.\n- **Cultura:** muere a los 77 años Paula Jacques, escritora y voz de la radio.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayoritariamente informativo y con datos, aunque hay expresiones de fuerte carga emocional o valorativa como «esclavitud a la inversa», «clandestinos de Estado», «festival de duplicidad», «hipocresía» o «alto el fuego mortífero», varias de ellas en citas o en una columna de opinión, y sin apenas apelaciones al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque crítico hacia la política estadounidense (expulsiones, Cuba, sanidad) y hacia la actuación israelí en Gaza, visible en la elección de citas y términos, además de una atención destacada a derechos humanos, orden internacional y crisis climática. La crítica en el caso de Cuba se extiende también a Rusia y China."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.lefigaro.fr",
       "noticias": [
         {
-          "titulo": "«La tendance ne va pas s’inverser» : après l’explosion des cyberattaques en 2026, l’IA fait craindre le pire pour 2027",
-          "entradilla": "L’année 2026 s’achève sur une vague inédite de cyberattaques. Si l’IA ne fait pour l’heure que les «massifier», les progrès attendus en matière de chiffrement en 2027 pourraient poser une menace bien plus redoutable.",
-          "enlace": "https://www.lefigaro.fr/secteur/high-tech/la-tendance-ne-va-pas-s-inverser-apres-l-explosion-des-cyberattaques-en-2026-l-ia-fait-craindre-le-pire-pour-2027-20261230"
+          "titulo": "«J’ai une revanche à prendre sur la vie» : l’inébranlable détermination d’Hugo Hare, footballeur grand brûlé de Crans-Montana",
+          "entradilla": "PORTRAIT – Grièvement brûlé dans l’incendie du Constellation, Hugo Hare a vu son rêve de devenir footballeur professionnel brutalement contrarié. Un an après le drame, malgré les longues heures de rééducation et le traumatisme qui subsiste, le jeune homme de 20 ans entend bien reprendre le cours de ",
+          "enlace": "https://www.lefigaro.fr/actualite-france/j-ai-une-revanche-a-prendre-sur-la-vie-l-inebranlable-determination-d-hugo-hare-footballeur-grand-brule-de-crans-montana-20261231"
         },
         {
-          "titulo": "Impôts, comptes bancaires… Pourquoi l’État peine-t-il à protéger les données des Français ?",
-          "entradilla": "INFOGRAPHIE – Entre 2024 et 2026, près d’une cyberattaque sur trois recensée en France visait l’administration publique, une proportion supérieure à celles observées en Allemagne et au Royaume-Uni.",
-          "enlace": "https://www.lefigaro.fr/secteur/high-tech/impots-comptes-bancaires-pourquoi-l-etat-peine-t-il-a-proteger-les-donnees-des-francais-20261208"
+          "titulo": "Après une «mauvaise» année 2026, les Français comptent sur Marine Le Pen ou David Lisnard pour inverser la tendance en 2027",
+          "entradilla": "SONDAGE EXCLUSIF - Toujours marqué par les violentes émeutes du 17 octobre, le pays attend des candidats à la présidentielle une rapide reprise en main en matière de pouvoir d’achat, de sécurité et d’immigration notamment, selon notre étude Odoxa-Backbone pour Le Figaro.",
+          "enlace": "https://www.lefigaro.fr/elections/presidentielles/sondages/apres-une-mauvaise-annee-2026-les-francais-comptent-sur-marine-le-pen-ou-david-lisnard-pour-inverser-la-tendance-en-2027-20261231"
         },
         {
-          "titulo": "«Peu de ministères sont au niveau requis» : face à l’intensification des cyberattaques, les inquiétantes failles de l’État",
-          "entradilla": "DÉCRYPTAGE - Plan d’investissement, loi spécifique, unité de cyberdéfense… Alors que les intrusions se multiplient, et que les ministères sont trop souvent visés, le gouvernement cherche la parade dans un contexte budgétaire tendu.",
-          "enlace": "https://www.lefigaro.fr/conjoncture/l-etat-a-la-peine-pour-proteger-ses-administrations-contre-les-cyberattaques-20261229"
+          "titulo": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
+          "entradilla": "RÉCIT - Entre la déroute des figures du bloc central et la percée de David Lisnard, le président de « Nous France » vise l’électorat orphelin qui refuse le duel Le Pen-Mélenchon.",
+          "enlace": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230"
         },
         {
-          "titulo": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
-          "entradilla": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doivent désormais passer avant le développement de nouvelles fonctionnalités.",
-          "enlace": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230"
+          "titulo": "Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique",
+          "entradilla": "RÉCIT - Le chef de l’État prononce ce jeudi la dixième et dernière allocution du Nouvel An de sa présidence. Un rituel dans lequel il s’est fondu sans chercher à le renouveler, et qui lui a servi à justifier d’année en année son action alors qu’elle était de moins en moins comprise.",
+          "enlace": "https://www.lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230"
         },
         {
-          "titulo": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
-          "entradilla": "Suspendu pendant plusieurs jours, le service de paiement en ligne des amendes et des forfaits de post-stationnement est de nouveau accessible depuis ce mercredi 30 décembre à minuit.",
-          "enlace": "https://www.lefigaro.fr/conjoncture/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230"
+          "titulo": "Pensez-vous qu'Emmanuel Macron sera en mesure de se représenter à l'élection présidentielle de 2032 ?",
+          "entradilla": "",
+          "enlace": "https://www.lefigaro.fr/politique/pensez-vous-qu-emmanuel-macron-sera-en-mesure-de-se-representer-a-l-election-presidentielle-de-2032-20261230"
         },
         {
-          "titulo": "Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés",
-          "entradilla": "Les deux sites officiels sont inaccessibles. Le pirate serait le même que celui qui a revendiqué mardi le vol de données au cadastre français, selon le site spécialisé FrenchBreaches.",
-          "enlace": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230"
+          "titulo": "«J’arrête la politique pour l’instant»: la ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, quitte le gouvernement",
+          "entradilla": "Dans sa lettre de démission remise mercredi, elle remercie Emmanuel Macron pour la «confiance» qu’il lui a accordée depuis dix ans et annonce retourner «à la vie civile, à (son) métier de chef d’entreprise et à (sa) vie de maman».",
+          "enlace": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230"
         },
         {
-          "titulo": "EN DIRECT - Frappes à Cuba : Poutine a évoqué les attaques américaines lors de son échange téléphonique avec Trump",
-          "entradilla": "Le président russe et son homologue américain ont évoqué ce mercredi les frappes américaines qui ont touché des entrepôts militaires situés sur le port de La Havane lundi 28 décembre.",
-          "enlace": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230"
+          "titulo": "Quels sont les risques encourus par les propriétaires après le piratage du site du cadastre ?",
+          "entradilla": "Dans la nuit du 23 au 24 décembre, le service de consultation du plan cadastral a été piraté. Les premières investigations menées ont identifié un vol des comptes utilisateurs, de la documentation portant sur les parcelles, les locaux et les noms des propriétaires.",
+          "enlace": "https://immobilier.lefigaro.fr/article/quels-sont-les-risques-encourus-par-les-proprietaires-apres-le-piratage-du-site-du-cadastre-20261231"
         },
         {
-          "titulo": "Israël aurait alerté Trump en 2025 sur l’envoi de drones iraniens à Cuba pour frapper les États-Unis",
-          "entradilla": "Selon Reuters, ces renseignements auraient été transmis au président américain plus d’un an avant les frappes américaines menées lundi contre des installations militaires cubaines",
-          "enlace": "https://www.lefigaro.fr/international/israel-aurait-alerte-trump-en-2025-sur-l-envoi-de-drones-iraniens-a-cuba-pour-frapper-les-etats-unis-20261230"
+          "titulo": "Pannes, cyberattaques… Quelle somme d’argent liquide faut-il vraiment garder chez soi pour faire face à une crise ?",
+          "entradilla": "Face à la multiplication des cyberattaques, une responsable de la BCE a récemment recommandé de conserver une réserve de liquidités de précaution chez soi. Mais combien, au juste ?",
+          "enlace": "https://www.lefigaro.fr/conjoncture/pannes-cyberattaques-quelle-somme-d-argent-liquide-faut-il-vraiment-garder-chez-soi-pour-faire-face-a-une-crise-20261231"
         },
         {
-          "titulo": "« Nous souhaitons voir, dans l’idéal, un Cuba libre » : ces nombreuses zones d’ombre autour de l’opération américaine",
-          "entradilla": "ANALYSE - Les motifs donnés par Donald Trump n’ont guère convaincu, en particulier chez les démocrates, qui prendront la semaine prochaine le contrôle du Congrès américain.",
-          "enlace": "https://www.lefigaro.fr/international/nous-souhaitons-voir-dans-l-ideal-un-cuba-libre-ces-nombreuses-zones-d-ombre-autour-de-l-operation-americaine-20261229"
+          "titulo": "Cyberattaques : ces bons réflexes à adopter si vous êtes concerné par une fuite de données personnelles",
+          "entradilla": "Ces dernières semaines, les cyberattaques se multiplient en France, n’épargnant aucun secteur, du commerce en ligne aux banques en passant par les médias. À défaut de pouvoir se prémunir totalement contre ces piratages, il existe quelques façons d’éviter d’autres mauvaises surprises.",
+          "enlace": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-ces-bons-reflexes-a-adopter-si-vous-etes-concerne-par-une-fuite-de-donnees-personnelles-20261223"
         },
         {
-          "titulo": "Stéphane Azihari : «Les fantômes vivants du communisme»",
-          "entradilla": "CHRONIQUE - L’attaque d’une base militaire cubaine par les États-Unis a été l’occasion de voir combien le totalitarisme rouge bénéficie d’une étonnante mansuétude mémorielle en France.",
-          "enlace": "https://www.lefigaro.fr/vox/monde/stephane-azihari-les-fantomes-vivants-du-communisme-20261230"
+          "titulo": "Cyberattaque : vos coordonnées bancaires sont-elles vraiment à l’abri après une fuite, comme l’affirment les entreprises piratées ?",
+          "entradilla": "La France fait face à une vague inédite d’attaques informatiques dont beaucoup se traduisent par une fuite des données personnelles. Les informations bancaires sont plus rarement touchées, mais le risque est en constante augmentation.",
+          "enlace": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-vos-coordonnees-bancaires-sont-elles-vraiment-a-l-abri-apres-une-fuite-comme-l-affirment-les-entreprises-piratees-20261230"
         },
         {
-          "titulo": "Trump aurait ordonné les frappes sur Cuba après le refus du régime de privatiser des pans entiers de son économie, selon USA Today",
-          "entradilla": "Selon le quotidien américain, Washington exigeait depuis des mois que l’État cubain privatise un certain nombre de secteurs stratégiques de son économie.",
-          "enlace": "https://www.lefigaro.fr/international/trump-aurait-ordonne-les-frappes-sur-cuba-apres-le-refus-du-regime-de-privatiser-des-pans-entiers-de-son-economie-selon-usa-today-20261230"
+          "titulo": "Tempête Eric et rafales jusqu’à 130 km/h sur les côtes : un début 2027 agité en perspective, des trains supprimés",
+          "entradilla": "Le passage à la nouvelle année risque de s’accompagner de fortes pluies, de vents violents et d’abondantes chutes de neige en montagne.",
+          "enlace": "https://www.lefigaro.fr/meteo/des-rafales-jusqu-a-130-km-h-attendues-sur-les-cotes-francaises-faut-il-craindre-une-tempete-pour-inaugurer-2027-20261229"
         },
         {
-          "titulo": "Frappes américaines à Cuba: qu’est-ce que le «Bouclier des Amériques», qui s’est réuni en soutien autour de Donald Trump ?",
-          "entradilla": "DÉCRYPTAGE - Mardi soir, au lendemain des attaques contre La Havane, le président américain a signé une déclaration commune sur Cuba avec plusieurs chefs d’État des Caraïbes et latino-américains.",
-          "enlace": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-qu-est-ce-que-le-bouclier-des-ameriques-qui-s-est-reuni-en-soutien-autour-de-donald-trump-20261230"
+          "titulo": "Plages fermées, traversées annulées, trains à l’arrêt… La tempête Eric contrarie les vacances du Nouvel An",
+          "entradilla": "Six départements sont placés en vigilance orange pour le 1er janvier. De Granville à La Baule, les stations balnéaires multiplient les fermetures. Dans l’Ouest, les retours de vacances s’annoncent particulièrement compliqués, y compris samedi.",
+          "enlace": "https://www.lefigaro.fr/voyages/conseils/plages-fermees-traversees-annulees-trains-a-l-arret-la-tempete-eric-contrarie-les-vacances-du-nouvel-an-20261230"
         }
       ],
       "analisis": {
-        "resumen": "- **Ciberataques en Francia:** la portada destaca una ola «inédita» en 2026, el temor a que la IA y los avances en cifrado agraven la amenaza en 2027 y las webs de la Asamblea Nacional y de las elecciones legislativas pirateadas.\n- **Fallos del Estado:** se cuestiona la protección de los datos por la administración; Sébastien Lecornu va a exigir a sus ministros que aceleren la seguridad informática. El pago en línea de multas (Antai) ya ha reabierto.\n- **Ataques de EE. UU. a Cuba:** Putin los abordó en una llamada con Trump, y se señalan las zonas de sombra de la operación y las críticas de los demócratas.\n- **Motivos y apoyos:** según USA Today, Trump habría ordenado los ataques tras negarse Cuba a privatizar sectores; según Reuters, Israel habría alertado en 2025 sobre drones iraníes. Varios líderes caribeños y latinoamericanos respaldan a Washington.\n- **Opinión:** una crónica critica la indulgencia memorial que, según su autor, existe en Francia hacia el comunismo.",
-        "populismo": 18,
-        "motivo_populismo": "El tono es mayormente informativo y con atribuciones («selon Reuters», «aurait»), aunque hay toques alarmistas («fait craindre le pire», «vague inédite», «inquiétantes failles») y una columna con lenguaje cargado («totalitarisme rouge», «fantômes vivants du communisme»), sin apelaciones claras al pueblo contra las élites.",
-        "sesgo": "La selección insiste en las deficiencias del Estado ante los ciberataques, y la columna de opinión adopta una postura claramente anticomunista. La cobertura informativa sobre Cuba, en cambio, incluye dudas sobre la justificación estadounidense y versiones de distintas fuentes, sin una toma de partido evidente."
+        "resumen": "- **Política y presidenciales de 2027:** un sondeo exclusivo Odoxa-Backbone señala que los franceses confían en Marine Le Pen o David Lisnard para mejorar la situación tras 2026. Xavier Bertrand se perfila como posible candidato.\n- **Gobierno y presidencia:** Emmanuel Macron pronuncia este jueves su décimo y último discurso de Año Nuevo, y la ministra delegada de Aprendizaje, Sabrina Roubache, deja el Gobierno.\n- **Ciberseguridad:** tras el pirateo del catastro y una oleada de ataques, se explican los riesgos para propietarios y datos bancarios, las medidas a tomar y cuánto efectivo guardar en casa.\n- **Temporal:** la tormenta Eric, con rachas de hasta 130 km/h, provoca cierres de playas y cancelaciones de trenes y travesías.\n- **Historia personal:** Hugo Hare, futbolista de 20 años con quemaduras graves por el incendio de Crans-Montana, quiere retomar su vida.",
+        "populismo": 17,
+        "motivo_populismo": "El tono es mayormente informativo y explicativo, con algunos toques emocionales o alarmistas («violentes émeutes», «présidence chaotique», «vague inédite d'attaques», «l'inébranlable détermination»), pero sin apenas descalificaciones ni un discurso de pueblo contra élites.",
+        "sesgo": "Se aprecia un enfoque crítico hacia Macron («présidence chaotique», «de moins en moins comprise») y atención a la seguridad, la inmigración y las alternativas de derecha (Lisnard, Bertrand, Le Pen). La pregunta sobre si Macron podrá presentarse en 2032 aparece sin contexto, por lo que no permite deducir una intención."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.liberation.fr",
       "noticias": [
         {
-          "titulo": "Entre Cuba et l’Ukraine, La France insoumise accusée d’un «deux poids, deux mesures»",
-          "entradilla": "Le candidat insoumis à la présidentielle, Jean-Luc Mélenchon, très actif après les bombardements américains sur La Havane, lundi 28 décembre, s’expose aux critiques et aux comparaisons avec sa position sur l’invasion russe de l’Ukraine.",
-          "enlace": "https://www.liberation.fr/politique/entre-cuba-et-lukraine-la-france-insoumise-accusee-dun-deux-poids-deux-mesures-20261230_V7JO4ZGHWZHOPA5VL7JD4NLX6E/"
+          "titulo": "Vœux 2027 : les dernières volontés d’Emmanuel Macron",
+          "entradilla": "Ce jeudi soir, le Président va «assumer le caractère particulier» de sa dernière allocution de la Saint-Sylvestre et y défendre le bilan de sa décennie au pouvoir. Un exercice difficile à l’issue d’un quinquennat au goût d’échec.",
+          "enlace": "https://www.liberation.fr/politique/elections/voeux-2027-les-dernieres-volontes-demmanuel-macron-20261231_MUE3SYZU4RFWTJWAW5H4QPVKQ4/"
         },
         {
-          "titulo": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
-          "entradilla": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements.",
-          "enlace": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/"
+          "titulo": "«Qui aurait pu prédire ?», réforme des retraites et gilets jaunes : les yeux dans les vœux d’Emmanuel Macron depuis dix ans",
+          "entradilla": "Pour son ultime prise de parole télévisée du nouvel an, retour sur neuf phrases marquantes des précédents vœux d’Emmanuel Macron.",
+          "enlace": "https://www.liberation.fr/politique/elections/qui-aurait-pu-predire-reforme-des-retraites-et-gilets-jaunes-les-yeux-dans-les-voeux-demmanuel-macron-depuis-dix-ans-20261231_JDX5YZYPH5BOXKZSWN2XXJ2FDA/"
         },
         {
-          "titulo": "Vœux du président : imaginons plutôt les «avœux» d’Emmanuel Macron",
-          "entradilla": "Le chef de l’Etat doit prononcer, jeudi 31 décembre au soir, sa dernière allocution de fin d’année. Notre chroniqueur l’a devancé.",
-          "enlace": "https://www.liberation.fr/politique/voeux-du-president-imaginons-plutot-les-avoeux-demmanuel-macron-20261230_6W74I23MBBELFJ25SVJRKJREIQ/"
+          "titulo": "Une question de «crédibilité» : les procureurs poursuivent leur bataille pour une réforme de leur statut avant la présidentielle",
+          "entradilla": "Façon de sanctuariser une relative indépendance, les procureurs demandent l’inscription dans la Constitution de la réforme de leur statut. Ils restent pour l’heure sans nouvelles.",
+          "enlace": "https://www.liberation.fr/societe/police-justice/une-question-de-credibilite-les-procureurs-poursuivent-leur-bataille-pour-une-reforme-de-leur-statut-avant-la-presidentielle-20261231_OIDH4K3RLRHN3BGRXZEKOISSUY/"
         },
         {
-          "titulo": "En 2026, la fréquentation des cinémas a connu sa meilleure année depuis 2019",
-          "entradilla": "En progression de 18,9 % par rapport à 2025, la fréquentation des salles en France a bénéficié d’une année de forte reprise, avec 190 millions de spectateurs au rendez-vous.",
-          "enlace": "https://www.liberation.fr/culture/cinema/en-2026-la-frequentation-des-cinemas-a-connu-sa-meilleure-annee-depuis-2019-20261230_TGNVJCPKQBBW5POYE3UB4TYDBU/"
+          "titulo": "Avant le nouvel an, le gui entre au «Guinness des records» avec un code ADN 30 fois plus grand que celui de l’humain",
+          "entradilla": "Chaque cellule de cet arbrisseau aux baies blanches, sous lequel la coutume veut que l’on s’embrasse lors du réveillon du 31 décembre, renferme environ 60 mètres d’ADN. Des chercheurs britanniques viennent de dévoiler tous les secrets de son génome.",
+          "enlace": "https://www.liberation.fr/sciences/avant-le-nouvel-an-le-gui-entre-au-guinness-des-records-avec-un-code-adn-30-fois-plus-grand-que-celui-de-lhumain-20261231_TCYVE4ZMQJFKBBI7TC3RTNL7ZQ/"
         },
         {
-          "titulo": "Ni juges ni shérifs, les conciliateurs de justice, ces experts de la résolution amiable : «On apprend beaucoup de choses sur l’être humain»",
-          "entradilla": "Sollicités pour les litiges inférieurs à 5 000 euros de manière obligatoire depuis 2023, ces bénévoles cherchent des compromis pour les petits conflits du quotidien liés à la consommation, l’habitation ou encore le voisinage. Rencontre avec l’un d’eux, Gérard Cuzin, qui officie en Savoie.",
-          "enlace": "https://www.liberation.fr/societe/on-apprend-beaucoup-de-choses-sur-letre-humain-ni-juges-ni-sherifs-les-conciliateurs-de-justice-ces-experts-de-la-resolution-amiable-20261230_KZUZKJUXJZBZPPXO6VTVDJ764Q/"
+          "titulo": "EN IMAGES - A Paris, le BHV à travers les âges",
+          "entradilla": "Après sa fermeture définitive le 27 décembre, retour sur 170 ans d’histoire du grand magasin. Sur la célèbre rue de Rivoli, devant ses portes comme à l’intérieur, ces archives témoignent autant des bouleversements historiques du pays que de l’évolution des modes et des mœurs.",
+          "enlace": "https://www.liberation.fr/economie/economie-numerique/en-images-a-paris-le-bhv-a-travers-les-ages-20261231_P5XEJJ7BMVCQHHUCSLTQQVDYEQ/"
         },
         {
-          "titulo": "«Personne ne veut aller sur un lieu de malheur» : un an après l’incendie, la ville de Crans-Montana entre devoir de mémoire et envie de «tourner la page»",
-          "entradilla": "Dans la station de ski suisse, endeuillée par la mort de 41 personnes, la tragédie de la Saint-Sylvestre reste dans toutes les têtes. Les établissements, moins prisés qu’à leur habitude, veulent avancer, «mais sans jamais oublier». Plusieurs hommages sont prévus le 31 décembre.",
-          "enlace": "https://www.liberation.fr/international/europe/personne-ne-veut-aller-sur-un-lieu-de-malheur-un-an-apres-lincendie-la-ville-de-crans-montana-entre-devoir-de-memoire-et-envie-de-tourner-la-page-20261230_BP4OEMKKEVGFJISYAJSQ6WPOC4/"
+          "titulo": "Vieux, sexe et match : «Je suis un grand timide et pas du genre à traîner en boîte de nuit»",
+          "entradilla": "Pour une nuit ou pour le reste de leur vie, des seniors racontent leurs expériences sur les applis. Dans cet épisode, Philippe, 78 ans, nous raconte comment il a trouvé le match de sa vie.",
+          "enlace": "https://www.liberation.fr/lifestyle/intimites/vieux-sexe-et-match-je-suis-un-grand-timide-et-pas-du-genre-a-trainer-en-boite-de-nuit-20261231_LRJRT3Y4Y5GCRACVM7BUQ7SNRI/"
         },
         {
-          "titulo": "Clint Eastwood, l’hérétique, par Jean-Baptiste Thoret",
-          "entradilla": "De film en film, le réalisateur américain a décapé les questions fondatrices, de la violence nationale, de la communauté, de la figure du héros, en les débarrassant de leur religiosité, rappelle l’historien du cinéma.",
-          "enlace": "https://www.liberation.fr/idees-et-debats/tribunes/clint-eastwood-lheretique-par-jean-baptiste-thoret-20261230_YOFQSB6PQ5EPNBB3XJVJ3AG3ME/"
+          "titulo": "Budget de la Sécu : le Conseil constitutionnel valide l’essentiel du texte mais retoque la «taxe lapin»",
+          "entradilla": "Les sages ont rendu, ce mercredi 30 décembre, leur décision sur le projet de financement de la Sécurité sociale (PLFSS) pour 2027. L’essentiel des mesures a été jugé conforme, loin des attentes de la gauche qui avait saisi l’institution. Mais les pénalités financières en cas de rendez-vous médicaux ",
+          "enlace": "https://www.liberation.fr/societe/sante/budget-de-la-secu-le-conseil-constitutionnel-valide-lessentiel-du-texte-mais-retoque-la-taxe-lapin-20261230_LT4LTC2RMBAL5NC6UQ43JQC3VQ/"
         },
         {
-          "titulo": "Spasfon, Gaviscon, Ozempic… Des centaines de médicaments seront moins bien remboursés à partir du 1er janvier",
-          "entradilla": "Dès vendredi, l’assurance maladie réduira sa prise en charge de nombreux traitements dont le service médical rendu est jugé «faible» ou «modéré». Une mesure d’économies qui risque de peser sur le portefeuille des patients, directement ou via leurs cotisations aux mutuelles.",
-          "enlace": "https://www.liberation.fr/societe/sante/spasfon-gaviscon-ozempic-des-centaines-de-medicaments-seront-moins-bien-rembourses-a-partir-du-1er-janvier-20261230_A4PJVOIIP5A7VIGQKBRJELLPXA/"
+          "titulo": "Didier Lallement, le «boucher des gilets jaunes», nommé «expert en sécurité publique» dans la commission de qualification des émeutes",
+          "entradilla": "L’ancien préfet de police de Paris avait été largement critiqué pour ses méthodes de maintien de l’ordre lors des manifestations de 2018. La justice avait demandé en décembre 2025 que sa responsabilité pénale soit examinée dans la mutilation d’un manifestant.",
+          "enlace": "https://www.liberation.fr/societe/police-justice/didier-lallement-nomme-expert-en-securite-publique-dans-la-nouvelle-commission-de-qualification-des-emeutes-20261230_NZI4SYBM65AWXPDMONTYPRQ7WE/"
         },
         {
-          "titulo": "Le baiser d’une vie : «Une fois la douche terminée, il éprouve des remords. Il a trompé sa copine»",
-          "entradilla": "S’embrasser parfois change le cours de notre existence. Dans le sixième épisode de notre série, Christine raconte ses stratagèmes pour vivre un baiser au goût d’interdit.",
-          "enlace": "https://www.liberation.fr/lifestyle/intimites/le-baiser-dune-vie-une-fois-la-douche-terminee-il-eprouve-des-remords-il-a-trompe-sa-copine-20261230_USKJDT2POJBEDHGJQEFYQ44DG4/"
+          "titulo": "Mélanie Van de Velde, grande brûlée, raconte sa vie après l’incendie de Crans-Montana : «J’avais peur d’effrayer ma fille avec mes cicatrices»",
+          "entradilla": "La Française de 33 ans, qui habite toujours dans la station suisse, vit au rythme des rendez-vous médicaux, le visage enfoui en permanence dans un masque compressif. Epaulée par sa famille, elle poursuit son «marathon» de soins.",
+          "enlace": "https://www.liberation.fr/societe/un-an-apres-lincendie-de-crans-montana-melanie-van-de-velde-grande-brulee-raconte-sa-nouvelle-vie-javais-peur-deffrayer-ma-fille-avec-mes-cicatrices-20261231_MY5X4CV5HVDENC6QAXQWN7YC2Y/"
         },
         {
-          "titulo": "Après des années de labeur, le règlement européen anti-déforestation entre en vigueur : «Une formidable avancée pour les forêts et les populations autochtones»",
-          "entradilla": "Ce texte pionnier, qui interdit l’importation de cacao, de café ou d’huile de palme issus de terres déforestées, pourrait permettre de protéger chaque année plus de 200 000 hectares boisés.",
-          "enlace": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/"
+          "titulo": "«Tout le monde sait faire du vélo, sauf moi» : près de Nice, une école pour apprendre aux adultes à pédaler",
+          "entradilla": "Faire du vélo, ça ne s’oublie pas. Sauf que Lina, Amel, Nesrine et Stéphanie n’ont jamais su. Agées de 23 à 70 ans, elles suivent un cours pour apprendre cette pratique, signe de mobilité douce, de balades en famille et de vent dans les cheveux.",
+          "enlace": "https://www.liberation.fr/economie/transports/tout-le-monde-sait-faire-du-velo-sauf-moi-pres-de-nice-une-ecole-pour-apprendre-aux-adultes-a-pedaler-20261231_5JOP5E72QBGXRHH4XGKGUHII3M/"
         },
         {
-          "titulo": "Campagne présidentielle : face à l’extrême droite, les influenceurs à la rescousse des associations",
-          "entradilla": "Menacés de perdre leurs subventions, notamment par Marine Le Pen et David Lisnard ces dernières semaines, de nombreux collectifs organisent la riposte. Entre vidéos, formules choc et partenariats avec des créateurs de contenu, ils choisissent de se battre sur les réseaux, malgré les coûts.",
-          "enlace": "https://www.liberation.fr/politique/elections/campagne-presidentielle-face-a-lextreme-droite-les-influenceurs-a-la-rescousse-des-associations-20261230_PQTA5R2AL5BEXAE7HSW4NE2THY/"
+          "titulo": "Jeux vidéo : «GTA VI», «Esoteric Ebb», «Cairn»… Le top 10 de l’année 2026 de «Libé»",
+          "entradilla": "Dans une industrie qui n’en finit plus de s’effondrer depuis 2022, en particulier en France, le millésime 2026 n’en reste pas moins exceptionnel en termes de création. Florilège de nos coups de cœur.",
+          "enlace": "https://www.liberation.fr/culture/jeux-video/jeux-video-gta-vi-esoteric-ebb-cairn-le-top-10-de-lannee-2026-de-libe-20261231_RW7LIVICQ5DBVFTVUH66UM3CQ4/"
         },
         {
-          "titulo": "«António Guterres porte une part de responsabilité dans l’affaiblissement de l’ONU»",
-          "entradilla": "Alors que le mandat du secrétaire général des Nations unies s’achève ce jeudi 31 décembre, le chercheur Richard Gowan en dresse un bilan sans concession, entre priorité climatique, conflits armés délaissés et diplomatie sous tension avec Trump, Poutine et Xi.",
-          "enlace": "https://www.liberation.fr/international/antonio-guterres-porte-une-part-de-responsabilite-dans-laffaiblissement-de-lonu-20261230_BWITIPTCJJH5BD5Q5LRXMPLHVY/"
+          "titulo": "Avec Max, le chien du Vatican, boule de poils et soft power pour le pape Léon XIV",
+          "entradilla": "Très commentée, l’arrivée d’un chiot au Saint-Siège, annoncée mardi 29 décembre, confirme que l’animal de compagnie est un irrésistible accessoire d’humanisation du pouvoir.",
+          "enlace": "https://www.liberation.fr/idees-et-debats/avec-max-le-chien-du-vatican-boule-de-poils-et-soft-power-pour-le-pape-leon-xiv-20261231_JYPPVOKGF5G3NKMMZB4WJQCT6Y/"
         }
       ],
       "analisis": {
-        "resumen": "- **Política y presidenciales:** La France insoumise es acusada de aplicar un «doble rasero» entre Cuba y Ucrania; asociaciones amenazadas con perder subvenciones, ante la extrema derecha, recurren a influencers.\n- **Gobierno y Estado:** Lecornu advierte de interrupciones temporales en servicios públicos por una ola de ciberataques; una crónica imagina las «confesiones» de Macron antes de su último discurso de fin de año.\n- **Sanidad y medio ambiente:** cientos de medicamentos tendrán menor reembolso desde el 1 de enero; entra en vigor el reglamento europeo contra la deforestación.\n- **Internacional y sociedad:** Crans-Montana, un año después del incendio que causó 41 muertes; balance crítico de António Guterres en la ONU; los conciliadores de justicia.\n- **Cultura y vida:** el cine logra en 2026 su mejor año desde 2019 en Francia; tribuna sobre Clint Eastwood y un relato de la serie sobre besos.",
+        "resumen": "- **Últimos deseos de Año Nuevo de Macron:** este jueves pronuncia su última alocución de San Silvestre para defender su década en el poder. El diario habla de un quinquenio con «sabor a fracaso» y repasa nueve frases de sus discursos anteriores.\n- **Instituciones y justicia:** el Consejo Constitucional valida lo esencial del presupuesto de la Seguridad Social para 2027, pero rechaza la «tasa conejo» (penalización ligada a las citas médicas). Los fiscales piden reformar su estatuto antes de las presidenciales.\n- **Orden público:** Didier Lallement, exprefecto de policía de París criticado por sus métodos ante los chalecos amarillos, es nombrado experto en una comisión de calificación de disturbios.\n- **Sociedad e historias personales:** una superviviente del incendio de Crans-Montana, adultos que aprenden a montar en bicicleta cerca de Niza, mayores en aplicaciones de citas y la historia del BHV tras su cierre.\n- **Cultura y curiosidades:** los mejores videojuegos de 2026 según «Libé», el genoma del muérdago y el perro del papa León XIV.",
         "populismo": 12,
-        "motivo_populismo": "El tono es mayormente informativo y con matices, con pocos rasgos emotivos o de confrontación, como «ola de ciberataques de una amplitud sin precedentes» (en cita), «lugar de desgracia», «La France insoumise accusée» o «face à l’extrême droite», sin apelaciones al pueblo contra las élites.",
-        "sesgo": "Se aprecia un enfoque moderado, con cierta mirada crítica hacia La France insoumise y hacia la «extrema derecha», presentada como amenaza frente a la que las asociaciones organizan la respuesta. La cita elogiosa sobre el reglamento antideforestación en el titular sugiere además una valoración favorable de la medida, aunque con solo estos textos no puede afirmarse una línea partidista clara."
+        "motivo_populismo": "El tono es mayormente informativo y sin apelaciones al pueblo contra las élites, aunque hay algunas expresiones cargadas, como «quinquennat au goût d'échec» o el apodo entrecomillado «boucher des gilets jaunes».",
+        "sesgo": "Se aprecia un enfoque crítico hacia Macron y hacia la actuación policial contra los chalecos amarillos: se califica el quinquenio de fracaso y se destaca el apodo peyorativo de Lallement. La mención de las expectativas de la izquierda ante el Consejo Constitucional sugiere atención a su punto de vista, pero el resto de la portada es variado y sin un sesgo claro."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.leparisien.fr",
       "noticias": [
         {
-          "titulo": "« Cette incarcération devait cesser ! » : pourquoi l’ex-maire de Saint-Étienne condamné dans l’affaire de la sextape a été libéré",
+          "titulo": "« Quatre mille captages d’eau fermés depuis 1980 à cause des pesticides » : pourquoi l’État met la pression sur les agriculteurs",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/faits-divers/cette-incarceration-devait-cesser-pourquoi-lex-maire-de-saint-etienne-condamne-dans-laffaire-de-la-sextape-a-ete-libere-30-12-2026-J2VYR5JBHFAENH7ZB3ASJ5RYMY.php"
+          "enlace": "https://www.leparisien.fr/environnement/quatre-mille-captages-deau-fermes-depuis-1980-a-cause-des-pesticides-pourquoi-letat-met-la-pression-sur-les-agriculteurs-31-12-2026-BASC3BGIABELXBFOKNEB3W7K2Y.php"
         },
         {
-          "titulo": "Guerre en Ukraine : Kiev et Moscou échangeront de nouveau 500 prisonniers de guerre de chaque camp autour du 7 janvier",
+          "titulo": "Téléphone au volant et stupéfiants : dans le Val-d’Oise, les suspensions de permis vont se multiplier en 2027, annonce le préfet",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/international/ukraine/guerre-en-ukraine-kiev-et-moscou-echangeront-de-nouveau-500-prisonniers-de-guerre-de-chaque-camp-autour-du-7-janvier-30-12-2026-FGNXGH6ETFEWXCM4ZF7BC34VQQ.php"
+          "enlace": "https://www.leparisien.fr/val-d-oise-95/telephone-au-volant-et-stupefiants-dans-le-val-doise-les-suspensions-de-permis-vont-se-multiplier-en-2027-annonce-le-prefet-31-12-2026-RA7777XE6ZADVPEY62XAYSI574.php"
         },
         {
-          "titulo": "Quinté du jeudi 31 décembre à Paris-Vincennes : avec Jaflosa Girl, Yves Dreux espère poursuivre sa bonne dynamique en plein meeting d’hiver",
+          "titulo": "Un homme abat une fillette rom de 9 ans en Hongrie après avoir publié des propos racistes sur les réseaux sociaux",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/sports/hippisme/quinte-du-jeudi-31-decembre-a-paris-vincennes-yves-dreux-toujours-redoutable-lors-du-meeting-dhiver-30-12-2026-GD34Q63W3BCGHJSYAMQ7LHVTKA.php"
+          "enlace": "https://www.leparisien.fr/faits-divers/un-homme-abat-une-fillette-rom-de-9-ans-en-hongrie-apres-avoir-publie-des-propos-racistes-sur-les-reseaux-sociaux-31-12-2026-LKT2XDVBQBFEZMZLVL6UGNBDBI.php"
         },
         {
-          "titulo": "Logements, musée… Vendu 5 millions d’euros par la Ville de Paris, ce somptueux hôtel particulier va changer de vie",
+          "titulo": "Quiz : avez-vous (vraiment, vraiment) bien suivi l’actualité politique en 2026 ?",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/paris-75/logements-musee-vendu-5-millions-deuros-par-la-ville-de-paris-ce-somptueux-hotel-particulier-va-changer-de-vie-30-12-2026-4X7JDCWWQ5DMDGZKTO5H4FNUII.php"
+          "enlace": "https://www.leparisien.fr/politique/quiz-avez-vous-vraiment-vraiment-bien-suivi-lactualite-politique-en-2026-31-12-2026-EFNFO4NQ45HHVOSRASWJNAAA5E.php"
         },
         {
-          "titulo": "Cyberattaque : le parquet ouvre une enquête après le piratage des sites de l’Assemblée nationale",
+          "titulo": "« J’ai demandé, j’ai supplié » : la veuve de Diógenes accuse le capitaine du bateau d’être parti sans porter secours aux victimes",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/high-tech/cyberattaque-le-parquet-ouvre-une-enquete-apres-le-piratage-des-sites-de-lassemblee-nationale-30-12-2026-M6DX3T333VAAZB5AUFKUO6GBKU.php"
+          "enlace": "https://www.leparisien.fr/sports/football/jai-demande-jai-supplie-la-veuve-de-diogenes-accuse-le-capitaine-du-bateau-detre-parti-sans-porter-secours-aux-victimes-31-12-2026-O4UDLPXPR5GZZAEEJ4LSLSFETA.php"
         },
         {
-          "titulo": "Le Parc Astérix mise tout sur la Grèce en 2027 : deux nouvelles attractions, un restaurant géant et un hôtel inédit",
+          "titulo": "« Les parents, c’est la solution » : avec d’autres pères, Doulé Sylla va encore sacrifier son réveillon pour apaiser sa cité",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/oise-60/le-parc-asterix-mise-tout-sur-la-grece-en-2027-deux-nouvelles-attractions-un-restaurant-geant-et-un-hotel-inedit-30-12-2026-W5A6P6O7N5HO5KA2NTTU37R4SQ.php"
+          "enlace": "https://www.leparisien.fr/val-de-marne-94/les-parents-cest-la-solution-avec-dautres-peres-doule-sylla-va-encore-sacrifier-son-reveillon-pour-apaiser-sa-cite-31-12-2026-NJXKVT7OX5A7TNN44AGAEHHPAY.php"
         },
         {
-          "titulo": "« On est complet de chez complet » : pistes bondées, accidents en série… les stations de ski européennes au bord de la saturation",
+          "titulo": "DIRECT. Présidentielle 2027 : la campagne se poursuit alors qu'Emmanuel Macron présente ses derniers vœux aux Français",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/societe/on-est-complet-de-chez-complet-pistes-bondees-accidents-en-serie-les-stations-de-ski-europeennes-au-bord-de-la-saturation-30-12-2026-QDGZT7NFQNFA5JN5ZYGS62F4ZE.php"
+          "enlace": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php"
         },
         {
-          "titulo": "Huawei a mis en vente son site alsacien flambant neuf de plus de 50 000 m2, sa première usine hors de Chine",
+          "titulo": "« Il finira par nous manquer » : qui sont les derniers fans d’Emmanuel Macron ?",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/high-tech/huawei-a-mis-en-vente-son-site-alsacien-flambant-neuf-de-plus-de-50-000-m2-sa-premiere-usine-hors-de-chine-30-12-2026-6V4YDLI4TVDKLG35A5FW753XHI.php"
+          "enlace": "https://www.leparisien.fr/politique/il-finira-par-nous-manquer-qui-sont-les-derniers-fans-demmanuel-macron-31-12-2026-W5B7AMNNFRH5NFD72JXVP2JYJY.php"
         },
         {
-          "titulo": "Il saute en parachute du haut de la tour de Pise puis prend la fuite : un homme de 32 ans arrêté",
+          "titulo": "Présidentielle 2027 : « Plus déterminé que jamais », Teddy Riner au défi de (re)trouver une dynamique après son déplacement outre-mer",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/international/italie/il-saute-en-parachute-du-haut-de-la-tour-de-pise-puis-prend-la-fuite-un-homme-de-32-ans-arrete-30-12-2026-5QDH37KM4VAX3L65NZNV4PY6NE.php"
+          "enlace": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plus-determine-que-jamais-teddy-riner-au-defi-de-retrouver-une-dynamique-apres-son-deplacement-outre-mer-31-12-2026-7XPDUWDNVJBQVCEFJODPRRPN7I.php"
         },
         {
-          "titulo": "« Mon genou va bien » : deux mois après sa blessure, Khvicha Kvaratskhelia donne des nouvelles rassurantes",
+          "titulo": "Le budget 2027 promulgué au Journal officiel",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/sports/football/psg/mon-genou-va-bien-deux-mois-apres-sa-blessure-khvicha-kvaratskhelia-donne-des-nouvelles-rassurantes-30-12-2026-ODMEBPYE6ZCBNE62LHE2YATVQE.php"
+          "enlace": "https://www.leparisien.fr/politique/le-budget-2027-promulgue-au-journal-officiel-31-12-2026-TJ6K6QEF7NAG5MVN7KI2ZBTLCU.php"
         },
         {
-          "titulo": "« Une opportunité comme Kvaratskhelia, cela arrive tous les 30 ans » : le PSG en quête de l’oiseau rare au mercato d’hiver",
+          "titulo": "« Ça va être ingérable »… Après l’incendie, les usagers du RER B redoutent une rentrée cauchemardesque",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/sports/football/psg/une-opportunite-comme-kvaratskhelia-cela-arrive-tous-les-30-ans-le-psg-en-quete-de-loiseau-rare-au-mercato-dhiver-30-12-2026-EA52IKTSLVBKHMXHKP2PL6AHBE.php"
+          "enlace": "https://www.leparisien.fr/essonne-91/ca-va-etre-ingerable-apres-lincendie-les-usagers-du-rer-b-redoutent-une-rentree-cauchemardesque-31-12-2026-SOSNIKOO65FHPA4YQMIGJQOHAI.php"
         },
         {
-          "titulo": "Guerre en Ukraine : Moscou souhaite envoyer jusqu’à 4 000 soldats supplémentaires dans l’exclave russe de Kaliningrad",
+          "titulo": "Budget de la PAC, négociations commerciales, photovoltaïques… les cinq dossiers chauds de la rentrée pour les agriculteurs",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/international/guerre-en-ukraine-moscou-souhaite-envoyer-jusqua-4-000-soldats-supplementaires-dans-lexclave-russe-de-kaliningrad-30-12-2026-HYFUAXQV2ZAYXATH5JI7JFDXLU.php"
+          "enlace": "https://www.leparisien.fr/economie/budget-de-la-pac-negociations-commerciales-photovoltaiques-les-cinq-dossiers-chauds-de-la-rentree-pour-les-agriculteurs-31-12-2026-T4IODYH4TNADPHTA36EKILNFRY.php"
         }
       ],
       "analisis": {
-        "resumen": "- **Justicia y ciberseguridad:** el exalcalde de Saint-Étienne, condenado en el caso del vídeo sexual, sale en libertad, y la fiscalía investiga el pirateo de las webs de la Asamblea Nacional.\n- **Guerra en Ucrania:** Kiev y Moscú canjearán otros 500 prisioneros por bando en torno al 7 de enero, y Moscú quiere enviar hasta 4.000 soldados más a Kaliningrado.\n- **Economía y patrimonio:** París vende por 5 millones de euros un palacete que cambiará de uso, y Huawei pone en venta su fábrica de Alsacia.\n- **Deportes:** Kvaratskhelia da noticias tranquilizadoras sobre su rodilla, el PSG busca fichajes en invierno y se presenta el Quinté hípico del 31 de diciembre en Vincennes.\n- **Ocio y sucesos:** novedades del Parc Astérix para 2027, saturación y accidentes en las estaciones de esquí europeas, y un arresto tras un salto en paracaídas desde la torre de Pisa.",
+        "resumen": "- **Política:** continúa la campaña de las presidenciales de 2027 mientras Emmanuel Macron presenta sus últimos deseos de Año Nuevo; también se habla de sus últimos seguidores, de Teddy Riner y de la promulgación del presupuesto 2027.\n- **Agricultura y agua:** 4.000 captaciones de agua cerradas desde 1980 por pesticidas, presión del Estado sobre los agricultores y los cinco asuntos clave del sector para la vuelta.\n- **Sucesos:** en Hungría, un hombre mata a una niña romaní de 9 años tras publicar mensajes racistas; la viuda de Diógenes acusa al capitán de un barco de marcharse sin socorrer a las víctimas.\n- **Transporte y seguridad vial:** los usuarios del RER B temen una vuelta caótica tras un incendio, y en Val-d'Oise se anuncian más retiradas del permiso de conducir en 2027.\n- **Sociedad y ocio:** padres que sacrifican la Nochevieja para calmar su barrio y un quiz sobre la actualidad política de 2026.",
         "populismo": 12,
-        "motivo_populismo": "Predomina un tono informativo, con algún gancho sensacionalista o emotivo («¡Este encarcelamiento debía cesar!», «la sextape», «accidentes en serie», «al borde de la saturación», «somptueux»), pero sin enfrentamiento entre pueblo y élites ni descalificaciones del propio medio.",
-        "sesgo": "No se aprecia un sesgo político claro: la redacción es mayoritariamente descriptiva y las citas llamativas aparecen entrecomilladas. La selección es generalista y combina actualidad con deporte, sucesos, ocio y curiosidades, con cierta preferencia por ganchos que invitan a hacer clic."
+        "motivo_populismo": "El tono es mayormente informativo, con algo de carga emocional en citas como « J'ai demandé, j'ai supplié » o « Ça va être ingérable » y en la expresión « rentrée cauchemardesque », pero sin apelaciones al pueblo contra las élites ni descalificaciones propias del periódico.",
+        "sesgo": "No se aprecia un sesgo político claro: la selección es variada y la redacción, en general, descriptiva, con cierta preferencia por el enfoque humano mediante testimonios y citas directas."
       }
     },
     {
@@ -330,61 +330,61 @@
       "web": "https://www.ouest-france.fr",
       "noticias": [
         {
-          "titulo": "Tempête Eric : rafales jusqu’à 130 km/h, « intensités pluvieuses »… À quoi s’attendre pour le Nouvel an ?",
-          "entradilla": "Météo France prévoit pour cette première tempête de l’année 2027 des rafales atteignant 100 à 120 km/h sur les côtes, voire 130 km/h, notamment entre la Bretagne et le Cotentin, ainsi que des cumuls de pluie de l’ordre de 10 à 20 mm, et jusqu’à 40 à 60 mm dans certains endroits.",
-          "enlace": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-rafales-jusqua-130-km-h-intensites-pluvieuses-a-quoi-sattendre-pour-le-nouvel-an-3661b9b2-045e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "NBA. « Il est exceptionnel » : une légende des Spurs de San Antonio encense Victor Wembanyama, proche de battre un record vieux de 46 ans",
+          "entradilla": "Ce jeudi 31 décembre 2026, Victor Wembanyama a l’occasion de marquer un peu plus l’histoire de la franchise des Spurs de San Antonio. S’il inscrit plus de 25 points sur le parquet des Hornets de Charlotte (19 h), le Français battra un record vieux de 46 ans.",
+          "enlace": "https://www.ouest-france.fr/sport/basket/victor-wembanyama/nba-il-est-exceptionnel-une-legende-des-spurs-de-san-antonio-encense-victor-wembanyama-proche-de-battre-un-record-vieux-de-46-ans-677cbd18-04e4-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Influencés par des avis sur Google au Royaume-Uni, des touristes se précipitent pour admirer une cascade… qui était en réalité une flaque",
-          "entradilla": "Des touristes venus du monde entier ont été piégés par des avis positifs publiés sur Google Maps. Les internautes y présentaient la cascade de Levenshulme à Manchester (Angleterre) comme un endroit incroyable, alors qu’il s’agissait d’une plaisanterie.",
-          "enlace": "https://www.ouest-france.fr/europe/angleterre/influences-par-des-avis-sur-google-au-royaume-uni-des-touristes-se-precipitent-pour-admirer-une-cascade-qui-etait-en-realite-une-flaque-02756dca-0462-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« A Knight of the Seven Kingdoms », « Widow’s bay », « Eldorado »… Le top 10 des séries de 2026 de la rédaction de Ouest-France",
+          "entradilla": "Après une année chargée en sorties sur les plateformes de streaming et à la télévision, 152 journalistes de Ouest-France ont voté pour leurs séries préférées. Notre sélection ne compte que des séries inédites dont la première saison est sortie cette année. De quoi organiser un beau programme de ratt",
+          "enlace": "https://programmetv.ouest-france.fr/serie/a-knight-of-the-seven-kingdoms-widows-bay-eldorado-le-top-10-des-series-de-2026-de-la-redaction-de-ouest-france-4377594c-feb2-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "L’avion qui devait le ramener s’est crashé dans un accident mortel : ancienne gloire du PSG, Jay-Jay Okocha échappe au drame",
-          "entradilla": "Ce lundi 28 décembre, un avion s’est écrasé en tentant d’atterrir à l’aéroport d’Owerri, dans le sud-est du Nigeria. Les cinq membres de l’équipage sont décédés. L’appareil venait récupérer un groupe d’amis dont faisait partie Jay-Jay Okocha, ancien capitaine des Super Eagles et ex-joueur du PSG.",
-          "enlace": "https://www.ouest-france.fr/sport/lavion-qui-devait-le-ramener-sest-crashe-dans-un-accident-mortel-ancienne-gloire-du-psg-jay-jay-okocha-echappe-au-drame-ec67f594-0460-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« J’ai perdu les deux personnes les plus importantes de ma vie » : la tristesse du frère de Diogenes, sauvé de l’accident mortel du bateau",
+          "entradilla": "Rescapé de l’accident de bateau qui a coûté la vie à son frère Diógenes, sa mère Vilma Maria, son neveu Miguel et la nounou de ce dernier Katia, Isaac Soares a rendu hommage aux membres de sa famille dans un message poignant sur Instagram. Le gardien de 17 ans, qui évolue au SE Palmeiras, déclare no",
+          "enlace": "https://www.ouest-france.fr/sport/football/jai-perdu-les-deux-personnes-les-plus-importantes-de-ma-vie-la-tristesse-du-frere-de-diogenes-sauve-de-laccident-mortel-du-bateau-84b0aad8-04e0-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "« Monter sur scène est un rêve de petite fille »: artiste et professeure de mathématiques, elle jouera dans l’émission Le Piano sur France 2",
-          "entradilla": "Hélène Rose, dont la famille vit près d’Angers, a été choisie pour participer à l’émission Le Piano, diffusée le 2 janvier 2027 en prime time sur France 2 avec Natasha St-Pier.",
-          "enlace": "https://programmetv.ouest-france.fr/france-televisions-b1000/monter-sur-scene-est-un-reve-de-petite-fille-artiste-et-professeure-de-mathematiques-elle-jouera-dans-lemission-le-piano-sur-france-2-74ec5788-fdeb-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "En Polynésie, comment les chercheurs qui étudient les coraux se préparent aux conséquences du phénomène El Niño",
+          "entradilla": "Alors que les récifs coralliens sont déjà très fragilisés par des vagues de chaleur successives, le phénomène El Niño pourrait dévaster le peu de coraux encore vivants dans les eaux du Pacifique. Le Centre de recherches insulaires et observatoire de l’environnement (Criobe) de Polynésie s’associe à ",
+          "enlace": "https://www.ouest-france.fr/sciences/en-polynesie-comment-les-chercheurs-qui-etudient-les-coraux-se-preparent-aux-consequences-du-phenomene-el-nino-0d6321a8-dea3-11f1-9a04-3c520384c4a6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Laine blanche, velours et broderies : ce créateur breton revisite l’histoire de Pontivy à travers une collection masculine originale",
-          "entradilla": "Le créateur de 40 ans, passionné de couture dès l’adolescence, vit de sa passion depuis deux ans, dans son atelier de Mûr-de-Bretagne. Le magazine Bretons l’a rencontré.",
-          "enlace": "https://www.ouest-france.fr/societe/laine-blanche-velours-et-broderies-ce-createur-breton-revisite-lhistoire-de-pontivy-a-travers-une-collection-masculine-originale-caa22032-fb88-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "En entreprise, désobéir ne rime pas toujours avec désengagement : quand les salariés contestent une consigne au nom d’une autre exigence",
+          "entradilla": "S’appuyant sur 60 entretiens, une recherche met en lumière ce que certains salariés cherchent à préserver en désobéissant à une consigne. Certaines contestations au travail peuvent exprimer un attachement à la qualité de l’activité ou aux personnes.",
+          "enlace": "https://www.ouest-france.fr/leditiondusoir/2026-12-30/en-entreprise-desobeir-ne-rime-pas-toujours-avec-desengagement-quand-les-salaries-contestent-une-consigne-au-nom-d-une-autre-exigence-82016ff7-9b1f-4be8-814b-77253f5371e7?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "« J’étais sous le choc » : Paul Pogba confie avoir été récemment victime de racisme sur une aire d’autoroute en Italie",
-          "entradilla": "Paul Pogba a récemment été victime de racisme, alors qu’il se trouvait sur une aire d’autoroute en Italie. Le champion du monde l’a révélé mardi 29 décembre lors d’un sommet sur le football organisé à Dubaï. Il a confié avoir été « sous le choc ».",
-          "enlace": "https://www.ouest-france.fr/sport/football/paul-pogba/jetais-sous-le-choc-paul-pogba-confie-avoir-ete-recemment-victime-de-racisme-sur-une-aire-dautoroute-en-italie-cea82bba-045a-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« Le conducteur a démarré et n’est pas revenu » : les premiers mots de la femme de Diogenes, mort à la suite d’un accident de bateau",
+          "entradilla": "Le gardien de but brésilien Diogenes, coéquipier de Neymar à Santos, est décédé à la suite d’un accident de bateau qui a fait quatre morts, dont son bébé de 11 mois, près de Rio de Janeiro, a annoncé son club mercredi 30 décembre. Au lendemain de l’accident, Maria Clara Coutinho, son épouse égalemen",
+          "enlace": "https://www.ouest-france.fr/sport/football/le-conducteur-a-demarre-et-nest-pas-revenu-les-premiers-mots-de-la-femme-de-diogenes-mort-a-la-suite-dun-accident-de-bateau-494af264-04e0-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Son beau-père tente d’étrangler sa mère, un ado de 12 ans s’interpose : « Il lui tapait dessus dans le couloir »",
-          "entradilla": "Un homme âgé de 56 ans a été jugé en comparution immédiate devant le tribunal du Mans (Sarthe), ce mercredi 30 décembre 2026. Il a agressé sa compagne, devant son fils, à leur domicile. Il a été condamné.",
-          "enlace": "https://www.ouest-france.fr/societe/justice/son-beau-pere-tente-detrangler-sa-mere-un-ado-de-12-ans-sinterpose-il-lui-tapait-dessus-dans-le-couloir-a50f4092-045d-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Loi de finances 2027 publiée au Journal officiel : la France aura un budget au 1er janvier, pour la première fois depuis deux ans",
+          "entradilla": "Les budgets de l’État et de la Sécurité sociale pour 2027 ont été publiés ce jeudi 31 décembre au Journal officiel. Mercredi, le Conseil constitutionnel a validé la quasi-totalité des deux textes.",
+          "enlace": "https://www.ouest-france.fr/economie/budget-collectivites-etat/loi-de-finances-2027-publiee-au-journal-officiel-la-france-aura-un-budget-au-1er-janvier-pour-la-premiere-fois-depuis-deux-ans-99f94a7a-04e1-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "« On a de quoi être fiers » : la loi anti-déforestation de l’Union européenne entre partiellement en vigueur ce mercredi",
-          "entradilla": "Avec une nouvelle loi européenne qui entre en vigueur ce 30 décembre 2026, les entreprises du continent ne peuvent plus fermer les yeux sur les abus dans les chaînes d’approvisionnement en huile de palme. Certains producteurs dénoncent des contraintes bureaucratiques, tandis que les défenseurs de l’",
-          "enlace": "https://www.ouest-france.fr/europe/ue/on-a-de-quoi-etre-fiers-la-loi-anti-deforestation-de-lunion-europeenne-entre-partiellement-en-vigueur-ce-mercredi-62afff5e-043d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« Une histoire tragique » : juste après Noël, une mère de 33 ans tuée par la chute d’un arbre sur sa maison de vacances",
+          "entradilla": "Une femme de 33 ans a été tuée par la chute d’un arbre en Australie lundi 28 décembre. Selon les premiers éléments, l’arbre est tombé en pleine nuit sur la maison de vacances où elle dormait avec sa famille. Son mari et ses deux enfants, âgés de 1 et 3 ans, sont sains et saufs.",
+          "enlace": "https://www.ouest-france.fr/societe/faits-divers/une-histoire-tragique-juste-apres-noel-une-mere-de-33-ans-tuee-par-la-chute-dun-arbre-sur-sa-maison-de-vacances-d8ae43b0-0383-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Une caméra découverte dans le vestiaire féminin d’un club de hockey en Espagne, un dirigeant immédiatement suspendu",
-          "entradilla": "Après qu’une caméra a été installée sans autorisation dans le vestiaire femmes de ses installations sportives, le club espagnol de hockey sur glace de Jaca a annoncé, mercredi 30 décembre, l’éviction d’un membre du conseil d’administration. Ce dernier est soupçonné d’être à l’origine de cette instal",
-          "enlace": "https://www.ouest-france.fr/sport/hockey-sur-glace/une-camera-decouverte-dans-le-vestiaire-feminin-dun-club-de-hockey-sur-glace-en-espagne-un-dirigeant-immediatement-suspendu-11c6d666-045c-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Olivier Minne sur M6, Stéphane Bern sur France 2, un bêtisier sur TF1… Que voir à la télé pour le réveillon du Nouvel an ce 31 décembre ?",
+          "entradilla": "Comme le menu du réveillon, les chaînes soignent chaque année les programmes qui animent leur antenne pour la nouvelle année. Que regarder ce 31 décembre 2026 et pour passer à 2027 ? On fait le point.",
+          "enlace": "https://programmetv.ouest-france.fr/actualites/olivier-minne-sur-m6-stephane-bern-sur-france-2-un-betisier-sur-tf1-que-voir-a-la-tele-pour-le-reveillon-du-nouvel-an-ce-31-decembre-468f7d58-02d1-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Une femme de 62 ans atteinte d’un cancer meurt après un incident durant une opération chirurgicale dans un hôpital italien",
-          "entradilla": "Une femme de 62 ans est décédée le 18 décembre dernier à Venise (Italie) après un problème survenu lors d’une opération. Alors qu’elle devait se faire opérer d’un cancer du sein détecté précocement, un dysfonctionnement du tube d’oxygène l’a plongée dans le coma pendant plusieurs semaines avant son ",
-          "enlace": "https://www.ouest-france.fr/societe/faits-divers/une-femme-de-62-ans-atteinte-dun-cancer-meurt-apres-un-incident-durant-une-operation-chirurgicale-dans-un-hopital-italien-cced0b78-0456-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Plus de sport, moins d’écrans, une alimentation équilibrée, moins d’alcool… Quelles sont les bonnes résolutions des Français pour 2027 ?",
+          "entradilla": "Selon les premiers éléments du 16e baromètre sport santé FFEPGV, présenté le 28 décembre avec Ipsos BVA, la pratique sportive reste en tête des bonnes résolutions pour 2027. Un objectif d’ailleurs plutôt bien tenu.",
+          "enlace": "https://www.ouest-france.fr/sante/plus-de-sport-moins-decrans-une-alimentation-equilibree-moins-dalcool-quelles-sont-les-bonnes-resolutions-des-francais-pour-2027-c42eae76-0454-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         }
       ],
       "analisis": {
-        "resumen": "- **Temporal Eric:** Météo France prevé para la primera tormenta de 2027 rachas de 100 a 120 km/h en las costas, e incluso 130 km/h, además de lluvias intensas en Nochevieja.\n- **Deporte:** Jay-Jay Okocha, ex del PSG, no llegó a subir al avión que debía recogerlo y que se estrelló en Nigeria (5 tripulantes muertos). Paul Pogba cuenta que sufrió racismo en una autopista de Italia.\n- **Sucesos y justicia:** condena en Le Mans a un hombre que agredió a su pareja delante del hijo de ella; cámara oculta en un vestuario femenino en España; muerte de una paciente tras un fallo durante una operación en Italia.\n- **Europa y medio ambiente:** entra parcialmente en vigor la ley de la UE contra la deforestación, con apoyos y críticas por la burocracia.\n- **Sociedad y cultura:** turistas engañados por una falsa cascada en Mánchester, una profesora de matemáticas en el programa *Le Piano* y un creador bretón inspirado en la historia de Pontivy.",
-        "populismo": 12,
-        "motivo_populismo": "Hay recursos emotivos y de enganche («échappe au drame», «J'étais sous le choc», «Il lui tapait dessus dans le couloir», los puntos suspensivos de la falsa cascada), pero no se aprecian apelaciones al pueblo contra las élites, enfrentamiento de «nosotros contra ellos» ni descalificaciones, y la ley europea se presenta con posturas a favor y en contra.",
-        "sesgo": "No se aprecia un sesgo político claro; la selección se inclina hacia sucesos, historias humanas, famosos y curiosidades, con cierta atención al oeste de Francia (Bretaña, Angers, Le Mans) y titulares pensados para despertar curiosidad o emoción."
+        "resumen": "- **Actualidad francesa:** se publican en el Journal officiel los presupuestos del Estado y de la Seguridad Social para 2027, tras validar el Consejo Constitucional casi la totalidad de ambos textos. Por primera vez en dos años, Francia tendrá presupuesto el 1 de enero.\n- **Sucesos:** el accidente de barco cerca de Río de Janeiro, con cuatro muertos, entre ellos el portero brasileño Diogenes, ocupa dos noticias con testimonios de su familia. Además, una mujer de 33 años murió en Australia al caer un árbol sobre su casa de vacaciones.\n- **Deporte y ocio:** Victor Wembanyama puede batir un récord de 46 años de los Spurs. También figuran las series favoritas de 2026 según la redacción de Ouest-France y la programación televisiva de Nochevieja.\n- **Ciencia y sociedad:** investigadores en Polinesia se preparan para el impacto de El Niño sobre los corales, y un estudio analiza la desobediencia de los empleados en la empresa.\n- **Fin de año:** el deporte encabeza los buenos propósitos de los franceses para 2027, según un barómetro.",
+        "populismo": 6,
+        "motivo_populismo": "El tono es mayoritariamente informativo, sin enfrentamiento entre pueblo y élites ni descalificaciones; la leve carga emocional viene de citas en titulares como « J'ai perdu les deux personnes les plus importantes de ma vie » o « Une histoire tragique ».",
+        "sesgo": "No se aprecia sesgo político en la redacción. La selección tiende al interés humano, los sucesos y el entretenimiento propio de fin de año, con el recurso a citas emotivas o elogiosas para atraer la lectura."
       }
     }
   ]
