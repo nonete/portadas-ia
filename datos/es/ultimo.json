@@ -1,39 +1,39 @@
 {
   "pais": "España",
   "fecha": "2026-12-31",
-  "turno": 8,
-  "generado": "31/12/2026 08:44",
+  "turno": 14,
+  "generado": "31/12/2026 19:51",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Se repiten sobre todo la Nochevieja y las Campanadas (El País, ABC, Público y OKdiario), el balance de 2026, la inteligencia artificial y la ciberseguridad, Cuba y su tensión con Estados Unidos, la crisis de Ceuta y la inmigración, y el cambio de Gobierno. El cambio climático aparece en El País y El Mundo. Solo Público destaca la alerta sanitaria sobre el posible colapso de las Urgencias tras Nochevieja.",
-    "crispacion": 48,
-    "motivo_crispacion": "La tensión es media. La generan las secuelas de la crisis fronteriza de Ceuta y la petición de medidas contra Marruecos, el posible choque entre la Iglesia y el nuevo Gobierno por el discurso migratorio de Vox, las exigencias de presidentes del PP, las críticas de Público al PP por Vox y el conflicto entre Cuba y Estados Unidos. La compensan abundantes contenidos festivos y de servicio: Campanadas, horóscopos, cine, deporte y gastronomía, dominantes en ABC y OKdiario."
+    "temas": "Se repiten la tensión entre Estados Unidos y Cuba (El País, El Mundo, ABC, Público), la ronda de contactos de Feijóo de cara a su investidura y los vetos o rechazos que suscita (El Mundo, Público), Ceuta y la frontera con Marruecos (El País, El Mundo) y la Nochevieja y los balances de 2026 (varios medios). Solo OKdiario destaca la huelga de repartidores de Glovo, Uber Eats y Just Eat del 1 de enero.",
+    "crispacion": 58,
+    "motivo_crispacion": "La tensión nace del relevo político: partidos como ERC, Junts, BNG y Compromís rechazan reunirse con Feijóo, que excluye a Bildu, mientras Ayuso arremete contra el «sanchismo». Se suman la crisis fronteriza de Ceuta y, en el exterior, la escalada entre Estados Unidos y Cuba, además de las acusaciones entre Rusia y Ucrania. La compensan las numerosas noticias de Nochevieja, deportes, economía y televisión, y las ofertas de «diálogo» de algunos presidentes autonómicos."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Cierra el año y las portadas retratan el país mejor que cualquier discurso. Amancio Ortega vuelve a ser la primera fortuna europea y Elon Musk roza el billón de dólares. Mientras, los sanitarios avisan de que las Urgencias se desbordarán y Hacienda eleva al 30,6% la temporalidad en el sector público. Luego nos dirán que lo insostenible son las pensiones. No: lo insostenible es que la riqueza que producimos entre todos se concentre en tan pocas manos y a la sanidad le toquen las estrecheces.\n\nCon las derechas llegando al Gobierno, toca defender cada derecho sin esperar a que nos lo recorten. Y defenderlo para toda la clase trabajadora, haya nacido donde haya nacido: quien enfrenta al precario de aquí con el de fuera le hace un favor enorme al que se queda con los beneficios. Para 2027, sindicato, barrio y organización. Brindar está bien; organizarse, mejor."
+      "texto": "Me quedo con dos imágenes para despedir el año. El Ibex cierra con un alza del 12,8% y culmina cuatro años en los que la bolsa ha duplicado su valor, con Repsol brillando gracias al petróleo disparado por la guerra. Mientras, los sanitarios alertan de Urgencias al límite y los repartidores de Glovo, Uber Eats y Just Eat van mañana a la huelga contra la precariedad. No son mundos separados: la riqueza que se celebra arriba la produce quien pedalea, cura y conduce abajo. Por eso defiendo sanidad pública con plantillas suficientes, derechos plenos para los riders y propiedad colectiva de sectores estratégicos como la energía.\n\nY miro a Cuba. Washington justificó su ataque con unos drones que, según la propia CIA, no pueden alcanzar Estados Unidos. Cuando el imperio necesita un pretexto, lo fabrica. La clase trabajadora no gana nada con sus guerras. Solidaridad con el pueblo cubano."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Acaba 2026 y media prensa mira el relevo en la Moncloa como si ahí se decidiera la vida. Mientras, el año se disputa ser el más caluroso registrado y las políticas verdes se debilitan: los gobiernos prometen mucho y entierran sin ruido. En Ceuta, miles de personas se esconden en bosques y acantilados. A eso conducen las fronteras: a convertir en delito el estar en un sitio. Y para la inteligencia artificial, Gobierno, Generalitat e Ibex van de la mano. Cuando hay negocio, qué pronto se entienden.\n\nCambiarán los ministros; la obediencia que nos piden, no. Los sanitarios avisan de urgencias desbordadas: cuidémonos entre vecinos y defendamos con ellos una sanidad gestionada por quienes la trabajan y la usan. Esta noche brinden, pero en enero organicen la asamblea, la caja de resistencia, la despensa común. Ningún traspaso de poderes nos traspasa el poder. Ese hay que ejercerlo."
+      "texto": "Despido el año viendo lo de siempre: los Estados juegan y la gente paga. Washington justificó sus ataques contra Cuba con unos drones que, según su propia CIA, no pueden alcanzar Estados Unidos. La Habana responde sacando tropas a la calle, y las familias temen que movilicen a sus hijos. Ningún imperio nos libera y ningún régimen que detiene opositores nos defiende. En Ceuta, miles de personas se esconden porque una frontera decide quién puede caminar. Y aquí los partidos discuten quién se sienta con quién antes de una investidura, como si nuestra vida cupiera en esa mesa.\n\nYo miro a los repartidores que mañana vuelven a la huelga contra la precariedad. Sin pedir permiso al Parlamento, recuerdan dónde está la fuerza: en quienes hacen el trabajo. Que 2027 nos encuentre organizados, sin jefes, cuidándonos entre iguales. El apoyo mutuo no necesita campanadas."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Despedimos el año con una cifra que debería atragantarnos más que las uvas: más de 200.000 millones de euros destinados en 2026 a pensiones contributivas. No es un reproche a los jubilados, que cotizaron con las reglas que se les impusieron. Es un reproche a un sistema que compromete el sueldo de quienes trabajan y apenas les deja decidir sobre su propio futuro. Mientras, leemos que unas tribus maoríes han multiplicado sus indemnizaciones invirtiendo a largo plazo. ¿Por qué un trabajador español no puede hacer lo mismo con una parte de su cotización?\n\nY otra lección: Hacienda sitúa la temporalidad del sector público en el 30,6%. El Estado, tan dispuesto a dar clases a las empresas, debería empezar por su propia casa. Para 2027 pido menos promesas a cargo del contribuyente y más libertad para ahorrar, invertir y responder de nuestras decisiones."
+      "texto": "Me quedo con dos noticias que casi nadie leerá juntas. En 2027 culmina el retraso de la edad de jubilación: quien no alcance los 38 años y medio cotizados tendrá que esperar hasta los 67. Y el Ibex cierra un ciclo de cuatro años en el que ha duplicado su valor. ¿Cuántos trabajadores habrán participado de esa riqueza con el dinero de sus cotizaciones? El sistema de reparto no les permite invertirlo: paga las pensiones de hoy y les promete otra cuyas condiciones puede cambiar el legislador.\n\nNo propongo dejar a nadie tirado ni jugarse la vejez a una sola carta. Propongo que una parte de lo cotizado sea propiedad del trabajador, se invierta a largo plazo y pueda heredarse, y que bajen los impuestos al ahorro. La responsabilidad personal exige algo previo: que nos dejen ejercerla. Feliz año."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Despido el año mirando a Ceuta. Cinco meses después del mayor colapso de su frontera, El Mundo cuenta que entre 2.000 y 3.000 personas siguen eludiendo todos los controles, y los empresarios cifran sus pérdidas en 76 millones. ¿Esta es la normalidad que nos quieren vender? Un Estado que no sabe quién está en su territorio ha renunciado a una parte de su soberanía. El Gobierno que llega debe exigir retornos conforme a la ley y plantarse ante Marruecos, sin complejos. La dignidad de toda persona es sagrada, señores obispos, pero también la tienen el comerciante arruinado y el vecino que pide seguridad. Y ojo: mientras militares e Inteligencia alertan sobre la tecnología china en sectores estratégicos, seguimos abriendo puertas. Fronteras, redes, industria: lo que no controlamos, no es nuestro. Esta noche, uvas en familia. Mañana, a exigir hechos."
+      "texto": "Mientras España prepara las uvas, en Ceuta, cinco meses después del mayor colapso fronterizo de su historia, entre 2.000 y 3.000 personas siguen eludiendo todos los controles. Otras 7.500 permanecen en centros del Estado. Y nos hablan de normalidad. Una nación que no decide quién entra en su territorio tiene la soberanía prestada, y la nuestra parece estar en manos de Rabat. Ni los millones europeos ni las sonrisas de la Moncloa han servido para recuperar esa llave.\n\nFeijóo, encargado ya de formar Gobierno, abrirá en enero su ronda de contactos. Menos liturgia parlamentaria y más compromisos: fronteras protegidas con medios suficientes, devolución de quienes no tengan derecho a quedarse y una relación con Marruecos sin sumisión. Policías, guardias civiles y ceutíes merecen un Estado que los respalde. Las élites celebran la diplomacia; los españoles pedimos algo más sencillo: mandar en nuestra propia casa."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Acabamos 2026 a las puertas de un cambio de Gobierno, y mi deseo es poco épico: que nadie confunda una alternancia con una demolición. Ceuta exige Estado. Entre 2.000 y 3.000 personas siguen eludiendo los controles, y eso no puede ser la normalidad. Hacen falta frontera segura, diplomacia firme con Marruecos y un trato digno y conforme a la ley. La «remigración» es un eslogan, no una política.\n\nLo mismo vale para las pensiones, con más de 200.000 millones destinados este año a las contributivas. Protegerlas obliga a hablar de sostenibilidad con sindicatos, empresas y oposición, sin asustar a los mayores ni engañar a los jóvenes. Y el clima no entiende de investiduras: recortar ambición en un año de calor récord o casi sería una imprudencia.\n\nAl nuevo Ejecutivo le pido pactos amplios. A quienes pasan a la oposición, que no los nieguen por sistema."
+      "texto": "Cierro el año mirando la ronda de contactos que Feijóo abrirá el 7 de enero. Entiendo que exija a Bildu condenar los años de terrorismo: esa exigencia moral es legítima. Pero quien aspira a gobernar hace bien en escuchar a todo el Parlamento, porque escuchar no es pactar. Y se equivocan igualmente ERC, BNG, Junts y Compromís al no acudir. La silla vacía puede contentar a los propios, pero no mejora una sola ley.\n\nCeuta nos recuerda lo que está en juego. Una frontera que depende en buena medida de Marruecos, miles de personas en centros o escondidas y una ciudad bajo tensión piden una política de Estado, pactada al menos entre los dos grandes partidos, con control efectivo y trato humano.\n\nMi deseo para 2027 es poco épico: adversarios que se sienten a hablar, discrepen a fondo y acuerden lo imprescindible."
     }
   ],
   "periodicos": [
@@ -42,29 +42,14 @@
       "web": "https://elpais.com",
       "noticias": [
         {
-          "titulo": "2026 cierra con un calentamiento récord mientras se diluye la lucha climática internacional",
-          "entradilla": "Este año se disputa con 2024 ser el más caluroso de los registrados hasta ahora. Las políticas verdes se debilitan pese al agravamiento de los eventos meteorológicos extremos",
-          "enlace": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/2026-cierra-con-un-calentamiento-record-mientras-se-diluye-la-lucha-climatica-internacional.html"
+          "titulo": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+          "entradilla": "El mandatario justificó los ataques contra la isla aludiendo a un supuesto programa militar clandestino que suponía una amenaza para su país",
+          "enlace": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
         },
         {
-          "titulo": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
-          "entradilla": "Los obispos son defensores absolutos de la regularización y apelan a la dignidad de las personas frente a conceptos como “remigración” o “prioridad nacional”",
-          "enlace": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html"
-        },
-        {
-          "titulo": "Ceuta: cronología del mayor colapso de la frontera",
-          "entradilla": "EL PAÍS reconstruye el episodio migratorio más grave de la historia de la ciudad autónoma a través del relato de migrantes, policías y guardias civiles, la Administración central, las autoridades ceutíes, la asamblea local y la Delegación del Gobierno, junto a los 40 documentos que el Ejecutivo desc",
-          "enlace": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html"
-        },
-        {
-          "titulo": "2026: el año histórico para el cine español",
-          "entradilla": "Tres películas en el concurso de Cannes, el triunfo en la meca de la animación, ‘La bola negra’ como la segunda película española más taquillera de la historia, una reconexión con el público nacional en salas... La temporada se cierra con un balance excepcional",
-          "enlace": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html"
-        },
-        {
-          "titulo": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
-          "entradilla": "Amancio Ortega vuelve a superar a Bernard Arnault como primer patrimonio europeo mientras Elon Musk roza el billón de dólares",
-          "enlace": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html"
+          "titulo": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
+          "entradilla": "El Gobierno cubano interrumpe la llegada de vuelos con sus ciudadanos expulsados en respuesta al ataque de Washington en La Habana",
+          "enlace": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html"
         },
         {
           "titulo": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
@@ -72,24 +57,24 @@
           "enlace": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html"
         },
         {
-          "titulo": "Narcopatrimonio al servicio de todos: del pazo de los Charlines a la mansión del narco que se cambió las huellas dactilares",
-          "entradilla": "El Estado ha confiscado más de 1.500 inmuebles por tráfico de drogas y blanqueo en dos décadas. Algunos se dedican ahora a fines sociales y otros llevan años esperando el desalojo como el chalé de Marcial Dorado en A Illa de Arousa",
-          "enlace": "https://elpais.com/eps/2026-12-31/narcopatrimonio-al-servicio-de-todos-del-pazo-de-los-charlines-a-la-mansion-del-narco-que-se-cambio-las-huellas-dactilares.html"
+          "titulo": "Ceuta: cronología del mayor colapso de la frontera",
+          "entradilla": "EL PAÍS reconstruye el episodio migratorio más grave de la historia de la ciudad autónoma a través del relato de migrantes, policías y guardias civiles, la Administración central, las autoridades ceutíes, la asamblea local y la Delegación del Gobierno, junto a los 40 documentos que el Ejecutivo desc",
+          "enlace": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html"
         },
         {
-          "titulo": "El negocio (millonario) del sueño: cómo nos han convencido para pagar por dispositivos que controlan el descanso, cuando las alternativas más efectivas son gratis",
-          "entradilla": "Anillos inteligentes, relojes y ‘apps’ han convertido el descanso en un mercado que mueve obsesiones y millones. Recomendaciones como cenar pronto y ligero o apagar el móvil dos horas antes de dormir son las medidas más eficientes",
-          "enlace": "https://elpais.com/estilo-de-vida/2026-12-31/el-negocio-del-sueno-por-que-es-mejor-cambiar-de-habitos-para-favorecerlo-antes-que-tratar-de-controlarlo-con-el-uso-de-tecnologia.html"
+          "titulo": "Año Nuevo 2027: las celebraciones y fiestas alrededor del mundo, en imágenes",
+          "entradilla": "El nuevo año ha comenzado en Oceanía y Asia entre fuegos artificiales, drones y abrazos.",
+          "enlace": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html"
         },
         {
-          "titulo": "Blanca Romero y Quique Sánchez Flores, Paz Vega y Orson Salazar, Ariana Grande y Ethan Slater y otras sonadas rupturas de este 2026",
-          "entradilla": "Repasamos el fin de las historias de amor de 26 parejas de famosos ocurridas en los últimos 12 meses. Desde romances que no han llegado al año de duración hasta matrimonios consolidados que han puesto fin a su unión",
-          "enlace": "https://elpais.com/gente/2026-12-31/blanca-romero-y-quique-sanchez-flores-paz-vega-y-orson-salazar-ariana-grande-y-ethan-slater-y-otras-sonadas-rupturas-de-este-2026.html"
-        },
-        {
-          "titulo": "Qué ver esta Nochevieja: guía de TV, hora de las Campanadas y quién da las uvas en cada cadena",
+          "titulo": "Qué ver esta Nochevieja: guía de TV, las Campanadas y quién da las uvas en cada cadena",
           "entradilla": "TVE apostará por la vuelta de ‘La casa de la música’ y un ecléctico grupo, mientras que Atresmedia mantiene sus clásicos. También vuelve José Mota o ‘Cachitos’...",
           "enlace": "https://elpais.com/television/2026-12-31/que-ver-esta-nochevieja-guia-de-tv-hora-de-las-campanadas-y-quien-da-las-uvas-en-cada-cadena.html"
+        },
+        {
+          "titulo": "Una infidelidad de 38.900 millones, un adiós y un líder inalcanzable marcan 2026 para las 20 mayores fortunas del mundo",
+          "entradilla": "Amancio Ortega vuelve a superar a Bernard Arnault como primer patrimonio europeo mientras Elon Musk roza el billón de dólares",
+          "enlace": "https://elpais.com/economia/2026-12-31/una-infidelidad-de-38900-millones-de-dolares-un-adios-y-un-lider-inalcanzable-marcan-2026-para-los-20-mayores-fortunas-del-mundo.html"
         },
         {
           "titulo": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”",
@@ -97,16 +82,31 @@
           "enlace": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html"
         },
         {
-          "titulo": "Cuba, un ejército con armas soviéticas y envejecidas frente al de Estados Unidos, el gran coloso militar",
-          "entradilla": "El presupuesto militar de La Habana apenas daría para comprar un caza de última generación de EE UU frente a las centenares de miles de millones que dedica Washington a su Ejército",
-          "enlace": "https://elpais.com/america/2026-12-31/cuba-un-ejercito-con-armas-sovieticas-y-envejecidas-frente-al-de-estados-unidos-el-gran-coloso-militar.html"
+          "titulo": "Llamar locos a sus clientes: la última polémica de la industria del lujo protagonizada por el jefe de Gucci",
+          "entradilla": "El conglomerado de empresas de alta gama Kering cae en bolsa tras las controvertidas declaraciones de su consejero delegado, Luca de Meo, que ahonda en el estigma de vanidad y la falta de juicio que menoscaba su propio negocio: la moda",
+          "enlace": "https://elpais.com/smoda/2026-12-31/llamar-locos-a-sus-clientes-la-ultima-polemica-de-la-industria-del-lujo.html"
+        },
+        {
+          "titulo": "Blanca Romero y Quique Sánchez Flores, Paz Vega y Orson Salazar, Ariana Grande y Ethan Slater y otras sonadas rupturas de este 2026",
+          "entradilla": "Repasamos el fin de las historias de amor de 26 parejas de famosos ocurridas en los últimos 12 meses. Desde romances que no han llegado al año de duración hasta matrimonios consolidados que han puesto fin a su unión",
+          "enlace": "https://elpais.com/gente/2026-12-31/blanca-romero-y-quique-sanchez-flores-paz-vega-y-orson-salazar-ariana-grande-y-ethan-slater-y-otras-sonadas-rupturas-de-este-2026.html"
+        },
+        {
+          "titulo": "El test de la personalidad que te descarta para trabajar en el metro de Madrid si sacas un 10",
+          "entradilla": "Una prueba psicológica para 30 puestos de maquinistas y jefes de estación indigna a cientos de aspirantes que denuncian “opacidad” en la evaluación",
+          "enlace": "https://elpais.com/espana/madrid/2026-12-31/el-test-de-la-personalidad-que-te-descarta-para-trabajar-en-el-metro-de-madrid-si-sacas-un-10.html"
+        },
+        {
+          "titulo": "Un vino que ridiculiza a Pedro Sánchez, en una antigua comisaría de la Policía Nacional en Albacete",
+          "entradilla": "Lágrimas de Sánchez, un tinto “con sabor a derrota”, había sido adquirido por una asociación de agentes jubilados y ya ha sido retirado de las dependencias policiales",
+          "enlace": "https://elpais.com/espana/2026-12-31/un-vino-que-ridiculiza-a-pedro-sanchez-en-una-antigua-comisaria-de-la-policia-nacional-en-albacete.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Clima:** 2026 se disputa con 2024 ser el año más caluroso registrado, mientras las políticas verdes se debilitan.\n- **Migración:** el discurso de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno, y se reconstruye el colapso de la frontera en Ceuta.\n- **Balance del año:** éxito del cine español, evolución de las 20 mayores fortunas del mundo y rupturas de parejas famosas.\n- **Servicio y consumo:** edad de jubilación en 2027, negocio de los dispositivos para el sueño y guía televisiva de Nochevieja.\n- **Otros reportajes:** bienes confiscados al narcotráfico, inversiones de los maoríes y comparación militar entre Cuba y EE UU.",
-        "populismo": 12,
-        "motivo_populismo": "El tono es mayormente informativo y con datos, con algunos ganchos llamativos como «Una infidelidad de 38.900 millones», «cómo nos han convencido para pagar» o «mayor colapso de la frontera», sin apelaciones al pueblo contra las élites ni descalificaciones.",
-        "sesgo": "Se aprecia un enfoque moderadamente progresista en la redacción sobre clima y migración: se lamenta que «se diluye la lucha climática» y el discurso de Vox se presenta como fuente de conflicto, contrapuesto a la «dignidad de las personas» que defienden los obispos. En el resto de la portada no se observa un sesgo político claro."
+        "resumen": "- **EE. UU. y Cuba:** la CIA desmiente a Trump sobre el alcance de los drones cubanos, usados para justificar ataques contra la isla. Además, EE. UU. enviará a terceros países a cubanos que ya no puede deportar a Cuba.\n- **España:** reconstrucción del colapso fronterizo de Ceuta, cambios en la edad de jubilación en 2027 y polémica por el test psicológico para trabajar en el metro de Madrid.\n- **Economía y empresas:** balance de 2026 de las mayores fortunas del mundo, el modelo de inversión de los maoríes y la caída en bolsa de Kering tras las declaraciones de su consejero delegado.\n- **Fin de año:** celebraciones de Año Nuevo en el mundo, guía televisiva de las Campanadas y repaso a las rupturas de famosos de 2026.\n- **Otros:** retirada de una antigua comisaría de Albacete de un vino que ridiculiza a Pedro Sánchez.",
+        "populismo": 15,
+        "motivo_populismo": "El tono es mayoritariamente informativo, con algunos recursos llamativos como «mayor colapso de la frontera», «episodio migratorio más grave de la historia», «Llamar locos a sus clientes» o ganchos como «si sacas un 10», pero sin discurso de «nosotros contra ellos» ni apelaciones al pueblo frente a las élites.",
+        "sesgo": "Se aprecia un enfoque algo crítico hacia la actuación de Washington, al destacar en primer lugar que la CIA «desmiente» a Trump y referirse a un «supuesto» programa militar, y hay algún juicio valorativo en la noticia sobre Gucci. En el resto, la mezcla de actualidad, servicio y entretenimiento no muestra una inclinación clara."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.elmundo.es",
       "noticias": [
         {
+          "titulo": "Ni los millones de la UE ni la buena sintonía de Moncloa: Marruecos sigue teniendo la llave de la frontera sur",
+          "entradilla": "Desde ámbitos de Inteligencia y policiales se ha repetido hasta la saciedad que Rabat utiliza como poder blando, y a veces no tan blando, su condición de zona de paso de la migración africana Leer",
+          "enlace": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html"
+        },
+        {
           "titulo": "La falsa normalidad de Ceuta cinco meses después: miles de inmigrantes escondidos en bosques, acantilados y pisos-patera",
           "entradilla": "Las calles de Ceuta muestran una aparente calma navideña: 20.000 inmigrantes han vuelto a sus casas y otros 7.500 están cobijados en centros del Estado. Sin embargo, un grupo de entre \"2.000 y 3.000\" irreductibles elude todos los controles. \"Pase lo que pase, no puedo volver\", dice uno de ellos Leer",
           "enlace": "https://www.elmundo.es/espana/2026/12/30/6b35047bfdddff195d8b4599.html"
         },
         {
-          "titulo": "Ruina y oportunidades en la Ceuta de la crisis: desplome de tiendas y restaurantes;  'boom' de farmacias, taxistas y loteros",
-          "entradilla": "Los empresarios ceutíes estiman las pérdidas acumuladas en 76 millones, pero las cifras 'macro' como el paro son positivas. Algunos sectores 'afortunados' han disparado su caja, mientras crece la economía sumergida Leer",
-          "enlace": "https://www.elmundo.es/espana/2026/12/30/6b34fc4521efa0d2748b459c.html"
+          "titulo": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
+          "entradilla": "El líder del PP se dirige por carta a las fuerzas parlamentarias para anunciarles los encuentros y emplazarse a \"escuchar sus planteamientos\" Leer",
+          "enlace": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html"
         },
         {
-          "titulo": "Juan Jesús Vivas: \"La situación actual de Ceuta no puede convertirse en la nueva normalidad\"",
-          "entradilla": "El veterano presidente pide el retorno de todos los inmigrantes  y que Fe ijóo tome medidas diplomáticas contra Marruecos. \"Quienes nos atacaron pensaron que los españoles dirían: 'No pasa nada, Ceuta es un simple apéndice extra peninsular de España'. Se equivocaban\", afirma Leer",
-          "enlace": "https://www.elmundo.es/espana/2026/12/30/6b34f4abfc6c83935a8b458c.html"
+          "titulo": "Así fue la 'quedada trampa' de los ultras de fútbol marroquíes en Paiporta",
+          "entradilla": "Los radicales del Wydad y el Raja de Casablanca se convocaron por X a las 10 de la mañana del día 26 y fueron interceptados por la Guardia Civil. Iban con pasamontañas, tenían entre 18 y 30 años y alegaron que querían hacerse fotos en El Palleter, un campo local Leer",
+          "enlace": "https://www.elmundo.es/cronica/2026/12/30/6b35166efdddff1f738b4583.html"
         },
         {
-          "titulo": "De la frontera de Ceuta a Moncloa: los sectores estratégicos que ya controla la tecnología china",
-          "entradilla": "Militares e Inteligencia alertan: \"No podemos seguir abriendo sin filtro la puerta cuando entra en juego la seguridad del país\" Leer",
-          "enlace": "https://www.elmundo.es/espana/2026/12/30/6b35473efc6c8337308b4578.html"
+          "titulo": "ERC no acudirá a la ronda de contactos de Feijóo por su veto a EH Bildu: \"Mal empieza, ningún partido debería aceptarlo\"",
+          "entradilla": "Compromís y BNG también rechazan reunirse con el líder del PP antes de la investidura Leer",
+          "enlace": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html"
         },
         {
-          "titulo": "El detenido en Barcelona usó la IA maliciosa Artex para convertir su ordenador en \"un ejército\" de 'hackers' atacando la DGT",
-          "entradilla": "Un error al colarse en la plataforma, que más tarde corrigió, le delató ante la Guardia Civil y el Centro Criptológico Nacional Leer",
-          "enlace": "https://www.elmundo.es/economia/2026/12/30/6b351cfc21efa0fc288b45bb.html"
+          "titulo": "El Ibex cierra 2026 con un alza del 12,8% y pone el broche a un ciclo de subidas de cuatro años que llevan a la bolsa española a duplicar su valor",
+          "entradilla": "La ausencia de IA entre sus cotizadas protege ganancias para el Ibex en 2026, el año de la conquista de los 20.000 puntos. Repsol brilla con el petróleo disparado tras estallar la guerra en Irán Leer",
+          "enlace": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html"
         },
         {
-          "titulo": "Hacienda aflora ahora 122.000 temporales más que el INE en el sector público y eleva la tasa al 30,6% en plena ofensiva de la UE",
-          "entradilla": "El Ministerio publica una nueva estadística con el Gobierno en funciones y a apenas dos semanas del traspaso de poderes Leer",
-          "enlace": "https://www.elmundo.es/economia/2026/12/31/6b34ff37e85ece752d8b459f.html"
+          "titulo": "Washington mantiene la presión horas antes de la celebración de los 68 años de la Revolución cubana",
+          "entradilla": "El régimen de Díaz-Canel mantiene a sus tropas en máxima alerta ante la amenaza de nuevos ataques estadounidenses, mientras prosiguen las conversaciones secretas entre Marco Rubio y la familia Castro Leer",
+          "enlace": "https://www.elmundo.es/internacional/2026/12/31/6b368a4021efa0cc738b45c0.html"
         },
         {
-          "titulo": "'Cubazuela', el eje de la Patria Grande del que ya no queda casi nada",
-          "entradilla": "El silencio del régimen venezolano de Delcy Rodríguez sobre el ataque de EEUU a su otrora gran aliada Cuba es clamoroso Leer",
-          "enlace": "https://www.elmundo.es/internacional/2026/12/30/6b3540d1fc6c83721c8b4594.html"
+          "titulo": "2027, el año en el que Donald Trump volverá a ser mortal",
+          "entradilla": "La carrera por la Casa Blanca desatará la batalla por la sucesión de un presidente cuyo legado empieza a convertirse más en un lastre que en un activo electoral Leer",
+          "enlace": "https://www.elmundo.es/internacional/2026/12/31/6b2a9e11e9cf4aea6b8b456f.html"
         },
         {
-          "titulo": "El año que la IA se hará 'carne': de superar al ser humano a aprender a imitarlo",
-          "entradilla": "Tras aprender a reproducir nuestras capacidades intelectuales, la inteligencia artificial afronta ahora el reto evolutivo más antiguo: desenvolverse en nuestro mundo Leer",
-          "enlace": "https://www.elmundo.es/ciencia/2026/12/31/6b2ac019e9cf4aeb3a8b458b.html"
+          "titulo": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
+          "entradilla": "Cuesta Morúa fue detenido el pasado lunes. En un vídeo difundido en redes sociales se comprueba cómo el opositor es conducido por varios miembros del aparato represivo castrista Leer",
+          "enlace": "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html"
         },
         {
-          "titulo": "Presidentes del PP anticipan sus exigencias al Gobierno de Feijóo",
-          "entradilla": "Los dirigentes de Baleares, Murcia y Galicia celebran el \"cambio de rumbo\" en España Leer",
-          "enlace": "https://www.elmundo.es/espana/2026/12/31/6b354eb6e4d4d8b3068b4591.html"
+          "titulo": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
+          "entradilla": "Los socialistas Chivite y Barbón advierten que no darán \"ni un paso atrás\" y que la victoria electoral \"no es un cheque en blanco\" y Pradales pide la implicación de los vascos en la defensa de \"derechos y libertades\" Leer",
+          "enlace": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html"
         },
         {
-          "titulo": "Roban al Niño Jesús y decapitan una oveja en el belén de Collado Villalba: las cámaras delatan a uno de los autores",
-          "entradilla": "Leer",
-          "enlace": "https://www.elmundo.es/madrid/2026/12/30/6b34fc4be9cf4a9e348b457a.html"
+          "titulo": "Decenas de muertos por un alud de nieve en la Cachemira india",
+          "entradilla": "Al menos 65 personas han muerto. Las intensas nevadas y lluvias torrenciales de los últimos días habían dejado ya al menos otros 25 muertos en esta región del Himalaya Leer",
+          "enlace": "https://www.elmundo.es/internacional/2026/12/31/6b3633affc6c83dc318b4591.html"
         },
         {
-          "titulo": "Cómo Elon Musk se convirtió en una superpotencia unipersonal en la guerra de Ucrania",
-          "entradilla": "El fundador de SpaceX, que domina el internet satelital, ha enfrentado amenazas de Rusia, desafiado al Pentágono y dejado a los líderes mundiales disputándose su favor Leer",
-          "enlace": "https://www.elmundo.es/internacional/2026/12/30/6b353d25fc6c83c8798b45b5.html"
-        },
-        {
-          "titulo": "Rafael Doménech, economista: \"Hay esperanza en la lucha contra el cambio climático porque es rentable\"",
-          "entradilla": "El catedrático de la Universidad de Valencia y responsable de Análisis Económico de BBVA Research desmonta en 'La economía del cambio climático' la falsa dicotomía entre proteger el planeta o preservar la prosperidad Leer",
-          "enlace": "https://www.elmundo.es/papel/lideres/2026/12/31/6b350181fc6c8300698b45a4.html"
+          "titulo": "El año del gran regreso a Venezuela: \"Aunque no sea perfecto, este es el pueblo que queremos para nuestros hijos\"",
+          "entradilla": "Tras años de éxodo, algunos venezolanos han vuelto a casa este 2026. Unos lo hicieron por nostalgia y por el deseo de estar cerca de sus familias; otros, por oportunidades laborales o porque creen que el país atraviesa una nueva etapa política. Sin embargo, detrás de los vídeos de reencuentros y los",
+          "enlace": "https://www.elmundo.es/cronica/2026/12/31/6b2eb80fe9cf4a901c8b459d.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Crisis de Ceuta, tema principal:** cinco meses después, se informa de entre 2.000 y 3.000 inmigrantes que eluden los controles, pérdidas empresariales estimadas en 76 millones y sectores beneficiados. El presidente Juan Jesús Vivas pide el retorno de todos los inmigrantes y medidas diplomáticas contra Marruecos.\n- **Seguridad y tecnología:** alerta de militares e Inteligencia sobre la tecnología china en sectores estratégicos, y un detenido en Barcelona que usó una IA maliciosa para atacar la DGT.\n- **Política y empleo público:** presidentes autonómicos del PP anticipan exigencias al Gobierno de Feijóo. Hacienda publica, con el Gobierno en funciones, una estadística que eleva la temporalidad en el sector público al 30,6%.\n- **Internacional:** el silencio de Venezuela ante el ataque de EEUU a Cuba y el poder de Elon Musk en la guerra de Ucrania.\n- **Otros:** los retos de la IA, una entrevista sobre economía y cambio climático, y el robo del Niño Jesús y la decapitación de una oveja en un belén de Collado Villalba.",
-        "populismo": 28,
-        "motivo_populismo": "Predomina un tono informativo con cifras y fuentes, pero hay expresiones alarmistas o llamativas como «miles de inmigrantes escondidos», «pisos-patera», «irreductibles», «Ruina», «un ejército de hackers» o «Cubazuela», además de una cita de Vivas que contrapone a España con «quienes nos atacaron».",
-        "sesgo": "Se aprecia un enfoque centrado en la seguridad y en las amenazas externas (inmigración en Ceuta, Marruecos, tecnología china), y las voces políticas destacadas sobre Ceuta y el nuevo Gobierno son del PP. La etiqueta «régimen» para Venezuela y el término «Cubazuela» muestran además una redacción crítica hacia los gobiernos venezolano y cubano."
+        "resumen": "- **Inmigración y frontera sur:** el periódico destaca el papel de Marruecos en el control fronterizo y la situación en Ceuta cinco meses después, con entre 2.000 y 3.000 inmigrantes que eluden los controles.\n- **Política nacional:** Feijóo iniciará el 7 de enero una ronda de contactos que excluye a Bildu. ERC, Compromís y BNG la rechazan, y varios presidentes autonómicos marcan sus posiciones.\n- **Economía:** el Ibex cierra 2026 con un alza del 12,8% y completa cuatro años de subidas que han duplicado el valor de la bolsa.\n- **Internacional:** presión de Washington sobre Cuba, liberación de un opositor cubano, perspectivas para Trump en 2027, regreso de venezolanos a su país y decenas de muertos por un alud en la Cachemira india.\n- **Sucesos:** interceptada en Paiporta una \"quedada trampa\" de ultras de fútbol marroquíes.",
+        "populismo": 22,
+        "motivo_populismo": "El tono es mayoritariamente informativo, con datos y declaraciones atribuidas, aunque hay expresiones de carga emocional o alarmista como \"miles de inmigrantes escondidos\", \"pisos-patera\", \"irreductibles\", \"quedada trampa\" o \"aparato represivo castrista\", sin apelaciones claras al pueblo frente a las élites.",
+        "sesgo": "Se aprecia un enfoque que subraya la inmigración irregular y Marruecos como problemas de control y seguridad, cuestiona la eficacia de la respuesta del Gobierno y usa un lenguaje crítico hacia el régimen cubano. Aun así, la portada recoge también las críticas y rechazos a Feijóo por parte de otros partidos y presidentes autonómicos."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.abc.es",
       "noticias": [
         {
-          "titulo": "Presentadores de las Campanadas: quién las da en La 1, Antena 3, Telecinco, La Sexta y resto de cadenas de televisión",
-          "entradilla": "Estamos a punto de despedirnos del 2026 y dar la bienvenida a un nuevo año. Como es habitual en nuestro país y muchos otros, cada 31 de diciembre celebramos el momento en el que dejamos atrás lo pasado durante estos 12 meses y dejamos entrar lo nuevo. Para ello, los españoles solemos llevar a cabo u",
-          "enlace": "https://www.abc.es/play/television/noticias/presentadores-campanadas-antena-telecinco-sexta-canal-sur-20261231051500-nt.html"
+          "titulo": "Sekulic, en la puerta de salida",
+          "entradilla": "A falta de confirmación oficial, el barcelonismo da por hecha la destitución de Aleksander Sekulic . Han sido demasiados malos resultados, con la puntilla de la derrota aplastante ante el Efes este pasado miércoles, lo que puso sobre la mesa la salida del esloveno del banquillo azulgrana. Es cuestió",
+          "enlace": "https://www.abc.es/deportes/baloncesto/sekulic-puerta-salida-20261231192330-nt.html"
         },
         {
-          "titulo": "José Mota: «Desayuno un vaso de caldo de huesos, una tostada con caballa y un yogur»",
-          "entradilla": "José Mota es uno de los humoristas más conocidos de España. A su faceta de cómico y como actor, se le ha sumado recientemente su papel como cineasta. Debutando como director de 'Arriba Tutto', una película de comedia en plena Guerra Civil con la que ha conseguido cuatro nominaciones a los Premios Go",
-          "enlace": "https://www.abc.es/gente/jose-mota-anos-desayuno-vaso-caldo-huesos-20261231130142-nt.html"
+          "titulo": "Courtois se lesiona en el entrenamiento a puerta abierta del Real Madrid",
+          "entradilla": "Preocupación en el Real Madrid. Thibaut Courtois ha tenido que abandonar el entrenamiento a puerta abierta del Real Madrid, celebrado este jueves 31 de diciembre en el estadio Alfredo Di Stéfano, tras ser atendido por los servicios médicos.Durante los primeros minutos de la sesión, el guardameta bel",
+          "enlace": "https://www.abc.es/deportes/futbol/courtois-lesiona-entrenamiento-puerta-abierta-real-madrid-20261231113452-nt.html"
         },
         {
-          "titulo": "La San Silvestre de Vallecas: el recorrido de la carrera de Nochevieja",
-          "entradilla": "Antes de comerse las doce uvas, miles de corredores despedirán el 2026 recorriendo las calles de Madrid en una de las citas más multitudinarias del calendario del atletismo popular en España. La San Silvestre Vallecana celebra este jueves 31 de diciembre su 49ª edición en su modalidad popular, con u",
-          "enlace": "https://www.abc.es/espana/madrid/recorrido-san-silvestre-vallecana-2026-kilometro-kilometro-20261231040000-nt.html"
+          "titulo": "Ayuso despide al «lamentable sanchismo» con un «chao, pescao» tras su última decisión «contra Madrid»",
+          "entradilla": "«Nunca un gobierno había hecho tanto contra su región capital». Así ha resumido la presidenta regional madrileña, Isabel Díaz Ayuso, la política del Gobierno de Pedro Sánchez que han afectado de forma negativa a la Comunidad de Madrid en los últimos años. En concreto, Ayuso se refiere en este caso a",
+          "enlace": "https://www.abc.es/espana/madrid/ayuso-despide-lamentable-sanchismo-chao-pescao-tras-20261231123752-nt.html"
         },
         {
-          "titulo": "El año de las campanadas más sonadas",
-          "entradilla": "Ni los atrevidos atuendos de Cristina Pedroche , ni la sempiterna capa de Ramón García . Ni siquiera el debut de Anne Igartiburu con su indiscreto vestido de encaje de Valentino o el «feliz 1964» de Carmen Sevilla en aquel paso de 1993 a 1994 en el que entonó la memorable jaculatoria de «Tres, Felic",
-          "enlace": "https://www.abc.es/cultura/uvas-ano-campanadas-sonadas-20261231004636-nt.html"
+          "titulo": "León XIV anima a los fieles a peregrinar a Compostela y deja en el aire su propio viaje",
+          "entradilla": "Con tres golpes de martillo y un giro de llave, el arzobispo de Santiago, Francisco José Prieto, ha abierto este jueves la Puerta Santa de la Catedral compostelana, dando comienzo al Año Santo de 2027. Una celebración para la que el Papa León XIV ha pedido a la Iglesia gallega que permanezca abierta",
+          "enlace": "https://www.abc.es/espana/galicia/puerta-santa-20261231125642-nt.html"
         },
         {
-          "titulo": "La Casa Blanca atribuye a miembros del régimen cubano la filtración de las fotos de los drones",
-          "entradilla": "En apenas dos minutos, entre las 2.05 y las 2.07 de la madrugada del lunes, hora de Washington, Donald Trump publicó en su red social, Truth Social, hasta diez fotografías sin una palabra de explicación . En unas se veían drones a medio montar sobre las mesas de un taller. En las dos últimas, que fu",
-          "enlace": "https://www.abc.es/internacional/casa-blanca-atribuye-miembros-regimen-cubano-filtracion-20261231202209-nt.html"
+          "titulo": "La San Silvestre Vallecana 2026, en imágenes",
+          "entradilla": "Cerca de 42.000 corredores se han reunido este 31 de diciembre para despedir el 2026 participando en la emblemática carrera popular de la San Silvestre Vallecana, ha discurrido por el eje norte-sur de la ciudad entre Concha Espina y Puente de Vallecas.Momentos previos a la salida de la carrera popul",
+          "enlace": "https://www.abc.es/espana/madrid/san-silvestre-vallecana-2026-imagenes-20261231185718-ga.html"
         },
         {
-          "titulo": "Gobierno e Ibex negocian con Portugal su inclusión en la candidatura para la gigafactoría europea de IA",
-          "entradilla": "La candidatura española para optar a una de las tres más grandes gigafactorías de inteligencia artificial (IA) que quiere levantar la Comisión Europea no es estanca. El consorcio público-privado, integrado por el Gobierno, la Generalitat catalana y parte del Ibex, presentó su proyecto ayer a Brusela",
-          "enlace": "https://www.abc.es/economia/gobierno-ibex-sacan-madrid-gigafactoria-ia-vuelven-20261231005138-nt.html"
+          "titulo": "Cuba cierra el año con despliegue militar en la calles y con el temor a una escalada",
+          "entradilla": "Mientras aumenta la tensión entre Estados Unidos y Cuba y crece el temor a una confrontación militar, numerosas familias de la isla viven con la incertidumbre de que sus hijos sean movilizados. La preocupación se concentra en los jóvenes que cumplen el servicio militar o ya lo terminaron y podrían s",
+          "enlace": "https://www.abc.es/internacional/cuba-cierra-ano-despliegue-militar-calles-temor-20261231182351-nt.html"
         },
         {
-          "titulo": "Más de 200.000 millones destinados en 2026 a pagar las pensiones contributivas a las puertas de la revalorización",
-          "entradilla": "Durante el último mes del año, la Seguridad Social ha abonado cerca de 10,6 millones de pensiones a más de 9,6 millones de pensionistas. En total, se ha alcanzado un abono máximo de 14.610,6 millones de euros en pleno debate sobre la sostenibilidad del sistema. Sumando el conjunto de las nóminas de ",
-          "enlace": "https://www.abc.es/economia/cuentas-corrientes/200000-millones-destinados-2026-pagar-pensiones-contributivas-20261231011808-nt.html"
+          "titulo": "Ucrania y Rusia se acusan mutuamente de violar la tregua de Año Nuevo",
+          "entradilla": "Los ucranianos recibirán 2027 entre apagones y con una frágil tregua de dos días. Moscú y Kiev se han acusado mutuamente de violar los términos de este segundo alto el fuego a las pocas horas de su entrada en vigor.En la ciudad de Járkov , un niño ha muerto cuando un dron ruso impactó contra el coch",
+          "enlace": "https://www.abc.es/internacional/rusia-acusa-ucrania-violar-tregua-ataques-drones-20261231112041-nt.html"
         },
         {
-          "titulo": "De Gemma Cuervo a Michael Caine: los famosos que nos han dejado en 2026",
-          "entradilla": "El 2026 comenzaba con un duro golpe para la Reina Sofía: la muerte de su hermana pequeña, Irene de Grecia, con quien había compartido prácticamente toda su vida. No ha sido la única pérdida que ha sufrido la realeza europea este año. En Noruega, la Reina Sonia se despedía de Harald V, su marido dura",
-          "enlace": "https://www.abc.es/gente/gemma-cuervo-michael-caine-famosos-dejado-2026-20261231005408-nt.html"
+          "titulo": "Israel pone en alerta al Ejército ante la posibilidad de otro ataque de Trump a Irán",
+          "entradilla": "El lunes, en la rueda de prensa que había convocado en Florida para explicar el bombardeo del puerto de La Habana, Donald Trump dio por ganada la guerra de Irán. «La ganamos enseguida. La ganamos» , dijo entonces. Pero lo cierto es que aquel mismo día reunió en privado a su equipo de seguridad nacio",
+          "enlace": "https://www.abc.es/internacional/israel-pone-alerta-ejercito-ante-posibilidad-ataque-20261230180939-nt.html"
         },
         {
-          "titulo": "Los 'Perfectos conocidos' de Javier Fesser bajo el volcán: «La risa es la conexión más potente»",
-          "entradilla": "Pocos cineastas han sabido conectar con el público español como Javier Fesser. Sus películas han recaudado más de sesenta millones de euros gracias a títulos como 'Campeones', 'La gran aventura de Mortadelo y Filemón' o 'El milagro de P. Tinto'. Y ahora se pone al frente 'Perfectos conocidos' para c",
-          "enlace": "https://www.abc.es/play/cine/noticias/perfectos-conocidos-javier-fesser-bajo-volcan-risa-20261231004603-nt.html"
+          "titulo": "José Mota: «Me siento feliz por estar cada día más cerca de Jesús. Él es centro de mi existencia»",
+          "entradilla": "Algunos de los personajes que han hecho famoso a José Mota han tenido un corte religioso. Entre los más recordados por el público están el Padre Tornices , el Padre Yoles de misa de 11, la monja Sor Bandurria y las hermanas descalzas del resfriado eterno .Cada uno de estos papeles retrataba mediante",
+          "enlace": "https://www.abc.es/gente/jose-mota-momentos-busqueda-interior-agnosticismo-siento-20261231180000-nt.html"
         },
         {
-          "titulo": "La Federación Española de fútbol, también víctima de un ciberataque",
-          "entradilla": "La Federación Española de fútbol no se escapa de la ola de ataques informáticos de las que han sido víctimas muchas empresas en las últimas semanas. El ente ha informado en la tarde del miércoles de que sufrió un ciberataque por el que se ha visto afectado su sistema de gestión de licencias Fénix y ",
-          "enlace": "https://www.abc.es/deportes/futbol/federacion-futbol-victima-ciberataque-20261230195409-nt.html"
+          "titulo": "Lista de premios de Lotería Nacional del jueves 31 de diciembre",
+          "entradilla": "Consulta el resultado del sorteo de la Lotería Nacional de hoy, jueves 31 de diciembre de 2026, y la lista oficial de premios.",
+          "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-jueves-20261231155839-di.html"
         },
         {
-          "titulo": "El Barça de Sekulic muere en Estambul",
-          "entradilla": "El Barça de Sekulic murió en Estambul, apalizados los azulgranas por un Efes que ni siquiera tuvo que rozar la perfección para pasarle por encima. Fue difícil de entender que Laporta y compañía mantuvieran en el cargo al técnico tras la última racha de derrotas, nueve en los últimos 12 partidos pero",
-          "enlace": "https://www.abc.es/deportes/baloncesto/barca-sekulic-muere-estambul-20261230202304-nt.html"
+          "titulo": "Muere el actor Peter Walker, uno de los ‘Hombre Marlboro’, a los 99 años",
+          "entradilla": "El mundo del cine y la televisión estadounidense se viste de luto para despedir a uno de los rostros más reconocibles de la publicidad del siglo XX. Peter Walker , actor de Hollywood y uno de los primeros modelos que dieron vida al icónico 'Hombre Marlboro' , ha fallecido a los 99 años.El intérprete",
+          "enlace": "https://www.abc.es/gente/muere-actor-peter-walker-hombre-marlboro-anos-20261231164556-nt.html"
         },
         {
-          "titulo": "Por qué comer reno podría ayudar a salvar el planeta",
-          "entradilla": "En lo más profundo del Ártico, en la frontera entre Finlandia y Noruega, los líquenes blancos, los arándanos azules y las hojas rojas crean una explosión de color. Las águilas surcan el cielo. Abundan los rastros del escurridizo alce. Sin embargo, hay algo que no cuadra.Los paisajes no coinciden del",
-          "enlace": "https://www.abc.es/sociedad/comer-reno-ayudar-salvar-planeta-20261231010108-nt.html"
+          "titulo": "Carlsen siempre está ahí: décimo título en el Mundial de ajedrez relámpago",
+          "entradilla": "En el duelo contra Hans Niemann hasta soltó una maldición. Una palabra malsonante que le afeó su rival, por la que incluso pensó en pedir la intervención arbitral. No llegó a tanto y la partida, que terminó en tablas, fue una muestra más de que Magnus Carlsen también sufre. Sin embargo, el noruego s",
+          "enlace": "https://www.abc.es/deportes/carlsen-siempre-ahi-decimo-titulo-mundial-ajedrez-20261231155727-nt.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Nochevieja y fin de año:** quién presenta las Campanadas, un repaso a las más sonadas, la San Silvestre Vallecana y los famosos fallecidos en 2026.\n- **Internacional y tecnología:** la Casa Blanca atribuye a miembros del régimen cubano la filtración de fotos de drones; el Gobierno y parte del Ibex negocian incluir a Portugal en la candidatura a una gigafactoría europea de IA.\n- **Economía:** más de 200.000 millones destinados en 2026 a las pensiones contributivas, en pleno debate sobre la sostenibilidad del sistema.\n- **Cultura y gente:** entrevistas con José Mota y Javier Fesser.\n- **Deportes y otros:** ciberataque a la Federación Española de Fútbol, derrota del Barça de Sekulic en Estambul y un reportaje sobre el consumo de carne de reno y el medio ambiente.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo, sin apelaciones al pueblo contra las élites ni enfrentamientos políticos, y solo hay algunos recursos llamativos como «El Barça de Sekulic muere en Estambul», «apalizados» o «Por qué comer reno podría ayudar a salvar el planeta».",
-        "sesgo": "No se aprecia un sesgo político claro en los fragmentos disponibles; la selección da mucho peso al fin de año, el entretenimiento y el deporte. La crítica más explícita es deportiva: se cuestiona que la directiva del Barça mantuviera al técnico."
+        "resumen": "- **Internacional:** Ucrania y Rusia se acusan de violar la tregua de Año Nuevo; Israel alerta a su Ejército ante un posible nuevo ataque de Trump a Irán; Cuba cierra el año con militares en las calles y temor a una escalada.\n- **Deporte:** se da por hecha la destitución de Sekulic en el Barça, Courtois se lesiona entrenando y Carlsen logra su décimo Mundial de ajedrez relámpago.\n- **Política:** Ayuso despide al «lamentable sanchismo» con un «chao, pescao» y critica las decisiones del Gobierno sobre Madrid.\n- **Sociedad y religión:** se abre el Año Santo Compostelano de 2027, con el viaje del papa León XIV en el aire; José Mota habla de su fe y se celebra la San Silvestre Vallecana.\n- **Otros:** muere a los 99 años Peter Walker, uno de los «Hombre Marlboro», y se publican los premios de la Lotería Nacional.",
+        "populismo": 18,
+        "motivo_populismo": "El tono es mayoritariamente informativo, con algunos giros emotivos o dramáticos («derrota aplastante», «Preocupación en el Real Madrid», «temor a una escalada») y un titular de confrontación política que reproduce las descalificaciones de Ayuso («lamentable sanchismo», «contra Madrid»).",
+        "sesgo": "La única noticia de política nacional de la lista recoge en el titular y la entradilla las críticas de Ayuso al Gobierno, sin que en el fragmento aparezca réplica, y la presencia de temas de fe católica es visible. Con estos fragmentos truncados, son indicios limitados y no bastan para afirmar una línea editorial clara."
       }
     },
     {
@@ -268,9 +268,9 @@
           "enlace": "https://www.publico.es/politica/corrupcion-bruselas-alineamiento-trump-pp-calla-vox-blindar-investidura-feijoo.html"
         },
         {
-          "titulo": "La colonización de Palestina avanza con el visto bueno de Eisenkot a 3.104 nuevas viviendas en territorio ocupado",
+          "titulo": "ERC, Junts, BNG y Compromís no irán a la ronda de consultas con Feijóo",
           "entradilla": "",
-          "enlace": "https://www.publico.es/internacional/colonizacion-palestina-avanza-visto-bueno-eisenkot-3-104-nuevas-viviendas-territorio-ocupado.html"
+          "enlace": "https://www.publico.es/politica/erc-bng-acudiran-ronda-consultas-feijoo-veto-bildu-considerar-caracter-propagandistico.html"
         },
         {
           "titulo": "El año en que España salió a reclamar derechos y terminó entregando el poder a las derechas: los once hitos políticos de 2026",
@@ -281,6 +281,11 @@
           "titulo": "\"EEUU debe terminar con este genocidio silencioso que está aplicando al pueblo de Cuba\"",
           "entradilla": "",
           "enlace": "https://www.publico.es/internacional/america-latina/eeuu-debe-terminar-genocidio-silencioso-aplicando-pueblo-cuba.html"
+        },
+        {
+          "titulo": "La CIA concluye que los drones cubanos no podían alcanzar territorio de EEUU",
+          "entradilla": "",
+          "enlace": "https://www.publico.es/internacional/eeuu/cia-concluye-drones-cubanos-podian-alcanzar-territorio-eeuu.html"
         },
         {
           "titulo": "Dentro y fuera de 2027",
@@ -308,21 +313,16 @@
           "enlace": "https://www.publico.es/sociedad/educacion/trastienda-ia-ayuso-desarrolla-modo14-cuesta-maneja-datos.html"
         },
         {
-          "titulo": "La noche en que un reloj del siglo XIX derrota a los algoritmos: estas son las apuestas televisivas para despedir 2026",
+          "titulo": "La colonización de Palestina avanza con el visto bueno de Eisenkot a 3.104 nuevas viviendas en territorio ocupado",
           "entradilla": "",
-          "enlace": "https://www.publico.es/mira/noche-reloj-siglo-xix-derrota-algoritmos-son-apuestas-televisivas-despedir-2026.html"
-        },
-        {
-          "titulo": "Shakira, Lewis Hamilton, León XIV… el año en que la 'eventificación' de Madrid llevó al límite a sus vecinos",
-          "entradilla": "",
-          "enlace": "https://www.publico.es/sociedad/shakira-lewis-hamilton-leon-xiv-ano-eventificacion-madrid-llevo-limite-vecinos.html"
+          "enlace": "https://www.publico.es/internacional/colonizacion-palestina-avanza-visto-bueno-eisenkot-3-104-nuevas-viviendas-territorio-ocupado.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Sanidad:** sanitarios alertan de que las Urgencias estarán al límite este invierno, tras Nochevieja.\n- **Política nacional:** el PP calla ante Vox para proteger la investidura de Feijóo; se repasan once hitos de 2026, año que se presenta como de entrega del poder a las derechas.\n- **Internacional:** nuevas viviendas en territorio palestino ocupado (3.104), denuncia de un \"genocidio silencioso\" de EEUU contra Cuba y un texto sobre la doctrina Monroe y los semiconductores.\n- **Tecnología y medios:** preguntas sobre el coste y los datos de la IA 'Modo14' de Ayuso, Canal Sur y Adamuz, y las apuestas televisivas de fin de año.\n- **Sociedad:** la 'eventificación' de Madrid y su impacto en los vecinos.",
-        "populismo": 36,
-        "motivo_populismo": "Hay expresiones alarmistas o muy cargadas (\"se van a desbordar\", \"genocidio silencioso\", \"colonización\", \"entregando el poder a las derechas\"), en parte dentro de citas, pero varios titulares son informativos o culturales y apenas se apela al pueblo frente a las élites.",
-        "sesgo": "Se aprecia un enfoque afín a posiciones progresistas o de izquierdas: es crítico con el PP, Vox, Ayuso, Trump, la política de EEUU hacia Cuba y la ocupación israelí, y en los titulares facilitados no aparecen críticas equivalentes a actores del otro lado del espectro."
+        "resumen": "- **Política nacional:** el PP calla ante Vox para proteger la investidura de Feijóo, según un titular; ERC, Junts, BNG y Compromís no acudirán a la ronda de consultas con él.\n- **Cuba:** denuncia entrecomillada de un \"genocidio silencioso\" por parte de EEUU y conclusión de la CIA de que los drones cubanos no podían alcanzar territorio estadounidense.\n- **Sanidad:** sanitarios alertan de un posible desbordamiento de las Urgencias tras Nochevieja.\n- **Balance y análisis:** hitos políticos de 2026, con la llegada de las derechas al poder, y piezas sobre 2027 y la doctrina Monroe en la era de los semiconductores.\n- **Otros:** la IA 'Modo14' de Ayuso, nuevas viviendas en territorio palestino ocupado y una referencia a Canal Sur y Adamuz.",
+        "populismo": 35,
+        "motivo_populismo": "Hay expresiones alarmistas o de fuerte carga emocional (\"se van a desbordar\", \"genocidio silencioso\", ambas entrecomilladas) y un marco de confrontación (\"reclamar derechos y terminó entregando el poder a las derechas\"), aunque varios titulares son informativos y sobrios y apenas se apela al pueblo frente a las élites.",
+        "sesgo": "La selección y redacción muestran un enfoque afín a posiciones de izquierda: tono crítico hacia PP, Vox, Ayuso, la política de EEUU sobre Cuba y la colonización israelí, y una oposición implícita entre \"derechos\" y \"las derechas\"."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://okdiario.com",
       "noticias": [
         {
-          "titulo": "Kyon, el robot italiano de cuatro patas que ha cruzado barro y rocas en las montañas de Génova con 10 kilos a la espalda",
-          "entradilla": "Kyon mete las patas en el barro y sigue andando. En noviembre, este robot de cuatro patas cruzó también rocas y hierba en las montañas que rodean Génova, en Italia, con 10 kilos cargados a la espalda. Lo ha creado el Instituto Italiano de Tecnología, que lo presentó el 14 de diciembre. Su nombre sig",
-          "enlace": "https://okdiario.com/techy/kyon-robot-cuatro-patas-italiano-barro-montanas-genova-iit-ruedas-brazos-21483819"
+          "titulo": "Así quiere recordar la Familia Real su 2026: una fotografía inédita de Leonor y Sofía y los momentos que han marcado a los Reyes",
+          "entradilla": "La Familia Real hace balance de 2026 con una selección de imágenes que resume sus momentos más importantes: de los nuevos pasos de Leonor y Sofía a los episodios más duros del año. Los Reyes han compartido en redes sociales una recopilación de una veintena de fotografías que recoge los acontecimient",
+          "enlace": "https://okdiario.com/cool/casa-real/asi-quiere-recordar-familia-real-2026-fotografia-inedita-leonor-sofia-momentos-que-han-marcado-reyes-21497674"
         },
         {
-          "titulo": "La importante reflexión de José Sacristán, actor español de 89 años: «No somos diferentes de los fontaneros, actores o taxistas»",
-          "entradilla": "José Sacristán es una de las grandes figuras de la interpretación española. A sus 89 años, el actor continúa subiéndose a los escenarios y no tiene reparos en pronunciarse sobre la actualidad. En una reciente reflexión, ha puesto el foco en la responsabilidad que tiene la ciudadanía sobre sus repres",
-          "enlace": "https://okdiario.com/cool/famosos/importante-reflexion-jose-sacristan-actor-espanol-89-anos-no-somos-diferentes-fontaneros-actores-o-taxistas-21493674"
+          "titulo": "Dani Holgado: «Me quedé en shock cuando vi que Márquez se retiraba»",
+          "entradilla": "Dani Holgado atendió a OKDIARIO en el espacio Dainese Madrid, donde se celebró la presentación oficial de Smart Go. Lo hizo unos días después de subirse por primera vez a la MotoGP, donde terminó octavo a tres décimas del mejor tiempo pese a ser un rookie. El de Sant Vicent del Raspeig analizó su ll",
+          "enlace": "https://okdiario.com/deportes/dani-holgado-quede-shock-cuando-vi-que-marquez-retiraba-21498633"
         },
         {
-          "titulo": "Brasil no se anda con chiquitas: inaugura una ruta senderista de 185 km que atraviesa 3 biomas y 2 Parques Nacionales",
-          "entradilla": "Brasil tiene una nueva ruta de largo recorrido para quienes disfrutan de las caminatas. El sendero Caminhos da Ibiapaba suma 185 kilómetros por el noreste del país, une los Parques Nacionales de Ubajara y Sete Cidades y pasa por tres biomas, la Mata Atlántica, la Caatinga y el Cerrado. Desde febrero",
-          "enlace": "https://okdiario.com/viajes/brasil-no-anda-chiquitas-inaugura-ruta-senderista-185-km-que-atraviesa-3-biomas-2-parques-nacionales-21271831"
+          "titulo": "Horóscopo 2027: predicciones para cada signo en el nuevo año",
+          "entradilla": "El 2027 se presenta como un año de cambios, renovación y nuevas oportunidades para los signos del zodiaco. Según las predicciones de los astrólogos, el nuevo año estará marcado por una energía muy especial, relacionada con la intuición y la inspiración. Un periodo para escuchar nuestros deseos, recu",
+          "enlace": "https://okdiario.com/horoscopo/horoscopo-2027-predicciones-cada-signo-nuevo-ano-21490656"
         },
         {
-          "titulo": "Predicción del horóscopo para Escorpio hoy, jueves 31 de diciembre de 2026",
-          "entradilla": "Escorpio, tu horóscopo invita a bajar el ritmo y disfrutar de las vacaciones sin preocuparte por cada detalle. Un paseo al aire libre y los pequeños momentos te ayudarán a recargar energías. La predicción para el día es favorable para volver a casa con la mente más despejada. En el amor, tomarte un ",
-          "enlace": "https://okdiario.com/horoscopo/prediccion-del-horoscopo-para-escorpio-hoy-jueves-31-de-diciembre-de-2026-21496194"
+          "titulo": "Ridículo de Carlos del Amor en TVE por ‘matar’ a Phil Collins en su resumen del año",
+          "entradilla": "Por octava vez consecutiva  el periodista Carlos del Amor ha dirigido un resumen de los últimos 12 meses para RTVE que se ha metido en el Telediario de las las 14:59 horas (y que se repite a las 20:45 horas) en el que el que grandes nombres del cine y el deporte han participado para relatar … Contin",
+          "enlace": "https://okdiario.com/cool/television/ridiculo-carlos-del-amor-tve-matar-phil-collins-resumen-del-ano-21499424"
         },
         {
-          "titulo": "Los expertos en energías instan a la población a comer lentejas en Nochevieja: por qué lo recomiendan y para que sirve",
-          "entradilla": "«Lentejas, si quieres las comes y si no las dejas». Pocos platos de los que comemos habitualmente en España tienen un refrán tan popular como éste y puede que a más de uno se lo hayan repetido hasta la saciedad de pequeño. Pues bien, de hacer caso a la tradición italiana, hoy sería precisamente el …",
-          "enlace": "https://okdiario.com/navidad/expertos-energias-instan-poblacion-comer-lentejas-nochevieja-que-lo-recomiendan-que-sirve-21487090"
+          "titulo": "Todo sobre Jesús Vázquez: su edad, su pareja, sus estudios, cuánto mide, sus trabajos y todo sobre su vida",
+          "entradilla": "Jesús Vázquez se prepara para despedir 2026 desde uno de los escenarios más importantes de la televisión. El presentador será uno de los protagonistas de las Campanadas de TVE, una oportunidad que llega después de más de 35 años de trayectoria profesional y que supone otro reconocimiento a su extens",
+          "enlace": "https://okdiario.com/cool/famosos/todo-sobre-jesus-vazquez-edad-pareja-sus-estudios-cuanto-mide-sus-hermanos-todo-sobre-vida-21494470"
         },
         {
-          "titulo": "Ferran Adrià, chef catalán, confiesa que debe su carrera a la mili: «Allí hacíamos tortillas para 3.000 personas»",
-          "entradilla": "La primera vez que al famoso Ferran Adrià le hablaron de elBulli estaba haciendo la mili en Cartagena y, por lo visto, le hizo bastante más ilusión saber que el restaurante estaba en la playa que el hecho de que tuviera dos estrellas Michelin. Tenía entonces 21 años, un mes de permiso por delante y ",
-          "enlace": "https://okdiario.com/recetas/ferran-adria-chef-catalan-confiesa-que-debe-carrera-mili-alli-haciamos-tortillas-3-000-personas-21487904"
+          "titulo": "JJ Gabriel celebra su fichaje por el Real Madrid en Nochevieja: «Cumplo un sueño»",
+          "entradilla": "JJ Gabriel ya es nuevo jugador del Real Madrid a todos los efectos. Se incorporará al trabajo en Valdebebas en este mes de enero y tendrá fichar del Castilla. El joven talento inglés tiene solamente 16 años y es una de las grandes promesas del fútbol europeo. La joven promesa ha compartido en la tar",
+          "enlace": "https://okdiario.com/diariomadridista/cantera/jj-gabriel-celebra-fichaje-real-madrid-nochevieja-cumplo-sueno-21499538"
         },
         {
-          "titulo": "Margo (66 años), única habitante de una pequeña aldea de Orense: «Me dedico a los animales, a la huerta y a la casa; aquí hay mucho trabajo»",
-          "entradilla": "Margo Pool tenía 66 años en 2020 y era la única habitante de Santoalla do Monte, una pequeña aldea de Orense que pertenece al municipio de Petín. Esta holandesa se había instalado allí en 1997 con su marido y, ya viuda, seguía en el lugar, ocupada con sus animales, el huerto y las tareas domésticas.",
-          "enlace": "https://okdiario.com/curiosidades/margo-66-anos-unica-habitante-pequena-aldea-orense-dedico-animales-huerta-casa-aqui-hay-mucho-trabajo-21461308"
+          "titulo": "Los riders van a la huelga el uno de enero y fastidian a Just Eat, Glovo y Uber en un día clave de resacas de Fin de Año",
+          "entradilla": "Tras el parón que ya protagonizaron el pasado 25 de diciembre, este uno de enero los repartidores de Glovo, Uber Eats y Just Eat volverán a ir a la huelga en protesta por la «precariedad laboral», según ha asegurado en un comunicado CC.OO., el sindicato convocante. La intención de la representación ",
+          "enlace": "https://okdiario.com/economia/riders-van-huelga-uno-enero-fastidian-just-eat-glovo-uber-dia-clave-resacas-fin-ano-21499366"
         },
         {
-          "titulo": "Predicción del horóscopo para Libra hoy, jueves 31 de diciembre de 2026",
-          "entradilla": "Libra, tu horóscopo anuncia un día favorable para fortalecer tus vínculos afectivos. Tu sensibilidad y tus gestos de apoyo acercarán a las personas que quieres, aunque también será importante atender tus propias necesidades. La predicción es positiva si buscas cariño y reciprocidad. En medio de tant",
-          "enlace": "https://okdiario.com/horoscopo/prediccion-del-horoscopo-para-libra-hoy-jueves-31-de-diciembre-de-2026-21496115"
+          "titulo": "Un coche solar de dos plazas promete recuperar hasta 56 kilómetros al día con las placas del techo y cuesta 19.950 dólares",
+          "entradilla": "El techo de este coche es una placa solar. Se llama INTI, como el dios inca del sol, tiene dos asientos y su fabricante asegura que en un día soleado recupera hasta 56 kilómetros sin enchufarlo. Lo ha lanzado Solar Transport Systems, una empresa de Florida, el 8 de diciembre. Cuesta 19.950 dólares, ",
+          "enlace": "https://okdiario.com/techy/inti-coche-solar-dos-plazas-placas-techo-56-kilometros-dia-florida-21483744"
         },
         {
-          "titulo": "Carlos Sobera (66 años) desvela su menú de Nochevieja: «Siempre estoy entre cordero o cochinillo, acompañado por puerros, y no renuncio al turrón»",
-          "entradilla": "La Navidad es una época para reunirse alrededor de una buena mesa, disfrutar de la familia y recuperar esos sabores tradicionales que nunca pasan de moda. Y si hay alguien que tiene claro cómo quiere despedir el año, ese es Carlos Sobera. El presentador de First Dates ha compartido algunos de sus gu",
-          "enlace": "https://okdiario.com/cool/famosos/carlos-sobera-desvela-menu-nochevieja-siempre-estoy-cordero-o-cochinillo-acompanado-puerros-no-renuncio-turron-21485948"
+          "titulo": "Programación de televisión en Nochevieja 2026: especiales y campanadas en cada cadena",
+          "entradilla": "Por mucho que pasen los años y la tecnología vaya cambiando nuestra forma de consumir los contenidos audiovisuales, hay momentos que siguen funcionando como hace casi medio siglo. Nos referimos, por supuesto, a la inminente Nochevieja 2026, los especiales televisivos y la competencia de la pequeña p",
+          "enlace": "https://okdiario.com/cool/television/programacion-television-nochevieja-2026-especiales-campanadas-cada-cadena-21487689"
         },
         {
-          "titulo": "Precio de la gasolina hoy 31 de diciembre: localiza las gasolineras más baratas de Madrid",
-          "entradilla": "Llegamos por fin a la Nochevieja y Madrid se prepara para despedir el año. Desde primera hora, los supermercados y mercados seguro que se llenan de colas por las últimas compras, especialmente las uvas que no faltarán esta noche en todas las mesas y miles de personas seguro que empezarán a pensar en",
-          "enlace": "https://okdiario.com/madrid/precio-gasolina-hoy-31-diciembre-localiza-gasolineras-mas-baratas-madrid-21437646"
+          "titulo": "Una pareja recupera una casa abandonada en Ourense y descubre un antiguo taller lleno de maquinaria: conservaba herramientas y máquinas de hace décadas",
+          "entradilla": "Las zarzas llegaban al tejado de la casa y en algunas zonas de la finca alcanzaban los 1,80 metros de altura. Con semejante panorama, difícilmente podía esta pareja hacerse una idea de cómo eran los más de 2.500 metros cuadrados de terreno que rodean la vivienda que están recuperando en Ourense. De ",
+          "enlace": "https://okdiario.com/curiosidades/pareja-recupera-casa-abandonada-ourense-descubre-antiguo-taller-lleno-maquinaria-conservaba-herramientas-maquinas-hace-decadas-21487034"
         },
         {
-          "titulo": "Dónde comprar uvas en Madrid el 31 de diciembre",
-          "entradilla": "Llega la mañana de Nochevieja, revisas la lista de la cena y saltan todas las alarmas: tienes el menú cerrado, las copas listas para el brindis, pero se te han olvidado las doce uvas de la suerte. Es un clásico de cada 31 de diciembre en la capital. Cuando los supermercados de barrio empiezan a … Co",
-          "enlace": "https://okdiario.com/okplanes/donde-comprar-uvas-madrid-31-diciembre-21115605"
+          "titulo": "In memoriam: los deportistas que fallecieron en 2026",
+          "entradilla": "Como cada año, el 2026 nos ha dejado con la terrible pérdida de varios deportistas. El mundo del deporte lloró varias muertes en los últimos meses, algunas inesperadas y otras debidas a la edad o a la enfermedad. Hemos querido dedicar esta noticia al recuerdo de los que nos han dejado. Jesús de Migu",
+          "enlace": "https://okdiario.com/deportes/in-memoriam-deportistas-que-fallecieron-2026-21470845"
         },
         {
-          "titulo": "Los retos del Real Madrid femenino en 2027: la Supercopa como primer objetivo y «soñar en grande» con la final de la Champions League",
-          "entradilla": "Hay una frase que resume a la perfección lo que el Real Madrid espera de este 2027: «Seguimos soñando en grande». La cita llegaba por parte de Pau Quesada, entrenador del conjunto blanco, en el mensaje de Navidad que el club lanzaba a todos sus aficionados. Unas palabras que, unidas a las de Athenea",
-          "enlace": "https://okdiario.com/diariomadridista/femenino/retos-del-real-madrid-femenino-2027-supercopa-como-primer-objetivo-sonar-grande-final-champions-league-21463170"
+          "titulo": "Sánchez no ha leído a Azaña",
+          "entradilla": "En cuanto Pedro Sánchez se fue a homenajear a Azaña a Francia, pensé que a este se le había pasado por la cabeza proclamar la III República. Cuesta creerlo, pero con el presidente del Gobierno, felizmente en funciones, todo es posible. Además, fue al día siguiente de que el Rey encargara a Feijóo fo",
+          "enlace": "https://okdiario.com/opinion/sanchez-no-leido-azana-21499230"
         }
       ],
       "analisis": {
-        "resumen": "- **Nochevieja en lo práctico:** dónde comprar uvas y encontrar gasolina barata en Madrid, el menú de Carlos Sobera, las lentejas como tradición italiana y horóscopos para Escorpio y Libra.\n- **Personajes conocidos:** José Sacristán (89 años) reflexiona sobre la ciudadanía y sus representantes, y Ferran Adrià relata cómo la mili marcó su carrera.\n- **Naturaleza y vida rural:** una ruta senderista de 185 km en Brasil y la historia de Margo, única habitante de una aldea de Orense.\n- **Tecnología:** Kyon, un robot italiano de cuatro patas probado en las montañas de Génova.\n- **Deporte:** los retos del Real Madrid femenino para 2027.",
-        "populismo": 6,
-        "motivo_populismo": "El tono es informativo y de entretenimiento, sin bandos ni ataques a élites, y solo hay ganchos leves como «instan a la población», «La importante reflexión», «no se anda con chiquitas» o «saltan todas las alarmas» (referido a olvidar las uvas).",
-        "sesgo": "No se aprecia sesgo político en los textos; predomina un enfoque de servicio, estilo de vida y famosos, con cierta atención a Madrid y titulares pensados para despertar curiosidad."
+        "resumen": "- **Balances de 2026:** la Familia Real comparte una selección de fotos del año y se recuerda a los deportistas fallecidos.\n- **Nochevieja y televisión:** programación de Campanadas, perfil de Jesús Vázquez y un fallo en el resumen del año de TVE sobre Phil Collins.\n- **Huelga de repartidores:** los *riders* de Glovo, Uber Eats y Just Eat vuelven a parar el 1 de enero contra la «precariedad laboral».\n- **Deporte y política:** entrevista a Dani Holgado, fichaje de JJ Gabriel por el Real Madrid y una pieza crítica con Pedro Sánchez a propósito de su homenaje a Azaña.\n- **Curiosidades:** horóscopo 2027, un coche solar y la recuperación de una casa abandonada en Ourense.",
+        "populismo": 22,
+        "motivo_populismo": "Predominan los titulares informativos o de entretenimiento, aunque hay rasgos sensacionalistas y descalificadores como «Ridículo de Carlos del Amor en TVE por ‘matar’ a Phil Collins», «fastidian a Just Eat, Glovo y Uber» y la ironía contra el presidente en «Sánchez no ha leído a Azaña».",
+        "sesgo": "Se aprecia un enfoque crítico hacia el Gobierno y RTVE: la pieza sobre Sánchez, que parece de opinión, ironiza con que quiera proclamar la III República, y el error en TVE se califica de «ridículo». El resto es mayoritariamente entretenimiento, deporte y servicio, sin un sesgo político claro."
       }
     }
   ]

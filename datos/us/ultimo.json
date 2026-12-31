@@ -1,39 +1,39 @@
 {
   "pais": "Estados Unidos",
-  "fecha": "2026-12-30",
-  "turno": 14,
-  "generado": "30/12/2026 23:13",
+  "fecha": "2026-12-31",
+  "turno": 8,
+  "generado": "31/12/2026 19:56",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Lo que más se repite es el mal tiempo en California y el noreste (NYT, LA Times, Washington Post), la inteligencia artificial y sus riesgos (copia de modelos, ciberataques, protección de menores), los acuerdos o fallos judiciales, y la violencia de agentes o policías (WSJ, Washington Post). También aparecen Cuba e Irán, y los abusos o delitos sexuales. Como tema exclusivo, solo el New York Times destaca el caso de la inteligencia china que usó a una abogada de WilmerHale para acercarse a diplomáticos estadounidenses.",
+    "temas": "Se repiten la tormenta en California, con evacuaciones y el aplazamiento del Desfile de las Rosas; las celebraciones y balances de Año Nuevo; las políticas de Trump (inmigración, deportaciones, préstamos estudiantiles, política exterior) y la inteligencia artificial y las tecnológicas. La guerra con Irán y los posibles nuevos ataques dominan The New York Times, el único que destaca ese conflicto como asunto central del día.",
     "crispacion": 52,
-    "motivo_crispacion": "La tensión es media. Pesan los ataques estadounidenses en La Habana, el debate que abre entre demócratas el apoyo de los Socialistas Democráticos a Cuba, las denuncias del WSJ sobre tiroteos de agentes federales e ICE, la guerra de Irán y casos como Epstein o el espionaje chino. También hay polarización en torno a deportistas trans y a la serie de Harry Potter. Compensan las noticias sobre tormentas, vivienda, universidades, deporte, famosos e historias humanas, que ocupan buena parte de las portadas."
+    "motivo_crispacion": "La tensión es media. Pesan la posibilidad de nuevos ataques contra Irán y la respuesta de Teherán, las denuncias sobre agentes federales que disparan a ciudadanos y no auxilian a heridos, y las disputas por las políticas de Trump sobre deportación de somalíes, inmigración y préstamos estudiantiles. La compensan la tormenta de California, que genera alarma pero no enfrentamiento, las celebraciones de Año Nuevo, la ley de seguridad aérea, los nuevos parques y monumentos nacionales, y abundantes notas de deportes y famosos."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Hoy las portadas retratan a quién sirve cada cosa. El Wall Street Journal cuenta que agentes federales dispararon contra personas, algunas ciudadanas estadounidenses, y no auxiliaron a muchos heridos. El Washington Post muestra edificios dañados tras los bombardeos sobre el puerto de La Habana. Es la misma lógica: fuerza hacia fuera contra un país que decidió que su economía no fuera botín privado, y fuerza hacia dentro contra la población. Quien defienda la soberanía y los derechos no puede mirar para otro lado.\n\nMientras, el profesor con plaza estable desaparece entre recortes, miles alargan sus trayectos porque solo pueden pagar casas lejanas y en Hebron, New Hampshire, las ambulancias dependen de voluntarios y personal a tiempo parcial, con mayores de setenta sosteniendo el turno. Eso ocurre cuando lo común se deja a la buena voluntad y al mercado. La clase trabajadora necesita vivienda pública, sanidad pública con plantillas dignas y organización. La caridad no hace guardias eternas."
+      "texto": "Acaba el año y las portadas muestran quién paga la cuenta. En Washington se sopesan nuevos bombardeos contra Irán y el petróleo ya salta: la guerra se decide arriba y la sufren los pueblos, con muertos allí y carestía aquí. Quien estudió endeudándose afronta cuotas más caras; quien busca un techo asequible se va cada vez más lejos del trabajo; hasta la plaza fija universitaria se desvanece. Y el Wall Street Journal relata que agentes federales dejaron sin auxilio a personas a las que habían disparado. Un Estado severo con el de abajo.\n\nNo son desgracias sueltas, como un temporal. Son decisiones políticas en un sistema que trata la educación, la vivienda y la energía como negocio. La respuesta es organizarse: sindicatos fuertes, universidad gratuita, vivienda pública y energía de propiedad colectiva. Que en Burbank haya mayoría respaldada por socialistas democráticos indica que hay quien ya no se resigna."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Termina el año y el guion no cambia: quien manda pide confianza y se blinda. Estados Unidos bombardea el puerto de La Habana y son otros quienes duermen junto a los edificios dañados. Una parte de la izquierda, mientras, pone de ejemplo al gobierno cubano. Ni bombas ni partido único: el pueblo cubano no necesita tutores de ningún lado. Según el Wall Street Journal, agentes federales dispararon contra personas y a algunas las dejaron morir. Y los jueces del Supremo se exhiben ante públicos escogidos. ¿Esa es la autoridad que nos protege?\n\nMiro en cambio a Hebron, New Hampshire, donde voluntarios mayores de setenta años sostienen las ambulancias, o a la enfermera jubilada que combate el sarampión entre los amish con confianza vecinal y un libro para colorear. Eso es apoyo mutuo. Nos toca relevarlos y organizarnos sin esperar permiso. Que no carguen solos."
+      "texto": "Termina el año y las portadas retratan al Estado mejor que cualquier panfleto. En Washington se sopesa volver a bombardear Irán; Teherán se declara listo para la guerra. Deciden unos pocos y pagan quienes nunca son consultados: con sus vidas bajo las bombas, con el petróleo más caro lejos de ellas. En casa, según The Wall Street Journal, agentes federales dejaron sin auxilio a muchas personas a las que habían disparado. ¿Esa es la seguridad que nos ofrecen a cambio de obediencia?\n\nTampoco me consuela que Burbank tenga una mayoría municipal respaldada por socialistas democráticos: cambiar a quien ocupa el sillón deja intacto el sillón. Mi esperanza está en otra parte. Ante la tormenta que azota California, llamemos a la puerta de al lado, compartamos techo, comida y coche, decidamos en asambleas de barrio. El apoyo mutuo no necesita permiso. Feliz año sin amos."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Quien desconfía del poder del Estado debe hacerlo también cuando lleva uniforme. El Wall Street Journal cuenta que agentes federales dispararon contra personas y, en algunos casos, las esposaron o las dejaron heridas sin auxilio. Un Gobierno limitado es, ante todo, uno que responde por cada bala. Exijo investigaciones independientes y consecuencias.\n\nLa misma cautela vale para las buenas intenciones. California convertirá en derecho hablar con un humano al llamar a atención al cliente. A mí también me desesperan las máquinas, pero para eso existe la competencia: que gane clientes quien mejor los atienda. Cada obligación tiene un coste, y suele acabar en el precio. En Los Ángeles, mientras caen los rodajes, se cuestiona a la agencia que tramita sus permisos. Buena señal: antes de inventar nuevas reglas, convendría revisar cuánto estorban las que ya tenemos. La libertad también se pierde en la ventanilla."
+      "texto": "Quien quiere un Estado limitado no puede mirar hacia otro lado cuando ese Estado lleva uniforme. El Wall Street Journal informa de controles de tráfico y llamadas de emergencia que acabaron con agentes del ICE disparando contra ciudadanos estadounidenses, y de heridos a quienes agentes federales no auxiliaron. El poder de usar la fuerza exige los controles más estrictos. Y juzgar a las personas por su nacionalidad, como se intenta con los somalíes según denuncia una demanda, choca con un principio elemental: los derechos y las responsabilidades son individuales.\n\nTampoco la economía sale indemne. El Washington Post relaciona la política migratoria con menos empleo y negocios en apuros. Un mercado libre necesita que quien quiere trabajar y quien quiere contratar puedan encontrarse. Y mientras Trump sopesa nuevos ataques contra Irán, el petróleo ya sube. La guerra también se paga, y suele engordar al Estado. Para 2027 pido menos poder sin freno y más libertad."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Cierra el año y la portada retrata a unas élites que piden confianza sin ganársela. Una abogada de un gran bufete, con acceso a nuestra embajada en Pekín, sirvió a la inteligencia china para cortejar a diplomáticos: la soberanía también se pierde en los cócteles. Los Socialistas Democráticos de América ponen de «ejemplo» al régimen cubano, y que algunos demócratas solo tuerzan el gesto dice mucho. Wyoming moviliza a la Guardia Nacional por ciberataques: la frontera hoy también es digital, y hay que blindarla.\n\nQuien defiende la mano dura, como yo, debe además exigirla limpia. Si, como relata el Wall Street Journal, agentes federales dispararon contra ciudadanos y dejaron heridos sin auxilio, que se investigue y responda quien deba. Quiero fronteras firmes y deportaciones conforme a la ley, no un Estado sin control. Desconfiar del poder incluye también al que dice actuar en nuestro nombre."
+      "texto": "Acaba 2026 y la portada retrata a unas élites con las prioridades torcidas. Se sopesan nuevos bombardeos sobre Irán mientras el petróleo sube. Quien paga esa factura es el trabajador que llena el depósito. Una nación fuerte golpea cuando peligra su interés vital, con un objetivo claro y una salida prevista. Y protege su casa: si la NSA advierte que la inteligencia artificial amenaza nuestro cifrado, blindarlo es tan urgente como vigilar la frontera.\n\nEl Washington Post lamenta que la política migratoria reduzca la mano de obra y afecte a los negocios. Yo pregunto desde cuándo la soberanía se subordina a la nómina barata. Controlar quién entra y quién se queda es el primer deber de un Estado. Hacerlo dentro de la ley, también: el poder armado debe rendir cuentas. Orden para todos, empezando por quien lo impone."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Cierro el año pensando en los límites del poder. Tras los ataques al puerto de La Habana, el presidente asegura haber destruido el programa cubano de drones y misiles, pero aún no está claro qué había en los edificios dañados. El Congreso debe exigir pruebas y explicaciones. Y a quienes en mi campo presentan al Gobierno cubano como ejemplo, les digo que oponerse a una guerra jamás obliga a embellecer una dictadura.\n\nLa misma vara vale en casa. Lo que describe el Wall Street Journal, agentes federales que dejaron sin auxilio a personas a las que habían disparado, reclama investigación independiente y reglas claras. Hacer cumplir la ley incluye someterse a ella.\n\nHay motivos para la esperanza: California garantizará el derecho a hablar con un humano y Snap acepta nuevas protecciones para adolescentes. Así se reforma: paso a paso, con normas exigibles y sin renunciar a innovar."
+      "texto": "Cierro el año convencido de que las instituciones importan precisamente cuando incomodan a quien manda. Si el presidente sopesa nuevos ataques contra Irán, debe acudir antes al Congreso y explicar objetivos, límites y costes; el salto del petróleo recuerda que la guerra también se paga en casa. En inmigración, se puede querer una frontera ordenada y exigir que todo agente federal responda ante la ley. Lo que describe The Wall Street Journal sobre heridos por disparos que no recibieron auxilio pide una investigación independiente y consecuencias. Y deportar basándose solo en la nacionalidad sería un atajo inaceptable.\n\nHay motivos para la esperanza: ya es ley una reforma de seguridad aérea impulsada tras la tragedia de 2025. Así se avanza, aprendiendo y corrigiendo. A los demócratas, que se preparan para controlar el Congreso, les toca demostrarlo: fiscalizar con firmeza, sí, pero también pactar reformas que duren."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://www.nytimes.com",
       "noticias": [
         {
-          "titulo": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
-          "entradilla": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
-          "enlace": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
+          "titulo": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+          "entradilla": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+          "enlace": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
         },
         {
-          "titulo": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
-          "entradilla": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
-          "enlace": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html"
+          "titulo": "Trump Weighs New Round of Major Strikes Against Iran",
+          "entradilla": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
+          "enlace": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
         },
         {
-          "titulo": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
-          "entradilla": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.",
-          "enlace": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html"
+          "titulo": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+          "entradilla": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+          "enlace": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
         },
         {
-          "titulo": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
-          "entradilla": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
-          "enlace": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html"
+          "titulo": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+          "entradilla": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+          "enlace": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html"
         },
         {
-          "titulo": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
-          "entradilla": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
-          "enlace": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html"
+          "titulo": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
+          "entradilla": "A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.",
+          "enlace": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html"
         },
         {
-          "titulo": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
-          "entradilla": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.",
-          "enlace": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html"
+          "titulo": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
+          "entradilla": "Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.",
+          "enlace": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html"
         },
         {
-          "titulo": "12 Trend Predictions for Life in 2027",
-          "entradilla": "What we’ll eat, wear and worry about next year.",
-          "enlace": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html"
+          "titulo": "Powerful Storm Batters California, Forcing New Year’s Cancellations",
+          "entradilla": "The worst of the rain will fall in Southern California, the National Weather Service said. Hundreds of residents in Los Angeles County were ordered to evacuate.",
+          "enlace": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
         },
         {
-          "titulo": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-          "entradilla": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
-          "enlace": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
+          "titulo": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+          "entradilla": "This winter’s El Niño is helping to drive powerful weather systems.",
+          "enlace": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html"
         },
         {
-          "titulo": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-          "entradilla": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
-          "enlace": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+          "titulo": "New Year’s 2027: Celebrations Around the World",
+          "entradilla": "See how people across the globe ushered in the new year.",
+          "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
         },
         {
-          "titulo": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
-          "entradilla": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-          "enlace": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html"
+          "titulo": "What Are You Doing New Year’s Eve?",
+          "entradilla": "Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.",
+          "enlace": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html"
         },
         {
-          "titulo": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-          "entradilla": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
-          "enlace": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
+          "titulo": "In a Washington Suburb, an End to a War Over Décor",
+          "entradilla": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
+          "enlace": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html"
         },
         {
-          "titulo": "Searching for Meaning in a ‘Biological Age Test’",
-          "entradilla": "The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.",
-          "enlace": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html"
+          "titulo": "Don’t Tread on Frank: How One Man’s Yard Became a Battlefield",
+          "entradilla": "The clash is about strong personalities, an exacting homeowners’ association and a partisan divide that has reached the hyperlocal level.",
+          "enlace": "https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Espionaje y seguridad:** la inteligencia china habría usado a una abogada de WilmerHale para acercarse sexualmente a diplomáticos estadounidenses; un copiloto de FlyDubai afronta cargos de terrorismo por un ataque en un vuelo a Tel Aviv.\n- **Cuba:** algunos demócratas critican el elogio de los Socialistas Democráticos de América al Gobierno cubano, y muchos jóvenes cubanoestadounidenses apoyan una línea dura tras el ataque de EE. UU.\n- **Clima:** una tormenta y un riesgo \"extremo\" de avalanchas en California provocan cierres en Lake Tahoe y cancelaciones de Nochevieja.\n- **Tecnología e industria:** la caída del CEO de Nvidia ligada a una advertencia de espionaje y una relación, el uso encubierto de la IA de Anthropic por SpaceX y el auge fabril por los fármacos para adelgazar.\n- **Instituciones y estilo de vida:** un análisis sobre el aislamiento público de los jueces del Supremo, predicciones para 2027 y las pruebas de edad biológica.",
-        "populismo": 18,
-        "motivo_populismo": "El tono es mayormente informativo y atribuido, con algunos ganchos sensacionalistas (\"With Sex\", \"Got Caught\", \"Spectacular fallout\", la aventura del CEO) y cierto contraste entre jueces y un público escéptico, pero sin apelaciones al pueblo contra las élites ni descalificaciones propias.",
-        "sesgo": "No se aprecia un sesgo partidista claro: hay enfoques críticos hacia actores diversos (los Socialistas Democráticos, el Tribunal Supremo, empresas de Musk y Nvidia). La selección sí muestra preferencia por historias de intriga y escándalo relacionadas con poder, seguridad y tecnología."
+        "resumen": "- **Guerra con Irán:** Trump estudia una nueva ronda de ataques importantes, aún sin decisión final. El ministro de Exteriores iraní dice que su país está «listo para la guerra». Se reconstruye además cómo los planes secretos de Teherán y un error crítico cambiaron el conflicto.\n- **Economía:** el petróleo sube ante la posibilidad de que se reanuden los ataques.\n- **Inteligencia artificial:** incluso escépticos admiten que podría estar generando ideas nuevas, y la NSA advierte de que amenaza el cifrado de mensajería y banca.\n- **Temporal en California:** una fuerte tormenta obliga a evacuar a cientos de residentes del condado de Los Ángeles y a cancelar celebraciones de Año Nuevo.\n- **Año Nuevo y sociedad:** festejos en el mundo y planes en Nueva York, además del conflicto de un vecino con su asociación de propietarios por la decoración y otras normas.",
+        "populismo": 10,
+        "motivo_populismo": "El tono es mayoritariamente informativo y con atribuciones y matices («aún no ha tomado una decisión», «podría»), con solo algunos toques dramáticos o narrativos como «Secret Plans», «Critical Mistake», «War Over Décor» o «Battlefield», sin apelaciones al pueblo contra las élites ni descalificaciones.",
+        "sesgo": "No se aprecia un sesgo partidista claro en la redacción. La selección da mucho peso a la guerra con Irán y a sus efectos, desde una perspectiva centrada en Estados Unidos, y con atención local a Nueva York, aunque incluye la voz del ministro de Exteriores iraní."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.washingtonpost.com",
       "noticias": [
         {
-          "titulo": "Washington Supreme Court upholds pause on trans sports ban",
-          "entradilla": "The state initiative would require students seeking to participate in girls' sports to submit documentation from a health care provider verifying their sex.",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/30/washington-supreme-court-upholds-pause-trans-sports-ban/"
+          "titulo": "Rose Bowl Parade postponed at least 1 day because of severe weather",
+          "entradilla": "The Tournament of Roses parade in Pasadena, California, has been held on New Year’s Day for more than a century. Not this year.",
+          "enlace": "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/"
         },
         {
-          "titulo": "Houseboat lands near Boston Logan Airport runway during nor’easter",
-          "entradilla": "The unoccupied boat broke free from its marina moorings on Monday, taking it with it a dock and another boat, local officials said.",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/30/houseboat-lands-near-boston-logan-airport-runway-during-noreaster/"
+          "titulo": "Trump signs landmark aviation safety bill into law",
+          "entradilla": "The legislation was prompted by the deadly 2025 collision near Reagan National Airport.",
+          "enlace": "https://www.washingtonpost.com/nation/2026/12/31/trump-signs-landmark-aviation-safety-bill-into-law/"
         },
         {
-          "titulo": "‘I’d like to speak to a human.’ In California, that will soon be a right.",
-          "entradilla": "A law targeting the use of AI in customer service takes effect Jan. 1.",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+          "titulo": "Over a century after the Tulsa massacre, the site becomes a national monument",
+          "entradilla": "“I thank God that I have lived to see this day,” the last-known living survivor of the massacre, Lessie Benningfield Randle, said this month.",
+          "enlace": "https://www.washingtonpost.com/nation/2026/12/31/trump-signs-bill-designating-tulsa-massacre-site-national-monument/"
         },
         {
-          "titulo": "One woman’s unlikely tool to fight measles among the Amish: A coloring book",
-          "entradilla": "Retired nurse Kay Moyer and local health workers are drawing on personal relationships to combat a virus that is spreading faster than they can contain it.",
-          "enlace": "https://www.washingtonpost.com/health/2026/12/30/one-womans-unlikely-tool-fight-measles-among-amish-coloring-book/"
+          "titulo": "Targeting Somalis, Trump tests if nationality can be sole basis for deportation",
+          "entradilla": "The administration’s effort could allow federal officers to use nationality to broadly target refugees, a lawsuit alleges.",
+          "enlace": "https://www.washingtonpost.com/immigration/2026/12/31/trumps-somali-policy-may-pave-way-deportations-based-nationality/"
         },
         {
-          "titulo": "A town’s ambulance services depend on the ‘Midnight Riders,’ all over 70",
-          "entradilla": "Like many communities that rely on volunteers and part-timers, Hebron, New Hampshire, worries about who will step up when its aging EMS workforce retires.",
-          "enlace": "https://www.washingtonpost.com/investigations/2026/12/30/she-is-one-rural-hebron-nh-last-workers-providing-ambulance-ems-service/"
+          "titulo": "Life lessons from Dolly Parton, Gloria Steinem, Jesse Jackson and more",
+          "entradilla": "Before their deaths this year, these celebrities taught us that breaking barriers takes grit, passion and being your authentic self.",
+          "enlace": "https://www.washingtonpost.com/obituaries/interactive/2026/12/31/life-lessons-dolly-parton-gloria-steinem-jesse-jackson-more/"
         },
         {
-          "titulo": "The 10 wildest TSA finds of 2026",
-          "entradilla": "Officers kept snakes, weed and live grenades off planes.",
-          "enlace": "https://www.washingtonpost.com/travel/2026/12/29/10-wildest-tsa-finds-2026/"
+          "titulo": "Want a good 2027? Don’t resolve to do more, a time-management guru says.",
+          "entradilla": "Oliver Burkeman thinks your New Year’s resolutions are futile. That could be a gift.",
+          "enlace": "https://www.washingtonpost.com/nation/2026/12/31/one-authors-advice-new-year-forget-becoming-your-best-self/"
         },
         {
-          "titulo": "At least 8 buildings damaged after U.S. strikes at Havana Port, images show",
-          "entradilla": "President Trump said the strikes destroyed Cuba’s offensive drone and missile program. What was inside the damaged buildings remains unclear.",
-          "enlace": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+          "titulo": "New Year’s Eve 1999: Why the Y2K bug didn’t bite",
+          "entradilla": "Was the fear of a global computer meltdown all hype, or a disaster narrowly averted?",
+          "enlace": "https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite/"
         },
         {
-          "titulo": "Woman fatally shot by Oregon police was unarmed, investigators say",
-          "entradilla": "The officer who fired the shot was wearing a body camera, but the footage has not been made public.",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/29/woman-fatally-shot-by-oregon-police-was-unarmed-investigators-say/"
+          "titulo": "The city that never sleeps is getting a 69-hour New Year’s Eve party",
+          "entradilla": "The 500-capacity Brooklyn night club will feature well-known techno and house music DJs — and plenty of energy drinks.",
+          "enlace": "https://www.washingtonpost.com/nation/2026/12/31/city-that-never-sleeps-is-getting-69-hour-new-years-eve-party/"
         },
         {
-          "titulo": "Wyoming declares state of emergency, deploys National Guard over cyberattacks",
-          "entradilla": "Wyoming Gov. Mark Gordon said Monday that some personal information was taken in the breaches, which officials described as sophisticated and probably assisted by AI.",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/29/wyoming-declares-emergency-deploys-national-guard-over-cyber-attacks/"
+          "titulo": "How an accused cult allegedly used GI Bill to bilk government out of millions",
+          "entradilla": "A mystery-man preacher who recruited veterans has used a stolen identity for 43 years, according to prosecutors. They can’t figure out who he really is.",
+          "enlace": "https://www.washingtonpost.com/investigations/2026/12/31/how-an-accused-cult-allegedly-used-gi-bill-bilk-government-out-millions/"
         },
         {
-          "titulo": "She ran 7 marathons while pregnant. She just had a healthy baby boy.",
-          "entradilla": "Deirdre Keane, who drew both praise and criticism for running while pregnant, is looking forward to the Boston Marathon — even if she has to walk the course.",
-          "enlace": "https://www.washingtonpost.com/lifestyle/2026/12/29/she-ran-7-marathons-while-pregnant-she-just-had-healthy-baby-boy/"
+          "titulo": "How Trump’s golf club manager guided the flawed Reflecting Pool renovation",
+          "entradilla": "David Schutzenhofer pressed for particular contractors and materials over Park Service objections, records show. He told The Post he was just making recommendations.",
+          "enlace": "https://www.washingtonpost.com/investigations/2026/12/31/how-trumps-golf-club-manager-guided-flawed-reflecting-pool-renovation/"
         },
         {
-          "titulo": "Why an Air Force officer left the military over the Iran war",
-          "entradilla": "Alejandro Muniz, 26, said he was in shock when the U.S. began striking Iran. Weeks later, he told his commanding officer he would no longer serve.",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/"
+          "titulo": "How Trump immigration policies hit the economy: Fewer jobs, struggling businesses",
+          "entradilla": "Even as Democrats prepare to take control of Congress and fight the administration’s immigration policies, the labor supply is expected to shrink further next year.",
+          "enlace": "https://www.washingtonpost.com/business/2026/12/31/2026-trump-immigration-policy-wiped-out-jobs-hurt-businesses/"
         },
         {
-          "titulo": "How Americans ended up with a record number of extra bedrooms",
-          "entradilla": "If you’re visiting relatives or friends, you’re more likely than ever to find a guest room to stay in.",
-          "enlace": "https://www.washingtonpost.com/business/2026/12/29/extra-bedrooms-are-all-time-high-houses-grow-families-shrink/"
+          "titulo": "Georgia gets its first national park",
+          "entradilla": "Ocmulgee Mounds National Park has been the site of human activity for some 12,000 years.",
+          "enlace": "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
         }
       ],
       "analisis": {
-        "resumen": "- **Justicia y política estatal:** el Tribunal Supremo de Washington mantiene la suspensión de una prohibición deportiva relativa a personas trans; en California entrará en vigor el 1 de enero el derecho a hablar con un humano en la atención al cliente.\n- **Internacional y defensa:** imágenes muestran al menos 8 edificios dañados en el puerto de La Habana tras ataques de EE. UU., y un oficial de la Fuerza Aérea explica por qué dejó el ejército por la guerra con Irán.\n- **Seguridad e incidentes:** Wyoming declara la emergencia por ciberataques, investigadores señalan que una mujer abatida por la policía de Oregón iba desarmada y una casa flotante acaba cerca de una pista del aeropuerto de Boston durante un temporal.\n- **Salud y comunidad:** una enfermera jubilada usa un libro para colorear contra el sarampión entre los amish, y un pueblo de New Hampshire teme por sus ambulancias, atendidas por voluntarios mayores de 70 años.\n- **Sociedad y curiosidades:** hallazgos insólitos en los controles aeroportuarios, una corredora de maratones embarazada que ya ha dado a luz y el récord de habitaciones sobrantes en los hogares.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo y con fuentes atribuidas, sin apelaciones al pueblo contra las élites ni descalificaciones, y solo hay toques leves de gancho como «The 10 wildest TSA finds», «live grenades» o «Midnight Riders».",
-        "sesgo": "No se aprecia un sesgo político claro: la redacción es descriptiva y atribuye las afirmaciones, como la de Trump sobre Cuba, añadiendo lo que sigue sin aclararse. La selección incluye temas sensibles (deporte trans, actuación policial, objeción a la guerra con Irán) junto a muchas historias humanas y locales, aunque con estos titulares y entradillas no basta para deducir una línea editorial."
+        "resumen": "- **Administración Trump:** firma una ley de seguridad aérea, motivada por la colisión mortal de 2025 cerca del aeropuerto Reagan. Además, pone a prueba si la nacionalidad puede bastar para deportar, en un caso centrado en somalíes.\n- **Economía y gestión pública:** se informa de que las políticas migratorias han supuesto menos empleos y negocios en dificultades. También de la influencia del gerente de un club de golf de Trump en la renovación del Estanque Reflectante, calificada de defectuosa.\n- **Fin de año:** el desfile del Rose Bowl se aplaza por el mal tiempo, y hay piezas sobre el efecto 2000, los propósitos de Año Nuevo y una fiesta de 69 horas en Brooklyn.\n- **Memoria y patrimonio:** el lugar de la masacre de Tulsa pasa a ser monumento nacional y Georgia estrena su primer parque nacional.\n- **Otros:** lecciones de vida de figuras fallecidas este año y un presunto fraude al GI Bill por parte de una supuesta secta.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo y con atribuciones («a lawsuit alleges», «according to prosecutors», «records show»), con solo algunos ganchos llamativos como «accused cult», «bilk government out of millions», «mystery-man preacher» o «Targeting Somalis», sin apelaciones al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque moderadamente crítico con la Administración Trump en las piezas sobre deportaciones, economía y el Estanque Reflectante, con expresiones como «Targeting Somalis» o «flawed», aunque también se recoge sin carga negativa la firma de la ley de aviación. El resto de la portada es en general descriptivo, con atención a la memoria histórica y la diversidad."
       }
     },
     {
@@ -186,9 +186,9 @@
       "web": "https://www.wsj.com",
       "noticias": [
         {
-          "titulo": "High in the Himalayas, Engineers Tackle a Plumbing Puzzle to Avert Deadly Floods",
-          "entradilla": "After a deluge that killed thousands, Nepal has embarked on a risky project to lower four glacial lakes.",
-          "enlace": "https://www.wsj.com/world/asia/high-in-the-himalayas-engineers-tackle-a-plumbing-puzzle-to-avert-deadly-floods-70739308?mod=rss_usnews"
+          "titulo": "A 1998 Program Let Cops Moonlight as Security. A Mass Shooting Is Testing It.",
+          "entradilla": "A lawsuit blames the NYPD for not keeping people safe in a Park Avenue office tower.",
+          "enlace": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8?mod=rss_usnews"
         },
         {
           "titulo": "ICE on Patrol: The Deadly Consequences of Trump’s New Task Forces",
@@ -241,16 +241,16 @@
           "enlace": "https://www.wsj.com/us-news/education/us-college-university-tenure-track-8c029ef2?mod=rss_usnews"
         },
         {
-          "titulo": "Moderna Wins Appeal in Arbutus, Genevant Patent Case",
-          "entradilla": "The ruling spares the vaccine maker from making an additional payment of up to $1.3 billion due to its status as a government contractor.",
-          "enlace": "https://www.wsj.com/business/moderna-wins-appeal-in-arbutus-genevant-patent-case-19b25f0f?mod=rss_usnews"
+          "titulo": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
+          "entradilla": "A federal judge declined requests from the three companies to block portions of the law that would block social-media platforms from showing “addictive features” to users under the age of 16.",
+          "enlace": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd?mod=rss_usnews"
         }
       ],
       "analisis": {
-        "resumen": "- **Agentes federales y uso de armas:** dos reportajes sobre tiroteos de ICE y DHS, con heridos que, según el WSJ, no recibieron ayuda y en algunos casos murieron.\n- **Balance del año:** cronología de las principales noticias, entre ellas la inteligencia artificial, la guerra de Irán y el 250.º aniversario de Estados Unidos.\n- **Tecnología y empresas:** Google acepta restringir la IA para menores en un acuerdo de 1.000 millones de dólares con la FTC, y Moderna gana una apelación sobre patentes que le evita pagar hasta 1.300 millones más.\n- **Educación:** coste de las carreras universitarias, declive de las plazas de profesor titular, sospechas de trampas en un prestigioso examen de matemáticas y una columna personal sobre las solicitudes de ingreso.\n- **Sociedad y mundo:** trayectos más largos al trabajo por el precio de la vivienda, un caso sobre videntes y libertad de expresión en Pensilvania y obras en lagos glaciares de Nepal para evitar inundaciones.",
+        "resumen": "- **Actuación policial y de agencias federales:** tiroteos de agentes de ICE contra ciudadanos estadounidenses, falta de auxilio a heridos por agentes del DHS y una demanda contra la policía de Nueva York (NYPD) por un tiroteo masivo.\n- **Tecnología y menores:** Google acepta restringir la IA para niños en un acuerdo de 1.000 millones de dólares con la FTC; Meta, Google y TikTok no logran bloquear la ley de California sobre redes sociales.\n- **Educación:** coste y admisión universitaria, declive de las plazas de profesor titular y acusaciones de trampas en un prestigioso examen de matemáticas.\n- **Vida cotidiana y justicia:** trayectos al trabajo más largos por el precio de la vivienda y un pleito sobre videntes y la Primera Enmienda en Pensilvania.\n- **Balance del año:** cronología de las principales noticias, desde la inteligencia artificial hasta la guerra con Irán y el 250.º aniversario de Estados Unidos.",
         "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo y explicativo, con algunos recursos emotivos o dramáticos como «Deadly Consequences», «Left Some to Die», «Dead Persons Walking» o «Abandon My Dignity», pero sin apelaciones al pueblo contra las élites ni un marco claro de «nosotros contra ellos».",
-        "sesgo": "Se aprecia un enfoque crítico hacia la actuación de los agentes federales de inmigración y seguridad (dos piezas que destacan daños graves, una vinculando los equipos a Trump). En el resto no se ve una inclinación política clara; la selección presta bastante atención a educación, economía familiar y empresas."
+        "motivo_populismo": "Predomina un tono informativo y con atribuciones, aunque hay toques emotivos o dramáticos como «Deadly Consequences», «Left Some to Die», «We're Dead Persons Walking» o «Abandon My Dignity», sin apelaciones claras al pueblo contra las élites ni descalificaciones.",
+        "sesgo": "Se aprecia un enfoque crítico y de fiscalización hacia las actuaciones de ICE y el DHS, presentadas con énfasis en el daño causado, y atención recurrente a preocupaciones de familias con recursos, como universidades caras, consultores de admisión o exámenes de élite. No se aprecia una alineación partidista clara en el conjunto de la portada."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.latimes.com",
       "noticias": [
         {
-          "titulo": "Catastrophic rain feared as L.A. New Year's storm forecast worsens considerably",
-          "entradilla": "The National Weather Service is now calling the Wednesday-through-Friday storm for Southern California \"extreme and rare,\" with thunderstorms likely from New Year's Eve into New Year's Day.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-30/catastrophic-new-years-rain-california"
+          "titulo": "Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings",
+          "entradilla": "A powerful atmospheric river storm that inundated the Bay Area this week has arrived in Southern California, triggering flash flood warnings and road closures amid rain, wind and accumulating snow.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm"
         },
         {
-          "titulo": "Rose Bowl ticket prices plummet as 'unusually hazardous' weather hits Pasadena",
-          "entradilla": "The get-in price for the Rose Bowl Game — Wake Forest vs. Texas in a CFP quarterfinal — is as low as $62, as the National Weather Service warns of 'unusually hazardous' conditions.",
-          "enlace": "https://www.latimes.com/sports/story/2026-12-30/rose-bowl-ticket-prices-plummet-hazardous-weather"
+          "titulo": "For first time ever, the Rose Parade has been postponed due to weather",
+          "entradilla": "With a 'catastrophic' winter storm set to slam Southern California on New Year's Day, the organizers of the Rose Parade postponed the event.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed"
         },
         {
-          "titulo": "Waymo suspends Los Angeles service ahead of severe weather",
-          "entradilla": "Waymo said it suspended its operations in Los Angeles early Wednesday morning as an atmospheric river storm is set to hit the area.",
-          "enlace": "https://www.latimes.com/business/story/2026-12-30/waymo-suspends-los-angeles-service-ahead-of-severe-weather"
+          "titulo": "A guide to preparing for this week's powerful El Niño storms",
+          "entradilla": "Southern California faces a new round of El Niño-fueled storms this week. The biggest risk for the Los Angeles area will be between New Year's Eve into New Year's Day.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-29/guide-to-preparing-for-this-weeks-powerful-el-nino-storms"
         },
         {
-          "titulo": "L.A. firefighter said he was 'blacked out' during attempted sexual assault of homeless woman, court files show",
-          "entradilla": "Brandon Caro, an LAFD arson investigator accused of dragging a homeless woman out of her tent and demanding oral sex, told authorities he \"blacked out\" at a work holiday party and may have been drugged before the incident, according to police reports and a motion to reduce his bail.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-30/los-angeles-firefighter-attempted-rape-charges-court-documents"
+          "titulo": "Why is California's chocolate icon, See's Candies, shuttering shops?",
+          "entradilla": "South San Francisco-based See's Candies recently closed down three shops in Northern California, raising questions about the chain's well-being.",
+          "enlace": "https://www.latimes.com/business/story/2026-12-31/why-is-californias-chocolate-icon-sees-shuttering-shops"
         },
         {
-          "titulo": "Snap Inc., owner of Snapchat, to pay up to $500 million to resolve states' child safety claims",
-          "entradilla": "Snap Inc., the Santa Monica-based parent of Snapchat, has agreed to pay up to $500 million and introduce new teen safety and parental control features as part of a settlement agreement with nearly 40 states, including California.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-30/snap-inc-owner-of-snapchat-to-pay-up-to-500-million-to-resolve-states-child-safety-claims"
+          "titulo": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
+          "entradilla": "A24, the indie studio behind \"Backrooms,\" has bought L.A.'s historic Los Feliz Theatre. It will stay open until renovations begin in fall 2027.",
+          "enlace": "https://www.latimes.com/entertainment-arts/business/story/2026-12-31/a24-buys-los-feliz-theatre"
         },
         {
-          "titulo": "L.A.'s film permit agency comes under scrutiny as location shoots continue to decline",
-          "entradilla": "L.A. City Councilmember Adrin Nazarian pushes to renegotiate FilmLA's contract — and for a culture shift in the city's approach to the entertainment industry.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-30/l-a-s-film-permit-agency-comes-under-fire-as-location-shoots-decline"
+          "titulo": "Soaring payments, servicing chaos: Borrowers face hardship in Trump's student loan overhaul",
+          "entradilla": "Californians who took out federal student loans to pay for college are getting forced out of the Biden-era SAVE plan into more expensive repayment options under Trump's changes.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden"
         },
         {
-          "titulo": "Trump signs bill to protect California's giant sequoias from wildfire, but bigger forest bill falters",
-          "entradilla": "President Trump signed a law to speed up prescribed burns and replanting in sequoia groves, where 1 in 5 trees have already died in wildfires.",
-          "enlace": "https://www.latimes.com/environment/story/2026-12-30/trump-signs-bill-to-protect-californias-giant-sequoias-from-wildfire"
+          "titulo": "Burbank becomes first U.S. city with council majority backed by democratic socialists",
+          "entradilla": "The DSA bloc supports a progressive agenda. One new council member sat during the Pledge of Allegiance, citing solidarity with those 'refused the rights of liberty and justice for all.'",
+          "enlace": "https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority"
         },
         {
-          "titulo": "Commentary: 2026. Put on your flak jackets and let's recap",
-          "entradilla": "Some people start the new year by joining a gym or vowing to drink less. President Trump started 2026 by abducting Venezuelan President Nicolás Maduro and his wife, Cilia Flores.",
-          "enlace": "https://www.latimes.com/politics/story/2026-12-30/2026-put-on-your-flak-jackets-lets-recap"
+          "titulo": "How Trump is rewriting U.S. foreign policy in Latin America",
+          "entradilla": "The push to exert dominance in the Western Hemisphere has shaken up politics from Greenland to Argentina and raises questions about Trump's plans for 2027.",
+          "enlace": "https://www.latimes.com/world-nation/story/2026-12-31/how-trump-is-rewriting-u-s-foreign-policy-in-latin-america"
         },
         {
-          "titulo": "AI encryption fears grow as Google investigates Gemini code theft",
-          "entradilla": "Google's parent company said in a government filing that an attacker copied code from two AI models on Dec. 24 and 25.",
-          "enlace": "https://www.latimes.com/business/story/2026-12-30/ai-encryption-fears-grow-as-google-investigates-gemini-code-theft"
+          "titulo": "How digging by a blogger triggered a criminal probe of Ventura County school officials",
+          "entradilla": "A months-long public records campaign by a local blogger culminated in a criminal probe when investigators served a search warrant at the Ventura County Office of Education headquarters seeking evidence of misappropriated public funds.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-31/how-blogger-triggered-criminal-probe-of-socal-school-officials"
         },
         {
-          "titulo": "Arellano: These books about Black L.A.'s past explain the community today",
-          "entradilla": "There's one thing I've learned about Black L.A. — never underestimate it. I read four books this year that taught me more about the pioneers who ran so others could walk.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-30/books-about-black-los-angeles-2026"
+          "titulo": "Magnitude 3.2 earthquake strikes in the ocean off El Segundo",
+          "entradilla": "The earthquake occurred five miles from Los Angeles and six miles from Redondo Beach, Manhattan Beach and Hermosa Beach. It occurred at a depth of 6.4 miles.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-30/earthquake-magnitude-3-2-quake-strikes-off-el-segundo"
         },
         {
-          "titulo": "Vinyl sales topped $1 billion. Southern California is making records for the revival",
-          "entradilla": "Despite high costs of equipment, industrial space and energy in California, plant owners say local customers save on shipping and benefit from hands-on service and a robust economy of mastering engineers and printers.",
-          "enlace": "https://www.latimes.com/entertainment-arts/music/story/2026-12-30/vinyl-sales-topped-1-billion-southern-california-is-making-records-for-revival"
+          "titulo": "2 women are killed as 3 family members are hit by alleged DUI driver after Christmas gathering",
+          "entradilla": "The L.A. County district attorney's office announced that Rolando Enemias Lopez Mejia was charged with two felony counts of gross vehicular manslaughter with a special allegations, two additional felony counts of driving under the influence with special allegations and two additional felonies.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-30/driver-charged-with-hit-and-run-felonies-in-two-deaths"
         },
         {
-          "titulo": "Damon Jones sought to replace Chauncey Billups as 'face' of alleged rigged poker games",
-          "entradilla": "Prosecutors say former NBA player Damon Jones sought to replace Chauncey Billups as the celebrity 'face' of rigged poker games after Billups became a Clippers coach.",
-          "enlace": "https://www.latimes.com/sports/story/2026-12-30/damon-jones-chauncey-billups-poker-scheme-clippers-lakers"
+          "titulo": "Hiltzik: As measles cases continue to surge, federal public health officials are sitting on their hands",
+          "entradilla": "A new CDC plan for fighting the measles epidemic lacks details or a sense of urgency",
+          "enlace": "https://www.latimes.com/business/story/2026-12-31/as-measles-cases-keep-surging-federal-public-health-officials-are-sitting-on-their-hands"
         }
       ],
       "analisis": {
-        "resumen": "- **Tormenta en el sur de California:** se prevén lluvias intensas de miércoles a viernes, calificadas por el Servicio Meteorológico de «extremas y raras». Waymo suspende su servicio en Los Ángeles y bajan las entradas del Rose Bowl (desde 62 dólares).\n- **Justicia y sucesos:** un investigador de incendios provocados del cuerpo de bomberos de Los Ángeles está acusado de intento de agresión sexual a una mujer sin hogar. En el caso de las presuntas partidas de póker amañadas, la fiscalía sostiene que Damon Jones quiso sustituir a Chauncey Billups como «cara» famosa.\n- **Tecnología:** Snap acepta pagar hasta 500 millones de dólares para resolver demandas estatales sobre seguridad infantil. Google investiga el robo de código de dos modelos de IA.\n- **Política:** Trump firma una ley para proteger las secuoyas gigantes, aunque se estanca un proyecto forestal más amplio. Un comentario de opinión repasa el año y menciona la captura de Nicolás Maduro.\n- **Economía y cultura local:** escrutinio a la agencia de permisos de rodaje, auge de la fabricación de vinilos y libros sobre la historia de la comunidad negra de Los Ángeles.",
-        "populismo": 12,
-        "motivo_populismo": "Predomina un tono informativo con atribución a fuentes, y lo más llamativo es el lenguaje alarmista sobre la tormenta («Catastrophic rain feared», «worsens considerably») y la ironía combativa del comentario de opinión («Put on your flak jackets», «abducting»), sin apelaciones al pueblo contra las élites.",
-        "sesgo": "La selección tiene un marcado enfoque local en Los Ángeles y California, y las noticias se redactan en general de forma neutral. La excepción es el texto señalado como «Commentary», cuyo uso de «abducting» (secuestrar) para referirse a la captura de Maduro refleja una postura crítica hacia Trump, propia de una pieza de opinión."
+        "resumen": "- **Tormentas en el sur de California:** la llegada de un río atmosférico provoca alertas de inundaciones repentinas y cierres de carreteras, con una guía de preparación ante las tormentas asociadas a El Niño.\n- **Desfile de las Rosas:** según el titular, se pospone por primera vez a causa del clima.\n- **Política nacional y local:** cambios de Trump en los préstamos estudiantiles y en la política exterior hacia Latinoamérica, y mayoría en el concejo de Burbank respaldada por socialistas democráticos.\n- **Sucesos e investigaciones:** dos mujeres muertas por un presunto conductor ebrio, investigación penal a funcionarios escolares de Ventura y un sismo de magnitud 3,2 frente a El Segundo.\n- **Otros:** cierre de tiendas de See's Candies, compra del Los Feliz Theatre por A24 y una columna de opinión sobre la respuesta federal al sarampión.",
+        "populismo": 18,
+        "motivo_populismo": "El tono es mayormente informativo, con algo de lenguaje alarmista o enfático (\"Dangerous storm\", \"catastrophic\", \"Soaring payments, servicing chaos\") y una crítica directa en la columna (\"sitting on their hands\"), pero sin apelaciones al pueblo frente a las élites ni un enfrentamiento 'nosotros contra ellos' marcado.",
+        "sesgo": "Se aprecia un enfoque algo crítico hacia la administración Trump en la redacción sobre los préstamos estudiantiles (\"chaos\", \"hardship\"), la política exterior (\"push to exert dominance\") y, en una columna firmada, la gestión federal del sarampión; el resto es principalmente información local sin un sesgo claro."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://nypost.com",
       "noticias": [
         {
-          "titulo": "Historic Los Angeles restaurant suddenly shut down after disgusting discovery inside",
-          "entradilla": "A historic Los Angeles restaurant was suddenly shut down over a vermin infestation days before Christmas.",
-          "enlace": "https://nypost.com/2026/12/30/us-news/popular-la-restaurant-closed-over-vermin-before-christmas/"
+          "titulo": "Luka Doncic drops New Year’s hype video that’ll send chills down Lakers fans’ spines",
+          "entradilla": "Lakers superstar Luka Doncic is wrapping up 2026 with a special video on New Year’s Eve. “Thank you for making 2026 a special year! Excited for 2027! Happy New Year ✨,” Doncic wrote in the caption. The hype video featured some of Doncic’s best moments as a Laker throughout 2026, including his person",
+          "enlace": "https://nypost.com/2026/12/31/sports/luka-doncic-new-years-hype-video-send-chills-lakers-fans-spines/"
         },
         {
-          "titulo": "Jeffrey Epstein abused at least 9 girls and women at New Mexico ranch, report finds: ‘People chose to look the other way’",
-          "entradilla": "Neither Epstein nor his alleged co-conspirators have ever been prosecuted for sexual abuse at Zorro Ranch.",
-          "enlace": "https://nypost.com/2026/12/30/us-news/jeffrey-epstein-abused-at-least-9-girls-and-women-at-zorro-ranch-in-new-mexico/"
+          "titulo": "Mass evacuations ordered across LA as colossal storm smashes California: ‘Leave immediately’",
+          "entradilla": "As an atmospheric river targets Los Angeles, 227 homes are ordered evacuated and officers are knocking door-to-door ahead of extreme flooding.",
+          "enlace": "https://nypost.com/2026/12/31/us-news/evacuations-ordered-across-la-as-storm-hits-california/"
         },
         {
-          "titulo": "How Limited Will Geno Smith Be If He Does Play With a Low-Grade MCL Sprain? | The Injury Report",
-          "entradilla": "How will a low-grade MCL sprain impact Geno Smith? Dennis S. Bi, MD, NYU Langone’s Sports Orthopedic Surgeon, joins Dexter Henry for a new episode of the Injury Report to provide insight on the type of treatment Jets QB Geno Smith is getting and what limitations he may have if he does play through i",
-          "enlace": "https://nypost.com/video/how-limited-will-geno-smith-be-if-he-does-play-with-a-low-grade-mcl-sprain-the-injury-report/"
+          "titulo": "Mathieu Darche uniquely positioned as Islanders weigh trade for mercurial Nikita Kucherov",
+          "entradilla": "The Islanders could make a push for disgruntled star Nikita Kucherov, who appears to be on the way out of Tampa.",
+          "enlace": "https://nypost.com/2026/12/31/sports/mathieu-darche-uniquely-positioned-as-islanders-weigh-nikita-kucherov-trade/"
         },
         {
-          "titulo": "Iconic California pool party hotel seized at auction with $23M debts",
-          "entradilla": "Inn-valid sale?",
-          "enlace": "https://nypost.com/2026/12/30/real-estate/saguaro-hotel-in-palm-springs-seized-with-23m-in-debt/"
+          "titulo": "UCLA without 2 top stars versus SMU in Sun Bowl disappointment",
+          "entradilla": "EL PASO, Texas – UCLA will be without two of its top players for the Sun Bowl. Star linebacker Sammy Omosigho and running back Wayne Knight wore their jersey tops with pants during warmups, signifying that they would not play against SMU. Omosigho’s decision not to play would seem to signal that he ",
+          "enlace": "https://nypost.com/2026/12/31/sports/ucla-without-2-top-stars-versus-smu-in-sun-bowl/"
         },
         {
-          "titulo": "USC star breaks silence on transfer saga with cryptic Hollywood references",
-          "entradilla": "Apparently, Luke Wafle is a fan of “Swingers” and “Entourage.” After a 48-hour soap opera that threatened to cost USC one of the best young defensive players in college football, Wafle finally broke his silence on Wednesday morning, and the news is “money, baby!” The freshman defensive end posted a ",
-          "enlace": "https://nypost.com/2026/12/30/sports/usc-star-luke-wafle-breaks-silence-transfer-drama-cryptic-las-vegas-instagram-posts/"
+          "titulo": "What to know about the ‘mystery virus’ that has people sick for weeks",
+          "entradilla": "Many are sharing stories of slogging through weeks of miserable symptoms while testing negative for the usual culprits of RSV, COVID-19 and the flu — leaving them without answers for this \"mystery virus.\"",
+          "enlace": "https://nypost.com/health/what-is-adenovirus/"
         },
         {
-          "titulo": "Amazon driver who had sex with teen boy 13 times sent him exact law she was breaking: ‘You can never tell anyone’",
-          "entradilla": "The Idaho Uber driver who allegedly had sex with a teenage boy 13 times and then threatened to report his mom to ICE sent the boy the exact law she was breaking and warned him never to speak of the abuse, according to prosecutors. Alexis Garcia, 27, of Idaho Falls, sneaked into the 16-year-old victi",
-          "enlace": "https://nypost.com/2026/12/30/us-news/amazon-driver-who-had-sex-with-teen-boy-13-times-sent-him-exact-law-she-was-breaking-you-can-never-tell-anyone/"
+          "titulo": "Livvy Dunne’s engagement celebration, Marcello Hernandez gets groovy in Miami, and more from the column",
+          "entradilla": "Read this week's exclusives from the column!",
+          "enlace": "https://pagesix.com/2026/12/31/society/livvy-dunnes-engagement-celebration-more-from-the-column/"
         },
         {
-          "titulo": "Lightning suspend Nikita Kucherov after apparent shootout argument as team works toward trade",
-          "entradilla": "It appears Nikita Kucherov’s time in Tampa Bay is over.",
-          "enlace": "https://nypost.com/2026/12/30/sports/lightning-suspend-nikita-kucherov-seek-trade-after-jon-cooper-argument/"
+          "titulo": "Livvy Dunne’s engagement celebration, Marcello Hernandez gets groovy in Miami, and more from the column",
+          "entradilla": "Read this week's exclusives from the column!",
+          "enlace": "https://pagesix.com/2026/12/31/society/livvy-dunnes-engagement-celebration-more-from-the-column/"
         },
         {
-          "titulo": "NYC launches how-to video on disposing sex toys — but doesn’t keep it up",
-          "entradilla": "This came a bit early.",
-          "enlace": "https://nypost.com/2026/12/30/us-news/nyc-launches-how-to-video-on-disposing-sex-toys-but-doesnt-keep-it-up/"
+          "titulo": "Brad Pitt’s nasty legal battle over Angelina Jolie’s Miraval winery sale takes shocking new turn",
+          "entradilla": "The former Hollywood power couple purchased Château Miraval in 2008 and tied the knot at the sprawling French estate in August 2014.",
+          "enlace": "https://pagesix.com/2026/12/31/celebrity-news/brad-pitts-nasty-legal-battle-over-angelina-jolies-miraval-winery-sale-takes-shocking-new-turn/"
         },
         {
-          "titulo": "NYC queer bar gets death threats for playing new ‘Harry Potter’ series amid wild lefty meltdown over show",
-          "entradilla": "\"The outrage that followed was not something that we were fully equipped to handle,\" Phoenix Bar wrote.",
-          "enlace": "https://nypost.com/2026/12/30/us-news/nyc-lgbtq-bar-hit-with-death-threats-for-playing-hbos-new-harry-potter-series-during-happy-hour/"
+          "titulo": "Brad Pitt’s nasty legal battle over Angelina Jolie’s Miraval winery sale takes shocking new turn",
+          "entradilla": "The former Hollywood power couple purchased Château Miraval in 2008 and tied the knot at the sprawling French estate in August 2014.",
+          "enlace": "https://pagesix.com/2026/12/31/celebrity-news/brad-pitts-nasty-legal-battle-over-angelina-jolies-miraval-winery-sale-takes-shocking-new-turn/"
         },
         {
-          "titulo": "Serial NYC Starbucks thief awaiting arraignment after brief stint in hospital",
-          "entradilla": "The brazen career crook who allegedly terrorized a Starbucks coffeehouse in Queens was awaiting arraignment on a slew of larceny charges after a brief stint in the hospital Wednesday. Jondell “John” Harley, 39, a one-man crime spree with nearly 100 arrests on his rap sheet and who has done two stint",
-          "enlace": "https://nypost.com/2026/12/30/us-news/serial-nyc-starbucks-thief-awaiting-arraignment-after-brief-stint-in-hospital/"
+          "titulo": "Rose Bowl will have CFP matchup submerged amid historic deluge",
+          "entradilla": "Maybe the college football gods really don’t want Wake Forest to play in the Rose Bowl. It only took the Demon Deacons 138 years to qualify, and then their coach bolted for Michigan after having the nerve to think he could do so while completing double duty as part of his soon-to-be former team’s Co",
+          "enlace": "https://nypost.com/2026/12/31/sports/rose-bowl-cfp-matchup-submerged-amid-historic-deluge/"
         },
         {
-          "titulo": "Kylie Jenner braves frigid Aspen temperatures in teeny leather minidress — and gloves",
-          "entradilla": "The makeup mogul enjoyed a double date with boyfriend Timothée Chalamet and BFFs Hailey and Justin Bieber.",
-          "enlace": "https://pagesix.com/2026/12/30/style/kylie-jenner-braves-frigid-aspen-temperatures-in-teeny-leather-minidress-and-gloves/"
+          "titulo": "“Geno OR Cade?! Who will the Jets roll out at QB vs Vikings? | Gang’s All Here",
+          "entradilla": "Week 17 is here, and the Jets are looking to finish the season strong. Brian Costello and Frankie Vittorini break down everything you need to know heading into the matchup, including the biggest question of all: Who will start at quarterback — Cade Klubnik or Geno Smith?",
+          "enlace": "https://nypost.com/video/geno-or-cade-who-will-the-jets-roll-out-at-qb-vs-vikings-gangs-all-here/"
         },
         {
-          "titulo": "Kylie Jenner braves frigid Aspen temperatures in teeny leather minidress — and gloves",
-          "entradilla": "The makeup mogul enjoyed a double date with boyfriend Timothée Chalamet and BFFs Hailey and Justin Bieber.",
-          "enlace": "https://pagesix.com/2026/12/30/style/kylie-jenner-braves-frigid-aspen-temperatures-in-teeny-leather-minidress-and-gloves/"
+          "titulo": "How Andy Cohen and Anderson Cooper’s awkward blind date fail led to decades-long bromance",
+          "entradilla": "The CNN host and the Bravo exec have been friends for more than 30 years.",
+          "enlace": "https://pagesix.com/celebrity-news/andy-cohen-anderson-cooper-relationship-history/"
         }
       ],
       "analisis": {
-        "resumen": "- **Sucesos y delitos:** un informe señala que Jeffrey Epstein abusó de al menos 9 niñas y mujeres en su rancho de Nuevo México. Además, una conductora de Idaho (descrita como de Amazon en el titular y de Uber en el texto) está acusada de abusar de un menor, y un presunto ladrón reincidente de un Starbucks de Nueva York espera comparecer ante el juez.\n- **Deportes:** la lesión de rodilla de Geno Smith, la suspensión de Nikita Kucherov mientras el equipo busca su traspaso y el mensaje de Luke Wafle (USC) tras la polémica sobre su posible traspaso.\n- **Negocios locales en California:** cierre de un restaurante histórico de Los Ángeles por una plaga y subasta de un hotel emblemático con 23 millones de dólares en deudas.\n- **Polémicas en Nueva York:** amenazas de muerte a un bar queer por emitir la nueva serie de «Harry Potter» y un vídeo municipal sobre cómo desechar juguetes sexuales.\n- **Famosos:** Kylie Jenner en Aspen con un minivestido de cuero, noticia que aparece repetida.",
-        "populismo": 38,
-        "motivo_populismo": "Predomina el sensacionalismo («disgusting discovery», «brazen career crook», «one-man crime spree», «wild lefty meltdown», énfasis en detalles sexuales), pero apenas hay apelaciones al pueblo frente a las élites y varios titulares, sobre todo deportivos, son bastante informativos.",
-        "sesgo": "La selección prioriza sucesos, sexo, famosos y deportes, con enfoque de entretenimiento. En lo político, la expresión «wild lefty meltdown» descalifica a la izquierda y apunta a un sesgo contrario a ella, visible sobre todo en ese titular."
+        "resumen": "- **Temporal en California:** evacuaciones masivas en Los Ángeles (227 viviendas) ante una tormenta asociada a un río atmosférico, con riesgo de inundaciones extremas. También se anuncian lluvias históricas que afectarían al Rose Bowl.\n- **Deportes:** vídeo de Año Nuevo de Luka Doncic, posible interés de los Islanders en Nikita Kucherov, bajas de UCLA en el Sun Bowl y la duda sobre el quarterback de los Jets.\n- **Famosos:** disputa legal de Brad Pitt por la venta de la participación de Angelina Jolie en Miraval, la amistad entre Andy Cohen y Anderson Cooper, y una columna sobre Livvy Dunne y Marcello Hernandez.\n- **Salud:** un «virus misterioso» que provoca síntomas durante semanas en personas con pruebas negativas de VRS, COVID-19 y gripe.\n- Las noticias de la columna de famosos y de Brad Pitt aparecen repetidas en la lista.",
+        "populismo": 22,
+        "motivo_populismo": "Hay sensacionalismo y lenguaje emocional («colossal storm smashes California», «send chills down… spines», «nasty legal battle», «shocking new turn», «mystery virus»), pero no se aprecia enfrentamiento de «nosotros contra ellos», apelaciones al pueblo frente a las élites ni ataques políticos.",
+        "sesgo": "No se aprecia un sesgo político en estos titulares. El enfoque es comercial y de entretenimiento, con predominio de deportes y famosos y una redacción llamativa que busca captar la atención."
       }
     }
   ]
