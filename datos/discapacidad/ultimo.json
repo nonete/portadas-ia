@@ -1,34 +1,34 @@
 {
-  "fecha": "2026-12-31",
+  "fecha": "2027-01-01",
   "turno": 14,
-  "generado": "31/12/2026 20:07",
+  "generado": "01/01/2027 18:50",
   "modelo": "Claude Sonnet",
   "resumen": {
-    "resumen": "Lo más reciente gira en torno a la accesibilidad y los derechos. Castilla-La Mancha prevé aprobar en 2027 su Ley de Accesibilidad Universal, y se anuncian nuevas obligaciones de las compañías de teléfono e internet con sus clientes con discapacidad. También se habla de pensiones y ayudas, empleo inclusivo, balance del año y becas de Fundación ONCE.\n\nEn las últimas semanas destacan el acceso a las zonas de bajas emisiones con la tarjeta europea de estacionamiento, las esperas para reconocer el grado de discapacidad, sobre todo en Canarias, y distintas iniciativas de cultura y ocio accesibles. A lo largo del mes, las entidades del sector han pedido al nuevo Gobierno políticas con recursos, plazos y garantías, y se han abordado la reforma legal, el empleo, la dependencia y el Congreso de Derecho de la Discapacidad celebrado en Madrid.",
+    "resumen": "Lo más reciente combina cambios normativos y asuntos prácticos con el cambio de año: el acompañamiento en consultas médicas, las pensiones de incapacidad permanente, las nuevas obligaciones de atención accesible para las telefónicas y la futura Tarjeta Europea de Discapacidad. También se habla del caso denunciado por la ONCE sobre una persona ciega y un crucero, de orientación laboral, de becas y de los premios del sorteo Extra de Navidad.\n\nEn las últimas semanas y a lo largo del mes destacan la accesibilidad, con la ley que Castilla-La Mancha prevé aprobar en 2027 y las medidas para la Línea 3 del Metro de Sevilla, y las esperas en dependencia y en el reconocimiento de la discapacidad. También están presentes el empleo, incluido el acceso al empleo público, y la violencia que sufren las mujeres con discapacidad.",
     "temas": [
       {
         "titulo": "Accesibilidad en servicios y entornos",
-        "explicacion": "Se informa sobre leyes y planes de accesibilidad, transporte, zonas de bajas emisiones y atención al cliente. También sobre accesibilidad cognitiva y lectura fácil."
-      },
-      {
-        "titulo": "Dependencia, pensiones y ayudas económicas",
-        "explicacion": "Se explican pensiones, deducciones y ayudas, entre ellas las destinadas a personas con ELA. También se habla de cuidados, atención a la dependencia y apoyo económico a entidades."
+        "explicacion": "Se informa sobre la futura ley de Castilla-La Mancha, el transporte, las obras en la vía pública, la atención al cliente y la cultura. El objetivo común es eliminar barreras en la vida diaria."
       },
       {
         "titulo": "Empleo e inclusión laboral",
-        "explicacion": "Aparecen proyectos de formación y empleo con apoyo, iniciativas inclusivas de empresas y familias, y peticiones para mejorar la empleabilidad y adaptar los puestos de trabajo."
+        "explicacion": "Se cuentan iniciativas de orientación, empleo con apoyo y empresas inclusivas. También se recogen las demandas de opositores con discapacidad y un programa para facilitar el acceso al empleo público."
       },
       {
-        "titulo": "Cultura, ocio y deporte inclusivos",
-        "explicacion": "Destacan el balance del deporte paralímpico, las audiodescripciones de las luces navideñas, los libros en lectura fácil y las propuestas artísticas y de ocio adaptado."
+        "titulo": "Dependencia y listas de espera",
+        "explicacion": "Varias comunidades aparecen por las esperas para la atención a la dependencia o la valoración de la discapacidad. En Canarias se informa de avances en las islas no capitalinas, aunque la espera media sigue siendo de 430 días."
       },
       {
-        "titulo": "Derechos, leyes y agenda política",
-        "explicacion": "El sector pide preservar el consenso y garantizar el cumplimiento de derechos en la próxima legislatura. El Gobierno, por su parte, reivindica las reformas de las leyes de discapacidad y dependencia."
+        "titulo": "Pensiones, prestaciones y ayudas",
+        "explicacion": "La atención se centra en la revalorización de las pensiones de incapacidad permanente, sus excepciones y los requisitos de algunas prestaciones. También se habla de la jubilación anticipada y de ayudas autonómicas."
       },
       {
-        "titulo": "Becas de Fundación ONCE",
-        "explicacion": "Se anuncia la concesión de becas a estudiantes con discapacidad en varias comunidades autónomas."
+        "titulo": "Deporte adaptado e inclusivo",
+        "explicacion": "Se recogen trayectorias de deportistas, la búsqueda de apoyos para competir, torneos y actividades de iniciación. También se informa del nuevo Código Antidopaje del Comité Paralímpico Internacional."
+      },
+      {
+        "titulo": "Becas y formación universitaria",
+        "explicacion": "La Fundación ONCE concede becas a estudiantes con discapacidad en distintos territorios."
       }
     ]
   },
@@ -46,10 +46,11 @@
     "Aragón Digital",
     "Artículo 14",
     "AS",
-    "Atlántico Hoy",
     "Autismo España",
+    "Benavente Digital",
     "Business Insider España",
     "Cadena SER",
+    "Cadiznoticias",
     "Canal Extremadura",
     "Canal Sur",
     "Canal UGR",
@@ -61,22 +62,20 @@
     "cmmedia.es",
     "Cocemfe",
     "Colexio Oficial de Arquitectos de Galicia",
-    "Comité Español de Representantes de Personas con Discapacidad",
     "Comité Paralímpico Español",
-    "Comunicae",
     "ConSalud",
     "COPE",
-    "Crónica Balear",
     "Crónica Global",
+    "CTXT",
     "Deia",
     "Demócrata",
     "Diari ARA",
     "Diari de Tarragona",
     "Diario Córdoba",
-    "Diario de Almería",
     "Diario de Ávila",
     "Diario de Avisos",
     "Diario de Burgos",
+    "Diario de Cádiz",
     "Diario de Ibiza",
     "Diario de Jerez",
     "Diario de León",
@@ -87,8 +86,8 @@
     "Diario de Valladolid",
     "Diario Palentino",
     "Diario Siglo XXI",
+    "Diario Sur",
     "diario-cermi",
-    "diariodelaltoaragon.es",
     "diba.cat",
     "Discapnet",
     "El Catalán",
@@ -108,6 +107,7 @@
     "El Independiente",
     "El Independiente de Granada",
     "El MIRA",
+    "El Mundo",
     "El Norte de Castilla",
     "El País",
     "El Periódico",
@@ -162,22 +162,18 @@
     "La Voz de Galicia",
     "La Voz de Madrid",
     "La Voz Digital",
-    "LaCerca.com",
     "Las Provincias",
-    "laSexta",
     "Leonoticias",
     "Levante-EMV",
-    "Libertad Digital",
+    "LNE",
     "Madrid Informa",
     "Madridiario",
     "Malaga Actualidad",
     "Manzanares | Fortaleza empresarial",
     "Marca",
     "Metges de Catalunya",
-    "MiCiudadReal.es",
     "Motor EL PAÍS",
     "Motor.es",
-    "Murcia.com",
     "Newtral",
     "Noticias Bierzo",
     "Noticias de Gipuzkoa",
@@ -186,26 +182,20 @@
     "noticiasbierzo",
     "Novaciencia",
     "Objetivo Castilla-La Mancha Noticias",
-    "OKdiario",
     "ONCE",
-    "Onda Capital",
     "Onda Cero",
-    "Onda Regional de Murcia | ORM",
     "Parlamento de Navarra |",
     "Periódico de Ibiza y Formentera",
-    "Periódico La Aldaba",
     "Plena inclusión",
     "Prensa Social",
     "PressDigital",
     "Público",
     "Puente Genil OK",
-    "Qué!",
     "Radio Faro del Noroeste",
     "Radio Sirena Cope Benidorm",
     "Radiotelevisión del Principado de Asturias",
     "Real Betis Balompié",
     "Redacción Médica",
-    "Redes & Telecom",
     "Revista Grada",
     "RTVE",
     "Salamanca24horas",
@@ -213,14 +203,13 @@
     "Segre.com",
     "Servimedia",
     "Somos Pacientes",
+    "Telecinco",
     "TeleElx",
     "Telemadrid",
-    "The Officer",
     "Todo Cultura Vega Baja",
     "todoalicante.es",
     "Tododisca",
     "Torremolinos Cultura",
-    "Ultima Hora",
     "UNICAN",
     "Valencia Plaza",
     "VOX España",
@@ -229,9 +218,170 @@
   ],
   "noticias": [
     {
+      "titulo": "El servicio de orientación laboral de Amicos facilitó más de 500 inserciones en el 2026",
+      "medio": "La Voz de Galicia",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOclUtN01jTEk1dWRKSWhVNjhsMzZEVjlPd09wNXJoTUowcEU5SmtVSjZNbU5tdWJRT1pQMlN5MUFNSl9EVjNZRHNyYWNMQWhEUVN6NUlqQ3QwRlZWdTBsby1CTWlIUElyYlpncTBPaDdrZ0hSY1MxelVrVXVNT3pjaG1aYk51VlVqanh3OGM3ZkpXTjRrSjB1V3hWMlVDSzhwNW1teDNLQTNtYklBaG1FUVpvOUJ2R3RmZjl4QVJ2TE5RT0lsOFM0TzBMQ3N6TklmY0l5MXhXYXVmUmdWTzh3YllYc0kwUdIBggJBVV95cUxNODRSLVNhVmdDWGVaTmJyX0s2ZEdzWlYtazZnNTZqT0dNYnVoMkhvb1ZLcmVnNnRqemN4Skk4RlFlcDBmUHo0VEEyZjNlRjdZZnotRFctMG9TNHRLZUMwRnA1bHprMmxxZEFqa0tqN3dfbGpYSlBxVlE4dS1qNUYzcFV2MVF6QXFZYXl4N2JxMndsSk5tU1c2bWZWMzgxVU43elFyWHlIR1lWZF9mTmhKQ0RvdnJGbTFhbWZLWUxrbHBlR3UtNDliRFluTHpkRFdvd05aX1E4VGFYOHFlcnoyc25fLTA2R2hyemQwdTl4M3ZWcVhqRVlsel81WVZKeDhTaGc?oc=5",
+      "fecha": "2027-01-01T17:14+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "¿Pueden dejar en tierra a una persona ciega por viajar sola en un crucero? Lo que dice la norma europea tras el caso denunciado por la ONCE",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFhYcEt2bzhCNW9GSVlDQXdVZm5MaG1xRU1WaHJJREEzbVRQZnNzSTVEbmpoOWVIakxYREJqdVFRRi1VbkhnelNFamJ1bzhMaW5SX0JWVHBlSk5KSDNRc19CaHB1bTgyZlBGZjU5czhMczRYZGM2d2NsYm9TWXUwZ2oyRTVsSTZZ?oc=5",
+      "fecha": "2027-01-01T16:15+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "La ONCE comienza 2027 repartiendo en Benidorm un segundo premio del Extra de Navidad",
+      "medio": "Información",
+      "enlace": "https://www.informacion.es/benidorm/2027/01/01/once-premio-benidorm-extra-navidad-2027-60000-euros-137976502.html",
+      "fecha": "2027-01-01T16:00+00:00",
+      "entradilla": "El año no ha podido empezar mejor para un afortunado de Benidorm. Apenas unas horas después de las campanadas, el Extra de Navidad de la ONCE ha dejado un premio de 60.000 euros en la localidad, gracias a un cupón vendido por Eva Miguélez, "
+    },
+    {
+      "titulo": "La DGT prohibirá circular a miles de patinetes desde el 22 de enero: ¿Qué ocurre con las sillas de ruedas eléctricas?",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGFadndwQVFoTVVaX2Q2ekdUb1FRZm9ESnc2V1d5Vy1kSGZmWFRmLXliczJCZ1I3X05zNWdLU0hBTmUzbUpkaGJHUVhlaENIYWhnc1JKalFFLV9Ub0FIZU5ldUQzVDNmWURCY3FuM19NU1U4ckNyRVQ0WndHNEdTVlJJbnJiOGdRU0dDem9qSS1Hc1pwTFphUDUyemMxdkQ5T2NQLVdHSlV2OGxFemc?oc=5",
+      "fecha": "2027-01-01T15:30+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "El 3,5% no llega a todos: las pensiones de incapacidad permanente que se reconozcan en 2027 no tendrán la subida de enero",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVUtzLUhFMXFfR05EU1cwNFVuUVNVQ2dXcUdoTzJpMm9TeF95NlBodjB6a3A2SXotYXZPRnVCQ0IwRGFEbnZoOF8wX0FxTk94dmw5Tm16ZmJwaDdlR0RvVkxUdGxDaHRFWkwyN1hIM25ydjJTR0xJNDVhTG1kQlZTNjFnaFl4TlQzM2Z0T2Vhb3c1ck8z?oc=5",
+      "fecha": "2027-01-01T14:45+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Bizkaia analizará la apertura en vacaciones de centros de día de personas con discapacidad",
+      "medio": "Deia",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeFEzdHFXYzRtZzBFQVNPRVkxOGI1ekhKc0JyTGlJVlp0Nm8tcG0wcEI1dlo5bFdUeUJVZjVZam9qQWtKcUxTMmNOb0tmQ2VHRnRTb3poX2lzR1Bib1pQTUtTV20wUU11VzU3OEJaTGZyQ0FCdlRvTVlzY1MxbURTQThvWV94cVRRMlhQM2F1WXVBVU5kLXhkMnNPMExMUVk2aUY3MTFBT3AwVjlSZjczNGRwRTlvLVZMRHc0ckdWRktxaC05QXZXZWd0Q03SAdIBQVVfeXFMT3ROS2VhWUhTTXptUl9kVy1GamF0RDBHU2VBY0Y3TXdXWFByZmEyUWtndG5qWHY5Q1pXbUY3SzBmamxHWlhWTGx0dGkwSWlrVVZNR05RNFRlNE52blpndVlwRnRCWF9UMkJtSFRtdFdGdXNXazZJSU4wZElwdlBYSTNWNHFFYlBqM1NtSU5Gb0xWS3o3TDBpVUYtN2o2OU5IMTJsQ215T1ZmWWtZbHluMUtzSEZrQ3FlcUdOTVpwY1VvWWstcm9kQjJjdksyYkdIZGFR?oc=5",
+      "fecha": "2027-01-01T14:15+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "El Extra de Navidad de la ONCE reparte más de 1.800.000 euros en la Comunidad de Madrid",
+      "medio": "El Mundo",
+      "enlace": "https://www.elmundo.es/madrid/2027/01/01/6b37a9eae85ecef4388b4584.html",
+      "fecha": "2027-01-01T13:28+00:00",
+      "entradilla": "Gracias a treinta cupones agraciados con el segundo premio (60.000 euros) y otro cupón más premiado con 30.000 euros Leer"
+    },
+    {
+      "titulo": "El Extra de Navidad de la ONCE reparte 660.000 euros en Churriana",
+      "medio": "Diario Sur",
+      "enlace": "https://www.diariosur.es/loteria/extra-navidad-once-reparte-660000-euros-churriana-20270101141514-nt.html",
+      "fecha": "2027-01-01T13:15+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "El 98577, primer premio del Extra de Navidad de la ONCE",
+      "medio": "ABC",
+      "enlace": "https://www.abc.es/loterias/once/sorteo-cupon-extra-navidad-once-hoy-directo-20270101093000-di.html",
+      "fecha": "2027-01-01T13:10+00:00",
+      "entradilla": "Comprueba en directo el sorteo de hoy de la ONCE del Cupón Extra de Navidad 2027 , que reparte 90 premios de 600.000 a las cinco cifras del premio mayor.Premios del Sorteo del Cupón Extra de Navidad de la ONCEPrimer premio principal (600.00"
+    },
+    {
+      "titulo": "Estudiantes españoles desarrollan una prótesis de brazo barata para personas con amputaciones y malformaciones",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOREZONG42Q0htYVZSSzJrYlQ2RjFoSkpzelBwT1dybDBmQXZZcGFpenUwQ21fMTdpWjd5R05TXzRBdnJYUWZ6ZWxiOVVWWGtNYWd4MU1GZGdSa0o0TE9IN2xod1Z6MnVJN3UwUDcyWGx6RnFqQ1FueHR6Z1Z5SnRnenNHcXZyVDdJVGVrWlpYNUp1eWZkeXhQMGhpZzVkeHc3Z1VUZlRXa01wVzVRMnVob0hBMGNZeGwzZ1ptbUstTHFlMmg1b1E?oc=5",
+      "fecha": "2027-01-01T13:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "El hito de Javi Sánchez: Conquista la cima del Pico de la Concha en silla de ruedas para dar visibilidad a la Piel de Mariposa",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOGREZXhrZ2ZfbVhTSmFWc090WWxaSW9WVUxUdEdudTdZaDhsVEVsWUVKVHVoNFY5S2taWkZGclpPcm1EanplLWJ5dndrN3l2ajVtYnBYZjQxaDJOY3NNbi1ZVTFjT1NndzBBdEs0ZE1Qa0JENlpQVndPQl9rMVZTdTRyMHJucnJTWnMxUmE4bWZpd09iUHR1X2RMbDlGRkE0dE15WlV5VTBCREF2b2ZyWVNPSFlyNGFrcnBtYTRGcWFScnVEV2xWcVpTbG8?oc=5",
+      "fecha": "2027-01-01T11:30+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "La Fundación ONCE beca a siete estudiantes gerundenses con discapacidad",
+      "medio": "El Periódico",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHZNa1l4UHR5bVpwaFhXYm1Ia3drQXhCUGU1RU1TYkhrSGFRWnpyVW00dWRaWmRXTGlnUkxUQkFPdllqM3BSQldhSDV4ZHc1UndKUGE1N2dCaEswbWlCREEzSmoxMEpFdkhjOXM3by1OQWFLeUVuNlZ2WGZkOTN4VndpTFp4MVlXNlZPVkhlUjdqTUJxWWdGVUVPYkFaYVJVMzJMMWZ1MkFuejRmeGd3LWJkaFNhQUlranYwWNIBvAFBVV95cUxPamxyVnZQX2ZjRUpOUXVmMFM2b3ktOFNya0kzWmRxSklzYmRjWS0wSXRYUDZOcXcwVnVEdHU3RTlCT0tKNjgwdFc5a0Rzd2dwOUFueFotdFU0MDVOTVc2eU4zUk1aT1hUT0x5QTdHQktaMzJMN0VXQUlSTkJ3emFYMHE2X1ppSmNCaWE0SDhJLVhQbDNQTWZFNFM0ZlQ5WUJhQkxuOU5JbUdYSXdlaENpS01BOTRWUlU5YkNvYg?oc=5",
+      "fecha": "2027-01-01T11:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Dependencia: la reforma tendrá subidas de importes para los grados de discapacidad",
+      "medio": "Prensa Social",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRUE5Y2JTSTNTb3VhNlF6Y0tsdTJTTjNoVXB6UWQxdGVUVll5RGR2aDBjRWhqbEJBOE5tb250R09XQjRxRzFKYTRNaTU5TEdWWE5qeDM0cVRHUEgyVzRKaTZwNXFlNENnT3BEbUtiRk9HazRNOFoyRUN2eDZXdk44bVA1bTlOMFRRdFNLODEtcXphUG5SdTRBdU5wN2F5aU9sWGF6enYxam8yUQ?oc=5",
+      "fecha": "2027-01-01T10:33+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Muere un anciano con movilidad reducida en un incendio en Peal de Becerro",
+      "medio": "Diario de Sevilla",
+      "enlace": "https://www.jaenhoy.es/jaen/muere-anciano-movilidad-reducida-incendio-peal-becerro_0_2008855500.html",
+      "fecha": "2027-01-01T10:21+00:00",
+      "entradilla": "La sala activó entonces a los Bomberos del Consorcio Sierra de Cazorla, a la Guardia Civil, a la Policía Local y al Centro de Emergencias Sanitarias\nJaén dice adiós a 2026 con hitos que marcan el porvenir de 2027: el tranvía, Cetedex o el a"
+    },
+    {
+      "titulo": "Adiós a la contraseña para fichar: el cambio que podrán exigir los trabajadores con discapacidad intelectual desde el 2 de enero",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUWp0NzhVU2lRZ2VOSTBSODFoR0ZQWjJnM1ZqRWthZTNEM3RCbjJ5ZVFHd1dxalcwMGdweVpRczZ1MnJPaEd0V1ZtZlN2Ymt1Y25hd2lfNG9yOGNCMXF2VDNCQ3ItT2ZUSVNQVnJobDFuTFVienNJT1FLN3Q3QnM4V0VRcXI2YXctY2l1bmtMREJpNFR6aGZqR2Z6Vm8yaHI3TXRBQWJRdTVzRVhrelE?oc=5",
+      "fecha": "2027-01-01T10:15+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Personas con discapacidad intelectual ayudan a recuperar 185 variedades de semillas tradicionales del Pallars Jussà",
+      "medio": "Servimedia",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZURxN2N2aFpBVzRfU3I1cXhqZjlPdnJ2Q1NwcGtpeWljVEtjZktzLVlKTGt2YkV5WjE5VWRsd2x0dTdHYWt5M2tSRUt6ZnJlclp0NkI3Wk5BdFRVRnhtRmNmTk5fN0I4cUtmYUNIZ1FjYUZRRjk5aTdLYVFQQU1QTjRMZHJrVFZ2Q0pYaEVvT1pFSl9FdHJJWXB6bXhWZURybXdUdmgzbmFfa1lSbTAxX2diZlhDbVlDTkFoXzd6QklZQlYxUHVvcHdQWE5XTkVzNEEwYzg5VjNwSG40OVY1TTl3?oc=5",
+      "fecha": "2027-01-01T09:55+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Cuándo se podrá solicitar la nueva Tarjeta Europea de Discapacidad en España: Estos son los plazos",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa05nSHFmYU5vSUNGRlV0WWM5dTlKWXZrOXNzTVNKTGFEVzlzMFVhYjlkU1JDb1JSV3FPeEF0WmRJT09RTUIyaW9YOWJaMWstVVpnQjl1RXFOWklzaE93RFU3Q0lldkozQWstYXdnaF9yTG1tV0FjcDRkQ19vMW12VXRYRUNOeDV1a21pRkNRejhKX0NzMEE5T0pCbUg1WDRsM3FUZHFXZUVTZw?oc=5",
+      "fecha": "2027-01-01T09:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Cómo hacer que tu casa sea más cómoda y accesible para un gato de edad avanzada",
+      "medio": "20minutos",
+      "enlace": "https://www.20minutos.es/animaleros/gatos/como-hacer-que-tu-casa-sea-mas-comoda-accesible-para-un-gato-edad-avanzada_7056281_0.html",
+      "fecha": "2027-01-01T08:17+00:00",
+      "entradilla": "Hacer pequeños cambios en el hogar permite mantener accesibles los espacios que forman parte de la rutina de nuestros felinos."
+    },
+    {
+      "titulo": "Cuando el sensor de glucosa da por hecho que puedes ver, oír y usar las dos manos",
+      "medio": "20minutos",
+      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFA1YWVCUkJwTkk2OUhjTk5EYW9EYXhLWS16b1ZWRFpES2h3Y2JkLXlycFY4MDA3M09OUTlickNoYUxoSlNvQjNCMDg5R0pnNzNTUWZfejc5emtnUmg0N2dFQWhCdTdQZWFXSU85SDJnaXFmNjZmZEtUOHVkb2lJZFg0RDVaZHg2MjloRUVUQjAzVzk5TzBIaldnUVpMUVMzWE5vSVhTSXA1UW9wd0ZCSTEzRnpXWVRHcVFZbQ?oc=5",
+      "fecha": "2027-01-01T08:17+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Rubén, el joven obligado a matricularse en un colegio especial cuando era niño que inspira a cientos de familias",
+      "medio": "El País",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVExsYkNJV3lKckhKbDYwVkVleHVNZ2toaVA3ZUhZVXRhSDBkQmpncUQyUTU5cTcwNVFCekZVSWZHU0ZKSHc2ckFFN0JyY1JpQndGVzBqM0d6Q1dwbUp1LUNIckNESmM4b2cxbERzOFpoNFFVNlpVajdmRWoyV2N4TWtsRWxSUEJDWHQxeG9fdHBUa0pWQzI2MnluUmpmc01jR2x2Y2FBUmhCSTVJUEhJWWVIRGZLenFmanM3dk9OVHE2NTRLS2ItOXJzR0N1WFk0Yko3cHpTTmFYVmtLT3NocEJ6Z09aM0QybGpGcNIBgAJBVV95cUxOUE94aktKTVBISXg1R1N0Zjc4bVQ1SDU2d3R2MjNXZmtJMnZvRGMzMko0OTVvb2FJYUF4VzJtazhiYzZIUUVPOFUyeEV0Q25oWGZveWlMOF85OGRSRkQ4bTI2YWhiaTIzMkV2NGY2ZHNsVWlPcTlnMFFrYURsd25EY3BFUElnaEY5YmtJTzkwWmdpbDdHeXJNa0dnLUstWnM2NkpSeDZQQ21HMUlONXh5RW5WeEJKRDZCaTFCaTd1YlNSSEdFVFRLYXZ1NGdnSUFyR2MyeFkyT1VwRWZBeTgybG5HM3hXenluZW9mSE1halFWVE1hdmFxMXhIRk5teFd6?oc=5",
+      "fecha": "2027-01-01T04:30+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Las personas con dificultades cognitivas podrán entrar acompañadas a cualquier consulta médica desde el 2 de enero: «Siempre se permitirá»",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU3FXX1duUjItVkdXUW8xRmhKNVpwMV9YR2VjQUJ4SmFTbm5ZYTVKY3A5QXl2eE1zbFA4dlBHSGZrRDRHVGdDeXpvSUcwU1VsczdjMlo3ZV9Fd3pKOUItdG1LMXJwUTFHWG5TeTBtUVdTbXJvM04xZ2RfU2tNS3oyemY1NjIteGIwamlfV1VxTzFkNU1MLWE2eklQME1PbFptWk41dFpiUWJUNTFZ?oc=5",
+      "fecha": "2027-01-01T03:33+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Andamios y obras en la acera: Lo que la ley obliga a garantizar a una persona en silla de ruedas",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQi02U280ak4zVmx0RWpiYUhKTTRwdHJwMkFUbHNEZ2ZNWVlreXNKZnEwblVZS05kV000TVhvZUVQM0NOTlE2MG9zODFoRmNzdG8tMW1nV2J2THcwUVhtV2FGVjBKRERlNEpqaWlGN3BaYk9GbkJHNXhlWmJHS05iUEhud1F1Zmt3bjUyQjJHbVpyYUJoNEREdG1nZXFVTGZMSW0wZA?oc=5",
+      "fecha": "2026-12-31T19:45+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "2027 será clave para la Ley de Accesibilidad Universal de CLM",
+      "medio": "La Tribuna de Ciudad Real",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNDRYbW9wMmFiNjhsVy1OQUJxZW1DWVZiZ0dxRTlGRXVwZWRGTE53LUJ2cEJEc21JM2tUM0V4cDlTQm96T25URWR3R0EzdzNHVWZWdXNqdDlUUHduNDJNVnhNc2duVmN6VkU3bF9TQm1BdGJ5b2Zpak5XX192NEJFcU5wUWVCWVB0VGdYSnZCajd4eHNWZ0szZ19QS1k0dk9qX2ZTaVg3eW8wTjFLV1JKVF9oYU9zNlRjdzZJdzMwUU9LdjJLOTJBcDk1NUYzd25MS01vT2NLeWRwa3dDRnlkTHRpbjE?oc=5",
+      "fecha": "2026-12-31T18:23+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "AYHO, plataforma para impulsar el empleo con apoyo",
       "medio": "RTVE",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkI2X2h3cDkwY0J3ekx0LVdJanJCemJmZ3NWY2NJOVQ3aDUxUXJHTFdlOU1TQ2M3a0JHZkZSMzBhYk1jNTE2R19JVVlmUHpibUdINlRBRC1zX2o2ZWRlTmJUemQ3VzhzYkZPQ3QtbFFaeXlKczJtMjNNcm0taWZhbmxYa0NRYjFaNlZrbFVVTkVaRUhNMlVLV1AtM2VqLUQ4LUFEU01UZ19tSHlT?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0bEt6T3lLWnZsYXVVWFhCNkN0RUp6N1dVUWFZNExfVjVVTUtEQjZTUjl1TmVyRU5Tc054OXZlQktOTW0yaUE?oc=5",
       "fecha": "2026-12-31T18:20+00:00",
       "entradilla": ""
     },
@@ -257,6 +407,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "Ley de Accesibilidad Universal: CLM prevé aprobarla en 2027",
+      "medio": "CLM24",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUp5VS10WVo5TGs0Y2I2LVN6dVVOekp3eGQ1MUU5M2tydUpDcGVhNUxRQkt1dFRCa0hZdjItVzBJRGlST3B6S21kRjJCbjNBSFJyV0g5SDNaNTdVZ3liVS0wTHVZbTEwOUQtVnIzQ00xZG1pNVdiSGxza2JrTU1uZWJJR2VHanVNRUNLSU1iVUNpUmpVanc1SVlFV2R1Q25vZTcwSFcwX285WXl2THF0eER4a1BwVnQ1akdGRjJ5d9IBxAFBVV95cUxNNWZ3VkRPYnB6Z2RzYmtkZ1EtWl9QSnMyWFpPbnpvVnc0R0xBU1RuNEROWnJlWGM5cXZ1YTd5RzBVZXZaOU9xZ0NZaE94RDFVM09FdjBZc1ljck1OcWd4X3RIMkg1UmRneUpxd2dPeHB1UXJmenA2b1NvSm52MUc0NG9nejNqSWliZFhvWi03QkhWLTczenJRWUVpbENwT1JCblZTYTNUa05Na1RhT2I0V1liNFg5TlEwcTF6czdtNEstLXZC?oc=5",
+      "fecha": "2026-12-31T17:19+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "Ley de Accesibilidad de C-LM: aprobación en 2027",
       "medio": "Albaceteabierto",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU0lDcHJITl9FNUFIUThSY0w0NUJRd21HUXladXNnMTV3NHRhamNqNkd0cllFb2ZFUjMtM3hCSFJXdlFZV2tHWnZkSHU5YWF6bGpfOFFZN3loWmFWXzRpUjlHdXJ2Ul9QbEFwUkJMeXota1B0M1ZsSS1hN2hpbS1JLVlsNTloZDdXaGd5cE1jVzBpdXhBTnBPb3YwZ1dfd1BKN0JoVUZERUlQMERqQUptNThTdno3T0JudXhRcU1xTFY0MWVhZzZDcTdQOXQ4MVJlU3RpQll3SU5qYWM?oc=5",
@@ -266,7 +423,7 @@
     {
       "titulo": "Una escuela católica para niños sordos en Belén se enfrenta a su cierre definitivo",
       "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdUZHaVNXTFdSVmNyOU1XRVNEcnNoUmFwYVQ3aE1STnFHelZCc3RfQndodmVZTUUxZWZUUzNseFlfdXE2eEozWUVDMUEzRGNzbVRjRk00RGVtejZJeUVlRlp3VmgyLXJDSTNub2VlemNZX042Ul9la1g4WlNRazdQZmtpdFg2b2hSbVhHZEJFM2wwbXg5bUVsMVJfNXZJN1k2YUtGLUR1alJKM3MtQ09WMkNmZkFSaDVhMDJCcmJxd1FCNElTaGc?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVjVkMFlRRkJRemp3ZkQ3QjhmaFdOOEV0NzBkaTVxN282OFpKWWlYRkJISjJVSmdsS1NtaHBISlBOWHJFRHp0cmFWaWxicHA1dEJDcVE0T1QwVWhqNjZUNk8yQmdtQjFUeWV4RWVBWm43UVR3MlJVYUxQWGxUMEtIdFV2bEdIUG1nRGwza2xCR0VsSmZIN3hNNFNYaktTWmdFSWtWOWlUSUpNN2dGM3A1cGduZy1aWjlv?oc=5",
       "fecha": "2026-12-31T16:03+00:00",
       "entradilla": ""
     },
@@ -275,13 +432,6 @@
       "medio": "Revista Grada",
       "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRTNtQkNiSm15VHd3TDNqWXVWZ0d1WUpJRlJjRGhNQUsxdm93NFJrNnRmbGpkWmM2VFhiY0FYcjh4WXUzZ3BCMk5TNTdhUWtOS2w1UXVRc0JiMGR4QlpOX1ZOZjJLZVJydzZtdGlHMlRvR1AzNGh0Nk5hSmhiZjY1RFkyanFxWDFwTUowc2FXVFhBQUtNLW5ORm9QWW9QNEVreG9ET0dGcm1TdDlfU2daM2s0RFR6RmNHbzg3cDlWaWRGQXBSbEl3OA?oc=5",
       "fecha": "2026-12-31T15:52+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Las personas con dificultades cognitivas podrán entrar acompañadas a cualquier consulta médica desde el 2 de enero: «Siempre se permitirá»",
-      "medio": "Tododisca",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU3FXX1duUjItVkdXUW8xRmhKNVpwMV9YR2VjQUJ4SmFTbm5ZYTVKY3A5QXl2eE1zbFA4dlBHSGZrRDRHVGdDeXpvSUcwU1VsczdjMlo3ZV9Fd3pKOUItdG1LMXJwUTFHWG5TeTBtUVdTbXJvM04xZ2RfU2tNS3oyemY1NjIteGIwamlfV1VxTzFkNU1MLWE2eklQME1PbFptWk41dFpiUWJUNTFZ?oc=5",
-      "fecha": "2026-12-31T15:33+00:00",
       "entradilla": ""
     },
     {
@@ -358,7 +508,7 @@
       "titulo": "La Junta prevé aprobar en 2027 la Ley de Accesibilidad Universal",
       "medio": "CLM24",
       "enlace": "https://www.clm24.es/provincias/guadalajara/ley-accesibilidad-universal-clm-preve-aprobarla-2027/20261231181921487674.html",
-      "fecha": "2026-12-31T10:19+00:00",
+      "fecha": "2026-12-31T10:21+00:00",
       "entradilla": "La Junta prevé aprobar en 2027 la Ley de Accesibilidad Universal de Castilla-La Mancha, antes de que concluya la legislatura, según ha confirmado este ..."
     },
     {
@@ -411,16 +561,16 @@
       "entradilla": ""
     },
     {
-      "titulo": "Fundación ONCE otorga en Castilla y León cuatro becas a estudiantes con discapacidad",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeThPRWZxanVtT1Zvb1ZqQlRMSG0wN1ktNnFmNEN1LVlJb3YzR3NFMkdla09LWWRSTlp3cE02cm1RaDd6TkRFRElkQkUyX1c1ZmlKRzNsZlc2cFUtSnV0RFpWLUFTVGdvM2RhN0d4ZDR1R3UzUEc2WG5kaUlUVnBxS05qMi1NQzg5ZlJWLWdlM2ZKUWJWNnBmMXlzcEpNZGJUVUx6SnNqUFoyUTAzTDFOMlE4SXVaQ3VZZUFDODBDWFNZZUpVTDBkXw?oc=5",
+      "titulo": "Kosta Trail recauda 14.185 euros para impulsar el deporte inclusivo",
+      "medio": "Deia",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazRKQXhOaFE3UFZ0SFNtZEFubk1Wc25nUnM4QmdXMnRPaGVjTWxGYWh1TmRLempPQVlhSG9GRlpKbHRIMHhvdmdxR2FjcFNVV1Q2dmM4NThsS016Z2ZLeDk3OVg3dktPYUxQVkxIREkwM205VF9fell6enR3UURvWnVrSnh3X0RQV2QxYzhRRlVxOVZVRmfSAZsBQVVfeXFMTUt4VG1jbHZTa0JTc3FoOHlfYTF6aGRrT0NoNHRQWlEwdVNSN1duQ3NfdWl5anBZVDRiOXZwbHZkODBxbWQ1aGgxOWFkT1kyUW1oV2lrZ3hBd2J3MHc4QUlmVXRYN2VQaExGME8waEVoa01pbGRwN3VkVmN6azhUSzdBSmwxSElxZEoxS3plMDVZaWtrblRUaUVfR28?oc=5",
       "fecha": "2026-12-31T09:02+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Kosta Trail recauda 14.185 euros para impulsar el deporte inclusivo",
-      "medio": "Deia",
-      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNazRKQXhOaFE3UFZ0SFNtZEFubk1Wc25nUnM4QmdXMnRPaGVjTWxGYWh1TmRLempPQVlhSG9GRlpKbHRIMHhvdmdxR2FjcFNVV1Q2dmM4NThsS016Z2ZLeDk3OVg3dktPYUxQVkxIREkwM205VF9fell6enR3UURvWnVrSnh3X0RQV2QxYzhRRlVxOVZVRmfSAZsBQVVfeXFMTUt4VG1jbHZTa0JTc3FoOHlfYTF6aGRrT0NoNHRQWlEwdVNSN1duQ3NfdWl5anBZVDRiOXZwbHZkODBxbWQ1aGgxOWFkT1kyUW1oV2lrZ3hBd2J3MHc4QUlmVXRYN2VQaExGME8waEVoa01pbGRwN3VkVmN6azhUSzdBSmwxSElxZEoxS3plMDVZaWtrblRUaUVfR28?oc=5",
+      "titulo": "Fundación ONCE otorga en Castilla y León cuatro becas a estudiantes con discapacidad",
+      "medio": "Servimedia",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeThPRWZxanVtT1Zvb1ZqQlRMSG0wN1ktNnFmNEN1LVlJb3YzR3NFMkdla09LWWRSTlp3cE02cm1RaDd6TkRFRElkQkUyX1c1ZmlKRzNsZlc2cFUtSnV0RFpWLUFTVGdvM2RhN0d4ZDR1R3UzUEc2WG5kaUlUVnBxS05qMi1NQzg5ZlJWLWdlM2ZKUWJWNnBmMXlzcEpNZGJUVUx6SnNqUFoyUTAzTDFOMlE4SXVaQ3VZZUFDODBDWFNZZUpVTDBkXw?oc=5",
       "fecha": "2026-12-31T09:02+00:00",
       "entradilla": ""
     },
@@ -845,6 +995,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "La atención al cliente accesible ya es obligatoria: estos son los derechos de las personas con discapacidad",
+      "medio": "Discapnet",
+      "enlace": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rVTZ6eDVpZ0hrWGo1WHcxN2V1amNtbm4tUkJPVm95R1o4ZExlUWxuNzZrWlBoYXM1YjVrN2FBc0RUVGZ3V0YzN0lubnA?oc=5",
+      "fecha": "2026-12-30T08:34+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "Fundación ONCE concede 124 becas a estudiantes con discapacidad en España",
       "medio": "Discapnet",
       "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaEJTQXU3bmhIb1hFTTJpc1FjRmhibDJUMlVtWkpDdzYyZjlTNEhEVTdEN2UxMWZWSnNzd2ZiZDdoV0I4UEt3TE14MTR6LW1UbVlsdFRjcmxkYVpmMDR1SXV5WmQ4SUJXUm9RVnRlTUR5OXNjdVo0aVpUdmF5TkNpWGlQVHRvMllrMkhGVXd5T2pHNVFwRFgxVmRn?oc=5",
@@ -891,6 +1048,13 @@
       "medio": "El Periódico de Aragón",
       "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVllGUWUzeUh3RERKQnl2OTRxZVkwYWp2NDZ5YlNyY3NvamlvbGVCYXBMWHBVYmozTzhxZmVKR2ZLZjVrcG1RTUxuRWVLTmFmLWxWb0NKaWVGLVhCdlZQZGk4Z1NHUk9aWHBpVnhscTJ3WHRxdGFkWDEyQ3NhV2x4amN6TEJPWG9sdkk5cGFEMVMyU2Y5TFBOMG1oY2pRYk85ajZVTTJmUjRjMDNa0gGyAUFVX3lxTE9YeVd1ZmQ0TmxaMV9tQ2RkRGlpOXE4VEM1UVFtcVluaUZ6dmRjbHpGQXQ5d3dPYW5xS3Y1Z3A5TnpZMnBEbVRTLXZCUjMteERIbXFydFV0YlkxTlJFclNvY2VKbERZajlFQVpaQm1oRjh2bGs0VUVuRnBtNFI4dkxoWGpVWlR2UzVTWlNneHhrTVUza1FfTGRSZEJNNnd5STI0RzhSSkZzYXh1amRWS2NLUHc?oc=5",
       "fecha": "2026-12-30T04:30+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "OVB vendió seguros de FWU a varias personas con discapacidad con un asesoramiento dudoso",
+      "medio": "El Español",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeng5ZlFxbXNsMFpQTW5kLU95SzB1VHRFYW9qYVpPRVB4a0M0dmN6dm9kZVNicl9BQVV5TXROem1SWEJmSUdmWElyQ04zRmxtZEhLQXlNZ0NWVktpYnFaX3ZERlRjY1hOYkFST3cydHpYY29QclQ4LWJzUlFRN2V3REhwLTViNDBhSmVKMVNFTlh6cDRMOERRLWV1Wks3amE0N2hPVmNVQ21NRzRGU1NsR0JWU0N2YnBkWEZYM1l0WUNaMmIwek9tTktXN1M5NGZmNEQ1WV9SaHBTSklGRENzRktyYi04Qm8yQmc4dFAxenp2YTBoWEpJ0gH8AUFVX3lxTFBvYkhCWjN5bWEwaVQ5TGoxRXljNE9iRUZ4MzBfVXpGeFRXd1lncVhQLWxmSWVFZHZCUmhfdnlzVHdObmdxVXY5Q1FYSnVxOFBhSTk4aVo3ZjhlbTlVNzIwT0JZM2wzdkxrU3RON1VoRE93YlNpbzJxM0Q0eTlJRy0yekZyY0JCM3pXT05zdlV4MUlyWGhOVnI0YzU1LW1uMnYycmZkd0wwNU5saU14dHZVUElHYnhwdE9mYmt0bm1oUm1Nb09wMWZaVFFIZWc4UHZIWFE3RnBoMnpad3h6TUoyQ0tWT3RpSjhXVU1TN1RQcVFoSUp5ZEFJWndJbw?oc=5",
+      "fecha": "2026-12-30T04:00+00:00",
       "entradilla": ""
     },
     {
@@ -1022,7 +1186,7 @@
     {
       "titulo": "Las becas \"Oportunidad al Talento\" de Fundación ONCE llegan a cuatro estudiantes de Aragón",
       "medio": "Aragón Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdVBXUk5RdHV4amxTV3lKcHlicWdzZWhyc3d4cEd2V0tSUkRaUnRoZnJWelhjQlh1bm1LMEZ5ODhmX0FydURfekhNVVNkN2J2V3FfLWZzY3p1VkVqLTVZdWZSdldOdFRVSXdMVFdYTl9pMTI3VktQNldPeEd3R0NiVVk2LWx3LUpqTFdnOEhxV1ItUC1fTW1qLVZPbHJHc3hzSVZhc1J4d1NFV2E1ZDEtTFdNLUZiS2NZU0hGWXEtRlhxVG1pSHhCdGhsQ2dJNEtoSktVLThFT1Z0WTdSY3ZYelh3?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdVBXUk5RdHV4amxTV3lKcHlicWdzZWhyc3d4cEd2V0tSUkRaUnRoZnJWelhjQlh1bm1LMEZ5ODhmX0FydURfekhNVVNkN2J2V3FfLWZzY3p1VkVqLTVZdWZSdldOdFRVSXdMVFdYTl9pMTI3VktQNldPeEd3R0NiVVk2LWx3LUpqTFdnOEhxV1ItUC1fTW1qLVZPbHJHc3hzSVZhc1J4d1NFV2E1ZDEtTFdNLUZiS2NZU0hGWXEtRlhxVG1pSHhCdGhsQ2dJNEtoSktVLThFT1Z0WTdSY3ZYelh30gHnAUFVX3lxTE1QdFVVZE5DWjRIUzlTR20zOU9lMkNIXzNtbmNJQTVuOWNXTGtNQ0l1bVZvbGRDREk0V1N0UF94MHd5N0RxOTZHeTlvTFk1WmdSNmRhODBoekc0blJON1BsNm8ySHRNcHVxdERTOGtEVHlJYV9zLWJNd2RsZUFaNWZndkRfQVE2R2FJaExLOXJQWGh6bVFOZjk0V2lSSGdnMmR2dVVFTU1oY2lHYUN6Zi1VTXBKblhHRDdnWG8tSzA2Tl9KTS1MZUlQN0k2M29QdkU0U1VTZjAxZ3ZzZ2VmVDR3MlZxVTRiTQ?oc=5",
       "fecha": "2026-12-29T16:48+00:00",
       "entradilla": ""
     },
@@ -1076,311 +1240,129 @@
       "entradilla": ""
     },
     {
-      "titulo": "Canarias duplica las resoluciones de discapacidad en un año y alcanza las 33.721 en 2026",
-      "medio": "Atlántico Hoy",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOXRQRUxqMl9tbmtIOEtkOFNkektiSmhKdzRHNWtIUV9ZNHNxdFBhdURBSGRQbjJqb0Z4ejJ1TGkzTHFOLTBpQ1RFUU5Gd2REYWswQTJZaS0yM1lGbk13OVZPWXFyRGFVSmVWMmJSWklmWUN2Ymc0VDRCVk11VV9WNHo3Q25nbDZGcGE0c0JCc0wxVGlCX0JXR1BvZFkzbDVkMDRXOG9hZTQzZnZDTTh4dThSRHRZa3I4d01vVFMxc0dEZDFaSEJNT1RCRlFQcWpxQlZqWkFHRUJkZw?oc=5",
-      "fecha": "2026-12-29T14:55+00:00",
+      "titulo": "Dependencia: Castilla-La Mancha suma 7.629 personas en espera",
+      "medio": "CLM24",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSVlHZHE1WUJJZmxqWFlPR1dtdDUxS0hnZWkxSDlUb0tMREFmSlcwTk5adGs1RGJLVW16aGcta3piY1JtY0Y1Mk1xMjZQRGk3SEtudkNpeVhkbHhSRFVlYUJaQ1RGYzBNWXNhWGhFekp6bGUydzRIbmNVZ1VaWWRScmdON0JVUDdyMFdhd19QUHVWZEtiZV9CeWh6N3pQNEJUYWVfNjZ3VFVXeGI0OUHSAbMBQVVfeXFMTzJqNC12ZUFDNkxmdnFaV1Y0a0tMd01kSktHN1RubmpScEJtdjRKazRXWnZSVzlkVDhQako3WGlsMTJJZWtXUXFvbk5oR3ZDS2JDZ3V3UTREend5X0tpTzBJUk9TMG5yWk1kSXd0S2x1cG42VV83M3BraVBGYm1QSmlPZXptUjBEM1hWZFM2YUpxcXFqV1pqRWhYU3hNZkNCczFKSFhqcVp4d1hpS2wwNWN0SUk?oc=5",
+      "fecha": "2026-12-18T17:21+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Fundación ONCE otorga dos becas a estudiantes con discapacidad en Baleares",
-      "medio": "Ultima Hora",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUldIYUtFbTZlSFNWUTd2MDRkY3ItZDhINE9ydkY1U3VmTmFZdTY4dXZkMFJ2clV0aDlZc3hyM3piaUVlU0hXaDhWekNPcWZTTXlHejBFZjBud3BUel9mbnQtakhFUTl5SElQUl9vckJnNDlvZ0lma3RtZ0FzUDJrYkVPdkVKN0pXVlhUa3lPVTljZDNyRzJkTGxlMDZla3RvQk5jdkhKNTI5NkpFdVo0R1FvU21EU2ZQd0dUdmY0cktsMXZYRFFiYjRB0gHKAUFVX3lxTFAxOGcxaUpZcThMQWdSc0VzdVJUTllfUVEzVDlTYWUwOExLRzRlTnQ0WXltZEhqc1E1bW16MVZzd2hxVlE4aENxTEYwdFRkaWpkNFVvYjBka1E1R3NuY2RkSTM5WW5zaDlIaXhoRUZ2MVcwZ28wcVAxSWJkTzZZUDZRR3BLeGlmYTUzUzdFdjgxVUJBcWczVjZETk9SX0o3ZTZTQTc4Wkhtb19JX0JVa2tjNFAtMDhySjNxTEN3X3pwTHNUMy1GeTkzUnc?oc=5",
-      "fecha": "2026-12-29T14:48+00:00",
+      "titulo": "'La accesibilidad protege y salva vidas', la nueva campaña contra la violencia machista en mujeres con discapacidad",
+      "medio": "Europa Press",
+      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOHBRSWl2SjhJbmgzeE1UdmdBOUZ4bkl2V0xmaEpZMFdMMHdpMlgtenFmQnFtNWxjQXo5eWd4OGppblFWOG1BWlk1YjBiNkpzMHdkWi0yQk53amlQVmJoN3pGeS1CRkVsU2E3Y0JSb25HQkxqQUlSZ0w2QjFyZXBHQ01rZ0JXdFlJWXJxX0Z6Tmc2ZnR4cVUxNzFYekJXX2lsWGJtNWZScWNmS0FKOUh0dHhYa1B5NVRCdXJPWnF4MDlqOElKQkRCTnZJUmlMYmNuUmVqemZ3d28tZ0J6M3p6c3BEZUlFS1owQS1sbW5mSEpqRWJlYXFZNUZkcw?oc=5",
+      "fecha": "2026-12-18T12:20+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Diputación de Cáceres y COCEMFE refuerzan su colaboración",
-      "medio": "Periódico La Aldaba",
-      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMlNpOGUxcFBacUJhMnppdWhqUjc0SVVxSDM2TDFNNnBzQ0kyUFNkdEVTcjQxWEdhbUZ4anMzQzZQbHBXNkcwR2xFYnRVQm51V1c3ejUwWnFCMVY4amZOWHJEWW5VVlBDZDF6N21IT0VDQ0k2cjI2VFFFZFlwYmdvdWcycXI?oc=5",
-      "fecha": "2026-12-29T14:34+00:00",
+      "titulo": "IMPULSA IGUALDAD reclama viviendas accesibles para las personas con discapacidad en Castilla y León",
+      "medio": "Benavente Digital",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY29QN0R2MlNuVUdVZXFabGxrTnp4cE1LVE94SFN1b2R2ZzJUZjl5SlNGUGtMYkNNQ3U4a09TNk0zclZsLWltdnhjOU8yNFVqQWJYbVNRQ2lmaE9aOVlTQXNLOTFKWk9VN0lzNk5aNE1RbndYRnZCeWhKRFdORVFGRmRtcURWMHZfTkJPZkI0d1ZsYTY1ZUluWWtJYw?oc=5",
+      "fecha": "2026-12-18T11:17+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "La biblioteca pública 'Juan Pablo Forner' de Mérida incorpora 56 títulos en lectura fácil",
-      "medio": "Cadena SER",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUFdEay1HTmlEdVVsLXB6bUFmMGxKRXV3aGxqVjlRYTV0OU0zNnZJRFNqV2JZN3NGcElZYnJBVkdpTFdobXBLQzNta09ZNnpnQVM3alFNa19oYjhsRkpIU1RjaWRsNmNCdzdwaGx3WUFhcXU0Nlk5Y081MjlESnZDYlZCOEpxSnpjcndOQ0M2aHd0cXZfZWhORFFBSG80bFNZMWlfeTVwOVdhT0dYZlpJNUhWTHA2Ql96SDhOSDhwTnd3OFJ1RE5aMkwyUjhfanlMQUNwSFpNLTZQREkz0gHwAUFVX3lxTE5DTTBrbUwyWmQzOXlZZWpaMUdDSVM3elR3bmFqQXotQ1lzQm5ha0NXMVhWLVVzbHhqLVVZWFI1b29yVjRSbGlzdDhQMV9ZQktpbVBobFU1dWJmOGh2Y3FaY1E3TGNWNWNrUF9fb2tFWERFb3NMU2dVVXpzbG1HSTQ4TkxkaDZ3UzZRVGhhOEZ1dlVnVjdNN1JQemZ3aDFYR3pDMHV2WmRpN2xTY0trTW9WSGdSUWRNTXVZZUxTODRkbW1rOGJ2YnUwVlk5WVhBTmhiaENUZmpmcEpLaE9sc2U1STFySzljR3BsamNyb0N2Zw?oc=5",
-      "fecha": "2026-12-29T13:53+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Comunidad de Madrid celebra las preúvas en un centro para personas con discapacidad psicosocial",
+      "titulo": "Madrid invierte medio millón de euros para avanzar en la autonomía de personas con discapacidad y grandes necesidades de apoyo",
       "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlQwQjRqckU0eUdtbzZzdEZrRHZGOE92VEs3bVZLOGR5UDBVZEtFcGNlLVh1SFRWalFvb0JNLTdQM3NsUUFCa2NKNVljUmFJVjNsejNKVzE0bmYwNkdEQ2NicGlzal84UWFFejZMWUdqZlpLZGVxWkVQQndrOHliYzc3NjZJOV9LZmNRNkw5djNKaVgwRkVUUUlzcF9uQXBXdlI5bDNobEp3QTNRUTRVblM4d19tenpscU5JZDk4WHJqZw?oc=5",
-      "fecha": "2026-12-29T13:52+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcV96WTdnNUllTngtM0tXaTl5SEQxTDZMeG9fQWU0Uk5heko2aUNoM0hzeFN5YVZ0LXhjZHo0NVh3RnhyTk5xc2VuRTh1RTBpWDlDaV9mTDltQzlPRmQxa3dJOXdWX2IybEl5LVhLWGR6QkYtQ1FlTjAyay16SXZGeWxXVXlqTHVBX0t6Z1NLdFZId0x1cmVaMmtNWDVDd2ZqM1BWMGRjYTdlRk16Q0E5ZGpiVmMyYjNlQTdVUVlEOXBGNVl0RXlXRndQQ0FsT2xzV3REVXlSMTlVWm1zbUtmcjE2am1LUQ?oc=5",
+      "fecha": "2026-12-18T10:12+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Plena inclusión cierra 2026 con 300 participantes en las formaciones online de 'Con Voz Propia' tras 751 inscripciones",
-      "medio": "Europa Press",
-      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeHBYcnE3R2I0MklYVUVJMTM1bXJCeEZRLXRseHZSdHp1WS1WczM0VkUxUE5pNTd0ZGxyOWFJQU5RTjlNdzZRVDgxNWZFMGozYVc2cG1Bd1hnRlpXVDJKUzQwaWd6dFZXYl9KN1NKbjhsei1qbF9pZjRxZDNWVVJJek1OSmZCMzE5dW5aVEE0bHRYdGRUbXZZR3p3WVh6NEZPcGhHQW1lcHV4TU5MWTFhaDV1Y0pTdUJzLWhMekJCSW05RElMRzFOZ0VqVUt0UVhpZXRyUDVoY3dOblNkX0xGVTJvSDR2MEYxa2h2SUdXUWFNZ2NXbTVyOUNB?oc=5",
-      "fecha": "2026-12-29T13:39+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La esperada ampliación del Centro de Mayores de La Victoria estrenará 30 plazas para dependientes",
-      "medio": "El Norte de Castilla",
-      "enlace": "https://www.elnortedecastilla.es/valladolid/esperada-ampliacion-centro-mayores-victoria-estrenara-plazas-20261229141933-nt.html",
-      "fecha": "2026-12-29T13:20+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Ciudad Real: El presupuesto del Patronato Municipal de Personas con Discapacidad crece en 2027 para ofrecer más actividad",
-      "medio": "MiCiudadReal.es",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdlBNdmVFUEV2OVZJY3V5TDlNV1VFMzN0Q0p5WkxlLUtfNk1WMkdZVVUyYVozOUNSaVkwU2h1d1ZmX0lNQ29jcDFMdWd0T2s0MVRhZzl5RFZtSHU5d3diX2JEMHhtRVVwUDZKZ3Z5LWhINXRnall0aG5mYUpUOGJ0b0lOa1JNTGZUYVk5bmt3aXpVTWItNkpXVkhBNGh4MTdpN2lUQko5a1lTbnJUc2x1MHhleFBIWU1vNU85R0U4SUhXaW5INnZnaFR0U1hZTlhNckllWDNUbVJNMmtVa0FPVE5nTlpaaU54SVpXbzYtSGNmQQ?oc=5",
-      "fecha": "2026-12-29T13:07+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Barcelona estrena audiodescripciones de las luces de Navidad para personas con discapacidad visual",
-      "medio": "Diari ARA",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVVR3ZnlnWm5peGdhUzNtc3p2eGRtb01TZkk1S2IwQkltVjRFNHZ2UFBma2RuaUYzd1hDcTJ2dHN3MEt1Qm5pdmpNN3dBYzEtRzRBNkdpdXh5MHFqUFJkdmZhTEc3UzdIc1JwVmlpQ0M3ZUlPeTUwcjJtSWNNZUdyWnhWcmJKWlVPeTU1Znl2emsxOTYycWluTUlyTjJrZERBb2E1Q0lNcUVLSFVVN0NrSUhHZVVJLV9MQVBfc19TcVM0Yjl2WUpqM21BM216dw?oc=5",
-      "fecha": "2026-12-29T13:05+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Barcelona estrena audiodescripciones para las luces de Navidad",
-      "medio": "CatalunyaPress",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR1RpWTVyRlZiSXIyc09DVkN4SGZiMUwyOTVXVkE5MVFNdTRiOXExSTh2SVV0bHREa1FHZmY1NGplQ3FGRTBSb2tWblNtUk1BZ1UyVzM1WkxKd2dub041NlozeGZLM2c5MlFXR0d0R2JnMTdNQ3ppWm01YVFoRmxodUFmTzd1WjZqeVRoYndHU0JiNExPbnJRaHpNRzRqVm9nYTU2UlBMM05lLXdlelRsMzJYVDJacmVBSzgtXzEtWnFhc3pxZUE?oc=5",
-      "fecha": "2026-12-29T13:04+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Barcelona estrena audiodescripciones para que personas ciegas disfruten de las luces de Navidad",
-      "medio": "Europa Press",
-      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUml0RFAxVlZybnpIVUJFQmIyVjhQWWxrTGR2Nnk4QVItYzFMMGJkOFZxWVlLMU45NjJyTlM5aXRxN2YwVm5leWZ0VU5wSzl0X29YZ29QMmVWNEpYSW54LWhDWGxJbW5yd3pyVWVNOE00NmxoMzVLVEM5SUdJOVQyRXo2YXFnclJOTm85aDkzTm9oa0NkRVdhaDl3eERqcnZiendpU3FjaW10U0RZaU9XWnppQVdVX3p2dVh5eUlPT0JMdzM4TWtQY3BoTUdXNVdrVkNfLWhxS3o?oc=5",
-      "fecha": "2026-12-29T13:03+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La reflexión de Vicente del Bosque al conocer que su hijo tenía síndrome de Down: \"Fue duro, pero al poco tiempo empezamos a pensar en integración y normalización\"",
-      "medio": "Tododisca",
-      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRGRNQzJYNnJzTWxoM2dMVEhyX0lrcXd1NExiWG5xTFFCbGRGcUpRb1o1T3QtSjk1aDFXYTVnYXk5VTBBVVdROG9XNjdvMW11MG8zT2tEMi1Hc2FSR0IxbGJRS25xOEtqMENFM2FhbEdvX1pfVy1XVUR3amdWZ2hRM1V6RmZCY0oyLXVNaUUxRlpjSWlpdDV1eVN5aHdhMFY0Z09MMHpUWFEzaTNrZW5hOHBUQ0VSV3VaWS1IMlVpV04xb2NrQ1dFTC1uLXpDRHlCNUwtSW1rNE1xNC1sY25Hd1dnd2pfc0NabkxIaTNkUlA?oc=5",
-      "fecha": "2026-12-29T13:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Barcelona pone voz a las luces de Navidad para que las personas con discapacidad visual también puedan disfrutarlas",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNFpxeklacFRvYWdZRWtGZEI3aTRMSTlFbjd2V2VTQlBnWTcyVHIyT0RmMVVvRDlCU1NSMEJCNW1icjB0SjUtM2g5a2JaQ2Y3MFlmWUozZ1AyZ1JhMXd6cnBBRHRySkVjZFB4dWpzb1YtaDVMSUxFbmNaNUJ2VDBLQ2pkREQ0RWFRWC0wRDdfbDcxM0JDcjA0b0MwYkdJckd0RDN4dGhGZlpBb0hkNUNXNGpWOEZuSDJtR1lQU3B0SWVHYVFJdHlQcnJqRWplVlI3ekNnM0ZfYk42dmtoRmhETVRrSzE5R3J3RFUxQmxhczVTYW1DUUw0d1BMUzFfZw?oc=5",
-      "fecha": "2026-12-29T12:55+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Destinan casi 1,5 millones de euros a actividades de ocio adaptado para niños y jóvenes con dependencia",
-      "medio": "Crónica Balear",
-      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGt6SG9iNjdQMXVKOFZjd05kZWpxVENBNWRlQk16aHF4cVNWSFI0VEVUcm9NNzdHRjRvQll1dlFHdnBqWElRS2lpbW84dlM5Q0h3VnJ4alJtZHBlU2FEa1RwbFVrTnVXMHBGWmV3ZzR4RGVfTlRlSjBlcEVVTjBfRlRiVm5ROVgyNkhFNWlqV29fcjd0eEROUlljMkZha1UzSWYzUmZtY0UwTTQyN3lVaXI3UHk0WjRCQzhmY05rVTZYQVdvRTRHSFNmTmlfM1MzRkJkMVVCclFEb1cyUmF3SzM0aEV5LVE?oc=5",
-      "fecha": "2026-12-29T12:53+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La 'Gala Inocente 2026' recauda más de 1 millón de euros para los niños con discapacidad",
-      "medio": "Europa Press",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMDlNZzFLMGZqMjI0TnZEbjk3cFhpZ2lCVkRRZjJaUVA2MDZBb0dTYVItTmVPaU5jSVcyNmpmek5jTkZoUkdQdk9Oei1xTVVfaUJ5Z1BGUkppb05GdXVXbF8wdmJZbDAzQ0tLbWdiNGZsckR6SnRfdkVMTk9XaG10VzFzM19MclhGN3Z0R3RjczNzYzVfT0lwZFZXNWxSTW4xV3BlOEl5ZlhtSF9Za01ZcGJFZk0tTFQyX05XWVNOTEhoeEtiekpKYmpSM1NIMTktazgwYzdB?oc=5",
-      "fecha": "2026-12-29T12:46+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "«Trato indigno» en Navilan a las personas con discapacidad; critica el PSOE",
-      "medio": "Canarias7",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdDdUaWs5cS1fZkNoSnhVTUdzb1FhUG5uaUFCRHhqNzhfSE9Pc2dPOEhsX0U1YVFDYlN6amUteGQwZnY3WEVLVjBBTUF5VEowdGwxVVpvUWNrZ1dHQXQ2d3Bid3JRWnhEVTBWenpJOFc2R0cxd2d3Z2VxS1M1OWtla3hUTmw5WWlsTGI0QzMzMVRIbDRxWTJkeDltQ3VoYWZRdThiNHNsMnByM05HMTRTd0toX09kYmxDNlFNTzNIbDLSAcYBQVVfeXFMTXVfQ3A2LUV3Zm1jTUpiZFZFQWl6SlZEY1h5WkdYdWZVMXNvZzlBN2FjbDVDQkJpNy1sb1pOZWxJT3RFbnFGQV9NcVY3WHVRTEZmZG9qVlF4Z0pxMmo2OHNSUEg1VFY4UFhzbVFEcm9nbmVlemNpb0RrSzUwS3l6UWtYN25ILWxmaUxxZ1RvOHlqdW0tVzBfTDdMVFJiM3dlbzQxVmw1b1UwVV9rR0NOQjZGdHFBN1gxVW9iQTEtX28zUl80SjB3?oc=5",
-      "fecha": "2026-12-29T12:45+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Diputación de Cáceres reafirma su colaboración con Cocemfe para avanzar hacia una sociedad \"verdaderamente inclusiva\"",
-      "medio": "Europa Press",
-      "enlace": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaUZpTEpKV05GV01SMG1tamQ0cTMzTjZLVm95dDRaLWdZQ3R2Y0ZFVFJzR2h5OWg2ZkVTazRfZVdnUURnZmU3ODRwSmZfRnJaTU5rd1hSUzZmTU5hWEkzUFQ5cDllY3pUaG85SW4tNVhocU8wc0h1bExpX0J0dFgwamlKSlNpWnVnbnVRQTJuaUVUWlBYUjRxVmdFc2JWdC1weXY4dE8zdGlGbzhZUnVrRG1qSjlWYldyU0wwcXpfQ3Z2R0lxdHpib1dNTl9KZ01uV2J5MkhudG1WSkQtQ0h2UUxIZzRTYWdQUXo3NTVMdkUxVUhTZlVjRmtYMEh6X1h6ZDI3alk5VGE3WmxjODhZ?oc=5",
-      "fecha": "2026-12-29T12:30+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Cartagena refuerza la accesibilidad de su Navidad con espectáculos adaptados y espacios sensorialmente amigabl",
-      "medio": "Murcia.com",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMThpNjJYcGhibFZPTzJHbS1pTnlEZEhnN2txN1BrcVNXeTZDdmRINjc1RzVlNzJmTmFYYkNnT2JoVWdDc1Z4TUw4b3FjakNNdkw5UkxVYlE2SFlTZ3NKWWRybHd5Z01Xd3VqZ0FpWEgyU2g5bnRRbDBwNG84Unh5YVY4VkxpWmZyaWliekVVRjlMTWVDXzhrdEZ2VkY0QVdxSU5aRWtYcE9SRUIzZVZLUmlXMW1PTGxwS2twcDgxZFpaalYyUzFJLWlmbTRMSlJHRnEybWt6Rjc2WWhES3VBUnMwV25jLWZ2N2lqNmNB0gHuAUFVX3lxTFB6Qmt5N3dRN1hEQ2tBb2ctRHVyS1RJYnBURTFhS1dEeTNXLXEtc2lpajJKSXoxdHZFSExXbzdneXgycmRMeDd2OWZOcGdJQ0YwckVLdkplMERESU5iM3ZiQVExTjNOQkd5bkhtQnB1dTRXX19OejczeGZlRk1jZFhMZHBjVEd4cnVXc2trRVpvRXFlcko4OENlLUhTSnFHZVQ3MzRKb2xEZDJtM3h4NlNaYXFkczJmelFtQ3NjNnNmOUw0NU45bWhPaGlyMFlKelpxUDVJZWQwNndQb2dyaTFrX3BIRkhRSkZzb2dpMEE?oc=5",
-      "fecha": "2026-12-29T12:13+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El presupuesto del Patronato Municipal de Personas con Discapacidad de Ciudad Real superará el med",
-      "medio": "LaCerca.com",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVHZodF9wX3I0QmR2WnVCX2VWQ3NteUplbjdVVVdYZUpLazdGZDYxTmktclcwckZHMEZnYTNnbnQybUlhbENvS3NyLVIxZ3QyMHpVV1Vkc0ZJNHpReVRHNk9sYjFJV245eFNUZnRfM1NJWXk2cEpGWU9uRXRPYmdJYm9fcFZlVU83RmxKZG81dlVUbGw0N1BKYWRrX2tzVEdEQXNyMzVZZm83WHhXTWxnNVYtRXBraVJObV9EQzRuanZyNDA0Zkd1aUtzbUllaEHSAdQBQVVfeXFMTUludXVHemRIam04QTZSZ2p4X1ppeHF2c05xS3FIRmRVXzc5cjNaa0N2N3EwWlZVLUhiOGxIWlNTLUtSZlBFZFVhUmxhSFc5RVktSlF1MXBKN2FraVJXU3JHbWRCdjdHekFQZklBNEhBYy1DTndETlJUcUt1VDdpR2txNzdQQ2ZhdzNnclBuMDJEVUxzM1cweVBVSjBGemF3SmVUT3k4UmNqQjBNZmEtU0hySzNXRzNYdTNtX1FFdVlCSkJMclBReEVtNmpmV1ZsUE9xclM?oc=5",
-      "fecha": "2026-12-29T12:07+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El PSOE pide a Moreno el cese de Loles López por el bloqueo en dependencia",
-      "medio": "Ideal",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFdBUlpmMXg0OENSQzE2aGZxMWVwdDl3akFyUGpkVWFycEFsak11UTBiY2RGY1g1dXo5Z3ZmTGYzTllLOFV5SVFYNlN4bG1aMVN3Q3FFVmxFNm1qRDJoTkFubmlIamtoRWlZTE1wZEFKTnVBRmRBVkt0Vl84a0p6SjdtejN5QkhiazNBNUwyRldrdXNsWkt2NGVqeEg1U19WTENYU1lUTFRrdDNnWmYxbdIBtgFBVV95cUxQNVhsRzhTUVZUYUtLRWZhN3FJbUM0Sk53Q1Z4RGpNekVYcXUtdDNYbnhOdjNpQnd1bEJqNHVIRFRRa2ltVXliR1plNzI1ZWZRdXh1QlJ0dW9rSThuSm1QelZNTWpCVEJiRmljdUdmM2ZseXZkLUNiOWRRUmFpdGRFWjZ6QXFUNEZHR2JSRnNtRDZvby04ZE93OHBsclFyWEZjYVF3Z3dPcEQ5eDdyM3NFMUhnTTR1UQ?oc=5",
-      "fecha": "2026-12-29T12:05+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Gala 'Inocente 2026' lidera su franja (11,3%) y recauda más de un millón de euros para los niños con discapacidad",
-      "medio": "RTVE",
-      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdHB4ZDh2ajlXV09FaXVHSXpRYUJXWDg4ZkJwY2Z1bE5LZGpiZkNFVl8wUE40Z0tDWV9YWkpISWlhOVFxbnZPUG85LTBuWV9Vc3NqVXhqZzBvcWMta0h3ZDU1WDRLUkNJWUtLZmhMZlE0eXN3d1Y0d2dVXzdtejNHLUlPTWhuVk9LZVFUNWVuaFkyT3IyUWlrdk1IckZyUXpLMVRXZHJRNFIxRHc2dXpWV201ZkJvWDg2LWIxQWMtLWk0aXRHTndfTnhtSWVQc0Z5M2JISlUyWEc?oc=5",
-      "fecha": "2026-12-29T12:02+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Fundación ONCE otorga en Aragón cuatro becas a estudiantes con discapacidad",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMVZOQzlGUEVZRXg0azNsOTMwWmhvcjRldTlkVkF6YkFyVUxla24ybUxxQllBY3BQckx0OTBrbVFXcEVLbF9qQ0dFaXFFZkMwQUlXd3Z5OV9POEhELTAxR2d6amJneWMwYUVTNDl6NXZCMXE2MTlkSE0tOHFUYjlIekI1cVdZWFluTU5uLURpTkZvSUtMSjhobU9mVEJiZmtEQUw1QUljNXFmUHYzVTFIMzh2ZHJFTTh2VE9WNzFhTQ?oc=5",
-      "fecha": "2026-12-29T11:58+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El Patronato Municipal de Personas con Discapacidad de Ciudad Real supera por primera vez los 500.000 euros en 2027",
-      "medio": "Objetivo Castilla-La Mancha Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT2hLajNLdi02d1VTdUlRVm1oNW9udmtEUEhvbGRUSVAybXNVV3RHSC1UNk1qcjh0WEI4T3NxMERuTE1zSk5lX1E5Q1RZUThoS3RuWHZXNjNRWkNxOW1EZmxRTjZsTkRVNy1iLTZFaHIzVm9rQl9hVVlZaXFYZUF0OFp0bFRQZmZJN0w2cklWc1VxbF9zV0JoTUE3bElxcFRvWkpIOXEwVURFYWNJS3hKdGFEZzZWU0R6djVVUG1qQkFyeEFJS2prM1ZESEx5c2ZONjM0S2o4ZHdNTGlFcnVhNg?oc=5",
-      "fecha": "2026-12-29T11:56+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Tres jóvenes alicantinos de 15 años crean unas gafas con IA para ayudar a personas con discapacidad visual",
-      "medio": "COPE",
-      "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQkxES3dfT2RuTUUxUTllcjM1eU12UGJkWk9hVVdGRTVsUGhHX2lFcEZXdW5mcWh3NVY4WkVPNlNqWk1iazhqaFpEUGI1em5ORm9JUXZpTmgyRERaV18tVVNiMHhhSVhDVnRhN3ZPN1N2YXppeWdWWUl3OXlNT1VQTzNaVDA1Y3VwRHgzZ094dUJjMnBaNTh3OUFLWFpGSmJGMnlXMmJicjZSdFd5SXpxZWh5Y3Rla2NCRXpYSUV1eEg1SVN3c0YtTDNocEFkZlhuOXZROFd5R2gwRkFrWDRjTzBlZGRyMnB3QnJROFJ2aXhGbEF3c2t6V0l3cGRsVzFzd19mRTYzekRfb1BFVmNTX18wekMzbW54VXVqdNIBogJBVV95cUxNYmFFR1JMUjNtMXZ2b3YyN2R5Mkc2d3hwQnc5a0psOHFtMEhZdy1UZUVLM1hEVjM3dTVCZ2JvYU9PYXRvYnJVUzVuMVdodlJ6THhrYV9JOGgtQ1VQTXpIV19HcDVZbk42aEYtb1pyWUhuam0xWDJ6NkUtb2xnd3kxVjVNXzRMVE81c0EtZE9waVZxUE5GakhQWkxLNjB4UnUzUmdMX1JaLVhfcTdqeU5lZnJRTXRZb1dxaTV2WXpPVkszSTBUR1lrcFBXX3NQT1plbmxjdWw4OXFiMVR3M0JvLXl3cWl6cFB4eGFLMXpuTTZjNFd3QkRPZTFsdmhhdmNOTjVCekN6cktMVWMtLXRZb1RBYmYwNTliSjVkWTM4al95dw?oc=5",
-      "fecha": "2026-12-29T11:55+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El Govern destina 1,4 millones a financiar las actividades de niños y jóvenes con dependencia en las vacaciones de 2026",
-      "medio": "Ultima Hora",
-      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbW1xMTYyMXJwclRYMEszRk9vMDh1SXM5N04wYXBHUzFYUXJaRjc0dnBPSGtNR2t5RlA3R3J6OU5uZmhVNm5ERnlvanFkMGptbW1LOFkzdG1LNElZWXJMRW1aWFpGRXN2TXBGcThGVU50eXdSOUNRaEtnWmxPTHRXOGM0RUR2OXE1QlhoWVkyNi1EaGZ2eEZkajZCMHNNY01zLVIxM1R4SkRvTjdNVWk2eG1xZ1U2aURDdmZPWGtIelRJdVBoYlZZY0Fna2RndE9GeGRncFBjZk5TR2RMUDFQTWxaNUM0QWvSAecBQVVfeXFMT3FUcVhaeVg2Rm83Q3lEY2txXzFBZGNfcEdNem10bzZGZWcyYUZGbTJJcW5lcmZmOEZNaVhxck01WHI0dG1fNjhGT054SHpBaEJWSzY0VTJ5dXQ1OGRlRVJqQ2NzeElSc1UzdjNRaHJ3MmdVajk5N2xBYUlRSFBuVlZ1U3BtR3RIRDM1T2p3djRnNGhVRjNZX0tlWUxfeWxveW9CVXZYVUtIZWJ2Z2F6Z2FPSHI5NzVtWWZpZ1dibkk4cnNjMFkyczdtN0dzTFphMlprV0FWNUpmT0tNYjBNbkdlazljQ013?oc=5",
-      "fecha": "2026-12-29T11:48+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Personas con discapacidad con Tarjeta Europea de Estacionamiento tendrán acceso libre a zonas urbanas de bajas emisiones",
-      "medio": "Europa Press",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQlVRVG5yaEdDYlBZLWROMjZ1SU5EQjNQVExwYVFmZjF2SGlRR0c1UTBsbXNNRlZkUWdtb291eUt1aWdrbm5adkY2c292OWd2ektZTWVTQVptdjNMTjhDQUsyRFFjUVJNeGdOSjc2SzhYSjZ5czFJSXlxRzVmRUlwaFpzNGRRVzhkV21ZUjZLVEhKWHhVY1R2ODBqeElsWGNiZEtHN3p6N2I0NTlfQ01vOVBsTllWM3I5UUdOdjd1blZmaktjMFdmX3VqaVN0and4LTB0N1NVVHRBS3d4bTVsRlBXcl9YWWpvTjdNUFo1Mkt0eXNVbElOem5MdFNGcUhZdXhqbWJmVmY?oc=5",
-      "fecha": "2026-12-29T11:47+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Fundación ONCE otorga en Andalucía 19 becas a estudiantes con discapacidad",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFUzNVlUSTVRdjVHdm1LU0g3b1lHNzBlZjByRDhMNlc0eWFPQm9lYmRKcUJkclZ2Tm4ySndpZnR6MXJKQzZXNEk2S2dlNld0U2J5UWJWcF9vd1hwUmEyY2xzbTNya1hxaldaeV9LN3JjN2lRRDJzMlZPMVhtR0lUcHg3bzFxeFBjbHVxWElmM2tGT01heElxcDUxckNvcXhZczlPQVdQdHJpTXh6aEh5Vg?oc=5",
-      "fecha": "2026-12-29T11:47+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Justicia niega a un gran inválido en Euskadi que Osakidetza le pague una silla de ruedas eléctrica",
+      "titulo": "ORTOPRO 3D une \"tecnología, formación y autonomía\" para ayudar a las personas con discapacidad",
       "medio": "El Diario Vasco",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMF9CTGc0VkljQVoycTNTYV9SU25ubHJNcHVzWWxDdnQ5cXQ2YXM2WWZpRU1OcmpoVlI0WlNZSE1fMjFzbFZSUmh2X3R3NmIzR1VOOTlhaUpuX2hCaGZkTndoUkFyTmdZRnZIS21uVmJFTnRzVnlnOUJBRWZOYUlNZFRNczhlckVVbDhrZm00WHBfNnRLSk1JUmN6TzZNbFNSUWk0NTVKYnl0QlA3dGVoX19R0gG3AUFVX3lxTFBleFZNUXdISE9FR25vS21wMkE4TE1BUllZd3lSald5Qi0tTGVLbGxfanpnUEFvSS1vWDhIWmphblFIdnNtNTNnMzkzUEtDRi1oazQySVZ3WHVHcF9oSDJoeTFHNjlxMlpBbFFYSy14dHdtNXVqbHJnMmdDb2MtMkVYUjk1RU5TMFNMVjFSOUlsdGhIVE9UbGkzQ2IzeW9XYWc2bFY0TTl4OXlDZDBkZzVSN3p4UW9mMA?oc=5",
-      "fecha": "2026-12-29T11:31+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXJEdnh3dnVjYXhnT2luaFV4VUM5Um1rTzJKMEtFN2pCM2NmaVpSQnNvbmQ3TXhJNWs2RzdpV1pIWkRwVnc2dXhONk1iWUotWllCZEk5RUoxcVM3aDgyODdGaGhaMGoza1VUaWJVRnVYQnoxVmozQ19tZnpZZGEwQkw5YkM0ZFptVVJid0twaTZ0ZkJrRm9nVV94ZWpIZExBb3VIRUlkSnRPYjAyYkFlT0ljeDcxVmIzdUgyWWNxT0hTQdIBxwFBVV95cUxQdENKV0w1WmVyRVRCTXdhZU1LQl9LVUx1NDhDdFZJcXduSVEzU2pFVGhNQ2hwWWdQay01ZVFqdk5LY1hxOXNvVjMtMjE5bUlPY3MyamctcnItU2huVVlTVWdjTXRHWGtDTk5LdW1FOEtaWnZVUTNtbXhVRFM0RVVCeXkyVC1wZW56VzUwMkxSV2ZfcjhiRVRmRHV4bUJWSW1NekNaNW5JV1FKWGlCeHJYaGZJd05xbDRUWXlsb3hwbUZVdTZrZmdz?oc=5",
+      "fecha": "2026-12-18T09:45+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Judith Rodríguez, esgrimista española con discapacidad, afronta el año 2027 con la mirada puesta en los Juegos Paralímpicos de Los Ángeles",
-      "medio": "Tododisca",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYnRzcXFmUV9nZ1lQU2RtbElvd01lTGFVZm5BUVVYSDY1bER1T2pPQks1Y0dGdTMzUTMya1dRX1NjR2prQ2JvcHRsMnowbjBpV0tuc0dZamVRMy0tSzFIMU9SeXB5bGZYX25RWm5USmFaX2lVZEtOS0VQR09JNG80b1VxYm9UaVk5RGRLOWNnU0VSazZadUM5c0JQODJJcUdKekFzdmtGdlktSlgtenpVZjEwc3h0dTg1M1hMZkhIMzF0SmRxSVdEMjItU1g1YW9zNGFhSElIWlRnem1fWmtLN0R6YkZXUQ?oc=5",
-      "fecha": "2026-12-29T11:30+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Las Baleares abren ayudas para mantener empleos de personas con discapacidad en centros especiales",
-      "medio": "The Officer",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZDFvWG1FTThCYVdlRGFsa0h2dzVJNnhRMjluRWRCR3JuNnhDQnBtN1ZXWVlXVHh5NDVDWG1oeEtJa21pWTQwNlNOWkNFR1RsUW95NWJCSzZGRm5Tc1dpTmN2SWdIcHRNTTBlWjVZTURRa1pwVWdmUjVLeTdSZUNGUkFYVDlLS1ZNbjE5Vkk2c1AzWEJNN1Q2endYSGlka2VROWhoV2JwS0MxdU54czVFS0VVMTZBZk5qaXVsN0l3?oc=5",
-      "fecha": "2026-12-29T11:06+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Fundación Randstad propone medidas para impulsar la accesibilidad cognitiva en las empresas ante la entrada en vigor del nuevo reglamento",
+      "titulo": "El lunes se presenta un estudio sobre 'El impacto diferencial del cambio climático en las personas con discapacidad'",
       "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYmZyeFZaUUpIem5EWjFwOUZkLVd4QUk0ekhaTlp2dDAtakNVU2JaRG1zdS1ScTJPc3QwSFRLZmwzX0Z0aUFEV1ZkWXFUc2lsd1RTNnFwMHFUc3VkV2M4TWpBTWxCYW5QMmtGSEloV0VDQlJtSXBkbEpiS29tdjNBTHJWNjlnWmxvRXRXRXVaSGdsQmhyUXJONy05eDVCVXVkMlROMjRlNXlJNzN1UjlPb0VwUnNXOS14REI2TVNGUWdFNm4xaXlkbERaTDRMcXBtSFFCby1VVTcxbGV4LXgtaTFKVmFadjduWEhKbnNMVQ?oc=5",
-      "fecha": "2026-12-29T10:52+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQajhYX3ZwM2J2dmNoNGh1c2ZUeEtacEJLcGhDYlF6MEdxTWdiWEwyc0dUajBDdlVJcXB4V3M1RFZUSENwa1hURXJYQ0pwNXRWdEZvc0RHQkNiV1pMMFdMV09fNW5INmkwelVsSGtTa0ZrY0JoV0F1a0YySWJ2RnN6S1NrQ3lwZGRSMWc0WTFjQ045ZTU5NU1WaURpOXZXWVNqX0hjWVR5cUxVUnN2UFpMUUlIeUx3RGRrODZKV05qLWs4V3RjdzI5QkQ0SG1FQQ?oc=5",
+      "fecha": "2026-12-18T08:12+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Viviendas accesibles en Lleida: ERC pide más apoyo para garantizar la autonomía",
-      "medio": "La Ciutat",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLUZSS0w0eWhVTVVBRjJsY2pxY2VYcmRLYUR0SHdnX3IwTUhIcWczakx2NE1ILUpUektKczFNYkN5NEY2Y1FzOXhrRVc4UEx6UnFfMzNRdTZ2MzZ4TU1ldzJVcVBZU1pPWENNYlFmVm5NWDFiU2xMVnctSlRKbzN6QXNSRFZXRjZ0WDYzV0JndEtiM3FTUDhadGs5ZGNnd3BoYlRJYWdYaEU3em05cjI0NnlSR3NGZDNYYkxvUXVhV1NQTWJMMlHSAcsBQVVfeXFMTTdpN2N4VzV2VHMtMUFQQjAtVXF4TzNfMGFUaWZsX3A0ejdIQk5uZlEwV2hkamRJQm1kVkY2WWxEVnIyUHpmNVZVMFNKV2hkM1ZzYVFfSnF1MlA5enFNeldnVEFBcWZDWE5BVlhZbmVKWVUwNGlDY3J3TDg1eGtfbmRFczhBVDM3Sl83ZmdTUlpzbWNNZWpDOFI0RlZFTk0za2RTS3NRb284RU1pRE1Tb0JXQUFDcVJ1THFoSEZOUF85S1NSLUZuMklQaFU?oc=5",
-      "fecha": "2026-12-29T10:38+00:00",
+      "titulo": "El 19,2% de las mujeres con discapacidad severa ha sufrido violencia física o sexual por parte de su pareja",
+      "medio": "https://www.infocop.es/",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1BxajRwU3NIUmZzWFRsaUtpemw1WjcwUm5FVlVtcFdnbDBmd1VEZU9XakZ6NDZVZTl2X2lEUjFEZUlSdmxfVFZmbFg4Yko4ZlJoY2wwbEFKaU9PX0YwX2doT0dsQ3N0TWR5c211V1FZeS1RRmUyWkh1RnZHRHJaNXhrSHFmWW45MzkySVZBVlRhdVJpaFdPaW9SdE1WVlhLUHIwZUtCVi14OGkyc3REUng3ZDRNVDJEN3R3Mnp0TVZ5RVUyNGxfdw?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Plena inclusión impulsa la cultura inclusiva con 166 artistas en su portal y casi 200 candidaturas en su certamen artístico",
+      "titulo": "El Real Patronato sobre Discapacidad lanza una iniciativa para hacer accesibles los recursos contra la violencia machista",
       "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVlB6TEROTGNHd3VTRXFBM3FORFNpUVhibUNoRWt2ZGJ4c19qemQ2d2lIUXJLdWpjd0FjeUlBcXBGbElUZlJaWmFBODM5QmhhVGQ4WHJFOVM1bVBSUTlGLVJSVmhyeEhwZGNhZGRSRFJSaTVKSU5WbU5ON1dlLUZSZDloMEtfUjBxVnZOaElIczdONnVJd0h5V2lidXRaYnhRa1JFZktiUkYzdlAwNDB2YXBuT3ZzWUxNaWJSUHdCNlFKdmYwbC02NHNtUEtyTlJRVVVpTFgzZXNiRXhHOG5uTmNR?oc=5",
-      "fecha": "2026-12-29T10:09+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMmxvcWxYV1Zra3pDVGhrVXZ3Nng0SThheUhVWm5ReG9QMW8wbVBxenl2djFJWjdiS29uOUgxOW4yVHB3amlQaXZEa0VYM3hJeTMtTHIwWWhDMW9RaS10R1ZoOFdMUFdaYUhmNFRadVBtNExGUHFYVUhSak92X1RId2JTOVZiTkt1OEdPTWFKS3hmMzJlZWduSFJzNDQwVDdGallUUFBJRGxtOUxmaVBHRWxzZnRFYzgzaXBEVmk3OTlRVV9kWWc1VnA0bjJmRXBvd0N5T3ZhN0RlSVB6R01xTThoeng?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "ILUNION TextilCare, galardonada por su proyecto de voluntariado 'WeCare', que ya ha beneficiado a 61 personas",
+      "titulo": "Madrid destina 500.000 euros a mejorar la autonomía de personas con discapacidad intelectual",
+      "medio": "El Diario de Madrid",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOai1MdDlrck4xWHZHZ1B5Zk9vRjZTM19ZQ2t2R3NHVFVQdTBJLWJ1MGFMcTIxdlgxdk1XTEVXaUJsaTBzb2tReElGc2dLM2thaHoyOVVBa2NSb2Jad2ttWWdheC1CNzBKVmNZX19oR1pBNV9BZ29maUxhUzI2ekpNdDdlbko1VlMwMW9HWVZhUnpJQ3RaN1o3d3E1ZHVVdlhBZF9objBXZVHSAa4BQVVfeXFMUGEtREUyOWNlVm9IWWpmOGlDVTk2WGtySTBHSkc4QVY4dVk4R3NBLS1qX24xcTlHNWl4QTNBSmJDLTdtSm9HQm91bC01UzA4X0ZMT1hhV2RiT0poM3AteTUtOUZuTFN6R1MxUUJMN0V1bnFwekRqYk9XNlFCWVZZVDJQaUJzdXJucFUwTVdkN1VxT3dTVlVlNGZzRUNNaXEtUWVwYVcwRnpGOGtaMlhB?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Crecen un 2,6% los beneficiarios de ayuda a dependencia en Extremadura y 1.358 fallecen a la espera",
+      "medio": "Canal Extremadura",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcV9TbGZKTlhLT3pHNnRzdGxNZkNLZW8xNUtDWWw0aEtaaGpPOTF5b2VuYl9fZ2tkbFFRSEc5M3hkT3VxZTZXREZJTENaSmxYMUVvRDJkRm5uMGNVY0l0RzZQZHVVbXNNMGxuaXZSU3FsbWE4eVUzM2RVTThReEVYNUJmQUl2SGFnN2FTazNEcEN6eXFBWGk5TWlHajZua0haZ3VNMkIwb1VFc3ZKczZKZTJJRU1LUml3LWUtaVBLLTdOMTg?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "La Comunitat Valenciana lidera el aumento de las listas de espera en dependencia hasta noviembre",
+      "medio": "Cadena SER",
+      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNDdZVURIMEtZc2FDWTlpUHh0cTBSbEZ5X2N2U0VYcS1qNzUxYWVZYTFfWDgxOFNsQk8yZUFnQnJ5eTRBOWllNkJac2F5NTN0bnpjeHAtYWM0ZHlQQWctVWVUcFdGZF95aGxuRUFBdHJQMjVrRjl1M2gwODlnWEFpb3ZDc0FSNkN1VTNQRTRmNU9aelRoa3kzYm8zY3NBNnNjNGpNM0tubGp0VnRLOVA5bVZfcjZtRXFlaU5Fb21sdWRVREY5UlYyVEdTLS0ySC1aQmRjSXE1Smc3N1VQUVhWSVQ5TWhGNWxjVWdvdmpCVXpRa1JFcm9ka0t30gGOAkFVX3lxTFBFZTlSVWl6RHhOWlM2ekl1eE9fTnJwYXZLN2tvUHZNN0VOaEtRajZZMmFGaW9xbjZVby1MR1c1UDRQSE1OWUZfR05WS19fbXVlNVRiZmFCWE9ZMVQ4S01IWFFjTllLWHdublhQT19vWlRKbld2NW5LZ0RTU0EzQkpwRTlkWjViQmFfU18yc1VzRW9mN0VwbGJHaDZ3aWN5TUtDNWhwWHBZU1Z5c1Y3a21GdHZHRVRsTktGVTNWQmVBRlFsVnMzNTZneUFadmdoYUUwM0xkWFBKQ0YtZUhXRHlNTWMxT3pzQ29MaE9JcW1BMmlNWFNZcTVfTk9GZlBLeEdsekp2aE4xWG5IYkQ5QQ?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Ourense lidera la subida de peticiones de discapacidad",
+      "medio": "La Región",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR1RNRndTSl81VHlSUGdoMzV3dmlOSDliZlhwT1E1M1RRbUdnanB3YnNpMTdpQmhpV1NzakUxLXBQWk5PbUI1Wk5fVV9Fd0Flekt6OTFxdXg4eVJRYnNXOXVBYVk0dVhzbEVKOXFJOWJxYktTakVFR2FYMG10RDJYWGd2NzdDVDEtS3BzMlc0ZGxpcDdDeEJMQVY1MHNXbEgtYkhF?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Galicia registra la menor número de muertes en lista de espera de dependencia",
+      "medio": "La Región",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVkQ5Uk1zdUJGeVdnY1dTaUZGMjNSZWowd19iX1o2cjUwLXpaMzJnZThjeW81OGlCREk4ZjNnU3hPb1pFNWRnUVQtT282REJqaW1rTENBMzhMaHpFS3J3aDNLZGczYlhza25sUGo0ajBQOGJKOHpmdTZXbVlFZ0hSWmNySDlILUlGSENpUTdCWjJiTUt0cXNkTg?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "El CERMI pide ante la ONU una gobernanza mundial de la IA \"con enfoque de derechos humanos y discapacidad\"",
       "medio": "Europa Press",
-      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUmhpdFB2ejluelljamlDRmd6dTM2RG82anBvMTZfaTM3bWtBdU8xOHJzV3k1WDZ5Q2wyRENCVUpRaEJuVVpDMXdDWDFTYnVZczVPVTBqOXFrWEVHSkFpWFhlekxHVlR2TW4zZC1zRzdYa2pXbGVPZnl0QzdxdDBXbC1GMDVqQ09BZzdaRk9RVDJXZ2Y3Vm91VkcxM0pHcHVLLXliT2x3M1VyWGtTYWlreVNVc3BXMTF5VDRleXgxellpUFRoanZWaTR3X2dRcHR6M1luZ1BHcjBReDg5LXZrSzc4ZVROSUVYYXR1OERrdzdjNHBZWWc?oc=5",
-      "fecha": "2026-12-29T10:04+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLTRwZ0RSYzZPVEtBMlVraF9kX25YS2I4Tl9HU01JZTFkRWs2Wk9VVG5ySFBLYm1VampZWTdISDVRS1Jtd0ItbGlMTjdFcFRZWFlvc25JMUUyNE1xejJDcXlZTjYtU2JwUlc4bHJWM3FxdE1qRDdsdFdrVjd1ZmNoMlhyMW1yVUNWdEplRmE4N0J1aThPWnhpLWNlb2ZIcVl6bHBOTFBoWUIwTE92eXZmdmFyc0diX29xb0NJcTZGQmZNTk5IOU16d2lyRy1uWXBDcDc3dDVxYmp3elJXU0lJMQ?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "El mundo apenas frena desde 1990 la discapacidad asociada al envejecimiento",
+      "titulo": "El Cermi pide a la ONU que la gobernanza mundial de la IA se base en los derechos humanos y la discapacidad",
       "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOby1oQzZ1elQzZEdKR3h5YnU4WWV6ZjFwRHd2b21FVXUzc3BqZGNDYjlCMk1mYXRFRkE5Ylc4SUJWeVprX1R2Q0poTDFiOE5mb0NrRWR5R21DOEtDRXFxUHZRSkl5R21KMndqQ2diU1ZvNEdDVVZURG1jOWd6bmk3RUYwcmhjMFpvOGZmUFp4X1puNTlXUE45SV82RU5WMVJLMC1KUnR4Z2F5U3JudjZsTFdn?oc=5",
-      "fecha": "2026-12-29T10:03+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcUs4ajhTSUMxR21jNXZsc1JVZnZPdl9rYmNaaDRiT2FBMTB1OWZNRFUzVXRaeHlCSnhvRzVqOHhsM21zOExVSHNlNUxrY3NIUzE0MGNyel9QNGxSd1F4MjluOGQ4Ui1nZmYzWVZHX2FxZVN0MF9XSG0zRm1tYWQwOThOMTRzWXNpMlRTZC10bEJPQko5cElCdlJxTm1tOVlvY2xCT1ZOWTVEVXlZLUVyOG05S2JNbHZ6?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Fundación ONCE otorga 19 becas a estudiantes con discapacidad en Andalucía",
-      "medio": "Europa Press",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZkQxQkFuRl9QTFNQbUY3aEtzbDNIOFpQRVdaaTdvUVUxWDRXV1lNTm1sOXFsNURidTBwT0FhUzZsRVhCdmlUMGRBcWdjU2cyMC1PSUNNeEhIVmRYbW4xN19JV0NhWWlZZTAwQmY4cWxjNUFnWmRIazJrVGQtaEtJWlFvNW9EUkU0SGtBMEU1dDlqd2M0UkZYT0QzVDdDcmUxaFhjNlNfaWdHTHdGSXdBX1VaTUhxZU5mV0xDM0ZncG5jdVRSRk1nQS13?oc=5",
-      "fecha": "2026-12-29T09:43+00:00",
+      "titulo": "El Baskonia organiza este sábado el primer torneo con jugadores con discapacidad y sin ella",
+      "medio": "El Correo",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWGhCNkZKbGNfLW9vMWcwMnA2bVExeHhXanZpTGpEd0NBQkpGLXhreExGQzRlcXUycy1aT1NPNlJ4Ml90WEYwckU4TnlGZUh6QnFUOW9aYnFPeDJMUDZMTE5MT2RoSlhpQXdILWItOFV4QjZpbEtjQ0VVUzNTcDYxQk1IR0xQWm9CSkJBS2p6WmQ1WVNBTVI0N21EUWpXcWRMLXJWcjdYdm9hSnMxOEZ1ajNid1VsTVlqdVHSAb8BQVVfeXFMUDVpRUJ3V21aNEVYM2h4U1hIcEZSLTVaUEJ0bEc4RTlHbVBWX1Z4cU1McWlQUm83WXIyMVNUVElUSWlyRnFCVWU1aTlzUlRick9MWjBDaGRnVm4wWHJYQXR5OVlXZjZmUDlSUWV4NGFQWUEtT2JVUnl6UTBHeHpCaWE0LUZyUDFQc1RNanQ2aWpFYXRwVU9pTEdkV3dpYS1HVy0tT3BjWU9PSGVMcXppbXlMbmtjbDdVV3RNRTd4S1k?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "El Cermi pide a la nueva Mesa del Congreso de los Diputados que despliegue el Plan de Accesibilidad de la Cámara",
+      "titulo": "Asprona Bierzo aprueba un presupuesto de 7,24 millones de euros para 2027",
+      "medio": "Diario de León",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQajVrRHE3ckhUd29odklUWG9ITDNuYmd2SUx1aF8wSzhMczcwd21WZXNvenlmamJvV0tnV3h1cFRsd2R2UndXVjhxSjVaUXUxVmhJcHpZR1dNUm1heGRPVmp6Y0lBNzlmcVJQSjk5QVg1SndjNFdBdFlHbEk3YnRxMGZJd2lCNUFPT2p3VFh2YTNXTGZxdjRiMWJfMG02VjFKZDZ3OFYxZXhEa1ZfbS1ncDhsS0nSAboBQVVfeXFMUDNPNE90d1hwRUxNRGJZRWJWaGJwLWJyNnU5QktqbWl1YTFxR1RlaWJPVmdvUGJQTFZBQUpDMUN4c2dXYzByUDFIcXNnTnpZU2c3c3lMTTdjNWp0WlkweVktbTc2OC1zck1XNFFFWTRycXVydUY1bGdfTHFFNHdsUHV5MV9vWldrcW1jb3ZXalZmaUpoYUh6QXdHeGxhaUtCemRTV09kQUtNbWpzRzNnUDl1RGRiczNYZ3ln?oc=5",
+      "fecha": "2026-12-18T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Galicia destina casi un millón de euros para favorecer la integración de personas con discapacidad intelectual",
       "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmUzUkRpVEpiOHhJRHc1bzItVVJ4LTc2RjVhWVcyblpoZVB3emNVTVpJVks0QXJjWkVmNEEtOHdiRThtMmVQclpFUVRqUk4weXd2d3A3d2lWbWhrWnA2MTFsZUtVQWFnWTdJVk9EVDNyR0dwZG5aUmlUeWtnTWllZDI1cDV5eHB4VjZ5T1JwbXJDR1JyMFdJTjUyQUVLN01QNDQ0WnZ1c21FdkVoVHM5UDBZVDFHRFJlSTJWd0VtU3Y?oc=5",
-      "fecha": "2026-12-29T09:37+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La ley de seguros discapacidad prohíbe negar pólizas o subir primas: afecta a casi 9 de cada 100 españoles",
-      "medio": "Qué!",
-      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mSnZLNmVOdGpxdE9KU0hrR24zRmNZZHFnajRhTHJUZEp0dGUxV3l3Y0s5WkN4Z1BvMXFTWmVyVEZ5SS1ndnY2U1FuOUY1cFpvTUVfcXZYRnRhWHR5elF3WFVIQk9hQ3JhdXdESHZ1akc0TFNvV3ZqU3d1VQ?oc=5",
-      "fecha": "2026-12-29T09:33+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Recursos didácticos para alumnado con discapacidad",
-      "medio": "Cocemfe",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0cyOW0ybGRsNTE2Nk16TnE4WG9XTTNIWE5YQUNOc0Zzd3h5dDI3OHh2STlzaUxPN0FESXIyWHJSa0JGeVN5ZkdKVi1XNklBUUhWQm91eWZiVGlKR05aTUF6M1ZkQWxYU1ZPaGZ3Z0k3ZERXZDFzZWdMdVRXSFh0TC16akgtRUhFYy1EWFRiMTRPaVI2QmNzTFVocnhtMm9yQ2dnR19HVWFqbWYwUzNGTnFDbm40VVVGWmpsM3ZLMUwxczZOLTlDNkIzcml4dFdFSVI1UXZ3?oc=5",
-      "fecha": "2026-12-29T09:26+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Sevilla inaugura un nuevo centro deportivo inclusivo para personas con discapacidad en Los Bermejales",
-      "medio": "Onda Capital",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMUpyNkFKRmxpbVVMS3hWazR1OGRLdV9ac3VuRVF4YmFpejJ5UnhjbW82R0hIS1ViR1U2ZzN3NHBXZFA3cWp5QWNfNVdWbE9zbXh2Wllaa0gxVUx6bmR2UXEwOVRtdzRPUUUzc3lZdFdsckp2NGtybVBUMmpOWk0zR0NKaTRESDIyQnJVeUJtSnh5TmZiN205LUJtdGZqUVpHR1hhaTg4NXVGQTFac0dIMExoaFZlcmd6X21pbVhpMXVETVRvaU51dVdRN18?oc=5",
-      "fecha": "2026-12-29T09:13+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Nueva Ley de Atención al Cliente en España: Las empresas deberán garantizar la plena accesibilidad de sus servicios de atención al cliente",
-      "medio": "Tododisca",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY2Y5bmtzQVZnbkxkbHFXcmdLd1NSM2RGWEJqVHh4QnNQV2ZoVW9OTHlGWmJ2d1VkS0RNRE96UU9jeXIwWW92ajJzQXhwYlNGXzBtSDRXNXB5Tmd5YmV0MzZ1U0pEQzB2NjBPcDFHWEJPMEs3bHJQSlY0NmtTWGVHUGFYbmVfT2FabmxmdXA2M2hHSTBrQmlKanJOR1g3ckVyY05HcXlkVUdWMHdFeDBVUHNSeWFUa0U0bTJ4Yms2M1BnUTFoZWp1S3ZpNTFoYUJuNlZJRnI4ZWNRem00MjM2S3NB?oc=5",
-      "fecha": "2026-12-29T09:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Sindicatura de Barcelona reclama más espacio para los niños con discapacidad en la cabalgata de Reyes",
-      "medio": "El Periódico",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlVSemlYZlJYN1N5ZG01ZVVzV3gyN0hpaWdtU25Eb3EyeExWTUp5S2owM181NjdKQVlFeHpILXJ6LUVTMUdNRVFIOVlDblhScHV1TnU5WUJzWXVIQkZ1MDBhYlJfdmRxX2pXQXRsWUVxOHMzZWRDVlhMUUgxWG03d1h6OFpodVJhV2JSOVdBMnJORHJod3JxazlOTHZwcmxQVG9SREt4VHcxMFRDTkR1Z0EyWVh4X3RiNjh5N2M4YlZFODDSAcMBQVVfeXFMTVliVVN2ZDFWVGFmMzMxUlVGUnBGTlEwQjJGUlNyZERmOGtTYk1faWtuYzRrb25sdmZSRVpJbWRDVFcwTEU5cEg2OEwxQTVWdDhWVEM4UFNXVC1kbHN4cVZqNGlnV1VobWJlTEZGUXhLemVSbTVBbjlqMFp2ZnJYS2xrNXFZZ1ZzNE1Fb1FiWTRrNkptQk5WZTlXSDFkU004clN0WlFBVmpTd0NPRnFFQzdIUzNHZlVQX1hramM3NERlWEdR?oc=5",
-      "fecha": "2026-12-29T08:39+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La espera para valorar la discapacidad en Fuerteventura se reduce a solo dos o tres meses de media",
-      "medio": "• Fuerteventura Hoy",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemkwdW15OHBLbkM0NUZHLTRIZ3VKSjVYLTBqNTRsblplekFTUDJlNVZLT2NCWmp1clBPMkFYOTh5TFFNS1RrcmZFcUJjVFNFT2J5aE5LcE1oeFA3ZzNhbHZDMVFwNXJ4Z3BDSWsyV0I0ak9MenlJNkVfb3hVUmpDZjVxdzJqX1pTY1hoM2VLMUN5ZXF3dGZfdGQtMkNjZkI1empVZXJadXdFdlRyeERKWWZHLUlkaVhEUU1oeG1fZw?oc=5",
-      "fecha": "2026-12-29T08:32+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Sindicatura de Greuges de Barcelona pide más accesibilidad y corresponsabilidad en la Cabalgata de Reyes",
-      "medio": "La Ciutat",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU1gtYXRRamZHZEtYNFRoSU1xaUMtdmxHbk5vWmdyQ3R2ajhpTmNycksxcVpSX19ULUlFV1JUaHBXTFQwQUtLNHpGVVJJaDdjVUZaYXZwOFJtVHdKck1RemlqYmVZdU1VMjVoZDJhZkprZ3QwMFU4UVBLUFlKX3llTUtZc1NsUjJCMWRGdllST3dWTXNUWkItMWpLaE1VM0IzVUFRYVFGcXctUTVuallOTC1ocUhfTExHQTA4dFJFdGh5bV9NSl9UUVFaNU5sZmdoZVhBTUhfbE9FRUctN3BoV2REb1PSAeoBQVVfeXFMTTBXTXhsUjdsOUlYanIwX2E5YlRxemNIMTdpN1FNLVZVSVEzanBKN0VsSEE4MzZWM2pScjVHY1IxUmFteHVpX3M0NFlacUpXMXJxMFJNOF9MVER0N0d4aGpHOXRUcXBiODRrMnB1bktQamtIVjVWZHBIazF0UzVwanFOQjJEbkp4Q1BYdVhHVGJvTkpIN01abWlyRGcyeTdLTjNKQ0tGaDJ4aHR2TWx6c3p1S3FNdHZ2cDQ0LXJRSTFDRktlN09qLTloNURJUGR3NU9GUnNwOXlTRTZ4ekdCaDN6YjF1d210WmJB?oc=5",
-      "fecha": "2026-12-29T08:15+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSjVYQXl2TnRXYkxtMk5wbUlqeHlMYnRBekZjRjNEUnNOSk5qMHVXaTdCQlNkY2lyVFVHWGpmejZ4bzRycHBTUWlLZlRIdG1kUGJMcjJxTmlDeVg3Q2hnODdpMGJOcGd6TThhb0M4Qmh6TTNfZ3g4ZDRtTzZIZ1BMTHZpTmV4MGMzRGZ3RTdzNDQ1aDdBUnVMS0dmSldza0lCcjlVMmNmclRiSkM0Z3JPWHBtaVl4Q2x5cm1FbmhFQWcxVGNYU2ZMUHhGbmctWXlkek9GbE5hcw?oc=5",
+      "fecha": "2026-12-17T19:12+00:00",
       "entradilla": ""
     },
     {
@@ -1401,6 +1383,13 @@
       "titulo": "Veinte años de avances y retos en el Derecho de la Discapacidad",
       "medio": "ICAV",
       "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWl3Rl9EYVlHZW84TE1fZkVVeEhaVFRST3pVUGY3b09YOV94c1ZlandjUk9wZnBfM196MTMzejRqcE1lei00YzRDbHNLN20zV3Z1UVhhMUN3UHo3VzE1a3FXSjc3OWpkWG81T2ZpdjNmSkNWUXlzN3p2RE5WbmsyWVlTWHVoWG15c21XM0lBbWxyYzZHLVRySXVuWW9QZTRVdmNwNzNR?oc=5",
+      "fecha": "2026-12-17T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Plena inclusión alerta de la doble vulnerabilidad con la que se enfrentan las personas migrantes con discapacidad intelectual",
+      "medio": "Plena inclusión",
+      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOTRvTWVYUlNGaEE3RE9SWjZOdWFjYmNmUk04ZjhsbjNxTFFCV1R6dHlfSWhSWUdHNGE0X3VsUy1UQklyVGZPNWVFbEJIb29pb21WbG03VC1palAtSlhXUWhRYnhrV2ZSZjY5NEFDVVhKQ2ljUDFyU0p2WFlMVWtGVTNpWElJMlBLT1BiRG1yNmZNRmNMRWNZd1dCMDVZNVcyeHpadmhHWEVER1FGdUZ6eTFPdWRqQWczbnp3eklKNFJKR1hlalNpSi1Rdy1wNlBDN3RBLXI4Rml6SWszY04yS2tXUXRnVHZoVmEyT2p0eHlkNXZhbmNnbTJR?oc=5",
       "fecha": "2026-12-17T08:00+00:00",
       "entradilla": ""
     },
@@ -1454,17 +1443,17 @@
       "entradilla": ""
     },
     {
-      "titulo": "El BNR denuncia que Agaete vaya a ser el único municipio sin un centro para personas mayores o con discapacidad",
-      "medio": "Canarias7",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFFkX3Nocnh1S2R4cVdKVDV5a1BpblFHQTdkallrNEhRY1hrbWtVblBnTVZWY1czSDc2RjZ4U24tbjMxMzQyc2pScko5VkNTeTMtb3JVcHZZc1ZzU2d1aWw5Q1ZvYTRyR3lqelVGUFpPMmJDNm1INjV1LVNyNEpJYkh1T0xaeFpLTTFkN0JVeVc0N3NVUkxaR20tYUsxM3JsVWt2cFRIc282cUN2QXRoZmp5RnBWMC1v0gG-AUFVX3lxTE0xWmFiVkd5VDdXa1VaajdrdjdKSXhndDc3ZzJOb3JDM0dxaU9weWpSblBNcW9sNHVtbjJyV3h5NHVOVFpzcjN4RWJjQ0o3X2ZoM2d6QmRzSUVMSnZhR1lJMzh1N0cyVEppNUJNYUFmeks0dnVrRmpZVlJGR3A2aXJSMlNwZU1JcmtEaXd4anZnODZBR2dDRXJ5Slg3d2xPSkpXdGFodk5VdDIyOGUzYmp1eThJXzFNRllEUzcwalE?oc=5",
+      "titulo": "Una trabajadora con discapacidad gana dos pleitos, que suman 20.000 euros, por desempeñar funciones por encima de su categoría profesional",
+      "medio": "La Voz de Galicia",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS2xVZzBMR1NTUEVfTFpNNlVBbHR3d3VjVjktdXNsUTBfdnhyNzZoU2IyY0d4b2ZDLW9fbFNlWWk3aHVScUQ2eXJDQjE0RnBXcklVdHNRTVBoRXlPOXEtd3dTNE1HVHJFaEdHcDgtZEFjMHowdVNGdTU0Nk10Z1VLM1dZM3A1ZENHQ0Y1SnFNaDJLcEwzQUFVd05BTDdNRWkzbTV2ZldJdFlOeEUyWGZKOXRiUHh1OC1tRE54T2o5NldOb1IxT1hWcW14SHBsNHVNRlJNTjV4QlEweTdJ?oc=5",
       "fecha": "2026-12-17T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Plena inclusión alerta de la doble vulnerabilidad con la que se enfrentan las personas migrantes con discapacidad intelectual",
-      "medio": "Plena inclusión",
-      "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOTRvTWVYUlNGaEE3RE9SWjZOdWFjYmNmUk04ZjhsbjNxTFFCV1R6dHlfSWhSWUdHNGE0X3VsUy1UQklyVGZPNWVFbEJIb29pb21WbG03VC1palAtSlhXUWhRYnhrV2ZSZjY5NEFDVVhKQ2ljUDFyU0p2WFlMVWtGVTNpWElJMlBLT1BiRG1yNmZNRmNMRWNZd1dCMDVZNVcyeHpadmhHWEVER1FGdUZ6eTFPdWRqQWczbnp3eklKNFJKR1hlalNpSi1Rdy1wNlBDN3RBLXI4Rml6SWszY04yS2tXUXRnVHZoVmEyT2p0eHlkNXZhbmNnbTJR?oc=5",
-      "fecha": "2026-12-17T07:52+00:00",
+      "titulo": "El BNR denuncia que Agaete vaya a ser el único municipio sin un centro para personas mayores o con discapacidad",
+      "medio": "Canarias7",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFFkX3Nocnh1S2R4cVdKVDV5a1BpblFHQTdkallrNEhRY1hrbWtVblBnTVZWY1czSDc2RjZ4U24tbjMxMzQyc2pScko5VkNTeTMtb3JVcHZZc1ZzU2d1aWw5Q1ZvYTRyR3lqelVGUFpPMmJDNm1INjV1LVNyNEpJYkh1T0xaeFpLTTFkN0JVeVc0N3NVUkxaR20tYUsxM3JsVWt2cFRIc282cUN2QXRoZmp5RnBWMC1v0gG-AUFVX3lxTE0xWmFiVkd5VDdXa1VaajdrdjdKSXhndDc3ZzJOb3JDM0dxaU9weWpSblBNcW9sNHVtbjJyV3h5NHVOVFpzcjN4RWJjQ0o3X2ZoM2d6QmRzSUVMSnZhR1lJMzh1N0cyVEppNUJNYUFmeks0dnVrRmpZVlJGR3A2aXJSMlNwZU1JcmtEaXd4anZnODZBR2dDRXJ5Slg3d2xPSkpXdGFodk5VdDIyOGUzYmp1eThJXzFNRllEUzcwalE?oc=5",
+      "fecha": "2026-12-17T08:00+00:00",
       "entradilla": ""
     },
     {
@@ -1489,23 +1478,9 @@
       "entradilla": ""
     },
     {
-      "titulo": "Plena Inclusión y Patrimonio Nacional acercan cuatro espacios históricos a personas con discapacidad intelectual",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORE5obnJoSzlCY1FGMFMzSmp6dk5ZR3BfMm1la1V0NFZYczF4eS1VX3RWRl9LZ1JnLTJNZVZfSlZfTDJHUGRuZC1RdHNZbl9zU2NBcUdhUHNKc0k4OGxSVzdYa2tBMlowY2REY28waHdLQXdVRkk1OFNkeFhTM3NQbzNsWTNTYnY2S0lfa3VvN3NPU19PVG5VRlA4UHhCWWVjRDdzVG9hTWMxLXdBZDZ3ZWRQc1lFanlrNjVRWkxaYzR4Nnh3MUtxTnZjcVloOS1oeVZiZEtuM2Fva1UyQzNFZDMzOGpfZ3JHRFdUYg?oc=5",
-      "fecha": "2026-12-16T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Compromiso con la atención a las personas con discapacidad en los pueblos de León",
-      "medio": "La Razón",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0tHVDJGUG5IeExCYTJQT2JlZ1FZRUF4VU9CQmVrQl9aMENGRS0wTncyc2c5djlMa0dtcThSTGZNZV84Wnh4UGd6NFpmV0lJS2FlLVA1T3JDUFdTQlpOcS1uN3oyRHlYeHA2QWwtNVJ4bTRseWdYc19nUHBCYTNrRXF6bWh1MS16YnJxUkptd2xNeFdmb0p4ekxNa1UwdVVvNWpSY1ZZSUVwX215QWkxa2JmTV8tMkNRYktKNWVJMTExS3VaRkExWXB4Y9IB3wFBVV95cUxPekNmaHVWejZvcEo2ZnVBQWtjWlBzSmVRT2tDQ3k1bG5PZF8yRWgzcnhaYnBYYUxsa3Z4a2FocHFiQnB4MlF0ZjMzTXhIUkNpdkZ3SWJ6UVp1TVVsZEp1QlotS19HaGtSZXhoem5Dam1iTENIU2RHTVBFUkVwdnctNm8xVWVpTS1FdFlOV2FXeVoxUDA4YUc1TnJPRUJHSzkzbDBjb2hMTjFYX2VpLUZrVmhwQ210b1d0LXh6MloySXFyN2xhMUFUdjdmMW9rQlVzVzlKUGhuZENiTWpqY2ZB?oc=5",
-      "fecha": "2026-12-16T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El Cermi contabiliza más de 800 denuncias por vulneraciones de derechos de las personas con discapacidad",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUEFqaUdmXzd2NnVXbnJhbXFzdlZjektfdDk5VE8xbWVVTU1faGFfcDdGU0o3Zk1rd01jNFZ3NzlDV2stV3c5Mnd2N0E1dlRLaEdCbDZEUDBWcFhZNGt0UktUVnAzNEZKVEJtUmxObC1qNTRUMmtnWVFramhJa1lvSnRQNnJSR2tBdFRSdmZxaV96bTFQRmVUczJ0a1B1UE1Ka0VpNG92eGFTZzZrM1ozRzUzR2RrR2pKNGJGWkp6dGMtMmdaV19lWVNnVUZjREdvMlVFUVV6QQ?oc=5",
+      "titulo": "Personas con discapacidad igual o superior al 45% que hayan cotizado 5 años pueden optar a la jubilación anticipada",
+      "medio": "Prensa Social",
+      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV08tZ0Npc0dTOVFlS19TaGNCSjd6dUgwSEcyUHVkb1Y0U3VHcWhlSjh5QlJxTVcyVUlXOFpuZGdYOERqWXVDeWV2UTZKNkhWVDRfQkxyRXp2SVdrOUxMbE1sRjZvZ1VQeG5WLUJTR3hBUzk3VTZHaWpiVGtWOENGUjgyckdTTU40V1YtanFZX1VIU1VwcVB5TWhsTGVpZXd3RUdUdlowemxuaDREZVQ0V1l4U1d5ZWFoZ3BuUFdIWlNOY29DU1dqa3U1T3BWZnlJVzlROTVn?oc=5",
       "fecha": "2026-12-16T08:00+00:00",
       "entradilla": ""
     },
@@ -1531,23 +1506,9 @@
       "entradilla": ""
     },
     {
-      "titulo": "La Línea 3 del Metro de Sevilla incorporará medidas de accesibilidad con la participación de entidades de discapacidad",
-      "medio": "ABC",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGN2eGdPdkVDNEIzRXdWQlJuQXd5Y3NmTU9OZV9tTHNpQTF4M3RQNXBGQUdEU0tjQWtyVzdUT2d4dG5wTWZsaDRsLU5BQnJrR2ItQUlhOWdmVE9mQWNSUDZrQzNYcTRDS0o3RnZqdlZZZklOWkJHak9kdXNFOEJlV3VVbUs2Q3F1MzEzZjVfUTRWdVVCb0FxWVZYRElSdzVvYXlITjk5cUlHckpNRDlMcS1IVVQ0VVJYczhvWXVHblNwV1XSAcgBQVVfeXFMUGdrUTN4ak9Cd1hqUDM2dXc5blRSR21rdkpJZ0thVnU2MDZpTW5HUjlOTkVuNXVGZzdQN1NkVmFOZVZoRjdNWkcteDJLdE9mMEp1RzF4QXlqRW1aOExGVVA0dEFfUlJiR1NJdWt0LUJzWGZqcDJlS255bVlpdzB2dFVqMnp6cUVGNS1YeFJzR2xJMFBzWlRUeTJ5RkJPdUdQWDVRNkpMN25JXzRwZEs1RlZlWnUtZ0VVeTUyWnowQ3k1Ml9aZlVIbjM?oc=5",
-      "fecha": "2026-12-16T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Personas con discapacidad igual o superior al 45% que hayan cotizado 5 años pueden optar a la jubilación anticipada",
-      "medio": "Prensa Social",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV08tZ0Npc0dTOVFlS19TaGNCSjd6dUgwSEcyUHVkb1Y0U3VHcWhlSjh5QlJxTVcyVUlXOFpuZGdYOERqWXVDeWV2UTZKNkhWVDRfQkxyRXp2SVdrOUxMbE1sRjZvZ1VQeG5WLUJTR3hBUzk3VTZHaWpiVGtWOENGUjgyckdTTU40V1YtanFZX1VIU1VwcVB5TWhsTGVpZXd3RUdUdlowemxuaDREZVQ0V1l4U1d5ZWFoZ3BuUFdIWlNOY29DU1dqa3U1T3BWZnlJVzlROTVn?oc=5",
-      "fecha": "2026-12-16T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El tapón continúa: Dos años de espera para obtener la valoración de la discapacidad en Castellón",
-      "medio": "El Periódico Mediterráneo",
-      "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTE1jaUxoaGJaQ2tZUWstWUJfWnQ2aEx3ZHlMSGVkaG1mM3ozRzdMbGk0ZjF4cFZIUzZYVDVfdmdxOEtXbHpZU2pzZXNvczRuQ001aU5yblB2SUhvSHRjYXk1aVFEaEg5WTBFcTdKYUFzNUdPdzdoOWRVMEhvMGNOeWlrbUpEd0VrVWtRLWkwbHpVLWV5aEw1U0p1QjdJWXF2Q2MzVW9KOUhYZ2FRWjNsdG9jRXVGYUdxeG5zdFl1RVRGZEV1WTc2NFU3YmpjT3VFT3RJc1kyVTdyTEUwcXdOUm1ZN0JCNDVkS08zSmM1TXhaVmtTOUlOMExSaEp0MmFqSF9JSnowdU03ZFBMWnk0REpjMUxKZ9IBmwJBVV95cUxNb1RHV1hCblhZSk1zMU9MY281NDNDNVo1cEFUQ3doS1JVRU93N29PZDIxN19NcTdFMWxXdEg5UGlXMmpObUR5RWNQR2lYUUNQaTlvZDU5RG9XUkhZMzBzUUdGWTJId2JndUVMUlNsY3FiOFdfOWpLSjJocjdwNUlNZmRzVm1ockVJeUc5eExHdkdWREZfV0pPSkJCS1VJNldKMm9MUG55R0pIbkMwWHJzdGRfXzljdGpZUV9XWUZINGZWMmNrMW5IRWpKanpKS3Q5dFYyZ1dDbld4N19WelFDMjl3NGJUM1NHc2RNUWFyNXNURlVHM0hpTWlMUFdVVGUwdHJuUDNyamFIWE11SEZDSnlDaF9KM3h6bzJN?oc=5",
+      "titulo": "El Cermi contabiliza más de 800 denuncias por vulneraciones de derechos de las personas con discapacidad",
+      "medio": "20minutos",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUEFqaUdmXzd2NnVXbnJhbXFzdlZjektfdDk5VE8xbWVVTU1faGFfcDdGU0o3Zk1rd01jNFZ3NzlDV2stV3c5Mnd2N0E1dlRLaEdCbDZEUDBWcFhZNGt0UktUVnAzNEZKVEJtUmxObC1qNTRUMmtnWVFramhJa1lvSnRQNnJSR2tBdFRSdmZxaV96bTFQRmVUczJ0a1B1UE1Ka0VpNG92eGFTZzZrM1ozRzUzR2RrR2pKNGJGWkp6dGMtMmdaV19lWVNnVUZjREdvMlVFUVV6QQ?oc=5",
       "fecha": "2026-12-16T08:00+00:00",
       "entradilla": ""
     },
@@ -1559,9 +1520,9 @@
       "entradilla": ""
     },
     {
-      "titulo": "Denuncian al Parque Warner de San Martín de la Vega por discriminar a personas con discapacidad en sus atracciones",
-      "medio": "Cadena SER",
-      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMFBnNmhPal9xaHhNdEtYamtGbnpWV0hQLVpxWURobFFiOWJnM2k5RjdpRVZ6dWdnX1diN1hpTE1sZjZHeXRucGJPWWlIZGNkV2gwT2Noc1lRSDFzSFlLN3lJUjFubE0wRnZBM3IxQ2FfNzhIb0xvUEYwMm83cFpWMWNyNUJ5Z0ZzX010Y2YwRW5DSWZFaEtLNlZoX2ZwM1RPd1FwWFl1WnpaWjhKR0JTMWhFdWZ6UncyYWpFZTRHS0lMdU5SRzdjT1BEc3hwaGk0SWYwcWlncWlhVDRBM0R5cnVYdTAzMmtRTE5MWlhxbFNEcmVSejdQclB1cmpOV0U00gGUAkFVX3lxTE9iWmU0a2ExRDkzM3lrWWpNNXVQOTJMSEw2V2NCV0lBbjNsQ2tjdXpET1diaENydktUYzRlTHhYMWk2aC1OUWtuREI0ejJJbkdueXU1Nl95eVBvV1JWVW1QX3UweWw2OWw1enNmdllyTENJYmlaRS0zOTY0UWNfVkl0V3U2SDZ3N1FhVHV2T3NBR0lTUExxX2tCSWZFX0lnSGxrZElEdzdoMHJnUi1pTGp3N2FOdFpReXJicHFHNDZIclRGbFZ0dUR4SHQ5MmNrcmNOcndzZmhNNlF4Y0RWRlhXaVM2OUQ3UWJQdUx0WUZibWhaRE0wMUtDMDRxeFlTYzJSbUZRYXZmUjdncWpZZjR2VVVBLQ?oc=5",
+      "titulo": "En la piel de una persona con discapacidad en Miranda",
+      "medio": "El Correo",
+      "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYjl5cXNRQURCTVlwNmJpamZsYUJEUmg2OEg0S1NLZVkwY2xXWDlvNnNoX1k3R0lmVHlrUjJGeHVQYXotRmJHcnZ4c29lT2E2XzBtQkEtalA0WUtEc0NyemhxbDVBRmFLLXFHRXpaRzhHdFRkNWdsenpjRXhmUzdZcTdXQm1mV2hFWXRCcE90a05WMVnSAZgBQVVfeXFMT2JQSk84Ukp6Q0F4SFNUejE0Q2Q3UUN6M0JiS2ZNTnVwdXBfVko1cmxGVVY5X1RuLXdCbkZ1aGJVRGItOWhhR1dwazJOekpZZTMxek5oc3ZXUHZIWWJDTmM0WDl5aUN6eHZMOWttZmRwV3J6el9hU3dFVkVadzhMa2xYMWpmVUg5LWRDV1lrT1ZjMGpzcWtuNWc?oc=5",
       "fecha": "2026-12-16T08:00+00:00",
       "entradilla": ""
     },
@@ -1576,6 +1537,41 @@
       "titulo": "Día Nacional de la Esclerosis Múltiple: AEDEM-COCEMFE",
       "medio": "Cocemfe",
       "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV9RUExzUG1ucTBOZkYzNjdGdm1udW1WclBteEcwS0dyTjFrMlN1RHBmQU0xMno3MWtlMUhSLWNUcmVkY1UyN1YyNk5rclVXcE9iN1J4MzlUZ0UxYkJxZXJHeUNPbFhkSWFJNjR3N0VWMlFEamFCMnl6NlFYelhWc1dlMkFtS0UzQktuNGJfVzZkUnNpS2dfNk5R?oc=5",
+      "fecha": "2026-12-16T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Plena Inclusión y Patrimonio Nacional acercan cuatro espacios históricos a personas con discapacidad intelectual",
+      "medio": "20minutos",
+      "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORE5obnJoSzlCY1FGMFMzSmp6dk5ZR3BfMm1la1V0NFZYczF4eS1VX3RWRl9LZ1JnLTJNZVZfSlZfTDJHUGRuZC1RdHNZbl9zU2NBcUdhUHNKc0k4OGxSVzdYa2tBMlowY2REY28waHdLQXdVRkk1OFNkeFhTM3NQbzNsWTNTYnY2S0lfa3VvN3NPU19PVG5VRlA4UHhCWWVjRDdzVG9hTWMxLXdBZDZ3ZWRQc1lFanlrNjVRWkxaYzR4Nnh3MUtxTnZjcVloOS1oeVZiZEtuM2Fva1UyQzNFZDMzOGpfZ3JHRFdUYg?oc=5",
+      "fecha": "2026-12-16T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Compromiso con la atención a las personas con discapacidad en los pueblos de León",
+      "medio": "La Razón",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN0tHVDJGUG5IeExCYTJQT2JlZ1FZRUF4VU9CQmVrQl9aMENGRS0wTncyc2c5djlMa0dtcThSTGZNZV84Wnh4UGd6NFpmV0lJS2FlLVA1T3JDUFdTQlpOcS1uN3oyRHlYeHA2QWwtNVJ4bTRseWdYc19nUHBCYTNrRXF6bWh1MS16YnJxUkptd2xNeFdmb0p4ekxNa1UwdVVvNWpSY1ZZSUVwX215QWkxa2JmTV8tMkNRYktKNWVJMTExS3VaRkExWXB4Y9IB3wFBVV95cUxPekNmaHVWejZvcEo2ZnVBQWtjWlBzSmVRT2tDQ3k1bG5PZF8yRWgzcnhaYnBYYUxsa3Z4a2FocHFiQnB4MlF0ZjMzTXhIUkNpdkZ3SWJ6UVp1TVVsZEp1QlotS19HaGtSZXhoem5Dam1iTENIU2RHTVBFUkVwdnctNm8xVWVpTS1FdFlOV2FXeVoxUDA4YUc1TnJPRUJHSzkzbDBjb2hMTjFYX2VpLUZrVmhwQ210b1d0LXh6MloySXFyN2xhMUFUdjdmMW9rQlVzVzlKUGhuZENiTWpqY2ZB?oc=5",
+      "fecha": "2026-12-16T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "La Línea 3 del Metro de Sevilla incorporará medidas de accesibilidad con la participación de entidades de discapacidad",
+      "medio": "ABC",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGN2eGdPdkVDNEIzRXdWQlJuQXd5Y3NmTU9OZV9tTHNpQTF4M3RQNXBGQUdEU0tjQWtyVzdUT2d4dG5wTWZsaDRsLU5BQnJrR2ItQUlhOWdmVE9mQWNSUDZrQzNYcTRDS0o3RnZqdlZZZklOWkJHak9kdXNFOEJlV3VVbUs2Q3F1MzEzZjVfUTRWdVVCb0FxWVZYRElSdzVvYXlITjk5cUlHckpNRDlMcS1IVVQ0VVJYczhvWXVHblNwV1XSAcgBQVVfeXFMUGdrUTN4ak9Cd1hqUDM2dXc5blRSR21rdkpJZ0thVnU2MDZpTW5HUjlOTkVuNXVGZzdQN1NkVmFOZVZoRjdNWkcteDJLdE9mMEp1RzF4QXlqRW1aOExGVVA0dEFfUlJiR1NJdWt0LUJzWGZqcDJlS255bVlpdzB2dFVqMnp6cUVGNS1YeFJzR2xJMFBzWlRUeTJ5RkJPdUdQWDVRNkpMN25JXzRwZEs1RlZlWnUtZ0VVeTUyWnowQ3k1Ml9aZlVIbjM?oc=5",
+      "fecha": "2026-12-16T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "El tapón continúa: Dos años de espera para obtener la valoración de la discapacidad en Castellón",
+      "medio": "El Periódico Mediterráneo",
+      "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPTE1jaUxoaGJaQ2tZUWstWUJfWnQ2aEx3ZHlMSGVkaG1mM3ozRzdMbGk0ZjF4cFZIUzZYVDVfdmdxOEtXbHpZU2pzZXNvczRuQ001aU5yblB2SUhvSHRjYXk1aVFEaEg5WTBFcTdKYUFzNUdPdzdoOWRVMEhvMGNOeWlrbUpEd0VrVWtRLWkwbHpVLWV5aEw1U0p1QjdJWXF2Q2MzVW9KOUhYZ2FRWjNsdG9jRXVGYUdxeG5zdFl1RVRGZEV1WTc2NFU3YmpjT3VFT3RJc1kyVTdyTEUwcXdOUm1ZN0JCNDVkS08zSmM1TXhaVmtTOUlOMExSaEp0MmFqSF9JSnowdU03ZFBMWnk0REpjMUxKZ9IBmwJBVV95cUxNb1RHV1hCblhZSk1zMU9MY281NDNDNVo1cEFUQ3doS1JVRU93N29PZDIxN19NcTdFMWxXdEg5UGlXMmpObUR5RWNQR2lYUUNQaTlvZDU5RG9XUkhZMzBzUUdGWTJId2JndUVMUlNsY3FiOFdfOWpLSjJocjdwNUlNZmRzVm1ockVJeUc5eExHdkdWREZfV0pPSkJCS1VJNldKMm9MUG55R0pIbkMwWHJzdGRfXzljdGpZUV9XWUZINGZWMmNrMW5IRWpKanpKS3Q5dFYyZ1dDbld4N19WelFDMjl3NGJUM1NHc2RNUWFyNXNURlVHM0hpTWlMUFdVVGUwdHJuUDNyamFIWE11SEZDSnlDaF9KM3h6bzJN?oc=5",
+      "fecha": "2026-12-16T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Denuncian al Parque Warner de San Martín de la Vega por discriminar a personas con discapacidad en sus atracciones",
+      "medio": "Cadena SER",
+      "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMFBnNmhPal9xaHhNdEtYamtGbnpWV0hQLVpxWURobFFiOWJnM2k5RjdpRVZ6dWdnX1diN1hpTE1sZjZHeXRucGJPWWlIZGNkV2gwT2Noc1lRSDFzSFlLN3lJUjFubE0wRnZBM3IxQ2FfNzhIb0xvUEYwMm83cFpWMWNyNUJ5Z0ZzX010Y2YwRW5DSWZFaEtLNlZoX2ZwM1RPd1FwWFl1WnpaWjhKR0JTMWhFdWZ6UncyYWpFZTRHS0lMdU5SRzdjT1BEc3hwaGk0SWYwcWlncWlhVDRBM0R5cnVYdTAzMmtRTE5MWlhxbFNEcmVSejdQclB1cmpOV0U00gGUAkFVX3lxTE9iWmU0a2ExRDkzM3lrWWpNNXVQOTJMSEw2V2NCV0lBbjNsQ2tjdXpET1diaENydktUYzRlTHhYMWk2aC1OUWtuREI0ejJJbkdueXU1Nl95eVBvV1JWVW1QX3UweWw2OWw1enNmdllyTENJYmlaRS0zOTY0UWNfVkl0V3U2SDZ3N1FhVHV2T3NBR0lTUExxX2tCSWZFX0lnSGxrZElEdzdoMHJnUi1pTGp3N2FOdFpReXJicHFHNDZIclRGbFZ0dUR4SHQ5MmNrcmNOcndzZmhNNlF4Y0RWRlhXaVM2OUQ3UWJQdUx0WUZibWhaRE0wMUtDMDRxeFlTYzJSbUZRYXZmUjdncWpZZjR2VVVBLQ?oc=5",
       "fecha": "2026-12-16T08:00+00:00",
       "entradilla": ""
     },
@@ -1601,6 +1597,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "El 73 % de las mujeres con discapacidad intelectual han sufrido violencia",
+      "medio": "CTXT",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTDFTVWNDYlhjdm1jUzN5Q00xNW43SGltQ0lxLTVmM3NHS2J1eE9rZE9ueG1jc0VWM3hJRDQ3bFIySGtUUm1CUEJrVzN5OEktMkpBVFBZVm83ODJJNVJ5OXpISVhaVzBNRXNOZmxJRWdOdzFLZEhTSVczYWNNMXh3bW9pWlBRX053b3c1dWV2LXVHdWphWWpBMzJwSTZkUG82T3dVanVjMGlRckVvbDNsOWtnWFhEVnJuODE0ZDBJdw?oc=5",
+      "fecha": "2026-12-15T16:45+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "El Cermi denuncia al Parque Warner Madrid por presunta discriminación a personas con discapacidad",
       "medio": "Servimedia",
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSFBZc3BZWDh3MWx1bVUzTWdZMXE4UVdhNXBNNHpWR2lJTGo1R2NZUHRqV2Q3RXNSeFVIbXJjV1kxYnptNHBNamNERU95VWlRMnVpaC1WV1hxWkQ3UTZ4dWRUbTMyR0c4ODZTVzdMZl9RNGM1Njg4ZENtbkhfYTFVRDNuNVVsWlBES01Bb2tKaGMyNnpOeThjTGp0Smh4NHZzdFNEYWhYei1PRnJPWkwyQWdIU1VlcWNRcWJVdEdyVV9weXlOUnc?oc=5",
@@ -1611,6 +1614,13 @@
       "titulo": "Inteligencia artificial para personas ciegas. Colaboración de ONCE y Meta",
       "medio": "ONCE",
       "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNjNQMUkzWktsOVFFX0FvOV9odllBVVdtazBkTktEUFdQUW5QSFFmRnk1SmI3X1R2OWpkVEg2RjkxSEZ4NU9GWUtoVFFRX3JNMHl6LUlmRHZRWlcySEdzZnFXdnRhZTdWWnEzUUhZcDlBN2ZwNUpLNVF0ZzBtUjRGWVc4cFlBWEUtS1RtRkIyX1Qtblk1VmhLRlpwcnludzBXLVpLV0pZYkdLa3o5UmhhR2FJaGhxOS1uanIwNHdrNnFIM1BXa3Z5YWxIa3NkLVNUNnkya084bVFMdVE?oc=5",
+      "fecha": "2026-12-15T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Sierra Nevada acoge el primer Draft Paralímpico de Deportes de Invierno con la participación de 19 jóvenes con discapacidad | Paralímpicos",
+      "medio": "Comité Paralímpico Español",
+      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUR6eWppUzg4Y3dCMVBabzVfbkFtcEhxRkgxc2NZVTJSalR3Wm51d3dtZWZ6LU9jeEdibVdNMWR1MjdMT0pYNmJtckVhRDRoME1NeGRhVW10YnlJaVJtMUl0QlJrVTVzT2VJQzFtQm5ZdWktb2dIaWt2SVdPY1VEN1h6S3MzM0ZMbVhlNFdRQlI2QzRIZ3MyczNvLURLM3U0dFhkZ1p5VmtJNW9ocFJtQzZGWC0wUQ?oc=5",
       "fecha": "2026-12-15T08:00+00:00",
       "entradilla": ""
     },
@@ -1692,13 +1702,6 @@
       "entradilla": ""
     },
     {
-      "titulo": "Sierra Nevada acoge el primer Draft Paralímpico de Deportes de Invierno con la participación de 19 jóvenes con discapacidad | Paralímpicos",
-      "medio": "Comité Paralímpico Español",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUR6eWppUzg4Y3dCMVBabzVfbkFtcEhxRkgxc2NZVTJSalR3Wm51d3dtZWZ6LU9jeEdibVdNMWR1MjdMT0pYNmJtckVhRDRoME1NeGRhVW10YnlJaVJtMUl0QlJrVTVzT2VJQzFtQm5ZdWktb2dIaWt2SVdPY1VEN1h6S3MzM0ZMbVhlNFdRQlI2QzRIZ3MyczNvLURLM3U0dFhkZ1p5VmtJNW9ocFJtQzZGWC0wUQ?oc=5",
-      "fecha": "2026-12-15T08:00+00:00",
-      "entradilla": ""
-    },
-    {
       "titulo": "Cádiz inicia su plan de accesibilidad con una primera inversión de 170.000 euros: se detecta 4.477 obras pendientes en 31 barrios y 38 edificios municipales",
       "medio": "Tododisca",
       "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWEdMU2ROaEVrYWtiVEdVb1ctb05RWThkeEhTOFVGYjJsZVNzQ29lTTRZcXg0RzVZU1A3LV90T0ZvQS15ZXpvLW5ROFlVbWJONU1kcHJ6X0RHNWJRY1Zoek1sX1FIaURqNC1YeGlhTUJfZGRyMU5ZNmZXeURuR3E3VTYtZlNBY2JKc2RR?oc=5",
@@ -1720,10 +1723,31 @@
       "entradilla": ""
     },
     {
+      "titulo": "El Congreso de Derecho de la Discapacidad analiza los 20 años de la Convención de la ONU",
+      "medio": "Discapnet",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWZQWTExSDVyRU1lNjNOa1Fyck9uaEI0dVZiNmwtNXQxNnZndktpbVl2TWR4cGNFTUdfdlJaM0VQV3VNZUlJa1dxYW80a0h3UEZ6Q2ZlRlpLczlKSDdxdmJtX3E4TVdSVVc1Ym5EZzZvemZuV2VLMHgwYV83bVpJbjlnb2pTMDlycU1tNGZwNloybkI3VjRRS1BoaDEySzJ3YTVtQ19fMGNHaktsUFVHYU1OdldELXc?oc=5",
+      "fecha": "2026-12-15T07:51+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "Las personas con discapacidad visual pueden descubrir con las manos la Sagrada Familia: “Tenemos el mismo derecho de acceder a la cultura”",
       "medio": "Servimedia",
       "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX3VOSTJQOGFoTkZ0MGVITExQRmt0ZldZajdLeTRnLWZ6NTBNRUY1UVVPc0pkNk5Vbzg4QS1sR1V1bjQyaGp1VUlGc09rUGdjY2hfVU9OVll0QUlpWG1XeFNOYV9OVzkzM1pxejAwcGowbWtNQjloNWl0RlpMaU1QRm1EZHRkZFhGTEJSMExJWFQ0ZXhCRGFHa3g1aDA3UDR1UGFVSTU2dkFtTkEycHlDMVJvckQ0ajdOakFhTklfVGVRanVMN3Fzc0FqY0VkcTBENm1GYk95bmM5dXFTMUsyeGVPS19RRU10?oc=5",
       "fecha": "2026-12-14T16:12+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Europa pone el foco en la salud mental de las personas con discapacidad: más accesibilidad y menos barreras",
+      "medio": "ConSalud",
+      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNkpSTVY0cndfSzRUaTVRcFZVNVdoQ1BjVFFMRmdpblpjTVRKcXNNRmFnejAzWXdZdlN2V3hfQnpSWEFEZTU2YUZybi1Ra1FGNDlPZzM3eGVrU0pEZFQ5SzdrSlFVVWpCRE9nRmpCaTJRU1hqQXRUby1uVEM5aUhfNWhpUjJ3NnFxTTJQTzJzOWVVdXdzbHNvaTNRcUMyMjdMM29vT2xSOHhESlhJbkdpclZ6ZjJLaGx3QzNJS0Z4TnNMbWlUd2VFU1NlaXNwdjlZTGJfZmtCSUJFMjlHeVE?oc=5",
+      "fecha": "2026-12-14T13:30+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Madrid ofrece herramientas prácticas para que las personas adultas con discapacidad detecten posibles estafas",
+      "medio": "Servimedia",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLVJTckF2dGtRUGYxd0tkRGJNOTVpZkZ2bExBYUljaHdYU1lnMnFXNzF1QUl5dUY5STUySURHdWlLc0Q0SWZyYWM0R2FxSlFVU1BkcG5MT05fcFhIdFVYZkowNVktUW9PN1kwX1QxcTBGZ3lrNTNlREZ3S3N2dl8zNFA1YkQycExocnZZY2psdG1RcGllVzNtQ0ZWV2QtajNMUU8yLU1wUWtJS1NoQzA3ODU2NGVqckc2Y1I3cUd2RmZ5ajNsZ0tZSFB1ZG9hbkU2MFVWYkplWm1wLXc?oc=5",
+      "fecha": "2026-12-14T13:12+00:00",
       "entradilla": ""
     },
     {
@@ -1783,6 +1807,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "Cermi advierte de que persisten barreras que impiden que las personas con discapacidad ejerzan plenamente sus derechos",
+      "medio": "20minutos",
+      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU1QzNjBiZk8wQ01INldCVUZkZThtZy1hOXlndl9MS3A1X2JPdTlSbDZFSkVSNnJvWmVhWGtXSkZJWUZMZGxGUzFsLWxDNlE3VU5VZXVxUmFBOFVaZTlMWmROaV9PWGM2VFhpVHVubU9MdHNLUDdSOG9oMU9uc3J6TjhBNDNIU05oeDFNV1l0cTUxS1JIV3o0cHp5YTNobTRwdHVIWXdzcVhyOVRoNUZqRWR6bTlNeS1NTmRISFhKSmNrN2syYU9SVWxrLTEzLXV1cXZpOTF3bE1tUmRHUFJMTk9vdi1xd0FGeUZBSXE4WTlzUQ?oc=5",
+      "fecha": "2026-12-14T08:00+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "Las personas con discapacidad sufren más los efectos del cambio climático",
       "medio": "KISS FM",
       "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGZlRVJZZmE4b19VdUtOOHlITE8wQjdEdW94TzJEU1VTNHJYdGl2bW1FajNOY0dtRU9fNW5lRUwyeTNLT2ttRnpLN2tBOGhtVWFnOE5WWDdvOVFoRURYbzJuOHN6OXNqbW9mX1pmSlVmTFpLTV8tT2lUdWYzOFRreXRTWWVRNzBYSEpwX2dqcEs2ZEtPWl84MTJBT012cGxBVnYxMy1abEdXWXM?oc=5",
@@ -1790,9 +1821,9 @@
       "entradilla": ""
     },
     {
-      "titulo": "Cermi advierte de que persisten barreras que impiden que las personas con discapacidad ejerzan plenamente sus derechos",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU1QzNjBiZk8wQ01INldCVUZkZThtZy1hOXlndl9MS3A1X2JPdTlSbDZFSkVSNnJvWmVhWGtXSkZJWUZMZGxGUzFsLWxDNlE3VU5VZXVxUmFBOFVaZTlMWmROaV9PWGM2VFhpVHVubU9MdHNLUDdSOG9oMU9uc3J6TjhBNDNIU05oeDFNV1l0cTUxS1JIV3o0cHp5YTNobTRwdHVIWXdzcVhyOVRoNUZqRWR6bTlNeS1NTmRISFhKSmNrN2syYU9SVWxrLTEzLXV1cXZpOTF3bE1tUmRHUFJMTk9vdi1xd0FGeUZBSXE4WTlzUQ?oc=5",
+      "titulo": "Casi el 20 % de las mujeres con discapacidad severa han sufrido violencia física o sexual por parte de sus parejas",
+      "medio": "La Voz de Galicia",
+      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPa0lYdmVEdURiRTNkNEtkQzVqbUZOc1VqM3I4anRPMnJJYkZBQkZOSTl1SGJXbnk5Q3VMWlN1SU5FRzJ1WnBnQTdVRTZaT2dKbUl6VlBNSDJHUjFuWEs0dVhqaDJXb1RxYUUzVXJJRDFDc0wwUDJtNTBPblhvNkZlZjZSenBmVnZobFFOMUNKbnE0OEszdGVWMUQtdk1ZdV9OM3J6NUZ2dzVpT04tWEZBM3dlWkpWY0pEVHRzWU5BYTJVcktycERXSEVxeG5KVTAyT2JiOUFjN21heHJUQl9HU0NZQ2lScEtXZWdWdmhRYThLLU400gGQAkFVX3lxTE50aGU1ZHdrTWg0UlpqS01zRGw3dVFUcU9pTXZySVFaN1FQNFQtclNfRkFxdkIwLUFTQVJtVnQtWjVCOG51RHRGVmNzMklHUzBlOHRJM21NUGkxbFA1cW50aXdid2ZCZl9vTnVGdDR0RDdkdDVCRzZGWWswSTllMVljcEJfTUFaTDliTGJaSks3S3pQR09DM2VsMnlhUFA3dFhOdlpBMHRKUGFwZ0tXTEdpemotek5BQ29zZGstUGRQYjB4QWxJbElGVmktMmdZVlJJNmQxQXBKOXBCcm95T05lSTdnT0hsN1lNaXc1Mm9DY0N5b2oyeGNLY3FnLW9oMjZOQmVCWTNQODR4TGh2ek91?oc=5",
       "fecha": "2026-12-14T08:00+00:00",
       "entradilla": ""
     },
@@ -1832,13 +1863,6 @@
       "entradilla": ""
     },
     {
-      "titulo": "Casi el 20 % de las mujeres con discapacidad severa han sufrido violencia física o sexual por parte de sus parejas",
-      "medio": "La Voz de Galicia",
-      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPa0lYdmVEdURiRTNkNEtkQzVqbUZOc1VqM3I4anRPMnJJYkZBQkZOSTl1SGJXbnk5Q3VMWlN1SU5FRzJ1WnBnQTdVRTZaT2dKbUl6VlBNSDJHUjFuWEs0dVhqaDJXb1RxYUUzVXJJRDFDc0wwUDJtNTBPblhvNkZlZjZSenBmVnZobFFOMUNKbnE0OEszdGVWMUQtdk1ZdV9OM3J6NUZ2dzVpT04tWEZBM3dlWkpWY0pEVHRzWU5BYTJVcktycERXSEVxeG5KVTAyT2JiOUFjN21heHJUQl9HU0NZQ2lScEtXZWdWdmhRYThLLU400gGQAkFVX3lxTE50aGU1ZHdrTWg0UlpqS01zRGw3dVFUcU9pTXZySVFaN1FQNFQtclNfRkFxdkIwLUFTQVJtVnQtWjVCOG51RHRGVmNzMklHUzBlOHRJM21NUGkxbFA1cW50aXdid2ZCZl9vTnVGdDR0RDdkdDVCRzZGWWswSTllMVljcEJfTUFaTDliTGJaSks3S3pQR09DM2VsMnlhUFA3dFhOdlpBMHRKUGFwZ0tXTEdpemotek5BQ29zZGstUGRQYjB4QWxJbElGVmktMmdZVlJJNmQxQXBKOXBCcm95T05lSTdnT0hsN1lNaXc1Mm9DY0N5b2oyeGNLY3FnLW9oMjZOQmVCWTNQODR4TGh2ek91?oc=5",
-      "fecha": "2026-12-14T08:00+00:00",
-      "entradilla": ""
-    },
-    {
       "titulo": "Leganés acoge una jornada formativa para que las personas con discapacidad eviten fraudes",
       "medio": "Cadena SER",
       "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaVA1WWYxWjBFWndlamZ5dzhyWHJkcGZWSFl3RGh0aDRRaFM5TE1ONXZZSTJHVVp1SnZUWEdiSVliLWRZOWM5Smlmb2VyUzFxU3Z6bkxSWDdQaEVSMy1BclVWZGwyT0FoTU9oUFFFaUwwVHBXZDhLcXBxTjdyeUNEWUloRno2N2NhVFVRQlJEVlFLMW1TVnZaNlhRaUNrR0hVOE1SeUNwaHY5Sm9iSG14OWNVS012V1BSOC1zODNmMlRxdWhueG1VLV9NMVByMjluQm8zVXp2bm5XblF0d3hN0gHzAUFVX3lxTE96QzhsbVVlam5tQ0dQRVh5ekhfZGJFdHJNMlJQdGIyLUhQbmtkRmlPbzlCQV8yTFhySmRfNFM1TE1YOC1XTWI4NHRMZ0hkOVFtRmh4b1hjSUE1WTQxMDZqOVBZTVI2aVJFNXpIMk80bC1oMUg0MTc4c1BiVHN5UVFuVDhnSm9rcVdmQXVwLW45bDFzRFBsV0I5U1ZqQm91M19qLUFoeUZxdXllUVpDejZQSjhYeFJIdjJHdEhBM3VLSXByWGEzcUM2QlZ1Q3M1aUMyQVZKbzVKZ2szMG1qRXZ2VjQ5OWIyaW5rcGdrckhPazZOUQ?oc=5",
@@ -1871,6 +1895,13 @@
       "medio": "Prensa Social",
       "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeUNISWFhWmI2Z0VFNENsY0FpLUZ0Z0J1eTJvZFBjcjI2NEdNckNWN2N0ZnB3c3FYN2hwZDFHOTB0ZHZldW51bU5YeTJvUzVBNHg4VWxiRzk1YW9ldnBzWXMwV244SmJaa09YZlZVZTBPcGlDX3MtN3FLN1RJcVd1RWg2R2NBOFB5SERtT0UtUVMzbk9MTUJnMXRHQ3ZXN2JTLTdBLVFyZ0xMdUdKNUE?oc=5",
       "fecha": "2026-12-14T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Luis Cayo Pérez Bueno recibe esta semana del ministerio de Defensa la Cruz al Mérito Militar con distintivo blanco",
+      "medio": "CERMI",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdXhlRmVkN05FMmFhNG5PYmc5S0gyWno2Vm9VS1JTRFEySVU5MDJFZXlGUU05VUpZYzhXUmFRRTJKZWFJSUh0RWVYN0RySFI3dzhub0V6WHh0bE5TcGJhbGVaN0o4UlRwXzdCSURCcEduYkRETDNmeTRMdzZnd0QxV1ljeUdEZGo0MWs3TV92TlQteEZpU0RXN1FTNlVkRHNGaHNGWm8yeUl3VmxYYUtZWWFPczZjSS02MF9taHdfRkJoY0ZNWlE1cmpLLVpWZENFMno1NTFsT0wtR28?oc=5",
+      "fecha": "2026-12-14T02:11+00:00",
       "entradilla": ""
     },
     {
@@ -1930,6 +1961,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "Una marea solidaria toma las calles de Teruel en apoyo a las personas con discapacidad",
+      "medio": "Heraldo de Aragón",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcVdwcnptYjc3Y3NjbUVQeU5tQlZUcWFwNGtWQTlwS2JoYXA5MHk3MUhjUVNTOG9ySzJ0V2tyNXZWNDVEUkVYSmxGWVFyTmx6TlpYY2QtbXJrTDJ3NHpsMk5JeFpQOUpwV3VCYXA5ejc5dlFEMnlBcUFvUkROTHVuXzVGX0U5cWc3ZmhPc21rM3YxeklkVk50NG9LNDFzMkxocU5RemZSYnplZjV3NkhRU0w5TTRmUGxEQV9CeWNmWE9kYXNuSV82eVljaUQ1YV9FMGZKU1lGc05rTDN6cGtTRW13?oc=5",
+      "fecha": "2026-12-13T08:00+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "El Banco de España pide adaptar los entornos laborales a las personas con discapacidad",
       "medio": "Servimedia",
       "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSmVhZlRFa0t0RDNWU3hKanJpTFZnLWhIeTNFN3VEdkp3aHQ5VGpfR3UtQlREYUV4eXJoWEhhb3gyUFg4YXhrY051d18xTjViN3ZkTUtPZnNFWUhDcDdmc2JULTh6eThEWVdTc1hEMVdGNjdIVldNSDFUb2RsUUdMN0xkamt2aUs5RkpHX3ZBbWphLWZOcGc2XzFYeXIyZy1UVzFleDd5TjRTaTY0UnJDQWZ3?oc=5",
@@ -1940,13 +1978,6 @@
       "titulo": "El 60% de las personas con enfermedad neuromuscular necesita asistencia, pero sólo el 8% cuenta con ella",
       "medio": "Somos Pacientes",
       "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZE00TWlfMzIwaFByejg2Q3BRa0E1cGVQbDdXZVRLb05keEhBcU9UejJ1UmN1bnZ6eU00OVdUUUs3Q2Y3S2ZLdEFlOW02V0g4RVp0dmR1NFpoSXlGV3F5YWtlMDd6MS1KRWhQbWV2Z0hhU0N4US10SnlRM0RwMFpwRXFQLVcwY3lpZ0prOUJCTW1XaXJaVDBKdUVfNmU4WlJtT2dRMGZaNHNPVndTYXk4aGlha2JUM2FoRG9hMDlVMldCSkh6VGJrRlhDMzI1U2hrRmdDbENrQjEtbld5cmcwdzNkREdqQVJTTHZldjlPQnE0U0Ft?oc=5",
-      "fecha": "2026-12-13T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Una marea solidaria toma las calles de Teruel en apoyo a las personas con discapacidad",
-      "medio": "Heraldo de Aragón",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcVdwcnptYjc3Y3NjbUVQeU5tQlZUcWFwNGtWQTlwS2JoYXA5MHk3MUhjUVNTOG9ySzJ0V2tyNXZWNDVEUkVYSmxGWVFyTmx6TlpYY2QtbXJrTDJ3NHpsMk5JeFpQOUpwV3VCYXA5ejc5dlFEMnlBcUFvUkROTHVuXzVGX0U5cWc3ZmhPc21rM3YxeklkVk50NG9LNDFzMkxocU5RemZSYnplZjV3NkhRU0w5TTRmUGxEQV9CeWNmWE9kYXNuSV82eVljaUQ1YV9FMGZKU1lGc05rTDN6cGtTRW13?oc=5",
       "fecha": "2026-12-13T08:00+00:00",
       "entradilla": ""
     },
@@ -2007,6 +2038,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "Una ruta por Monfragüe adaptada a personas con discapacidad visual cierra este domingo el circuito Camina Extremadura",
+      "medio": "El Periódico Extremadura",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDhFd0dVZlpzUjFxbE5wTTZ1b3dNbWhYbldSZUpwNlg0Tkp2QXFha21jc1MtUWdaY1hRcnlkd3UxZmQ4MGoxbnZVdkcwTDFvdmlFcnphMUtfcFl3RDNuX0J1VF9hdGZoRWVLMHhFM04zQnZqTUdPOXFLQTd6MEhMUzJtamFuTDkta0ViRUowY1VrQkhaSi1YaTlYaGZaXzZUVndDRmFNdnNaUWwyd0tZNlFUYnlJWC0xT1HSAb8BQVVfeXFMUFgtbjlhUW81ekdrZ2poV05DQkxfdzQzS0Z3bWlCTy0xcEc2OFc1bUxKZlh3M3RlLXBabGlMTlcwOE9XMmNScklsRWpEZzh1YUZ1cXlzMEIwcThta1dPM29iSS1xdzBuYllmeHB0MXpuQmdBWm9LQTQ0bnlDXzVnTFB2ZDEybC1hYXBCclBZVlBBYjVGTUE4UjZOWlFmb0FEb0ZmUW5jOXJnRXlaY0gxV3U2MWJKWEJZanh1QTN1R1k?oc=5",
+      "fecha": "2026-12-12T08:00+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "El musical 'Cenicienta' pone colofón a la Semana de la Discapacidad de Arnedo",
       "medio": "La Rioja",
       "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTdoR2doU0xOck9BcjlyclpiQnphY29uV1daOTFhRXNTSGY1c3pCNjBOY0xwaDRiaWtPZUhwQUNJTTlaMW85SG90aXRtNVZpTUlud3M4czBBcFkzVDJ5VW53ekVJaV9neVlMTnVoeEZkczkxZDE3enF4eDdNM0czYmpRNUlwNXNlYnJfZkgta3FzX1B0TFNCTUhqUlRoNHlHX0pkdXVfUUQyZnA30gGyAUFVX3lxTE5YckRlTVBCSXFiYUtnX0E2UXphTVZSMGwwdGZTUGxxdXdicnZiZGpnX1p0U3B1OEtBWDFvS3FDZG5rQ0Z5TWdIZ2tFanNGY3FYaTFkbmwxcERDcXpuX1ZNUW8ybVdPM1BQVnpQNDZYSzdjak5JcVFmUFM1NktCdmFVR2Y2NmJicUxuQVRPbUM2NnFyWnJlcTg3eHNyTlpMOUVZVkRaR1F2dHNpV1hXYmtRRVE?oc=5",
@@ -2017,13 +2055,6 @@
       "titulo": "Diez equipos y un debut especial en el inicio de la liga de baloncesto para personas con discapacidad intelectual",
       "medio": "Diario de Mallorca",
       "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemZ2RlJZQVdIWlJNREttaGJTbEJhdUR0M196SmhfZll1V0dKNlJjQ3EteXJMU3VRdUJPa0lXS2doRmFuckJ2RXJVczVxVU5VZXFJOUN2MHVIanVObUFaS0VwV2k5YmliYlBhWUlDQzFsSk1ZRng2dGJ0aUwzYzFaczJfSjVLRjBqaGtwcWxpSlhOUnpOVUJfQklvd1VQdEtGUlE00gGoAUFVX3lxTFBKRFg2empXcElKOGFUalktMl9OeFpVa1dEN21qZDNBNVhTdnN4UHNEYXFjaXZMUVJSQjJoTUMyaTlQLVZHemdzbTZUaDY3QjdXdE04aGptZTE1c3BDb2JqckptdzQ3UnA2R1VLZ0dPUmI1aHZmWHpXVC1QaDdEWm83U3RZSTRVV1F4OTAwc1czMTRYWm9LMENaMjJpUVZqUHZzbDliQlNwOQ?oc=5",
-      "fecha": "2026-12-12T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Una ruta por Monfragüe adaptada a personas con discapacidad visual cierra este domingo el circuito Camina Extremadura",
-      "medio": "El Periódico Extremadura",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUDhFd0dVZlpzUjFxbE5wTTZ1b3dNbWhYbldSZUpwNlg0Tkp2QXFha21jc1MtUWdaY1hRcnlkd3UxZmQ4MGoxbnZVdkcwTDFvdmlFcnphMUtfcFl3RDNuX0J1VF9hdGZoRWVLMHhFM04zQnZqTUdPOXFLQTd6MEhMUzJtamFuTDkta0ViRUowY1VrQkhaSi1YaTlYaGZaXzZUVndDRmFNdnNaUWwyd0tZNlFUYnlJWC0xT1HSAb8BQVVfeXFMUFgtbjlhUW81ekdrZ2poV05DQkxfdzQzS0Z3bWlCTy0xcEc2OFc1bUxKZlh3M3RlLXBabGlMTlcwOE9XMmNScklsRWpEZzh1YUZ1cXlzMEIwcThta1dPM29iSS1xdzBuYllmeHB0MXpuQmdBWm9LQTQ0bnlDXzVnTFB2ZDEybC1hYXBCclBZVlBBYjVGTUE4UjZOWlFmb0FEb0ZmUW5jOXJnRXlaY0gxV3U2MWJKWEJZanh1QTN1R1k?oc=5",
       "fecha": "2026-12-12T08:00+00:00",
       "entradilla": ""
     },
@@ -2049,178 +2080,150 @@
       "entradilla": ""
     },
     {
-      "titulo": "La accesibilidad, escuela y salud disparan un 77% las denuncias por vulneración de derechos en Catalunya",
-      "medio": "CatalunyaPress",
-      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYWxnV0JRaG1mVk5Dd1owakRNWUdmTkQxcDhKQThpeGt1em1MV3ZyNkpoRGtEblBNdkpySVN4M0xhS19YTF80X0FUWGdJSUlLaFZ1OFFLRkFNOE5sOUo4MXNYSXh2SGRpWFd3enZObjJfOWNHbWFfQ1JwbEQyaXBBZGlMSFhZenpSZUNZRkNWSklSb0RlcFRaOE1iUUZCdTFXSHVsZG9SSEJla1cyUGYzWldqS0drczQxNm5LZXBtWTFWRnY5eUZjSWJ5bWdvbkdiV2tmSDdSOGtjWFhzR2VF?oc=5",
-      "fecha": "2026-12-12T07:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El Grup Cooperatiu TEB reclama una mayor accesibilidad e inclusión en el acto final de su 60º aniversario",
-      "medio": "Comunicae",
-      "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWVjODZJNGQxS0U5R0JfSFlET3lBNWN2U2Nra3g2VmVselcwUGZCekdIa283bFZLdUhHN0YwV3JjRHdITzJPV2gyTmdIVy1uNGF4ck9EZnNKVzhOcDRDZnliX0VYTG53TXFlYXhrZ285TnBFR05pUW1SeTBKdGp5VzNOSUwtSlE?oc=5",
-      "fecha": "2026-12-11T19:41+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "CERMI pide que la futura Convención sobre Derechos de Personas Mayores garantice autonomía personal y vida independiente",
-      "medio": "Europa Press",
-      "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZ3o1NldaalRjREY2cUpzWVk2dTV6V0VPTEJDVm9XZnhheGN0aG9ScTdnY3luQnNOTVhxbm5wNURuTDdyZElnZDE5VThFX1FXVW1uWXB0YVlVY2ItQ2s3eGxHYkFXQ3JpeXFSOU5MaE5WbDBST0p4cVhuX1lQbHRpQWdadjFVRTQ3YVFMeVNqRXBMWG5XdTJBWWx2Mm9KVDdtY2J1VXo0ZXZsTzRlODhrZWpIcDhtMHNqZVRTZXloMEEwMEo4SVp2ZlZkaHdYblcyVzdJVmtYWkpraHZ1MTh5cEE3TENXWms3S1ZzN21WUXlKLWlVYlB4Y2FjX1g0enBUeXFJUmZR?oc=5",
-      "fecha": "2026-12-11T17:58+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Dependencia en Andalucía: 393 días de espera, 1.500 plazas nuevas y fin del copago para el Grado III+ en el Presupuesto de 2027",
-      "medio": "El MIRA",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTmZsNGc3OTNodWxIZWlSTTZubFZ6WmI5ZXdtbkdKN2o0Rkx0VlJ1dUo3WmMtNzFxYXF3VjZMR3Z4V3NFdkM1ajgwSGFLR1J4UEJzWGFWTmVnQlRWcVRiYnJ1WU9SdkEtcjYxWTMxbHlKb2FpNUFFdkxpeFl2MW5ZdlAyZ0FhcXh1TVhvV25xR0pKMFMyZ1UwY1ZFcndTNUswNGk3OVJOQnQ1ck1jQ1VaNFRWS3JGS3ZjaHlhMHYyQ19PcGY2bDJFVEh0cWNad3ZVTjhuUE5ka25uVldfekExbzJXVmtUS0VCR3doRUM1WTVIeVU?oc=5",
-      "fecha": "2026-12-11T16:44+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Compromís per Elx defiende un Pacto de Estado por la Dependencia en el próximo pleno",
-      "medio": "Alicante Plaza",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSU1BaEdVN21PWm5pMW5mR2haTjhMV2tWcm1rS09RTmd0QXp4N09mZm9VbE53REZsMHJSYllyMU1RMVkyOGZsbEdLYVVWUEtMZXBneFFOYkxuUnRMMlFnR01Uc0NOcDRUS2tlODFZQnNkMGdJZnVVcHJNR0F3YmVJVXdqeVZ0V09jR21DVkVZTm5XVUJXZjdfQ2pkR1pJQlVNZ2NOZ2RQTlpPNkFhT1dweFBfbXdIZGVSUTZJeHRnWjFyalBlTGFPNFFGUkJhYlE?oc=5",
-      "fecha": "2026-12-11T13:32+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Concha Díaz renueva como presidenta de Fundación Cermi Mujeres y Marta Valencia continúa como patrona",
+      "titulo": "El Cermi presentará la investigación más amplia sobre discapacidad y voluntariado",
       "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZndOeHQ2U1ZhVENiZ1dMWV9zbHRLcGstZGlRNTJPMDRfcXI4SjdZaXotMDE4d25mZFNIUnVEWkEwS3phaGExcjZZcVZuZzZ2cDBQR2lFLWx1RVh4ZUFHNTAySFp5NWpLM0JiRmhGZnBGbzRyYWlVQWcwaGVKcUlrV2tCQ2VRZkhyMjh5dHRQVHI2d25wa0JvYnVuTDk3WU1SRHZrWDEwcGhVSjVObXFPOEo5dk1Pamw2S0EtZnR5cHJOSjFEZzBUTFNzb3RBUEFVaHVCeXdwdWlfQQ?oc=5",
-      "fecha": "2026-12-11T12:12+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmU3emZpUlJuMWZ3dFZocDZyeWFWYjFWREJSS3BiZnhXUGdyRldGeUdYeWRpQWVBbjVEVWx0WHNIczBoNTBTN0poNW1oTnY0S2xaV2QycVd1YVlsN1pVTzVlbW5walhfLXNjYVVEbllpLXdZQ0ZNbm9tOHpmMF9xSUN1SzFDdFVVWVFfV0dkTGtjUEQycmxFNHU4YnlBR0FlM1F0U3AtbXlfMWpYN1VJdkJ2LTFSTUVocWNB?oc=5",
+      "fecha": "2026-12-02T10:12+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Fundación ONCE otorga 124 becas ‘Oportunidad al Talento’ a estudiantes con discapacidad",
+      "titulo": "El Ayuntamiento de Madrid celebra el Día de las Personas con Discapacidad llamando a que la IA \"no discrimine\"",
       "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUVBuSUp4ZjFaVEc3aWFSVzZNZGdoNjhxazV2RmV2dUpUQ1NUY2NJMzVSYnlsdXV6VVRGTF9Ob2s5cndWc3RMeTVUMnp4M2pBMV9NUTBmTFJsMHg3N0I3VVktWkpubTV1YXVfOFVDbUR6SHdZZmV4R2RKM1BrZm9IUl9QSnhFeVdacjBsZkppd2ItdE4tWTcxb2hvNnVrQVFxT3NmOG5vbWhUdVNJWWVLeUdKV0tlcE9oUGZydjdiTQ?oc=5",
-      "fecha": "2026-12-11T12:12+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGx1SDlFajZUVWZIYWFWeGFwcmdiaGs0VjBvN0h4d2ZTaDY2VHpRYU9vY2dnXzBsVUVoamc1MkNTTTZTa2tMVXhTVjAxZFFRZmZ3REVoTlBqWUk2b1ZPbFpDVzVORVRuT0lhOVRyYzlwWVl0bHE4YTdvci10dV80Z1NVU0FmNVJYX2pjU2Z1aFlQZGM3U3dqaTZ2d3dqWWRkUC1PeFpubXpKMy1RTllsbDI2UV9lWTRXMVBvSnhJbVBFNGs?oc=5",
+      "fecha": "2026-12-02T10:12+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Fundación CERMI Mujeres reclama que la discriminación interseccional sea una prioridad en las políticas sobre discapacidad",
-      "medio": "Discapnet",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbFVsU25HbDAxNVJRYUEwZHZOUGZrWjdYQWJpZHl3Nkxybll5NXc3cHVRZjJIMFNJYlhMQUZ1OTV6V2FFcGhDNUtsTmhIRzJiTHc3WV8tV2I2UFl2TkRuN2hFUmU5LWV2QlhfUjg4OVBrQjFscTNmcnpyQlBNMUxsX185ekYzX0RGWjlNRWI1T1ZRWXdxZnFuQzEybk82SGVQcUlqNWhUVnR2STNfS1hack1fXzlyeF94XzFBQlh6QQ?oc=5",
-      "fecha": "2026-12-11T10:16+00:00",
+      "titulo": "CERMI pide el cumplimiento del plazo máximo de la ley de Dependencia",
+      "medio": "Onda Cero",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTXVTaTV4S0NlNlE2UlpZdFZyVThoTjFOX1BYbmg0T3cxMVlJbW9JOUlNcDVWcElKNzNjV01EZ3pMcTJnQTlkbzI2LWZJVXFBOG12dDZ2YjItejZfa3hIS2xKVDZLc2J1X2g5UFcwTi00RFZld0xzRDBfenZtM05LVENQNDJ0RDZZWEZvOEIwVjNISThDQ3gtb04taGpzTEJCcmN6YS1ac09DWnRPRC1USU9wcl8zXzc1SVpKbV9CR0swY0lRak5sZ3ZueXPSAcwBQVVfeXFMTnZoUk1wUHZKZzhJOExkS3NIa2xCX2lZUjdpSHBNVjUwN3k5SkF6dVhhd21ZSTBraGtmazVMLXk0YmV3YmlYSDZHZ2FFNHdHMVhSS0ZhNE1JdU5YOFVmeFlka1A0TDFudmxyX3lWM2FjeHZOTUQ0b1lCV2JwLTFBM1QtN0gzdVhOTHJUTFdmSzRlbGk0aVlpYVdUUXc3azJ1YWRMQ3pVYk9kMnlwS09CZ2R1UElpREp0b2s1MC1OUTgxSEFPMk5Hckh2RVl3?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "El Saliente abre el plazo para solicitar las plazas del programa de asistencia personal en el medio rural almeriense",
-      "medio": "Discapnet",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcDY1QmNWVUZscXc5eWloNnlyY1BwaFN4YUJWYzRVQWNCbkwxUmptaVQ2TmVMeFY3dmM3S2xES1pUUk8wNUZNNnpkdlhCTzhKMVE1dU9LVU9qN1RWMXNqczhzX1pmQXRNOHBIcWJDOVNVU1dIQ3pYcnl5YU1GblZCc2duTDBSZFZPWHV4ZXVsdXNvODUyczRZczZsVHp1bWJNOTZzNXpaa052S3ZQU3N0RU91aTl6dHlIRVQ4ZUNKUmY?oc=5",
-      "fecha": "2026-12-11T09:56+00:00",
+      "titulo": "La lista de espera que Asturias sí ha logrado rebajar: la evaluación de la discapacidad bajó de 32 a menos de cuatro meses de demora en tres años",
+      "medio": "LNE",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVZRM1k3VzVxRW5jcjBtM1hUQWtiYVZMT29laDVfbkZKUDJOYldlV0dsM2FnSWFabGhlSW5nS014d0M3bU5WdlVBZlYtWk1CS3lmSGpZSXFWa2FuN1U3Z1dKM0psS0RhM2xFLVdhNjlrTlB6UjhYeUp2TnVZUFdIVzdoY2d2eUZraGtPVDF2YlNPWlFrdlHSAZsBQVVfeXFMTVhvM2VyZ0s3alJ4bU1ZRDdWZHBtX3pkS2NWaG94UGY1V1BJd190aWpfMUE0djdVeUN5Umg1LUVFOF9FTUpsSkh6U0MyZWNzVTNzOWYzQUZ6RDlhNDdERWhOQlNyN2NvcUdSeXJuUVlsRjNEWHcycHNqZU9MUFRfQ3g4a19hbDI3c00tcGM5a0h0SEs3dVJ2OVF5ZjQ?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "CERMI y Fundación CERMI Mujeres impulsan un modelo de voluntariado liderado por personas con discapacidad",
-      "medio": "Discapnet",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjMycUthRDYweEh6dkJWZklTWXZMT21fR0ZfaWlKTFNSX1hSeExYVlR1OVNzVmtNWWJlUHJ3Tm5RQkY5Zm1DUXJTaUtOcVNBVkhuYTB6OVJNREpTcUNITlI5V0luSlZocU00M013SWp2RWpockNLX0lwcHlGemljbi1LRnYxM0xXSG5ELXhuajNudzJxSWVHZzRMWUdkXzVFN0M4bzhlM0g4T2xSVlN3U2ZJZ2ZxZ1Y0LXN0eWpB?oc=5",
-      "fecha": "2026-12-11T09:52+00:00",
+      "titulo": "El Sindicato de Pensionistas de Cádiz denuncia una espera media de 464 días en dependencia",
+      "medio": "Diario de Cádiz",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZTFyRVFiT19rcnZFVElYRFVGVi1QSG81RXRHZERvM1otenJwdG85dTRBbnlYSGV6SW5RZlpEc0M4a3Z1X1paTzZCa2pZcVljWFVLRXpZdHZfaXpGYUhjVXUtbUpSWlMzV1lvT00yOVdkTmRzLWxfbzZIT0Vnd25MZWxNNzRRZWEtRFBsa3I0UElmZmtMSmdlT1U1S0taa0txZkZpTFh5WVo4S3hKYTNJVzMtWTlzT2JNclVvZFdjczJuUDg4SHfSAcsBQVVfeXFMT0RXQVJfSGxqRG9panphRGktZWJuX2tkY0l2a2NjMng1dS1mVWVIM3NIZURfM0FXdVNIc2xKVGRSQ2NGSXc4dFJfbk8zSFFScEVveE5UbUNObTk2TkZkMDViM1BaNDV1dHpWbDFuaXJHT0FuNi1vV0pkNXZkY2VsNzQtd3BSQXJzRzg4N1FkemFfa3I1MFlhZ3l3YWFGX1hnS0ljTDZxcFIxdjlzb1dVaDJaaE9naUdsb2VXbDFpMU5Xa3pEMUlKZlJvZ1E?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Álava realizará una investigación sobre el envejecimiento de las personas con discapacidad intelectual",
-      "medio": "EntreMayores",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQzllaWt5WTVWdkh6OXJaLXpjUG1uUXlJWks4V19BSWVBSGpnbER0QnN1NzlTM1hqWUlMY3AxWlV1VGNhQWJlNkZrcVctMnI3aENyV053VWlOM3ExbU92aXVMeVVOMGI4dG5Iekl3TkFzNXBNYVFrdmxlM0tWd0p5eXRHQ1AzSDZMcHRrZGJoQlpwd1k1RVd5dHAyNDE5RTdBUXFxYUZrYUFUQmIyQW5QZDVIZHhwSEdWUW5F?oc=5",
-      "fecha": "2026-12-11T08:32+00:00",
+      "titulo": "CCOO cifra en 464 días la espera media para acceder a la dependencia en Andalucía",
+      "medio": "Cadiznoticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd0g1dVY1Q2YyUmJnenZySUZTZ2lGUHJXS3daeldLR2YyOVpXQWw0VzFhLUtNdkVNdzBKbXZHYU5KRzg5aC1qbDl6TmpfejY5cl92aXFyNGExMmJIZXBHbk5oNnVRd28zUk9DenV4RUViQWduMHJKd0NIVGRQTUxPLTZEbXlTZ01Vei1ycWh4OHZXaDFKek12eTk4dVE2c2kwb1FTUUg3anpkcWM?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "La discapacidad pide al nuevo Gobierno políticas públicas con recursos, plazos y garantías para cumplir sus derechos",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORkw1clZBOXZNUHJVNnVBTGdHdklWV1ZPMnNTd3V4MTFkbUtQREhvcjAzWEwzLVYzZVRMRnZLY2NsOVpzVUlGRm43LUI2VF9OQy1ic0hIelozZEExTFJuS2g3ZW1NdGRONUJrWVFJRmFydUYtWWYwY2lzX0tzUEhOenpCQ0l6bmtoTXVtWTNCUEdPRU5YdzE0NHZZUy03N3FmWWVfN2RLSWhtY0VuQ3YwcUVaTS1fZE14ZWNYcEtKT2N4YzY5UmRFUl9ScnBESTYwaGJ4TEZQS0FmY2VxLUE?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El portavoz de Vox en Ocaña se mofa de la oposición imitando a una persona con discapacidad entre las risas de su grupo",
-      "medio": "laSexta",
-      "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSzFIcGh0SXhKM2o1VmMwdzc4YUctV29xMWxZcnhTN25ncE1YUVV5cVcwSXFyNTBWNFJMWEZrUVVOZG5Ra1g2REFyeDlpTTFaWWtrYVZlZm92ZWp1RU1uUExRYTJPVElwT0k5ZHhvZDVBTmdEY3I2UEE3SHcxNXVDRWc1QnBFRGZ1bE9BaUMtbF9Ed1JBOVJlYmpPbGo1RHJIUV9ucHBwVzVYc182SVlNbkpJV2dvMGxTZUtZdGpHd3pGa2h3Y3JBa2txanQyQXZuMXVJSUpNYlRnQnBIWnFvWmpGUFkzcUxQMWI00gHrAUFVX3lxTE5hbkNxQ1F2SWF0RnhGaEFONllvT1NBTm8yRjVQR3N6bVhqZHJOdVBveTVIdmFGaURiN3paZ3d5WVlWcURtaW5tbHpRd2J4UDhjTlVaTW5wOVBtN2NiQl9OVVlpX04taTBVTE1yMmtkdUxNZ3dVLVMzSWRISjJQeURmNGFwMTBnSGRhR0V1MDd6NkdpV0RHRllkdkFZVVdQRDgxOXpmbENVdzhLWjg5M1JSc2Rrb0JGWDVwcExWSm1iX1ZlN2pyMF9iYTg2UUN1SHFQdXdsTmlYYmRtNlN2TXhtSU5tWlV4ek1xcjQ?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Emilio Sáez recibe el premio a la Inclusión Laboral del Comité de Representantes de Personas con Discapacid...",
-      "medio": "OKdiario",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQzhYOVNjSjBoTlRONno0QXpiWUI4c3ZrcGZpYVZfSi0tXzl5Ry1qVmJjOGMyVzdHVTdWd1Q5aERxQmxhM3hKamhKZGJFTHNNYVlNNno1Q0pYTHYyWHRsWFFYRHhITDJYeENkdU5VVzJuckczbjczR1hUWWhSQlZRTlhWcXFTVkZiVnFEeTU1RW5wVm5ZbjcxOXEwNG4tR2VTczZYSVVhQ1BRQUtrcVNDRFJHS1AwTFNEajhrN1JTVmhOZ9IBxwFBVV95cUxQZXBua2gzZnd6RG1uVTJVaVluM05YbndMM2JtQVQzdHMtSGZaVklRc2c5RUVxN1NpcTZ6T0sxQ0ZQVUtZTVEyUU05N2p6em9Xd1l1QnFTbG5zOXp2dHl0anlRTy1JNkEzMkd3NFc2NDhqTWxFR2QtaTREd3VVS2JjX0RkaDcxZUdwYUJNNVZEZjlQelFjeWNFQ1pPdkhjTTNVUzJrVklUNFgtOXRkaTdSTGRiOG1vcTlHTE1IZ3dUa194WkttV0k4?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Junta asegura que ha incrementado un 40% los expedientes resueltos de valoración de la discapacidad",
-      "medio": "Hoy",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXNWeW5vWVl1d0N1d3A4M1hYODZwWGJSSzB4dFJUZVJWZ2FjUEh2cUZzLVVRS0czcU12dE8xZzRZcXRSQVJHbDF1LU5EenYtb2xhY1hmSVgyZmhSUnRTam0yZTFkdVZ6dXpWZ3l6cVVYeW5HUWkzOFhPbEQ4TVlvalRwZjZfdkIzMmNFZlZ3WC1ZRWtLM1VpcGlwUldXRGpYaFc2QzZTbjdYY2hsNmhUcGwzVlVqTF93bnRYV3ZRUzRxT0N10gHKAUFVX3lxTFBnVHIxWWMxclZHd1ZQR3pDRVF5elluSWY2QzlzNlgzTF9xU0xoZm9vQXBTNThmeFNEZFhnUFJfSjZqTU81S19rZWtFWVY3Z2x0a0FBV09RQlVVNjc3ZmlxVW4zZDktV0dibG14VDNLUVd2bUlweDRhZjJuX2ZUbjJSYmtNZFJTS085alJGR1MzN2E0N1JxOWNWYm0xY1Njb3pyN1dMYU9rRkJIT0h0c3JYZHVlQ3ZhMjBCYnVmenpqb0RXTUJCalVCNWc?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Rioja habilita una ventanilla única para las ayudas a la accesibilidad",
-      "medio": "La Rioja",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaDNHaFhwYm1Jd29zM0g0VVk3ZzRsbTFsQTRESjE1WnpPOTNEQjB3UGsxX1JYckV6ZFJGMkpZWkc2MFRHNmgxZjFoYTU0dWM5eEVWNUhVZ00xbzlYanBaVE51RTF1WHJCQzBKSm9QUTlfQ2R4Ymo2OXg0WHNGN2p6ODE0VWI5VV9ueTRncGsxWjRsMHJBeTdnd0JPLXlhaXQ0TloyMlV2dFdlV2910gGyAUFVX3lxTE9fc1M1QWI1RzE0WFBlaXZnT2liY0xWa1RfUkpDTEhhdjNHelFYUTlkb1JVUGtydkZRTUY1RnBEMTNNVGt2aUpHSG1iTGRlbFZWVU1rM0Q5aW9QZ1dMU1hQeUl3SlNzUTdtXzBhdFdOeVR1VGhFcC14MTZwcEdpYVJMcFBQX29jeGQxTHdXY0g5UUdrTU5yZTZ5aTFnZHNTX3d6LXgwQzhwOE5yaFpvelNaTkE?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El sector de la discapacidad pide al nuevo Gobierno políticas públicas con recursos, plazos y garantías para cumplir sus derechos",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUTQ4N01wSHBsVVdRbVBwN21vNHI2eTdmdlE5S1VMNXppZ2pwTnNYLUo1M2xDRXAzY2JFbGJiMDdGdUR0UFZWb3p4eUw3Mm1pT2V4WndwV2c1WXQ5dnJYb01Rd2R5ZTJHeVRxNHRkNGRsenM4RElJdWxXdGdzNWY0U3NpbVczcFRNY0draVNlM0U1eXlKUE9xZFJ2eEI4U0JOMHptY2VMUGl1dnpOd1hKXy1SVUNFRFZ0NTlncVFYRE9nZTBqSzJnWW5ZTnp1X3lBdzdMYUFUU2g3RjdHbTc5OTNUU2FrWTNHSnExUGNRaFVxajFq?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Los derechos en el tiempo, el tiempo de los derechos: 20 años de Convención, avances y desafíos pendientes",
-      "medio": "Comité Español de Representantes de Personas con Discapacidad",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd3ZYMWVERlRfcS12ZjlJcExLZ1ctRzFXMGlScnBxU1FZR3dRbVZhM2k0MUVBU1M5R3F5c0FidUhjSXZIZXVpWWItZWVhR0hMc2J3WGRCdVExQkh0cVdxcHpHRjhPWWxNT0VMTlFjXzhrcXpQd2Q4cHllenlZNEczY0tQU0xSUDdNODluVl81RnBsdlBUa0hmZFdHUlJDMzBJOTBpOG8wSmlEa0FCVE5ubWstSVd6NmZYX3FxbGZSNkZVSDNfeHR2T0RmczQ3SVgy?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El Saliente ofrece 30 plazas gratuitas de asistencia personal en pueblos de Almería",
-      "medio": "Diario de Almería",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnpNV01tbW5jMmVDR2J5VEd0MGhTODdtbG9HMW1JVldDQTVvWmFWR183ZXIzVEVkMkJIdTRpTXdQbFE3MnJidEZ3YWs1SkV4cjdZc1dwRmYzUmx3akw3YjRETlg5ZWowNU1ZTE9JMlZyS25fc0h2UjdoWVFyWFpyZFMwXzFPTmRua3R6R2xSMFA0OGY0Zk1ydFVZakVJakc2dXJTVURfeGRUMXBxWFVkSU10YmJ6UkhKMG1mOG1ETDhoUy1FSkHSAcsBQVVfeXFMTVhCQU9Xb015bGdtMTF2OFltMjFCM3Z3ZmhWNkFjWGdVTENfZGtXaXJSME93NmNFQ3M1MVlNU3Y1R1RCMW1IaVdDd09iQ01PTmpLMlp1VVZ3RzlmQ29lekVxSk9tVGFGMERSdm1xLVdoalRtZVg1SWpGQ2dRZ1hhRW5SRkdQN2R0STB2MkZ1RHRKRjhNX1k0elA4NWxJaFE4RVE2b3BUOWJyT0VWdG9jUEwyanlZU2JPZ2tSdzlFSWxTOGlTLXg2WHIyNWc?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Xunta desbloquea la residencia para personas con discapacidad intelectual de O Porriño",
-      "medio": "La Voz de Galicia",
-      "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQWFpbXNVZkVLaWhYTjNSMGVzb21FYUJWc1djdFJTbVU0dlZ3cEdmTHg3alVWRGM3Mm9GcFdxM2ZoM25xQ3YxNFRmVE1IbFhrV1hzNW9fSWFKbEZOejdxVWV6cERnbVBFaGVMSG9tM3dGWmFzcEcwUm91Y1ZGTFZMQmgyWUIxQ3hxaFN4cktJRFAxOEZ6MlBEZzV6bVpwYTlBLThYNFFCRTd3d0JyWTV5N0VBdG9YSEUwWnlIRWkwZV8zRmZwd3NteEo4T3ktQkNRcUZvOXoyTmphbTB4dVZVNW05SWxkczBiVENtNldNZl8wYmvSAY8CQVVfeXFMTUoxVnZNRTlGeG5KdF9XdlAxT2wyYzJ1SmlmNnZUa3UyWWRvTUlkVDdhSE9LLVp4TlJxaGxlQlVuU1E4OS03bDE5aWhUaVBRUnlZZVJ5enprNmlwZGhxVm5RYWNESWlNVFFYOGpTbzZqRGs2WWh6S1phVDd1SkpsYkFOb0Y3Z1BrSmVpbTlVV3dBZmEzNEd0NzdUcERvV1JDX1hmNjlCbUctei15XzJIMGw5bW1Ybm1ORTZiWGZhLWxBUHBTQXozM2wyNjZTZGVHWmV1VENZN0NJVURzNkJIQTBRT2VBNmNQWmtZcFNLdDYwS2JhSXlJazFnQXRXWXN5VVl6RUxLSFBoWkhxX1hlYw?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Enaire recibe el Sello Dis-Friendly de Envera",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3ZIUldlTXpRUWlDNjFFRzJKeGJaeVVHVXV6STlLSEkyUmVzWVpwUEo0SDEtb0ktSGhFNlNHT19aRnZERVZ0YUlNSXJkbFZEODZpM0s3Y3I0MU0yOU9VbGswcEdoVTZNSlEtQklzcFpiRnk5Q29KVDAyc0hDaDBaSklwbU1fY2xLaC02aXl3?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Jaén actualiza los planes de accesibilidad de 30 municipios pequeños casi 20 años después",
-      "medio": "Ideal",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDVPbUlsYl9XRlhYMFRVbzdfZVhSZ054S19RU0lucnp4WTZHVk43RzVEYVU1VEhGaEttRTVuU19pSU5FcHlqQmxUdzVGblBIVm91WGo1bmZRUDhYaGNIMGJBX1NDRmp4QWh6cXowQXhvLXdLaDY0RGVUdUVnZTFKeVQwSFF0MlFQVUlKc05KVllRLXdtOWxYRzVERWl0bjlNVGpmQnhIc0xhVkFqZ3pEV3AyY2vSAboBQVVfeXFMT3B0ZUZtTVdteGNPd1o0Z3BaNm5FMEZVU2stakV5MmdULVZmTG9EY0Q1TmgzXzVuRmh6SnJvWlQ2bmhVR1RTY0RiYmV1Q1BHRVJTR18tQzBhVVpsb005enNtYjNyMmNtMmwzRzAzbXBIN1VsSFVQb3FNVFk2ZGlqNkY5cU1ELUNGOHduUkZLMTVWVEVSenl1U2JYeVRQVF9ld0NiYVlPczF2X1pMeG1fOFdNMVFBYlE3TGdB?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Compromís propone que Elche se sume a la reivindicación de un Pacto de Estado por la Dependencia",
+      "titulo": "El CERMI reclama más accesibilidad y autonomía para las personas con discapacidad en Asturias, que son el 12%",
       "medio": "Cadena SER",
-      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWWh0MUJ6cV9JRk1Hb0E0SUJnZEpHYWJNWTd3TGRNTFFGVDI5d0pNVjB1WUgzZVp0SEFSbWRqVzR6VVJ0OGJMcGVVVldXLUpsNWxqQ3FLYmtJMExhX1VsWEdUREVtakhKdGRoQWk0NGI4V1ByQWVIVDFybzlqbFFzQ2ZMQVdfRFlPSnRUZTFqM3J1SmNoSlNSM21BUDE5bGlYRjBtQkRTMC1zaFE4NUFkWW5adDZGMm5wR2dTNGh1Wml2eFhaaWd2ck1oc1lTYi1RWjFxLTRSN2dSTEZqOTVfVElBVnJyNEdsNDRLdE84UEhrbG5QVWfSAYoCQVVfeXFMTVlZSFcyQ2s2WmlkTXFwTFV6QlppdzRmQkotRDlUV0E0RVliUllRSWdvbnhlSzJxd3RkZEdRdV8zclpHQ1U1dGRleXVMMWNFNm1vMXRaRTRuVm9WU1hkUTFLTnNGUy1oSzZ2X3dOUDJCOXp5UEdmdGptTkJhOEE3ZXZUVy1uRFYxUzE1UHhLbkJOZW1FQUxXZ2p4Y0JWQmxSbDdEY0ZHdE14Z0h4MEtHbXZmbGtkMnRGejVSWUdzZjFHSUJoMjJMTm5rWk9NTDU5LU5rUnpqTlRVdlU4ZHpkLWRaYUJKY3RJZTVtRDljQjVlSlIzY2VYOEhXQzZTVVFlazNtOXBjWm1VNUE?oc=5",
-      "fecha": "2026-12-11T08:00+00:00",
+      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZ0RsTTZKdEhib2hKeHhUQno1UFlFSkhxU0dJYkJRUWMxRm9fWVZnb0F5Z2dkUWYwa1I1eTZ5aDR4Um4xd2Z6MTU5czB3LXplRi1TZXZLaWtBZENSaWtxMXIyektIUHVBWlg3dGJJNks4UGdiMEVJVEo4T19aTS1mbXVuTXB3NWl5Sm5fRFowSmRsYllOTzdBRGtxcnozWlRZNjhxVEZQcldFVnNibTAzM21rMWxsdlloMnl0S1dTY0xyRGF6UTFNWFQ1ZUh5eHpvNHhHWUo3ZFJsYjNSUXdrSzhfQ3hCeXRUV1BkcnZvUmNXdllSVGtrNNIBjAJBVV95cUxNZUN6NHNxbVI0cmk5OWpkV1hQcTloR3hjWDNXVC0tbDZIZ3B0ZnZqWnVNZzh2ZllFZDVaYlBZUjlQWEw4dW5kMk9pb1VQTldjVWtzRUNkT19UM0dhVWxtRHh2M1g2eDhyVC1sZmhrbHpxTUFXYzJhN1hvd08yWWFqMkZBdDZxN3hUQy1nVjhvZG0zdzN2Nzd2TTU5UGZ5dkRtRjJ2WEc1a21sTlFKc0VIQllYMFlmcHUwMTNXMDJvMVc5VmczU1Y4NU00RERUc3BIVkIwNEJFNGl4b1ZieFB1NFhwZjJiT0g1cjhZX1E2amNQN1lySk9paHc2WFZRcXpMTkxqbVFKTXVoY2lB?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Cocemfe CyL distingue siete compromisos con la discapacidad",
-      "medio": "Diario Palentino",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPenlNUmVvSFZGeTdMY011OGcwZzMtM0I5bHRELU9lRmFkbUxvZWJMNVpqZGpXM09VWmdyRk1icGQ1ZkdXN1poNThLeUNzdnppVExPeURnNmVOUFNrY0pBenNHYkliOVVUN08xWnRyR0tSbmVhb1V1ZEh1UVZRdmc0aXN3UDV5Y1RXYUpOLXRGVkFrZ1o0NDZZYmdKVFA1QzFLWUIxSzRsZVZRcHd0Nll5SnpXTWJuYnZoVEtjZmt4WkZ2cWlQZ3BMQVhxZ0ZXUVdNcmM3c0VMZVV6Zw?oc=5",
-      "fecha": "2026-12-11T04:00+00:00",
+      "titulo": "El CERMI reclama una inteligencia artificial accesible y al servicio de los derechos de las personas con discapacidad",
+      "medio": "Discapnet",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcG9SbHcyemZMajlOZ1BhTzAyQVFWcmNIMmI3c2I5c1YxYktwczBBOFhsSThvVENCTmxiRktMS2dnWEEtMm5GemhWMU1rNmZxdG9uTFBhRnplOXh0UkRXeklHVHQwcm93VDlmMXVZQWxHREVsbVpKNm9rZXFMN1IwSHZUYUkydENtWUZGVk1QTnlBQ0M3YUVWeWRVOUNhWjg3Tm9RVjNYZUMta3NTNkloRkk0SVlVYlFOTm5XcXRmUnhzZw?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "Ávila, futuro germen de la futura red de discapacidad nacional",
-      "medio": "Diario de Ávila",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVml5c1ZOcjJNaTl0b1F2eS1rTDM0X1FTcmhKbnpOaEc0amhfS0lycTZfNmlsV2ZHd3NGdWl2dy1uMFNCazU0Z21RTm9PemdkY0pLVXU2RUhPVXZyUk9zUmpvallCeTRxNnBmVWdqTmFSVzdFemhfWll3bFJGTldSMGFGVl92WjZDZ1RPWWt1MFR5ZXpaSFhrUkU5MG9CQUxsbG1MY2hYODlsTXl1QjFNb1RScHdDb2VIelRsWTE5VGYzZERQZjRlc2NfaVA5OURhN2lZMllvZ1ZUdw?oc=5",
-      "fecha": "2026-12-10T16:38+00:00",
+      "titulo": "Cermi Mujeres reclama que ninguna mujer con discapacidad tenga que renunciar a sus apoyos para escapar de la violencia",
+      "medio": "20minutos",
+      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQemtJS1VOd2tDNHlVcmY0YlNJMUdudDZCTWhkeEduaXJ3SGlYNXNlU0RJc2UyVDlsZ1FwWmZxbzF4bHhHalAzMlFVNEhPc1g4bjNIcVdicF9aMFdKc1lNM2UwcWtDZGY2V0l5RVg0NUZmYVowLTNKOGE2ekdYNzUzWEk4akllV3hRMl9DS2JLM0pseS1JV0FQQVVnY0dtZkY4WWdHdmtZOWN5QndhLS1hclRDRllNMHVScHdnUU91WTdmS2JrRFdwQnZSM2I2UkRuVWdoYnl0c3FRMmxDYWw5VVNReWpFTVlqd3N1NE9QWQ?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "La PMP se adhiere al manifiesto del Cermi y reclama una inteligencia artificial inclusiva con las personas con discapacidad mayores",
+      "medio": "EntreMayores",
+      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd202SW9lMlJGS0lITEZLc3RRSGthSUpuT0EtRzI1LTZTN3A0ZVhGRHhGRzMtUWNpbWhlQjM2dlJ0REdEYXVSSVRFSkExVTFoZ0ZyTlJCWGlVVFdvTjdZVXE0bkF3RVBoa2x0SWJLVGJyaHJ3bVVINjhqdDdHc2JHZ0tGY2p5REtrSjVVNXpmVkpsaThnRGhoNnoxMnBmMEx1eTVfV3FCMVlBbUpkM1ZhRFVvV2RDUDVRTXJaZlk0QUU1WDdHYTRSSEpvd2E5WGozLUNiTFNoem44dXFiVDR6V2Z0bFBIVGQzQ1lRVTMtTW5QR0xycWpWZQ?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "CERMI conmemora este jueves en el Parlamento el Día Internacional y Europeo de las Personas con Discapacidad",
+      "medio": "Demócrata",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc2pKRGxWZmx6OVN0b0FNaXdNc3RTc2dKYktrenp6U2dZU3Ricm1uMGJjdXZkUjBYaWpUU0RTNk5La3BwMjlBVU5CLTREaDV5eEN0UjJVNER0MW1yQTdKbl92SHRuZDc2LVhSVGtIWHRPSzhqTWo0U1VqMDJGWGd1aTYtLUplTHpMMWoweDlQZ2g4NGxZS1pNMmZSVWxEQnhRZEFfb05BMXI0YVNYR0h5ZDQ0NVZKVTcydnlHV2xScld5QkJ3bXZDNVFNSXFkT0JjQ21za1JJVEZzM08t0gHiAUFVX3lxTE5aTE5MQzREdEswaDFLSUtKcWllb1JwZFZwQmg4LUhidDNMT0lsdEhrcVU4MDNwLTJUT24yVExsNFBzdUEzcTRzc2g0OXVZMk5EZlRIN3EyR3pJbVVWRUYxRF95N1RkRkVoR2ZWX3p3dHY5WGhlcjBCVzV3eEtHT2ZUZTBFQlN5cmRqSnhoc0M1ZXYyaU55bTEyVk1UTUtOZFdTN1BGMHhoaDlaTFRWbm5CajdLQjRUMVlZVTNzdVNNYl9PdkhoaWZxVjdqaXI3Zm9sd0JFNk5jZGEycW1vU1VpakE?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Madrid reivindica una inteligencia artificial inclusiva en el Día de las Personas con Discapacidad",
+      "medio": "El Diario de Madrid",
+      "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbGlrMS13VEw0OFZQSUtLYmhucHdDWjAwYmtGZ0lHRVlYYjVzX1dpTkhyTXhKSGRDSko3dW93VGh0c2ZDZkZYWmd1OHQxNnZKb0M5a3VlZGtGaWlfSFVYZ1ZqLUhRM3lwUEdoU1dTRXRweVlBbThxU2s4YkUxOU13TjVYMmlkeW5DR3JjZ2tpemc5YUJxLTl0Wk5BTnNxRkVXVDlQb212LXDSAa4BQVVfeXFMTkJVRmR5MWw0eDB3c1phVUhPV2hxYVFNZUNSZjJfeFVOUElJMllJTXI3RTB2V0RYYlhxVnlrVEFqVG9pSVRNWDVEaXVIekZFbnBSYlBfTUZTaVlkUjI1OVhBb2EyQWFiVTBsX2VzWUp0YUE2Zm1YYkE0c2toSmZpTGVfeVBYcEItczhwYnZzTTVKRVY1R1ZyY2N4TWxxdkZYc25ZeUl1Zm5PR3lFckhB?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "La UGR conmemora el Día de las Personas con Discapacidad con la lectura de un manifiesto",
+      "medio": "Canal UGR",
+      "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUTRzNXVIc3VzTDB3aEYtR04wNkR6bUxpeGJzU2tKbllqTEN2ODFKbWZDOGVwRV9XSUpLVl9yaDVJdlh2OG9mT0Q0bmk3S3VCdXVyOTJ2aENwNG8xaTJTb25wMG4tY3hSVTZoNjZvOFhRd2JfNVRUNzBMQVZnaEtFdi1RVF9XZw?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Ocho deportistas con discapacidad forman el nuevo Equipo ENAIRE de Promesas Paralímpicas de Escalada",
+      "medio": "Comité Paralímpico Español",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTEpNV05MLXFSSlVKQ1ktb2s4a25fSWhrZTNTYU1sVFdQSUVaSzJaQ0d4NlFXV1pVR1pkWUNWT0tsS0ltbFJNQzZuWnk4NjBISzJYSlBhS2RVQ0RLb3kwRFFkdy0zem80aVhJaG1ka1Y3aUE0WkhrcW03WjROcGR3U014ZE5Pay1BV21majRQTnZBSzhmb3JOQ1MzV3dEZUppaHUxa0VrNkJWalM5TnlLNG1iN2dQTUJuZmhxb2JDVlZPQ2c?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "La UGR lanza ‘Lo que no ves’, un corto documental para visibilizar el Día Internacional de las Personas con Discapacidad",
+      "medio": "Canal UGR",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRkF3QS16Qm5lRTlMSlh4aHV5T05jams4X2JrdXRKZnJmazFxemo3clU5QkQwNUZKX2xrM01VVS1qQVNlRlI0NnVCR2plTzYxLUJRYXl1MFdaUDdFSlA2X0JPN2xlN3lsY0MwZXhxWW5ESTRxQnQyUkJOVkVSMTBvWHp0VU9SUzNuekFQSExpTHRiTVcxNzFTbURGTDQ2VUtPUTFUam9qX0JyMzZkSkZkeEd6eHJKNEp1aHZqemp6TEdDYW01RHduUzBBdC1OaEUwa1FuRTNGTFk1NFh2cVdzUQ?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Vale La Pierna, la agencia publicitaria que redefine la discapacidad en el deporte de élite",
+      "medio": "El País",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcFljVEJjUUsyNjBJSzRXRDI1SFo2YmtCMVpwU3NCdEV5RXNKZnZkbzl5VWxZZGlYdFN4RmloLUpId1lib21UbFg3dlVHYXRoMlV3aUJyZnZVdWdjc0FVR0p3R0J3c21KZ1ZxaHlBY1JuWjlZaVZJS0gwOG45QWI3cS1tMXNfZGlTelFFdFJWMUVkTnR1dy1JUFBfUUFzNHE1OEVjdzhNSjhyRzRTR0VVVU4ycEQ2RXB0dUJTckhIbHNTNWZJWVhQc29xTmJ2cWppLUFsV1FPWE9WdXRK0gHwAUFVX3lxTE5LV21QaU1Tbm0zWDZNWkN4LWIxVlVyN29xUVZBdDEyUWU3TWlHLTJuSktHODd6WDNmZFc3bWlpRWtEdWIwY3BHZ0dleGkwbzRnUmhob0gzQmF1N2J3bVlNVFdHUXh5YmV2QU5ERFVURElvUUFGak1pcmIzei1FamZLUFhodHl4THBNdS1IUldYM003cjFBRDJXN211dHB2N0ZULXV3M3NfUzN4ZExvUHI0V003dUUzeTJEOEdRSTZ4MGZxSjN2T18xS201MzkydUUwQk1LQ1NSdmRzUHhsRmlMRWFQUElka1FYU3hGWTlCcw?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "El acusado de matar a su hermana con discapacidad tirándola por un barranco en Tenerife \"siempre la protegía\": horas antes \"almorzaron con su madre\"",
+      "medio": "Telecinco",
+      "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTzRGUUpva0RjRGxSdUNYM1lIeVlKaWJkMEVJLXQ0VS1VcWFKY3pMOTB5UzZRNkkyYU51LWtBandva2lYWG9SaDRmaHdyVHZoWUtLVGFRZWFFX2hMbzZuS3JWRzJoY2VualJSNnUtM1U1Wmg3by1oaFlXNFBZWmhCblFBcFNpalQtYmRqVGhlY1ppVnhCSGtqa24yMUJKcmI3Qk1qN0UyMll0NXIxcGlRZ1pZQ1kySE9XQl84ckhjRjFqdlE1b1llQkFtYWZwbjBjZF9tTlJpR19zSjRvaVZRUExsSXlCbkVabFNOUHFha2puWlBZa0E?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Entrega de la Medalla del Parlamento de Navarra al Comité de Representantes de Personas con Discapacidad de Navarra (CERMIN)",
+      "medio": "Parlamento de Navarra |",
+      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ0s1SXNRdlhnUnFuRm45RFVDYThqdUhvS2xIMVpEd3dfWDVCYmM0dzdTYU1QeGxmQmNpaEw2amFVSnM0UTIwYTVZNDAwWEQ2cEdwMG0yNzA1UVRyNG0tTnJ3R01JRG9QaGdkeVR6dFpNLTdNaTdWQlM5bzR0amtvYmJFVjRQakRCeGhKWXo3OS11MXVQeFpLNkl2T1lFLVpTZXF5emlXXzZhbXRDZndINE1OQzNtMDZsM2dfX1p4OU9fOWxyMTBPdGNaUEhiVTcxemZKd2pR?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Plena inclusión pide al nuevo Gobierno que prosiga el despliegue de la Convención de Naciones Unidas de Derechos de las Personas con Discapacidad",
+      "medio": "Plena inclusión",
+      "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQejBYU01sNFEzSjNicnZwaThiQzdFYWtNd2NHd2NPY01pdDNyMkd4YjFmZUw1ODhrSDFHbjRRMmZPNm1jV1RZbGt0T0xqWnlzY1JpbDIwVXktMmlTd3o1elF5TWJhdVBwS0w0OGM2SVlIWWlEZk9YWEpjdjZQTmdNUVl4ZkpDTGdiY3NJb0hvQ01USUxCczIxbEMySVJVdUdtZmVyQ2VwQ2NPc1dFV2d1SHI5X3hMWTBxelFOaW9rb1o5aFpvd2gydVV4dGVZMU9ZZUg2cUpIZTVqcG5sSEM5N3Z6bXFmcldpZWpOOWdpaWNuMGFtRUI3OENLdHppdkhWZnNsYkZOZVJTOGtseWlxOEo0Q2M?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Un centro de atención a personas con discapacidad “pide” a Nadal su “¡Vamos, Rafa!”",
+      "medio": "La Vanguardia",
+      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS2FkVEJJMnRKS2JHejU4UlpaWUJWZDhxak5wVVJpSXVCZDE3bWEzbHhTLTNYWkxYeUZaYTkzd0hzZWRTS2tkbTg4T2wyRHRtWmEwc1BucWtvaWJmQjVoT2xjZnRYVFcwQkdYQVJ5THBuV08yUC1VRHRRWVRaRHpkeFAxS01MaXd3SmRoNWFnYUVjOGFJb2FVNWR0TDE2U0MwSlh5TWtzX0F0NjhQVHVtRU1MONIBuAFBVV95cUxNQ3c3R18xaG1GZ2F2U0h2VWxxc0pnLUtoVURjYkpGWi1VVlJZVHJfTzM4N3hwWm00U3V3RkRTX0RncExVOUx5SEtxQXVBOFFIMFBUM1hvak41S0Y0LWNxVE1ZRlJ2UnFUVmNuaU1XVFNxSlBnTFNQbXEzZkJWWU12VXJwa0p0MDd1Y3dJeTBLUGEwVzJESDdra05Oc0FwT1haS3NSMHJfOVhGeXN2OUFaOUJBQVlrZVE5?oc=5",
+      "fecha": "2026-12-02T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Asociaciones alavesas celebran el Día Internacional de las Personas con Discapacidad",
+      "medio": "El Correo",
+      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGt4dTRzQ0xMOHpXS05aTlZMdkQ4YjJldEoxbDdMamNXMWp4WGVUN1JhZ2F0djlBb1NYc0hGZTliZjZzdGJFZG8wR1Atei1SOWtBXzdFV2NVM0hWMUJXOW5JV0oxV3g0QTNYQlR0cG9WQ1JhV3NFUTFzRlpHenQ0VzV6RE9lOEZJNzQyb0dR?oc=5",
+      "fecha": "2026-12-01T15:58+00:00",
       "entradilla": ""
     },
     {
@@ -2315,6 +2318,20 @@
       "entradilla": ""
     },
     {
+      "titulo": "Doce propuestas para cambiar el futuro de las personas con síndrome de Down en España",
+      "medio": "Tododisca",
+      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVBITVVYMm9fRWtRSFBDMkhLZG85Z19LekNJMWc5SnZSYmFQMTR3ZmwzT0V3NmpYeUNEalVXbGZvVG1DNWlPN2xhWEt2NEU3S2wtWUo4bW85U2VDb01YNFlaRjRucEI2VDBSMTVGMDQxX2xMNlFUTzludUtlM2VvUDVNeHp6alNSNWxMbGJPOS1mdHJmV2dRYmtZc2pXcm8?oc=5",
+      "fecha": "2026-12-01T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "El Cermi y la FDyD publican un análisis del marco jurídico europeo sobre discapacidad | Líder en Información Social",
+      "medio": "Servimedia",
+      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUXl6VXhXOWdfb3FiZjI5T1lvRGRmMTh1S21YeTBMRnRyeUVjV09BTTRlZHlTMFBUMWYtZmE4b0JpOV9valJqQzAydi1YTEgtWkpTSWt2cHlBcEpidFF5eWVyUnF2cEpEdVNGRFJhSWtUN0tpekRzZGFtNUlIZnVxT2dYU0t6bWlFMklna2lxSmxBeTlaNTYway1wdkpIb2xnU1ZVMlZVUExGQmFuRHc3cU1idGhUanM?oc=5",
+      "fecha": "2026-12-01T08:00+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "Lectura de manifiesto por el Día Internacional de las personas con Discapacidad en la UGR",
       "medio": "Canal UGR",
       "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWmcydTFIYXVuRHBUVDk2N21HN0xPTXU0ejVSU0RZNjUyQWdZVXBOVTlNUDluUWVrSUY3Tk5Sc085NXZjYjZleWEzbVI2ckoyaTZiOUpVNnREb3BSVjd1bE1sRWZpeFBzUWV1N2s5S2t1cmlFUzZUQU04aTFEUHVXOEZNYUVGM1kxcXpGbnRSUDZOUUczUVdkZjJn?oc=5",
@@ -2332,13 +2349,6 @@
       "titulo": "Las personas con discapacidad trasladan sus reivindicaciones en un pleno en las Cortes de Castilla-La Mancha",
       "medio": "CMMedia",
       "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNmhKSkNOamZzZDdaT3NXT1p5YmJvaHFkZUljSldkdFVIVG9NUEt6RWhiandvZ2t3SGJ6Q3FmOS1IV0VPWG95TFBOY0pYMWtwUi1MMTZGM1RLbEQ1eUU5UFhuOU51SExDMnZmbTBXcURTWi1XZ1dxcUQzNDlZaHdtX3YwZThXaVQ0RnlyemFQbk5jOTlWczMwWmVGSWJnWkFKSXUyU1dJTWZfdV9UWFJmUFRmS0xjdDVyN0hZVzkxb3g?oc=5",
-      "fecha": "2026-12-01T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Una familia con dos miembros con discapacidad denuncia su expulsión de un avión de Ryanair tras una discusión con una auxiliar de vuelo",
-      "medio": "Público",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTUYzMmtFY2NhT0pFNkl0aDJJRkc2X2Vmc2V4dE80QUlXRjMwR3VYbmQxLURyc3R2Mi0xUkUzMjZDTFJpZWExd2hNVFNJaFp2ZDZ0MVBMMlQxLWREaVBsdzYxc0pyazd1X2JkcmlmUnV0bU90dDRNZFFNaDh2bFZ2ZGgwcmFNSXowU1pyQnlPSnQ2b2ZfekhXTmg5eF8wMlZUbG1MSzA5aDNYUFY0ampJUWxULU81QjkzQTdzbHRCeFB1NDQwU0dOVmw2ZGxpZVHSAdQBQVVfeXFMTl93ZU1jc3NBdHMzbWR0MjFLX3UzMkRLaVQyU2Fla0xpb0hlV3pMMjZsUmZpN2RBcDUtaDVJZU5tNFB2aEc0RDRvdXhYTExfX29lZ3ktWVRRQlZKMjFpSUJKVjdpdTE0QlFaOUZpdmw3WW9la2luX1Q4aFduWjNobXlFYkQ3YU9NS28xNVhvMHJkc2hoTlBXX2gtY2drdFdYVUdKeWQ1MXExV2Q3dUs5akhfSWxudmxIZ1hvNWdrOUNwYTFiMkluOWRnR2hIT21HTGEyVUU?oc=5",
       "fecha": "2026-12-01T08:00+00:00",
       "entradilla": ""
     },
@@ -2364,6 +2374,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "Una familia con dos miembros con discapacidad denuncia su expulsión de un avión de Ryanair tras una discusión con una auxiliar de vuelo",
+      "medio": "Público",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTUYzMmtFY2NhT0pFNkl0aDJJRkc2X2Vmc2V4dE80QUlXRjMwR3VYbmQxLURyc3R2Mi0xUkUzMjZDTFJpZWExd2hNVFNJaFp2ZDZ0MVBMMlQxLWREaVBsdzYxc0pyazd1X2JkcmlmUnV0bU90dDRNZFFNaDh2bFZ2ZGgwcmFNSXowU1pyQnlPSnQ2b2ZfekhXTmg5eF8wMlZUbG1MSzA5aDNYUFY0ampJUWxULU81QjkzQTdzbHRCeFB1NDQwU0dOVmw2ZGxpZVHSAdQBQVVfeXFMTl93ZU1jc3NBdHMzbWR0MjFLX3UzMkRLaVQyU2Fla0xpb0hlV3pMMjZsUmZpN2RBcDUtaDVJZU5tNFB2aEc0RDRvdXhYTExfX29lZ3ktWVRRQlZKMjFpSUJKVjdpdTE0QlFaOUZpdmw3WW9la2luX1Q4aFduWjNobXlFYkQ3YU9NS28xNVhvMHJkc2hoTlBXX2gtY2drdFdYVUdKeWQ1MXExV2Q3dUs5akhfSWxudmxIZ1hvNWdrOUNwYTFiMkluOWRnR2hIT21HTGEyVUU?oc=5",
+      "fecha": "2026-12-01T08:00+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "Vivir el campeonato de X-Trial Madrid a ciegas. Así lo hicieron 40 personas con discapacidad visual",
       "medio": "ONCE",
       "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVko5ZzFlOVQtakUtNTh3Wi1rSjlqeDdNdWpxNFhBRGFPTl9rVzlERTdITTQxVVZ0Mk1wMXlzZjV0QjYyRXkxZHJaQ3dGMGUtN2lySFk3Z29paS03QlJvUDc0Rm96SnFRVy1DY09HczgxSGV6Y2tHVkQ0QlhucWRrc0NZR3JfeEJsa0V4RE1OVl9WVXFlLURpMUNyMUFfZjRXQU44Q0xOZ2lWUVZMWEpacW9kRWI2LXRKNkpPLV9kT3BsWmNIaEE?oc=5",
@@ -2381,6 +2398,34 @@
       "titulo": "Cataluña reconocerá automáticamente la discapacidad a 21.500 personas dependientes",
       "medio": "El País",
       "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNREZ4OXk3ZmxIbjdSLVcweFBkVUZQNUxRclhmdGNtaHVud3VCMDRpdjVuR3ZQeUEzMDB1YUhRNUJWNUN2OXlvMW5obnJIeG15anM0US1DSDBrSFYzSmRiaUpoLS0xT1JvUXBnOVlOS0ZUdy14a2hWWjltaGpmQmYwQWh0OElrT2RPVkZTd1FiYmNiX1JMVURheEpLMUNBN2dGWTNsc2xPazM4SWdnSFd3WktCcWhRSmlfN3plbnBPRzBiSURqX0dqY2ZUUGZRUdIB4gFBVV95cUxNeFlLUlBsdTE5Q2hYR2FUT2NjSGQtbHBVX1RiTFJ5cUFFTnVIM0VpdXhpV050b09zLXUxRWZhaUQtM1hmVHVCWnU5R1F4Vmd5cmtsRFRfYW43RHR4OHF6NUt3cmd4c0llNXBHWHNkWmlHU21ZTm1NS1VMak9pSy1fVkF2ajJ3TWRYcTZiVFFfa285MWFoVzhuQjZkYllaSXpfbnNqN1gtZTQtZzhWWkcyb2F5WGJJcmZ2S0YtWDZLbURPWHNacFBQS1pFbEkxdVNGeDl5VGVlWnd2N2s4SlBCdFF3?oc=5",
+      "fecha": "2026-11-30T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "La accesibilidad de las instalaciones deportivas y la clasificación de la discapacidad protagonizan el ‘Podcast Paralímpico’ de noviembre",
+      "medio": "Comité Paralímpico Español",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWpHM1VlazdxQkVFbGg0X1NVRktVekxSTWlBcVY2NTlFdGVRY1VrTzJvUU1ibGd6YVNTR1dMZHFHZzYzV1N4MjM0aU1tbG5xeGxQOEt4endNMUlzMmxLdHhsTzdnNGVtN2FFRlhIU3B4MlpqMWhvOVFCWjdORm1TVjd5Ujl3WExuX0NaN184NV9DSDBySG1PcnlIMGFBYXdHOHRmc05UWTlhbXBKelhRQ3VlTHVPaFRfSl90T0pfbGo?oc=5",
+      "fecha": "2026-11-30T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "3º Jornadas de deporte inclusivo VIVA INCLUDE, por el Día Internacional de las personas con Discapacidad",
+      "medio": "Canal UGR",
+      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQllBTHhFTVJzb0hkdkhOZE00NEFDX29aVGphWlRZRHBIODYtd3JUUzFrN3hSbFg2bERfOWF6N0h3Qy0zZElXRGhhcXljMl9iTFBEd2ZYSEtoVjAxN0NPY3JPd1hJY0RRRWdLOVRyVXJtMkZkaURaeV9va3JWbGdBbjdqNldtQVFTWlNOLUJHeXN4aTk1VjZZ?oc=5",
+      "fecha": "2026-11-30T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Las personas con discapacidad reclaman participar en el diseño de las políticas que les afectan",
+      "medio": "ABC",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmFIZGdySjBNdTJ5UzZhbzdvVnhrREJsM3pRcHJfUkZITHBLX3NYa2dvUlZETWZ2Tmg3eVI4c1JvVU1rYWZxSnhlRi1lUzFmTHBMejBkQWR0NVc5d25mTWxCVWhYQWE5WnJwVkFDbGhtNk9xZmFscEMydGo3ZXlnczN6UXllUjE1bG5OeWFrbHh5TERvOHdfWWxhRXZtUFIwSkdpZ0NVRHVJdkZPbGVra2VsZzhhRlhyXzYtTkFxVmY0OXVBVFVCUHFvMXZEbkHSAdQBQVVfeXFMTy1EWHdVdU5WTWRTNEdvbkVoanNwWmhtM0sydHU4REhXQms4U01qbDVUYXV3N3NEa1NyYVFlZ3JrZHk1VGdpWTFwWmdWQ1VUZ1pDQ1g2QmFqYTVVRDlfTkNmZ1FFTWlrS19LVVBqMzU5MXhabExFRjlBUzc0WDNkN1ZocnhQY21uTlpOSGtpeHFlSXFoTVRhazdrVk5WRWE2aVpjd2R5clp1X0JPd0p2QmZLaTE4ZWZleVJtRkZPeGFHUlc3dnNPMmI4WFg5OWxFbW1KaDY?oc=5",
+      "fecha": "2026-11-30T08:00+00:00",
+      "entradilla": ""
+    },
+    {
+      "titulo": "Los bonos de Auvasa serán gratis para familias numerosas especiales y personas con discapacidad superior al 65%",
+      "medio": "El Norte de Castilla",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTEJwTTNRWXRwZWkxR19XN2NaRTdlTnc5YWdBOEZMd0p4clZiaWJialY3N2tJb2lZSGtIc3Rod2RzWmJpMmFGTmQtOEtiSDMwNHN6Z0kwQXc5dENMN3Zab1FmOUo5bkc1R2ZFc1E2SFF4am13dkpraEZENzFKQWstZTVzbm9JREV2S1ZNWmdxNlRhbnltMGVJakt5UlYyZkhna0QyeGNreF9tOUQ3X05IUDJfbkNhbGU2VS14Njh5UWt3cFXSAcgBQVVfeXFMTXpGOXVFZmMyRUFTWFMxZkZsOGp6bXBPUVd0MWhFd1lucUZoZkcwODdUWl8xVkVyS3ZSc0sybDJ5YUUtYUpIWWhjeThwbzJoTU5Hbi1rMHdVZkNQNXBwZGROYVdnaXN2eE9LUFYyTW9pbzZsMnl0MEdTNndBVGtfRzhBQjNvb213RHZrYVhyb2xnVFZ4aVcwXzgwaFhUcmIwcW9qdkZGeGxCMnJqU3lfelFUVkFtSUVhSlI2Z1lPdDh6TTNCVU5YVWo?oc=5",
       "fecha": "2026-11-30T08:00+00:00",
       "entradilla": ""
     },
@@ -2409,27 +2454,6 @@
       "titulo": "Cermi Mujeres entrega los Premios Generosidad 2026 bajo el lema ‘Nosotras también somos mujeres’",
       "medio": "Servimedia",
       "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkVCMnJnSml2cmRQQm9CYU1CSEpjUmh5bG8ydlc3QVBhai1sWjR1MWMzakpEYXlNaHFTVW1BYVhpVTFMemM5Tng0OXBHYW04eHlFRnNTc0c3WTlnbk03azlJZkMwUXNmaGNwZTVXMlZIbnZial9kMUhJbGxfNXpEb1JUUlc5TFlLWWRTTkFrbEx4amJnUDVHa0tyR0tqNFU0YlNLcTFFV292eV9jT0x0WFp3czhrb0NOa1RCajZfQ1pBRWNfRmpMTjlOcHFzZw?oc=5",
-      "fecha": "2026-11-30T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Las personas con discapacidad reclaman participar en el diseño de las políticas que les afectan",
-      "medio": "ABC",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmFIZGdySjBNdTJ5UzZhbzdvVnhrREJsM3pRcHJfUkZITHBLX3NYa2dvUlZETWZ2Tmg3eVI4c1JvVU1rYWZxSnhlRi1lUzFmTHBMejBkQWR0NVc5d25mTWxCVWhYQWE5WnJwVkFDbGhtNk9xZmFscEMydGo3ZXlnczN6UXllUjE1bG5OeWFrbHh5TERvOHdfWWxhRXZtUFIwSkdpZ0NVRHVJdkZPbGVra2VsZzhhRlhyXzYtTkFxVmY0OXVBVFVCUHFvMXZEbkHSAdQBQVVfeXFMTy1EWHdVdU5WTWRTNEdvbkVoanNwWmhtM0sydHU4REhXQms4U01qbDVUYXV3N3NEa1NyYVFlZ3JrZHk1VGdpWTFwWmdWQ1VUZ1pDQ1g2QmFqYTVVRDlfTkNmZ1FFTWlrS19LVVBqMzU5MXhabExFRjlBUzc0WDNkN1ZocnhQY21uTlpOSGtpeHFlSXFoTVRhazdrVk5WRWE2aVpjd2R5clp1X0JPd0p2QmZLaTE4ZWZleVJtRkZPeGFHUlc3dnNPMmI4WFg5OWxFbW1KaDY?oc=5",
-      "fecha": "2026-11-30T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La accesibilidad de las instalaciones deportivas y la clasificación de la discapacidad protagonizan el ‘Podcast Paralímpico’ de noviembre",
-      "medio": "Comité Paralímpico Español",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWpHM1VlazdxQkVFbGg0X1NVRktVekxSTWlBcVY2NTlFdGVRY1VrTzJvUU1ibGd6YVNTR1dMZHFHZzYzV1N4MjM0aU1tbG5xeGxQOEt4endNMUlzMmxLdHhsTzdnNGVtN2FFRlhIU3B4MlpqMWhvOVFCWjdORm1TVjd5Ujl3WExuX0NaN184NV9DSDBySG1PcnlIMGFBYXdHOHRmc05UWTlhbXBKelhRQ3VlTHVPaFRfSl90T0pfbGo?oc=5",
-      "fecha": "2026-11-30T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "3º Jornadas de deporte inclusivo VIVA INCLUDE, por el Día Internacional de las personas con Discapacidad",
-      "medio": "Canal UGR",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQllBTHhFTVJzb0hkdkhOZE00NEFDX29aVGphWlRZRHBIODYtd3JUUzFrN3hSbFg2bERfOWF6N0h3Qy0zZElXRGhhcXljMl9iTFBEd2ZYSEtoVjAxN0NPY3JPd1hJY0RRRWdLOVRyVXJtMkZkaURaeV9va3JWbGdBbjdqNldtQVFTWlNOLUJHeXN4aTk1VjZZ?oc=5",
       "fecha": "2026-11-30T08:00+00:00",
       "entradilla": ""
     },
@@ -2574,6 +2598,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "Voces solidarias desde el colegio Salesianos para ayudar a niños con discapacidad",
+      "medio": "La Voz de Galicia",
+      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWHdaTFVUQWk2Y09KYzAzaXo0aVBNZm5rdkc4RHhwYWFldlA0N3hOSnVjRV9kTDVDS0tONE0yNmZQSWd5TTdnSmUxaGp5YzI2Nkx4WUlQSU0xQVpNNUZ0LURfTnNaOUlMWnphVlFXTmhCNGJ0VnJkSXd1eWpXTjFBZkhkRzZvbmN2WWZKWlRjenI0LXNzaG0xajl4S0Iyazdwc1ZYSE9QcVRvbzRQdDRjYnhUNEU4QlIwcmJwQ1FBZ3FrZDhPVjZBb216V1JMTjU4OHVLU3QtenJNMDRpeVB3ZHpaeHbSAYACQVVfeXFMUDQ2QWRybnRta3dJTXV3elZKZDNLMjRubWtWUnl1dkRFb3h6Z19zUFhDb1NCOGdUanFlS3JrbnhzRExobm5NVWFjQnZ4dmN3RExJNklndGhQSkd2dy1pbjN5N3lHWjFhb0tSenVaTWNpRHZZemZoUUxTd2UwaUpYQmFjUmZSekR0MjFINFpDUS1jdFBJU2MyVWh5TklhWVBNVVVFTmUta1poMEVoZFVGdld2UTA4MHNZNzR6SnVlQm5aN1VvN3FRWVpyWlpMN3NFWDVkVGpPWEVFT1dlbjhyclM2cm9XMy1tUkZNbXJJWGtjOHNYM05OZDJQMmQ3aXpIdg?oc=5",
+      "fecha": "2026-11-27T08:00+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "Presentación del Titulado ‘Emprender con discapacidad en España: diagnóstico de la situación actual’",
       "medio": "Discapnet",
       "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGh1MW11YnEwYnJEVG9KaUhMMDVTT2cwLTRCTlVNVkliamFEUVdWZHFTT3Q4SjRRQzl1SG5vbWVVeG5FMUVMRGRQQTYyTDZ6N2k3ODlEUDlXRHA0TGZDRGpTRzVWLWticER5ZDhoOHo5QXBVQ1p3QnJ5ckxjSDJZLUlCOXdLcTFHMUhRdzVsZ09xY0RRQ05TbXlfaHpfeDY2YUVBUlBiWFQ4TEZMcEg5cWdqVW1vRTY0RGdnd2V2ZEE?oc=5",
@@ -2605,13 +2636,6 @@
       "titulo": "Vera Plena Inclusión celebra sus 50 años de apoyo a la discapacidad",
       "medio": "HOY Jaraíz de la Vera",
       "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOTVxSy0tWFMtV3VXSnhEUy1sQ1R1dVVlVmZ0MFVBdWpvMkFUMGxxS3FPSkU4bmY3ckNYbUlfRnFjQ29wdUtYOHpGb285czVtZE9PZnhLQkUycDhZMVlEMURVSE9OcHZzeld1Y1VaTDI2YXVueGNqS0l4SDZLcm9rMU5lVGJ3WVRISVRHX2ROZTBfZnM3dnB6a19BU01Tam9fQUNVdHhxa0nSAa4BQVVfeXFMUHduWXhGLWxMT2otbGVER1lSTEJDUWZycExUYVFOX2w0c29QVXNWank4YXdTQk5pTzgwZDgzNUQ0aTh3NEVlOGhiNmFqX1ZCcWxYNTQ5TFpBYTc2NzZOdGpfcS05dUQ3Skt4NGdhSlRCelhoMzlQRGc5Qm9UczE5dVMzZ3UxX2lXeVdBTXFLRktEWUMyOUw5OEhDMTRnNFV5emZ1YXJnalpOWGpTSEZR?oc=5",
-      "fecha": "2026-11-27T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Voces solidarias desde el colegio Salesianos para ayudar a niños con discapacidad",
-      "medio": "La Voz de Galicia",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWHdaTFVUQWk2Y09KYzAzaXo0aVBNZm5rdkc4RHhwYWFldlA0N3hOSnVjRV9kTDVDS0tONE0yNmZQSWd5TTdnSmUxaGp5YzI2Nkx4WUlQSU0xQVpNNUZ0LURfTnNaOUlMWnphVlFXTmhCNGJ0VnJkSXd1eWpXTjFBZkhkRzZvbmN2WWZKWlRjenI0LXNzaG0xajl4S0Iyazdwc1ZYSE9QcVRvbzRQdDRjYnhUNEU4QlIwcmJwQ1FBZ3FrZDhPVjZBb216V1JMTjU4OHVLU3QtenJNMDRpeVB3ZHpaeHbSAYACQVVfeXFMUDQ2QWRybnRta3dJTXV3elZKZDNLMjRubWtWUnl1dkRFb3h6Z19zUFhDb1NCOGdUanFlS3JrbnhzRExobm5NVWFjQnZ4dmN3RExJNklndGhQSkd2dy1pbjN5N3lHWjFhb0tSenVaTWNpRHZZemZoUUxTd2UwaUpYQmFjUmZSekR0MjFINFpDUS1jdFBJU2MyVWh5TklhWVBNVVVFTmUta1poMEVoZFVGdld2UTA4MHNZNzR6SnVlQm5aN1VvN3FRWVpyWlpMN3NFWDVkVGpPWEVFT1dlbjhyclM2cm9XMy1tUkZNbXJJWGtjOHNYM05OZDJQMmQ3aXpIdg?oc=5",
       "fecha": "2026-11-27T08:00+00:00",
       "entradilla": ""
     },
@@ -2651,6 +2675,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "La Junta prevé abrir en febrero ayudas de hasta 18.000 euros para que los dependientes adapten sus viviendas",
+      "medio": "El Periódico Extremadura",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSTdQYXo5ZmVzdjBpT2RXc0RTelhMWEZWal9iNDFIU25MTlRFVk5aN2dpdXk5c2pDX1RBWV8zazFMa1FRamVnZndNLU13cGhjM3pxX2I4bC0ycjJKb0Y3dmh3VXpxN3JGdGZVSlVlM0p3U0JoNVp0MGxQSld1RDhyZmFJb2hobXQxU18yeDVqM3ZzWC01dGh2eEJvbU9aYk02cE1nQ052ZE1waU5VcVHSAbMBQVVfeXFMUEMxWjRrRVU5V244bDR2b2VkWURsejRITV9Rd2xlRTNidVNPTmpBeGRGZ0lXV29Kd09XTkwyOHNwdk5pc3I5akFyT0VXRnhCcnEwQTA3VEZGWTFUNUxyclZFTFlLMERFb1JOMlBLQmhqTlBhal93V1l2MncxcC14QXNQTGZwZ2lfMmVpZV82TGwxUVFQcmh3QnhuMGdtV3pkVUd3OU1KSTlhcThjY2dPVlZmcTA?oc=5",
+      "fecha": "2026-11-26T08:00+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "Nuevo certificado profesional para mejorar los apoyos a las personas con discapacidad y en situación de dependencia",
       "medio": "Autismo España",
       "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1seG93b1NCVFZEVnBQajgzdzc1ZkpOVGRUM2xhTEpkaDIyTlFHb3ZZaE5Qc1FSSGZqNm9wNnhCQzNNVzBwZURwRUpvS3BCUHBvc3hpVWIxV3VmV3RQNC04emNaenVmNEhLZ2VqdkZZMnUxc3Z4MkJYZnQ5enFhYzg?oc=5",
@@ -2675,13 +2706,6 @@
       "titulo": "Una de cada cinco personas con discapacidad cree que la IA ha mejorado la igualdad de oportunidades laborales",
       "medio": "Servimedia",
       "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdmZfRXJvNUlUNjk4NU9LZTdzQndjaW9XYWsxdFQ5OEJCRXVNSUswQTdrd2YxSjZLdW5sSVVNbHZGdXpXdjRRbkVxTzhuSmRpQWRvM3kxWDVFYmh6aDBVczJCN2JSdDBTN25YcEEzNDAzcFctMFVjT0hFZjRUSDYyOFdKTVUwcXBMSnlGYXVJU1RtaHIxVWRQR0w4bVRPSTZIUzN5MDh3aTRoRzJac0NSTmRKQlVvS2tLaFgyYm5WYi1GVkM0YlduYjNkemVFT3Vw?oc=5",
-      "fecha": "2026-11-26T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Junta prevé abrir en febrero ayudas de hasta 18.000 euros para que los dependientes adapten sus viviendas",
-      "medio": "El Periódico Extremadura",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSTdQYXo5ZmVzdjBpT2RXc0RTelhMWEZWal9iNDFIU25MTlRFVk5aN2dpdXk5c2pDX1RBWV8zazFMa1FRamVnZndNLU13cGhjM3pxX2I4bC0ycjJKb0Y3dmh3VXpxN3JGdGZVSlVlM0p3U0JoNVp0MGxQSld1RDhyZmFJb2hobXQxU18yeDVqM3ZzWC01dGh2eEJvbU9aYk02cE1nQ052ZE1waU5VcVHSAbMBQVVfeXFMUEMxWjRrRVU5V244bDR2b2VkWURsejRITV9Rd2xlRTNidVNPTmpBeGRGZ0lXV29Kd09XTkwyOHNwdk5pc3I5akFyT0VXRnhCcnEwQTA3VEZGWTFUNUxyclZFTFlLMERFb1JOMlBLQmhqTlBhal93V1l2MncxcC14QXNQTGZwZ2lfMmVpZV82TGwxUVFQcmh3QnhuMGdtV3pkVUd3OU1KSTlhcThjY2dPVlZmcTA?oc=5",
       "fecha": "2026-11-26T08:00+00:00",
       "entradilla": ""
     },
@@ -2763,16 +2787,16 @@
       "entradilla": ""
     },
     {
-      "titulo": "No todo vale con la tarjeta de aparcamiento para personas con discapacidad: los agentes de movilidad lanzan una advertencia",
-      "medio": "Motor EL PAÍS",
-      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbmZKLXRYd3NDT3pYUXRfZWFSRXJlMXdZVTZRTDdKLXhjRDdGLV9NOHdoRVI3d0NhUzREc1pza1pfUkF6RDZldmJhYUhPbWJLb2hneWoyT2NxZGpVZ3RyeUZXbmh6b2NOaUltVW5WZjhjWTA1Vm1pa1RtanpTcm9tRzJvQ21GMjQxZVNvNWVWYkp3d1NkTjNIVlpBRHRWRFNoM01wRzN6enVzZ1ZfZ3l2bTJoVnRxalhoRUlrTDE4RnZBRWwtNWFRSDQ1bDZZOUVqaExQaTZ0R1VzdXJ6VWVRRjkyQUdHWi15MW53bE9kRUZ6MXZC0gH6AUFVX3lxTE5vMDVseHJHY3daOFd6TEh1N0h5MXlBSG1RQk9Qam1LZHMtMHRKVUJGcjZEV1pWclVGWFZEaUlCMWJrb3I1YU1VSF81c0NULWJlTXJMUTg5Xy0zWnJxZnh4ZlRmN1dpdGs2N2JHZ1FSY2VkcnY3LXExWG1jdWhpMXJibVpNX3V4RWRGV1JzYVI4TmNGY3d5QUxpZ1liYWNWQkFZTW4xWmRHMVJ0RHFlei16R2lXak5IdkVfY1lUUm5oNllxMl9saDBOWndPWFl3ZjAwT01nN2NfZUwwdTNzeElnaExGT2VGUGlxaTI4OW5XdVZwR0F4OTRzTnc?oc=5",
+      "titulo": "De la tutela a la autonomía: nuevas leyes para cambiar la vida de las personas con discapacidad",
+      "medio": "Diari ARA",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTFEa2xXYl9kSC1KeUY1WkdqWGZHUXZ3Q01CbWtWS2U5WHVfUTF4U3h5c2pLcDJCeElaRFY0aUZCSWtvTTN5dVFfRHV5QmxRTWFLZXhrSVBKX3lPSnNSZ2Q4NWdLdERRcmd0OXNXdXRjeVp2cXdmMXVGQUtlSW0yeDJTRzdBX1FZZ0Y4elAwWGFnalFLZFRoWW1GSzV2Y21Xd0FLNHBQd2M1TG5DR1E?oc=5",
       "fecha": "2026-11-25T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "De la tutela a la autonomía: nuevas leyes para cambiar la vida de las personas con discapacidad",
-      "medio": "Diari ARA",
-      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTFEa2xXYl9kSC1KeUY1WkdqWGZHUXZ3Q01CbWtWS2U5WHVfUTF4U3h5c2pLcDJCeElaRFY0aUZCSWtvTTN5dVFfRHV5QmxRTWFLZXhrSVBKX3lPSnNSZ2Q4NWdLdERRcmd0OXNXdXRjeVp2cXdmMXVGQUtlSW0yeDJTRzdBX1FZZ0Y4elAwWGFnalFLZFRoWW1GSzV2Y21Xd0FLNHBQd2M1TG5DR1E?oc=5",
+      "titulo": "No todo vale con la tarjeta de aparcamiento para personas con discapacidad: los agentes de movilidad lanzan una advertencia",
+      "medio": "Motor EL PAÍS",
+      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbmZKLXRYd3NDT3pYUXRfZWFSRXJlMXdZVTZRTDdKLXhjRDdGLV9NOHdoRVI3d0NhUzREc1pza1pfUkF6RDZldmJhYUhPbWJLb2hneWoyT2NxZGpVZ3RyeUZXbmh6b2NOaUltVW5WZjhjWTA1Vm1pa1RtanpTcm9tRzJvQ21GMjQxZVNvNWVWYkp3d1NkTjNIVlpBRHRWRFNoM01wRzN6enVzZ1ZfZ3l2bTJoVnRxalhoRUlrTDE4RnZBRWwtNWFRSDQ1bDZZOUVqaExQaTZ0R1VzdXJ6VWVRRjkyQUdHWi15MW53bE9kRUZ6MXZC0gH6AUFVX3lxTE5vMDVseHJHY3daOFd6TEh1N0h5MXlBSG1RQk9Qam1LZHMtMHRKVUJGcjZEV1pWclVGWFZEaUlCMWJrb3I1YU1VSF81c0NULWJlTXJMUTg5Xy0zWnJxZnh4ZlRmN1dpdGs2N2JHZ1FSY2VkcnY3LXExWG1jdWhpMXJibVpNX3V4RWRGV1JzYVI4TmNGY3d5QUxpZ1liYWNWQkFZTW4xWmRHMVJ0RHFlei16R2lXak5IdkVfY1lUUm5oNllxMl9saDBOWndPWFl3ZjAwT01nN2NfZUwwdTNzeElnaExGT2VGUGlxaTI4OW5XdVZwR0F4OTRzTnc?oc=5",
       "fecha": "2026-11-25T08:00+00:00",
       "entradilla": ""
     },
@@ -2875,16 +2899,16 @@
       "entradilla": ""
     },
     {
-      "titulo": "'Talento Sin Límites' reunirá a las asociaciones de discapacidad en una feria abierta a la ciudadanía",
-      "medio": "HOY Zafra",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOTJpX2h0ajJJZnM1eUgxX0trRG1rTWVwSmRRS0l2VGw2OVVKa2tqdXkzQVNlN09LVVFhQVdid2NoT3JIdXdPWHRUTl85UlU3VVRfckx4R2QzN1B5UFdUd256Y2xScjNDQWhJcWpmT09iWm5QQlBSbFd3S1VYVWM2VWI1d2M2X1QyNXhrdS1BSjFvZzF4aUJCNzYyX0pFNXd6cmVpckdIa0d4UmvSAbABQVVfeXFMTVlHdU81ZEVsT002dUxnWjR6V1pCU0x3RkFaNEJnUGRyMWdvU1VIeGNlQ0EzUWpzNi1GenREcnIxVncyYVRoRDItX3o1RlpvVkRSY0gzNlk1TEJvdkIyUXlNYU0tZllNMHRkSGx2RWtEN1NwWDh0ZnJMcDhMVUdEc2t6aDM4ekIzWF9HSFA3RXBMVVE5NHRhVzVDSUpJSGJuQ1RCaG9EbGhfSjE2Q3pVY3I?oc=5",
+      "titulo": "El derecho a voto de las personas con discapacidad",
+      "medio": "20minutos",
+      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR2NCOVdoM0hkaHg3UGdsNFdva3ZyQWZHRUZxVnBzNVg0UVNDblhCR3hTdHR0blhrWmVJazdsczRlb3FSSjhGMkZBUm1MdVRSOW1tV3BaSnlWTlJXdDNrZHRvdjkwRzdXYnFqUnBMUExsUjd2Zy1mUlNIeUF5M3R2YzVweTBjSTRxQWExcVNoWlVkQmxL?oc=5",
       "fecha": "2026-11-24T08:00+00:00",
       "entradilla": ""
     },
     {
-      "titulo": "El derecho a voto de las personas con discapacidad",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR2NCOVdoM0hkaHg3UGdsNFdva3ZyQWZHRUZxVnBzNVg0UVNDblhCR3hTdHR0blhrWmVJazdsczRlb3FSSjhGMkZBUm1MdVRSOW1tV3BaSnlWTlJXdDNrZHRvdjkwRzdXYnFqUnBMUExsUjd2Zy1mUlNIeUF5M3R2YzVweTBjSTRxQWExcVNoWlVkQmxL?oc=5",
+      "titulo": "'Talento Sin Límites' reunirá a las asociaciones de discapacidad en una feria abierta a la ciudadanía",
+      "medio": "HOY Zafra",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOTJpX2h0ajJJZnM1eUgxX0trRG1rTWVwSmRRS0l2VGw2OVVKa2tqdXkzQVNlN09LVVFhQVdid2NoT3JIdXdPWHRUTl85UlU3VVRfckx4R2QzN1B5UFdUd256Y2xScjNDQWhJcWpmT09iWm5QQlBSbFd3S1VYVWM2VWI1d2M2X1QyNXhrdS1BSjFvZzF4aUJCNzYyX0pFNXd6cmVpckdIa0d4UmvSAbABQVVfeXFMTVlHdU81ZEVsT002dUxnWjR6V1pCU0x3RkFaNEJnUGRyMWdvU1VIeGNlQ0EzUWpzNi1GenREcnIxVncyYVRoRDItX3o1RlpvVkRSY0gzNlk1TEJvdkIyUXlNYU0tZllNMHRkSGx2RWtEN1NwWDh0ZnJMcDhMVUdEc2t6aDM4ekIzWF9HSFA3RXBMVVE5NHRhVzVDSUpJSGJuQ1RCaG9EbGhfSjE2Q3pVY3I?oc=5",
       "fecha": "2026-11-24T08:00+00:00",
       "entradilla": ""
     },
@@ -2966,6 +2990,13 @@
       "entradilla": ""
     },
     {
+      "titulo": "Las personas con discapacidad volverán a tomar las calles de Vigo el 3 de diciembre",
+      "medio": "La Voz de Galicia",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQ1hwMmpGT3dkTzB1WDJTOUdPT0JKWXhsUmUtRnZrUHpvejQ4d3pNakZZQTh2STMxYzNNTFFYdXZWUTl0S21WdWUtNXQ3cEhGQVVFa09ESnlYUGxKRGJOemNiYWVjTlJfLU55V2QyVVFCMldfc1V5Y2ZaX0d1anVGc0FhLTBJUElSdFdqVy1VQ0xkNUxoQXQyck8yRHVWMzJ6MkNMLUQ4ZGdoOWIwLVlhclNmY3NzbmpYOVB0TnpsTHRheXNxd2JkU3FRdUJ0WkhYd3hvZ1QxdG4zWnJ2SUExTNIB_AFBVV95cUxPbGpwY3hLTHJTa3RUaURfSVpZYXdBUXNkdHA4WUx1OFZNN1dqUjc4cFpyZjViZTJ1bGhhTDN2NG8tUUVERGhJNFNRM25BR0dGMEZXTWI4YUhia2Nrbl9KemhTeDRkbktQXzJFMWlpX3B2TEFYN0hMNWgtVS00T3Ezc1J0OElmVUlVNHRMdTZqUmZES0t4Zl85Wm82OEQwQll2c3ZHRzdJUUhvdGxiZzh2ZmVMRWVNWEFHRWs3NUlNNWRIVmk5RVZIY29xbUQ2WWxoRmdNT0Vlc3NmRWVfYU1mVXNMQkZER3dxQy1aT25CRWhLVXFvcG1jSHlDRTg?oc=5",
+      "fecha": "2026-11-23T08:00+00:00",
+      "entradilla": ""
+    },
+    {
       "titulo": "COCEMFE Castilla y León visibiliza la violencia contra las mujeres con discapacidad y la soledad de los cuidados",
       "medio": "Cocemfe",
       "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUXMxaHJyclJ2dnVTODVVSTI3Q255aFExb3BsWk9nQUJqd0d2YVpmczlSenEwQ1lYZnJHQkd3OWxBMUVvLWN3Q1J2eF9NY1FGSG1IWU1DVURLeWY2T1N2VG9xOGZFQ3ZNNmN1NjA3R3UxSHdjM3ZfUWJKLXZfelVzUFpzd29GSm5hTmtDVjk4cUlkd0J2dmF0ODBBakJiOXAzRTRmdnNrdkI1TDF5X3dSTFRuLUlNTTN0c3pqOU8tUjZDWGMyZVkwVVE2SHJuWXRJekJWRzgzUm5WaFVQVlRIdFJKQ3duTkxncXpV?oc=5",
@@ -3011,13 +3042,6 @@
       "titulo": "El movimiento asociativo de la discapacidad, de luto por la muerte de Juan Pérez Sánchez",
       "medio": "El Norte de Castilla",
       "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOHVVbEVxM2V0RXkwQktBalBXMkxFZ3ZJR3gweldqWGFndmpPT2p2d0xWeEwxd3h6NlppemF4TGNEY0lCWTZyVVBqWkpCUHdXclduVXo3a05UVXhJSjgtSVVVSUlDc0hDZkxqME9hT1N5QVVMVkJaWWpjczQwUWxfTTRqUUVUeUw4MGZOTDhQMVg5S0dTUU9ESTkyTEJMeUtnanR1VUhJa09OUmxHaGFxU0taemtpNzFKWlBUMWdPONIBxAFBVV95cUxNUmFYWnFuWFMzZ2hPWnhiQTA5RHlCRGR0UWo4aUVSMDR6bm1CaHNUVEFRc0JHYlNNNTRGME9qeWNubmVRS1lqYzhuOHZiN0JiQy12SVFnSG5Mdm1EWGV2TFFoaUY0X1ZsWFNKcFh0LWcxdFhlUzRJOW1KZmxVZXN3czhWVTFnNFlpOFVQWHQtWnRIMzg5ajdaLW1BSFVUZHpLWnNkWHpMdHhNVHZoZkhOZk9OWEVJcHhLZkRPUmtVUlVvX3c5?oc=5",
-      "fecha": "2026-11-23T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Las personas con discapacidad volverán a tomar las calles de Vigo el 3 de diciembre",
-      "medio": "La Voz de Galicia",
-      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQ1hwMmpGT3dkTzB1WDJTOUdPT0JKWXhsUmUtRnZrUHpvejQ4d3pNakZZQTh2STMxYzNNTFFYdXZWUTl0S21WdWUtNXQ3cEhGQVVFa09ESnlYUGxKRGJOemNiYWVjTlJfLU55V2QyVVFCMldfc1V5Y2ZaX0d1anVGc0FhLTBJUElSdFdqVy1VQ0xkNUxoQXQyck8yRHVWMzJ6MkNMLUQ4ZGdoOWIwLVlhclNmY3NzbmpYOVB0TnpsTHRheXNxd2JkU3FRdUJ0WkhYd3hvZ1QxdG4zWnJ2SUExTNIB_AFBVV95cUxPbGpwY3hLTHJTa3RUaURfSVpZYXdBUXNkdHA4WUx1OFZNN1dqUjc4cFpyZjViZTJ1bGhhTDN2NG8tUUVERGhJNFNRM25BR0dGMEZXTWI4YUhia2Nrbl9KemhTeDRkbktQXzJFMWlpX3B2TEFYN0hMNWgtVS00T3Ezc1J0OElmVUlVNHRMdTZqUmZES0t4Zl85Wm82OEQwQll2c3ZHRzdJUUhvdGxiZzh2ZmVMRWVNWEFHRWs3NUlNNWRIVmk5RVZIY29xbUQ2WWxoRmdNT0Vlc3NmRWVfYU1mVXNMQkZER3dxQy1aT25CRWhLVXFvcG1jSHlDRTg?oc=5",
       "fecha": "2026-11-23T08:00+00:00",
       "entradilla": ""
     },
@@ -4153,174 +4177,6 @@
       "medio": "COPE",
       "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMW9tbXJjSVJUVlJqOHpHckhaS3VFQ09GbEVQbG5pWHZKeC1RME9mMTFWaWtsdE9NOGluM2k0RGNuWDBNelhzMHktc0diMERuQnNZZzZyNGxrX21KOGdWTlVia2ZXcFlXNGhBR2VacFdSRnlSTWVjb3FUUmxDTHpGYVFBOTlSSG1HZWVmZ1lmUW83VWlxOUpnZkpaM1ZDSE1WVFI4QUt3YXluNFBlU2RVeHFPbmhIRnM2U2k2a0xhTUl1WFFUMzVZOERoZGo5WHphTldkcnFhUjBzSVlLUlBXbDFvVTA2QTdoc0kyREE3RnlId3d5bm5mbmI0RVQ1eE9wVG5PUHV30gGLAkFVX3lxTE5XN1NuQlAtWWNxeml5bGw3MlVNZ0NJWmh5R2ZLZFdUdzI5R09ndXdiUmp6dXdWYjdXVDZ4STVhRVZyTnprS1lqaUdwcFB6LTFyblFfOEtnSVdoQ0xick91bWZraEl6UU9obkpuNjhyTFJVa3plUkpmd0NNdm5nRERZRnZXRDJiWjkyN1lvMWF5bC11MzBUeDJxSHR3eFdFdng5eDZ4RFFmeXpqVHRVbUF0cFlSUDNZc0ZBWk5ORDBKNHN0MWJZcWw1QTNFcWVtbUhoelpDOHpkMXFXUF9icFAyRlB5czEyRHR5U1k4WG5BLVIwT0F3RDdCX1dwdEN5M1dkS3d1UExDZXkyTQ?oc=5",
       "fecha": "2026-11-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Jaraíz de la Vera bonifica al 95% las obras de Aspace como apoyo a la discapacidad en el entorno rural",
-      "medio": "Hoy",
-      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNVRFblZFeDJMUm5lZFVaV0pqd0wxS1plM2V3UG5rbGRiUktOdkJCZEZYWnBYaEc3MG1yYkVrZjVDLUdwYlJuS0ZzZGF1UEhnSk9FUG02NEljbVZSXzVoWEt4SGJ5UEZXWGxuU1JmV0VLOG9Gd2xKN1VqRzdkWms2cjJJWDVjOGdHZzVqNnVVRTdZOUMwMUtVRTF6OU9vUEVzQ1o0N01lYmxYTmPSAbABQVVfeXFMT3p3MWNmYk5iVmV5Y1FJTXc1UmNpN1hfRmpQYmp1MkRYdWhRMWRNT1pOdndadmVNZlF5TFR2dEYyb3F5cDhpYlI0dkI2UlphZGxtNnNhR1MwVlJUTFBVd2hMYUpVaGJuTVFTNG4zNlB5aDRlZnFuVEVaYmdjdm9XRFNSd0V4M09CNE1NamY3S3RnbGN0bnZqQWVBcXhIaXFPWUtNQ2M0QWtkZFE4b0V2eHM?oc=5",
-      "fecha": "2026-11-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Jordi Sabaté, enfermo de ELA, denuncia que su cuidadora tuvo que caminar 11 kilómetros por los piquetes de la huelga: «Para que no me muera asfixiado»",
-      "medio": "Tododisca",
-      "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRVdvWmk1bEgxYl96bXFJUjQ1YzlHT3BUYTRiemNqb2lQY0ZtWUh4RU1VTjJNUHJxN19feWI5NEZ6ZjV1ZWdWd2RIYlJ4T3lWYVVCdlUwR0phRS1TYks0YmZjQ016azVWSVlRUVRNVE5KYXZtaHNuaXgtWFpNNnRTbTNvMVZ1NGt3NjRV?oc=5",
-      "fecha": "2026-11-11T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Piden tener en cuenta la discapacidad en la determinación de la cuota de comedor escolar",
-      "medio": "Gomera Verde",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ01FTG04akdIVHRDT3V3RmFOVDRGQ2N5Ulk4b0V0dUlLMVVZUWFTbmhORDJGTmNoNmZnWFZfM1ZRcm81VWt6VUFwRzhxaDJJcDdFbWdQY19NdG5PVEN3c01VeGk4UlpDQkdVNmFkX0RmNmQ5NVBsVjd6aU15dmNaSXExTlpWMWZWSTZ0S3ZGUjVvSC15dE94QzhIRlhodEJPdmRZeUVJQ1ozTHY2MEJ6cEYxVlhtUTdqYzhCeFR1dw?oc=5",
-      "fecha": "2026-11-10T22:40+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Inserta Empleo reúne en Úbeda a empresas de Jaén para impulsar la contratación de personas con discapacidad",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY1ZWbE13Q0JjbVJTRXVkRTdoRFpKVWVfZXNYUFFiX2hOUmhmUFE5SE43Wm0tZXM3Q2U3bWRjaTBMM0ROWF9RX1VDRG9yWnd3QktGOGhGRFRsUW5iakl3d05NZERoUkZCNDJoN3ZiWENTbFd0OWRCRmlKTmVWc0FwVExHMnJ3YUVTU2FMdU9ERjdjSWxFZjV2M1d0ZmdVMlp0WlpoQ09zZnVzME4taDNmZElNNm5KMWNReFFrYXNYMVdRcVA1R2FoWW5SNWZEMnpU?oc=5",
-      "fecha": "2026-11-10T16:11+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Supervisión inmersiva para personas con discapacidad intelectual",
-      "medio": "Redes & Telecom",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdGVXMWN0NzU4MzZSZHY2OE45dklONUJyTHpvaTE4QllCRkhvWkc3bXYxcER2UWFwbXZybXAyc3MtaUNFTVZadnRxVF9PY3pyVWI0a2lyaUJZbzJSd3RFdzRUVlh1bzZXel9yRUFaRWl3Wi1yVnhDNDZyRFM3WDJxWWhVTEFTSFllYjdCOFJCWHV4QkhjNWFpbjNmTEtTVWtiS2NGeG5SZ3kxZw?oc=5",
-      "fecha": "2026-11-10T14:29+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Reina visita el viernes el Campus Diversia, un proyecto de inclusión laboral de personas con discapacidad",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUzJtYmZ6TEUwWnBnYTdlWDNiMVBHOTNBTFRpbDNiRm4wTVNUT3VSVXZhaEdfSTZaOU1YSjlmY18wNFEwWUQ3UWJDckU2V3hNV21oek9jRE1vMGFUdjdMQ2VXNFRKWE1iUEJFcjhYdE04MHJhTWxZaGNaOXBVZXc3UEdqSXRDYXc3X0ZGaXlLQlctRnRrejA0Qjk3bGw3aUZOTnV1QkJGa2gyZ3RKcG5XT3hQU2l0am1MOGpuZ0hBVHhhMEVlZE1kLXJyWQ?oc=5",
-      "fecha": "2026-11-10T14:11+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Región de Murcia amplía las ayudas a centros de mayores y personas con discapacidad",
-      "medio": "Onda Regional de Murcia | ORM",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaTVDT19aNGZKU1daeGFEUnVCYUxJeUYzWmo1bWNwSldvQ2k1TE1CX2pSdjVUcVZWVmpmMjlVRmtyV0NId3NQQ1pNa2ZmbEhENlF3MWw0WXc2NTVwM2cyUmJaNjJPTTNJZHlFN0hrZGtCaWk0ZXdwSWhFbjA4S05vSVdzNmNQeWFuSHE1TGxaaXd2MVYxUi1pMjVGOUlRWmNRTzhXYnBMZERTdVBHQ1EzZ0xIQ0c5VHk1WXlR?oc=5",
-      "fecha": "2026-11-10T12:45+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El Vicerrectorado de Igualdad, Inclusión y Compromiso Social de la UGR organiza una serie de actividades con motivo de la Semana Europea del Empleo con discapacidad",
-      "medio": "Canal UGR",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR21UWWlIWDJKZ1Z3SDU2cUtSeDBZWnFjVzN5UkNZcGpFQlBHdmd4Ni1WTTcwaXgxM2c4UVRSSW9HcVk0OVQ4NTRoX3piWVZJdkxIRENJTjluUExZaXd3N1dlbUFjUWNFLXhmUnhiTDFiOXRleHNQSkpKTmdtd0xIMDFQdjlqczFZNDNQSUMxNjRIMTRKUXRRQQ?oc=5",
-      "fecha": "2026-11-10T12:07+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El Cermi destaca los avances en discapacidad del nuevo reglamento de la ciudadanía española en el exterior",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR2h6aE84akVWYlJXUWNzRm1BdllFYUNMazhUNzVGZ0puVUpmY3FHWmpzaWxXNFMySWthY0Q4NVZ4Y0RJeUtNTmNZWWJpNW16eU9Wd1d3TTRWLWdDbmFaZXhwYi0tZmpsN0d4SW12dTZ3TEhpQjA0d1RSZ3A4VFRGRmx0Y29MMVFrYUVOOTRVaGZHc1V5VzgtZ3ZKUWZfYnpPcGx1TnR1WnMxdnJreUp0T2p3RjhMTXNDX0U2dGNFR1d1Rm4t?oc=5",
-      "fecha": "2026-11-10T10:11+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "‘El hambre imposible’ pone el foco en los prejuicios y discriminación que sufren las personas con discapacidad",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbVBmNENvdUdhMWc2V2pKdHBjZ2FadXozcHJoaUxtd0dmdXUyYlVLcGpxQnAzSnhicHBWeXZvOThodjZEZ0RiNE14RXpNdGdfbTBuOXRtaGlJVEZEeFl6a0VZOE5mZnkwSEQ2TUpZZWVlSm5HWWZZV05zNW84TXhoZVJDNndTOGc5Rjh1SlZPOXVid0ZlaDg1SHBjZUtLdHF3RVhBTlIzM2lSS3RKMHJkS1g4SkhQSmstRHZORk5IMk5KRWQzY2c?oc=5",
-      "fecha": "2026-11-10T09:11+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La Asociación El Saliente impulsa la inserción laboral de personas con discapacidad física",
-      "medio": "Discapnet",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRVBIaklfVXNvejdNSV9FTWN5eHlIdmZjMm9NV0xEZWMtb2h2ekgwZEEyN3lRR0pIR1VmWVd5c0YyZEJZNDIzczRQcndpLVlCTGpaaUFEcUtnQlI1aUxkWXAzMzBmQXFFTHZjbl9XNjRaR092ZUtmZHVtclA1TGluUkNCN19QRmhUaTA4VmNidGtCS2RrYUJxdnYxUVVWS0lVMFJUTXlnWGdob3BqTkxGNVAtZXVyTnpBQ2pxNDhCWUw?oc=5",
-      "fecha": "2026-11-10T08:39+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "COCEMFE lanza Espacio Triple D, un recurso digital para conocer, identificar y defender los derechos de las personas con discapacidad",
-      "medio": "Cocemfe",
-      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQa1IwcDBzT2tOTjIxWU5JX0txNkhjZmlvb3BCa0tNTk52SW1wUVZrZ3J0VkNsQ0RmNTJqZnIzdVA2M25jQmt3WWxJUThvaHpYY3AzMzlDbTdYMmVsT2s0VTlhWFBjYTN5Vk9jbzVZQkJybmNuTEZYUVV0Wm1ZVmF6dnJucnZRc1Ayd2piZGpsaXhEOFJ0M3MxeTZib0o2enV5SlBfUlJzRTF4b05wblp3eVdXUWJiandXUEhkeDF0TUNSUlVqaVhueFlHd09ZNGhZWTNVMkdzQmptaEwtNkF1X2JaV0tsakRxNld6S19pSUlwcHBTWU1HWkNtUnE1Rjd1Y05YMA?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Plena inclusión reclama avances en derechos de las personas con discapacidad intelectual ante las elecciones del 29-N",
-      "medio": "Servimedia",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS3FmZzE5UlhYX2NCOXZVTDdqU2hCelhUVDRaSlQ0YUVucUZaZ2lNTkhkelYwWnhfUUszd1lUTmllRGkxVEZDdHpMaUlkQjJBb0FEUEx4NkQwUEpRSlhwZm9SX254ZWQtMGdnUWpMcEY3Vm96a1dYaXhFVTBvcXdnaWQ5MEtXaEFoUm5pMHRiSW5KdHdWSzB4Q2RPQUR0ZzBKcGhmNEZHbnB1R2tFTVEycl9TeG9YSUlyekxjYlpqeUdOYmNwbV9XLU4zT25id3hCdWc?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Las personas con discapacidad intelectual reclaman avances de cara a las elecciones del 29-N",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVUtNS1c5M1lFczdROW5yV0NiYkZzdVhFRnk2ekctNjBpdkZzVnVObmI3dVMwS3hDV3k1bHkzREVONVlkMzRZQmN5cWxPcURmbWFmSUdFakxaakRmSWFMZ2FyV1BhVEYwa25zOXgtWXJEWG5ZRlg0RDZ1TWNnYUxCV3VpMXJoNndkTm5lNTZTQ2g4SmFqVWVCVndMR3BRbk02RW1QZk9zX3JXUEtxVVpyclNUcE15anhQUlBJN290b3R2RzJPY2pCdjJmdw?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Activistas con discapacidad intelectual y del desarrollo reivindican en 8 videos su derecho a la plena ciudadanía en una campaña previa a las elecciones del 29-N",
-      "medio": "Plena inclusión",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNTVJfMjRUY1NaQkxZbEhoVXpoMjU4WnoxbVdHdVEtSmp1R3plalY3aG1HLTNJVm8yNVdSalhXcnVxc0pEV20taDFsRUdvR0ZKcS14QnVjX3hNY3BueGVjTERzNFRSZmJNNVJ6VGZ0OGNTakxiTmFfeWU2WnV6bnNKRFJNOEVhTmFzaGVUaWZ2YXdxMV8tNGFsODVuYVhPWlVNcm95VEhtNFA5RmY3dlkxMjVtMjVTb0YzNGNwRTBoRlo1ZldjMm9KQ1MxdlVFSjFNZmQ1cmQtZlhoYUc0RVczTjBrNW5jT3hJeExkNlZaeWJMQTdTWEhpX011QXQ4RGcwaUNGR3lGMC00X3h2UVdOLTFHOHo5YWNfbkYxSXUxTzFkMUpFdmdoMVpR?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Snowl, un proyecto de supervisión inmersiva para mejorar la autonomía de personas con discapacidad",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUxPcTBIRXBkbWRfQ24wRjVVeU1hS2NEcXJSeWxpVkhMYmpaRGYxS1duVjFFaWxqRFF6aUZXVGVHNTI0b1l5YlNDRXdob2J5bXc0VW9pVF81c2NWWXFFRElMS2dVNGc2aGxlR2MyYVQ2UjJFVEFTaF9TNUhFSjJtbGs5Q1RvY2lVS3FtM2kyUU1LUG5YRlpSVnZnLU13VHQybm9wYzV3MzZ6SUpkaExUXzkycGtMcnRsQU9nNUN4R1Nja1hwOE8yVzBMUEhjZHRFR1E?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Ana Oramas: «Todas las fuerzas políticas de Canarias nos vamos a comprometer a avanzar en discapacidad»",
-      "medio": "El Espejo Canario",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT2FibmFfY0dtcHBFWFV0bDZVUEtjbDZuQlZvMEFQYkdSNlZhUXhWTDI3NnN1c2ZUcjgyS3Q0VWFUeVUyamxEY0ZYYXFkaV9mclZoRkVPSjBXWGJaQnJEaXp0c1FwS1EwREdieWU0bGJyYkVxM0pvbmJJYlpxQk1ZTFZJYl9pQ0p5S2tzUTBZUUpUYktLMlpWcDl6OTdhZTF5dWNCOTNHTWRjR3lNYkFVeGtaV3ZNdUx1STZicnBQeW9ENWVKN0wxVHRYRWs4UGNITmN5YWRmYzA3TTFHVkVQdUpFWm9oUQ?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El Cermi pedirá que la cuota de reserva para personas con discapacidad se aplique a empresas de entre 25 y 49 trabajadores",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSmxfT3pRdWxacmFCckVwVndiY1gyckpodXJUWTVzV1VFRzB3VjhzZHVTSXpTSWZJSkxiWGY3SGlidlJGZGhlT0tSR3pUMDVZZ3BnNElKS1Q5cDBuenVIZW1wUkQyaTdRNWR5bGNtQWRqWVFGUTVmN0dUWTc0ZjdrTC1aaFBmbmFxWVViWHRvOW9kMTFpZDZDLUVmMXNXTm1vejREeVpsZU93VTVrWVJVNkVfaXgwb3JZU0hQUHk0cUN3Ui14bjJWRTE3VktYU1g5RldSbWswMnhoSWszU3JYMnRuY21nVUZTMHc?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Madrid dará 4.000 euros de ayuda para terapias a niños con discapacidad hasta los 12 años",
-      "medio": "Libertad Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQ2w1RWJWQnJ6WFhRa1l6blJKcHVoWDBFckZyWUljOU9oREV5OGRYLWota0ExN1VsQzc5U3ZVeWlqby02MWdyaXRtNzdwbWYybVJFbmU2MHlOLVRqUEhzNUVvVXhURGJPeE9CSUxhSldvMWJEUGpuMTVmYTdOYUZCUUVWTmJaYm1VeHpKR3Fjb21sUXZyWGJNS3NsRmRsMTB1ejdpelM2S1oyQThCOHdHZVUyT3VhNmhOYU0wOUJKYUZMV1lRV3FmSXZXOXFUQWY4VXJITGtSd3ZpUGEyWW01NUl30gHsAUFVX3lxTE1zd082NHUydkRhR2dZTWpTNUJQanFWZ1R2MklOempfTXRMZGZWdFQtbC1aMHZxVmNvYl9KMTlobGpYdnQ2Y2RzNUk3X3phbzNVYUptMGxESjdkaEpvVnozaTJkZDBaQng4aGo2WWUwb3Bic2NUakxYaGh0Tk9FR2ZzT0NtaEZMSEh1TG1qN21mWWFHb2VYZUJncVZ4X1lzV0c4WDBiRkdVcDlHN1lLS3hfMWJ0WVNhRi1QRmRReE9oV2hKYkdRa3RwXy1RSGl1OXJxSTJXX1VBTHF2ck5EWXdfTl9oZWNna0h0bFZp?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "El Gobierno crea un título para familias monoparentales y amplía la protección a las numerosas y a padres con discapacidad",
-      "medio": "20minutos",
-      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUlBCNzliQ214d3IxMnNJdFdWdzV1MUR4WUF4Z0dZS09fUjZkQ0Zfc3lTRVRTMVhZd0k5ZVpvQUQzRmFLVGNacWVKWWVwZFEzdUh6UnBEMDhEMXhlZ1d3bFloelh4Q0dwWFp2ZnBOYlN6VG1EVXFGLW1WZ1VYSFBDOTNuYkVZTjNFZ0JET2JrRUJlN3VvcXRmRE1vbmhjOWVibGM2YjRQWjRTV2gyS19XeVZFX2tsLThTN1NQNnRfazE1UTh5XzJYd3FnN1NGSlN0NnJtRzJUU3hMNUdMa242elJpWXJ3aXB6SS1VNHln0gHzAUFVX3lxTE5xd3U2YU8xQ2tWVlhzLU1xNDA3ZnZCM3B1QTk0UFQwejFaQTFRSER5OUJFUmZONVkzWGt1VTkyY2NJYVV1MUJwQ1RaSGx6SEJ6VjV6Q2dqVFpnSHhsQmFlSFdaY2NFNEZBby1jRy1oN0d4U0N0bWM4bFN6UTUwZGNpTzEzSXY2UmFGMllpTGxzSkZsMlNlZDdrbXJJT0ZKS0dDU0NQMzNEcm5JX3Z4T05wSV9PWWdUUmc4dnRTRWw2Z2lqNEk5WkVjT0xnY0RDd05jVDl4a2MycVJNeVAyc1pHYXpDZzNEbjNia255dHZGaDREbw?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "RNE Audio estrena el pódcast 'Cómo nos lo montamos', para que la discapacidad no te sorprenda",
-      "medio": "RTVE",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNDRLVmFXZ3lzejZ0eE9qMUhEU25EWHlWRVhWQUxtcDc1OUtWOTRCMUZMZVY4Umg1TGFUWTRiVV9jUTdycFh2WTZEeGFVNnNvYzBrblp6N3pEQ25vOHdTakRTVXBpTnNNYU9LcVJjMUxlZjVWUEhyUXFnVnZTNnNQbWQ1dzJEUkVrakNjWUMwLUZmcVAyZU8tX2dqRVlabGYyWFA0NWRFOXNvdEJWUkR2V251VlJnM3J2dUJV?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "La afiliación de personas con discapacidad crece un 10 % en la provincia de Huesca",
-      "medio": "diariodelaltoaragon.es",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWVd0WGpOaWFpdEQ3TFBaS3JtdWk2ckxXSTB4SlU1RXRHNFVNQnAtZnpDbDNoOHM1TENkQ2hXSGExcndtelcyQVhpTHRTRVZ4emRZcF8wU29rTFBaQnktYU92UjEwM3NRWWVWVHhBaTAtVXR6dlJzdW4xcjktVnc2eGF4dGNiSWNhR3BWekFhalp1TGdWTllKdUNUUnBILVJsdkxOVjFSS1BjVG5LbWZmTmtBaldheENQMU0wM1RGb0VnX0lwN1IzX3lpUzBlMWNOVkVxWXdRTQ?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Millar y medio de leoneses pueden exigir ya accesibilidad para sus edificios sin vetos",
-      "medio": "Diario de León",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaEoxam9WSnMtX2hVQnhvSHFHN1NWQWY3UnVTTWwzRF90ZTlZTXYxRnBXX1JJNzJNZGlkOVVSeklYTW1kQW50VnZsb01BNlNOaFNfZlRDXzRzRHF2ZjYwZHZTMjJoVXFsbktfdXY0X01OdDcyWmdFd2EwY0VqY05tRFBaSHNpVmVZNnJycHdmandaRy14dTYyTXFyTzEwempPSGpvbmxhczBQWXNuSGEzbNIBtgFBVV95cUxPdHZuVUViZ1AyMEJxTVZjMEM4SklsSzVLeFFGaXI2TzlUWVJQbDdpVHpOby1PZHNLVE5RYWo0RnE5M3FpQlhfTUgtNV9iWTh6R21hRGdncW1IdUstR0tmNWFuZHpQVXhDY1RXckNNaXV0U1dhYm5Ha2lfb1hWRDQ5Wk43NElhV2w0dkk4TElpcTBvclVIUmRmQXhRS0EzaXpqUmFpbE96dnV4bno0SlA2a25sMGZCdw?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
-      "entradilla": ""
-    },
-    {
-      "titulo": "Fundación Bancaja y CaixaBank entregan ayudas por 200.000 euros a 17 proyectos de inclusión y dependencia en la Comunidad Valenciana",
-      "medio": "Valencia Plaza",
-      "enlace": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQjRyemZtY3FCaVVBRkduQ0FGSUxfQVNxbU1ZQV9CLW5JYkowWGplU25DS1BTV1pSYkxMVjFBcmw3dUJ5ODhGSU82cV9aQUowMy1feXYxeU9NNHBMdVpaZWwtV1lGdXJMYThWODcwTHZKMjNoMjgwVHZlNWlReUFScVFJYVV3RzZNRlV6dDV1REhaLVBGb0NWbVRILWd3RmlTbnFCbmNvY3htSWNkRmQwbTVXRl9vYzJKcFIyNGtjSkNtQ2U3VFFJUzhPekhLSDFUeEtQNG1HaVlMM1ItY2ZZUnBmQndWNWJ6STF5SVRxRU9RaDBBSDNyU0NfWWd4THViNEZ3RXpuazRCYS03OGxkWEhUTE5pMnRXenc?oc=5",
-      "fecha": "2026-11-10T08:00+00:00",
       "entradilla": ""
     }
   ]

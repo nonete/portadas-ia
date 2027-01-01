@@ -1,39 +1,39 @@
 {
   "pais": "Estados Unidos",
-  "fecha": "2026-12-31",
-  "turno": 14,
-  "generado": "01/01/2027 01:46",
+  "fecha": "2027-01-01",
+  "turno": 8,
+  "generado": "01/01/2027 18:36",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Se repiten el informe anual del presidente del Supremo, John Roberts, sobre la independencia judicial (NYT, Washington Post y WSJ); la tormenta e inundaciones en California ligadas a El Niño (NYT, Los Angeles Times y, de forma lateral, New York Post), con el aplazamiento del Desfile de las Rosas (NYT y Washington Post); y diversas medidas o proyectos de Trump. Solo The New York Times destaca los nuevos aranceles a los autos canadienses y la respuesta desafiante de Canadá.",
-    "crispacion": 46,
-    "motivo_crispacion": "La tensión nace de los aranceles de Trump a Canadá, las advertencias de Roberts sobre presión política y amenazas a jueces, y el choque por proyectos presidenciales aprobados antes del relevo demócrata en el Congreso. También pesan la demanda por usar la nacionalidad para deportar somalíes y los tiroteos de agentes de ICE. Compensan la tormenta en California, que preocupa sin enfrentar a bandos, las celebraciones de Año Nuevo, el deporte, el entretenimiento y la firma de una ley de seguridad aérea."
+    "temas": "Los temas más repetidos son el rechazo de la Corte Suprema de California al plan de Newsom de conmutar las penas de muerte (NYT, Post de Washington, WSJ y LA Times), las nuevas leyes y normas de 2027, la educación y su coste (incluido el programa federal de créditos escolares), el informe anual del juez Roberts y las tormentas y el tornado en California (NYT y LA Times). Solo el New York Post destaca la explosión de un camión en Nueva York.",
+    "crispacion": 52,
+    "motivo_crispacion": "La tensión es media: pesan la reanudación de la guerra comercial con Canadá, el choque entre la Corte Suprema de California y Newsom por el corredor de la muerte, los agentes de ICE que dispararon contra ciudadanos, la deportación de somalíes y las presiones sobre la Corte Suprema y las amenazas a jueces. También asoman las disputas partidistas en el nuevo Congreso. La compensan las celebraciones de Año Nuevo, el cine, los deportes y las noticias de consumo, sobre todo en el New York Post."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Empiezo el año leyendo las portadas y veo la misma factura repartida de siempre. Trump anuncia más aranceles a los coches canadienses y Canadá responde: en las guerras comerciales los gobiernos miden fuerzas, pero quienes temen por su turno están en las cadenas de montaje de ambos lados. El enemigo del obrero de Michigan no es el de Ontario. Mientras, prestatarios estudiantiles se ven empujados a cuotas más caras, hay quien alarga su trayecto para poder pagar una casa y la plaza universitaria estable se extingue. Eso sí, hay 12.500 millones de dólares para comprar los Lakers.\n\nY California se inunda. Ante un clima más extremo, el mercado no levanta diques para quien no puede pagarlos: hacen falta servicios públicos fuertes y planificación. Que Burbank tenga una mayoría municipal respaldada por socialistas democráticos no es la revolución, pero sí una señal: organizarse sirve."
+      "texto": "Año nuevo y la factura vuelve a llegar abajo. Estrenamos exigencias de trabajo para quienes reciben Medicaid y menos dinero para inmigrantes documentados en la cobertura sanitaria, mientras los alimentos básicos se vuelven un lujo para muchas familias. Al pobre se le pide que demuestre que merece un médico. ¿Quién le pide al capital que demuestre que merece sus beneficios?\n\nEn la escuela, igual. Newsom, gobernador demócrata, acepta el plan de Trump que abre la puerta de un dineral fiscal a la enseñanza privada. Cada dólar de impuestos que se perdona para sostenerla es un dólar que deja de ser común. Lo llaman libertad de elegir, pero elige con holgura quien ya puede pagar.\n\nLa lección es de clase: no basta con cambiar de partido en el Congreso. Hace falta organización obrera que exija sanidad universal, escuela pública bien financiada y propiedad colectiva de lo esencial. Los derechos se conquistan juntos."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Empieza 2027 y las portadas se preguntan qué gobernante, qué juez o qué mayoría mandará mejor. Trump anuncia más aranceles a los coches canadienses, Canadá responde con desafío y quienes temen por su empleo a ambos lados de la frontera no han votado esa guerra. El presidente del Supremo pide respeto para su tribunal, otro poder que decide sobre millones de vidas sin que podamos revocarlo. Y en Burbank celebran una mayoría afín a los socialistas democráticos: les deseo suerte, pero cambiar de gestores no es gestionarnos.\n\nMientras, California se inunda. Ningún decreto detiene un río de lodo. Hagamos asambleas de barrio, listas de quién vive solo, herramientas compartidas, cocinas y techos disponibles. El apoyo mutuo no sustituye a la ciencia ni al oficio de quien rescata: los organiza desde abajo. Mi propósito de año nuevo es conocer a mis vecinos antes de necesitarlos."
+      "texto": "Empieza 2027 y los periódicos nos recuerdan quién manda. En California, un gobernador y un tribunal discuten quién puede decidir si cientos de presos siguen condenados a morir. Yo niego la premisa: ningún despacho debería tener ese poder. El Wall Street Journal muestra controles de tráfico y llamadas de emergencia que acaban con agentes de ICE disparando contra ciudadanos. A eso lo llaman seguridad. Y quien dependa de Medicaid estrena requisitos de trabajo: para cuidar tu salud, primero demuestra que lo mereces.\n\n¿La respuesta es esperar a que gane el otro partido? Los demócratas llegan con ambiciosas listas de deseos; la urna cambia al administrador y deja intacta la maquinaria. Mientras los alimentos básicos se vuelven un lujo para muchas familias, organicemos cooperativas de consumo, cajas de resistencia, redes vecinales que cuiden y defiendan. El apoyo mutuo no pide formularios ni permiso. Empieza en tu escalera, hoy."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Empezamos 2027 con una mala noticia para el bolsillo: Trump quiere subir los aranceles a los coches canadienses. Conviene llamar a las cosas por su nombre. Un arancel es un impuesto, y suele acabar pagándolo en buena parte quien compra. Con cadenas de producción entrelazadas a ambos lados de la frontera, castigar a la industria del vecino es también castigar a la propia. Canadá ya responde con tono desafiante, y en estas escaladas pierden trabajadores y consumidores que nunca pidieron pelea. Quien defiende el libre mercado debe decirlo igual de alto gobierne quien gobierne: el Estado no está para decidirnos a quién podemos comprar.\n\nEl mismo principio de poder limitado vale para los tribunales. El presidente del Supremo, John Roberts, advierte contra la influencia política indebida. Republicanos y demócratas harían bien en escucharle. Un juez independiente protege al ciudadano precisamente cuando la mayoría de turno se impacienta."
+      "texto": "Empiezo el año con una convicción reforzada: el arancel es un impuesto, aunque se envuelva en la bandera. La decisión de Trump de subirlos a los coches canadienses castigará a familias que ya sufren en el supermercado y a una industria integrada a ambos lados de la frontera. Quien defiende el libre mercado debe decirlo, gobierne quien gobierne. Los demócratas que llegan al Congreso con una larga lista de promesas sanitarias tendrán que explicar quién paga, porque la Seguridad Social no admite contabilidad creativa y la factura suele caer sobre alguien.\n\nLa buena noticia viene de California: Newsom ha aceptado el crédito fiscal federal para la elección escolar. Que el dinero privado ayude a pagar la educación que cada familia escoge no debería ser patrimonio de ningún partido. Confiar en los padres es un excelente propósito de Año Nuevo."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Empiezo el año con una convicción: una nación que no decide por sí misma deja de serlo. Los nuevos aranceles a los coches canadienses han provocado el previsible lamento sobre la guerra comercial. Puede haber costes, sí, pero un país que no fabrica acaba dependiendo de otros, y la industria propia merece defensa, incluso frente a los vecinos. Lo mismo vale para las fronteras: los tribunales dirán si la nacionalidad basta para deportar, pero decidir quién se queda es un atributo esencial de la soberanía. El presidente del Supremo pide independencia y respeto. De acuerdo, siempre que los jueces no gobiernen en lugar de los votantes, y que quienes quieren remodelar el tribunal recuerden esa misma independencia. Y en Burbank, un concejal permanece sentado durante el juramento a la bandera. Tiene derecho. Yo lo tengo a pensar que quien representa a su comunidad debería ponerse en pie."
+      "texto": "Empiezo el año con una buena noticia: el Tribunal Supremo de California ha frenado la pretensión de Newsom de vaciar el corredor de la muerte. Un gobernador no puede borrar de un plumazo las sentencias que dictaron los jurados. Los aranceles a los coches canadienses tendrán costes, sí, pero una nación que no fabrica acaba pidiendo permiso, incluso a sus vecinos. Y que hoy se exija trabajar para recibir Medicaid me parece de sentido común, sobre todo cuando el Wall Street Journal señala fraude en el gasto en autismo en Miami. Cada dólar malgastado se le quita a quien de verdad lo necesita.\n\nEl Washington Post recuerda Ellis Island y pregunta quién entra y quién decide. Mi respuesta: decide el pueblo estadounidense, mediante sus leyes y sus representantes. No las élites que confunden cualquier frontera con crueldad. Controlar la puerta es el primer deber de un país soberano."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Empiezo el año preocupada, pero no resignada. La nueva subida de aranceles a los coches canadienses me parece un error: castiga a un socio estrecho, invita a la represalia y puede dañar a la industria a ambos lados de la frontera. Proteger al trabajador exige reglas estables y acuerdos, además de una red que le ayude cuando la economía cambia.\n\nEl presidente del Supremo pide respeto mutuo entre los poderes, y hace bien. El domingo los demócratas tomamos el control del Congreso, y ahí se verá nuestra madurez. Debemos fiscalizar con rigor, empezando por las prisas de una junta afín al presidente para aprobar sus proyectos. Sobre el Supremo, cabe debatir reformas, pero graduales, con amplio apoyo y pensadas para durar aunque mañana gobierne el adversario. Las instituciones no son un botín. Y las tormentas de California recuerdan que prepararse para un clima extremo tampoco admite más aplazamientos."
+      "texto": "Empieza 2027 con un recordatorio: las instituciones importan, sobre todo cuando incomodan. El Supremo de California ha frenado el plan de Newsom de conmutar en bloque las penas de muerte. Puede disgustar a quienes, con buenas razones, cuestionan la pena capital, pero los límites al poder también valen para los nuestros. Cambiarla exige persuadir y legislar.\n\nLa misma prudencia pido a los demócratas que llegan al Congreso con una larga lista para ampliar la sanidad. La ambición es legítima; las cuentas, obligatorias, y los mayores no pueden acabar pagándolas. Mejor avanzar por etapas y decir cómo se financia cada una.\n\nY mientras, Trump sube aranceles a los coches canadienses y reabre una guerra comercial con un vecino y socio. Proteger al trabajador no consiste en encarecerle la vida ni en poner en riesgo industrias entrelazadas. El Congreso, republicanos incluidos, debería reclamar su papel."
     }
   ],
   "periodicos": [
@@ -41,6 +41,21 @@
       "nombre": "The New York Times",
       "web": "https://www.nytimes.com",
       "noticias": [
+        {
+          "titulo": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+          "entradilla": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
+          "enlace": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html"
+        },
+        {
+          "titulo": "The Coming Collision Between Congress’s Wish List and Social Security",
+          "entradilla": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+          "enlace": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html"
+        },
+        {
+          "titulo": "How One Democrat Overcame Attacks on Transgender Issues",
+          "entradilla": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
+          "enlace": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html"
+        },
         {
           "titulo": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
           "entradilla": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
@@ -52,67 +67,82 @@
           "enlace": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
         },
         {
-          "titulo": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
-          "entradilla": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
-          "enlace": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
+          "titulo": "Forecasters Warn of Floods and Tornadoes as Storm Batters Southern California",
+          "entradilla": "The region has already been inundated with heavy rains and mudslides this week. Forecasters expect the worst of the storm to last until the afternoon.",
+          "enlace": "https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html"
         },
         {
-          "titulo": "California Faces Flooding as Storm Disrupts New Years Plans",
-          "entradilla": "The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.",
-          "enlace": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html"
+          "titulo": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+          "entradilla": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
+          "enlace": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
         },
         {
-          "titulo": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
-          "entradilla": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.",
-          "enlace": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html"
+          "titulo": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+          "entradilla": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
+          "enlace": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html"
         },
         {
-          "titulo": "New Year’s 2027: Celebrations Around the World",
-          "entradilla": "See how people across the globe ushered in the new year.",
-          "enlace": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+          "titulo": "Mamdani Ran on Big Promises. How Has He Done So Far?",
+          "entradilla": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.",
+          "enlace": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html"
         },
         {
-          "titulo": "What Are You Doing New Year’s Eve?",
-          "entradilla": "Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.",
-          "enlace": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html"
+          "titulo": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1",
+          "entradilla": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
+          "enlace": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html"
         },
         {
-          "titulo": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
-          "entradilla": "The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.",
-          "enlace": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+          "titulo": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+          "entradilla": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
+          "enlace": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
         },
         {
-          "titulo": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
-          "entradilla": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
-          "enlace": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html"
-        },
-        {
-          "titulo": "In a Washington Suburb, an End to a War Over Décor",
-          "entradilla": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-          "enlace": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html"
-        },
-        {
-          "titulo": "Don’t Tread on Frank: How One Man’s Yard Became a Battlefield",
-          "entradilla": "The clash is about strong personalities, an exacting homeowners’ association and a partisan divide that has reached the hyperlocal level.",
-          "enlace": "https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html"
-        },
-        {
-          "titulo": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
-          "entradilla": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
-          "enlace": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html"
+          "titulo": "What Should Happen to Prisoners on Death Row? States Diverge Wildly on the Answer.",
+          "entradilla": "Support for capital punishment is falling. And we’re putting more people to death.",
+          "enlace": "https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Comercio:** Trump subirá los aranceles a los coches canadienses; Canadá responde desafiante y su industria automotriz, ya golpeada, se prepara para el impacto.\n- **Temporal en California:** lluvias, aludes y un tornado alteran el Año Nuevo y aplazan el Rose Parade; los científicos lo ven como un anticipo de un clima más extremo.\n- **Política en Washington:** una junta controlada por aliados de Trump aprueba su campo de golf, y Lee Zeldin será embajador interino ante la ONU sin dejar la EPA.\n- **Justicia:** el presidente del Supremo, Roberts, advierte contra la «influencia política inapropiada» y pide respeto al poder judicial.\n- **Sociedad y Año Nuevo:** celebraciones en Nueva York y en el mundo, y la larga disputa de un vecino con su asociación de propietarios.",
+        "resumen": "- **Congreso:** los republicanos afrontan el dilema de cooperar o ceder ante unos demócratas con más impulso y un presidente que propone acuerdos y amenaza con vetos. Los planes sanitarios demócratas podrían chocar con la Seguridad Social.\n- **Comercio:** Trump anuncia una subida de aranceles a los coches canadienses, Canadá responde con desafío y la industria automotriz teme daños a ambos lados de la frontera.\n- **Temporal en California:** lluvias intensas, deslizamientos de lodo y riesgo de inundaciones y tornados; en Altadena, un tornado volcó un remolque con su dueño dentro.\n- **Política estatal y local:** el nuevo fiscal general de Texas se opone a políticas republicanas, se hace balance de las promesas del alcalde Mamdani y se explica cómo Sherrod Brown superó ataques sobre temas transgénero. También entran en vigor nuevas leyes.\n- **Pena de muerte:** el Tribunal Supremo de California rechaza la petición de Newsom de vaciar el corredor de la muerte, y se analizan las diferencias entre estados.",
         "populismo": 12,
-        "motivo_populismo": "El tono es mayormente informativo, con algunas expresiones dramáticas o bélicas («Reigniting Trade War», «Havoc», «Battered», «Became a Battlefield», «Don’t Tread on Frank»), pero sin apelaciones al pueblo contra las élites ni descalificaciones directas.",
-        "sesgo": "Se aprecia un enfoque moderadamente crítico hacia Trump: se destaca el daño de sus aranceles y se subraya que la junta que aprobó su campo de golf está controlada por aliados y actuó con prisa por sus «proyectos favoritos». También se presenta el temporal dentro del marco del calentamiento global, atribuido a investigadores, mientras que el resto de las piezas es mayormente descriptivo."
+        "motivo_populismo": "El tono es mayoritariamente informativo y matizado, con solo algunas expresiones de tono bélico o dramático como «Cooperate or Capitulate», «Coming Collision», «Reigniting Trade War» o «Storm Batters», sin apelaciones al pueblo contra las élites ni descalificaciones.",
+        "sesgo": "Se aprecia una ligera inclinación en la selección y el enfoque, con varias piezas centradas en los demócratas y sus estrategias o agenda, y con los aranceles de Trump presentados sobre todo desde sus costes y la respuesta canadiense. La redacción es en general contenida y también señala dificultades demócratas y promesas abandonadas por Mamdani, aunque la frase «we’re putting more people to death» usa una primera persona más propia de un texto de opinión o análisis."
       }
     },
     {
       "nombre": "The Washington Post",
       "web": "https://www.washingtonpost.com",
       "noticias": [
+        {
+          "titulo": "California Supreme Court rejects Newsom’s plans to empty death row",
+          "entradilla": "The court’s ruling affects around 70 percent of prisoners on death row. Gov. Gavin Newsom said he would still commute some convictions to life in prison.",
+          "enlace": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/"
+        },
+        {
+          "titulo": "How Democratic governors split on the new voucher-style federal tax credit",
+          "entradilla": "The program provides a tax credit for donations to organizations that help pay for private school tuition or services for public school students.",
+          "enlace": "https://www.washingtonpost.com/education/2027/01/01/democratic-governors-sharply-split-federal-tax-credit-program-schools/"
+        },
+        {
+          "titulo": "What you’ll gain and lose under 2027 student loan rules",
+          "entradilla": "Loan forbearance and rehabilitation benefits will change while garnishments are expected to restart.",
+          "enlace": "https://www.washingtonpost.com/education/2027/01/01/what-youll-gain-lose-under-2027-student-loan-rules/"
+        },
+        {
+          "titulo": "At Ellis Island, White Europeans enjoyed a virtual open door",
+          "entradilla": "The immigration center, which opened on New Year’s Day in 1892, was a response to two enduring questions: Who is welcomed across U.S. borders, and who gets to decide?",
+          "enlace": "https://www.washingtonpost.com/nation/2027/01/01/ellis-island-white-europeans-enjoyed-virtual-open-door/"
+        },
+        {
+          "titulo": "Nine things I wish I’d done when starting a GLP-1",
+          "entradilla": "I learned these hard lessons when starting a GLP-1. They can help avoid many of the pitfalls of the drugs.",
+          "enlace": "https://www.washingtonpost.com/health/2027/01/01/nine-things-i-wish-id-done-when-starting-glp-1/"
+        },
+        {
+          "titulo": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+          "entradilla": "Medicaid recipients face new work requirements and documented immigrants get less Affordable Care Act money.",
+          "enlace": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/"
+        },
         {
           "titulo": "Alleged abuse at Epstein’s New Mexico ranch ignored for decades, report says",
           "entradilla": "After a nine-month investigation, a state commission said a range of “institutional failures” allowed the abuse of at least nine women beginning as early as 1996.",
@@ -142,49 +172,29 @@
           "titulo": "Targeting Somalis, Trump tests if nationality can be sole basis for deportation",
           "entradilla": "The administration’s effort could allow federal officers to use nationality to broadly target refugees, a lawsuit alleges.",
           "enlace": "https://www.washingtonpost.com/immigration/2026/12/31/trumps-somali-policy-may-pave-way-deportations-based-nationality/"
-        },
-        {
-          "titulo": "Want a good 2027? Don’t resolve to do more, a time-management guru says.",
-          "entradilla": "Oliver Burkeman thinks your New Year’s resolutions are futile. That could be a gift.",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/31/one-authors-advice-new-year-forget-becoming-your-best-self/"
-        },
-        {
-          "titulo": "Life lessons from Dolly Parton, Gloria Steinem, Jesse Jackson and more",
-          "entradilla": "Before their deaths this year, these celebrities taught us that breaking barriers takes grit, passion and being your authentic self.",
-          "enlace": "https://www.washingtonpost.com/obituaries/interactive/2026/12/31/life-lessons-dolly-parton-gloria-steinem-jesse-jackson-more/"
-        },
-        {
-          "titulo": "New Year’s Eve 1999: Why the Y2K bug didn’t bite",
-          "entradilla": "Was the fear of a global computer meltdown all hype, or a disaster narrowly averted?",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite/"
-        },
-        {
-          "titulo": "The city that never sleeps is getting a 69-hour New Year’s Eve party",
-          "entradilla": "The 500-capacity Brooklyn night club will feature well-known techno and house music DJs — and plenty of energy drinks.",
-          "enlace": "https://www.washingtonpost.com/nation/2026/12/31/city-that-never-sleeps-is-getting-69-hour-new-years-eve-party/"
-        },
-        {
-          "titulo": "How an accused cult allegedly used GI Bill to bilk government out of millions",
-          "entradilla": "A mystery-man preacher who recruited veterans has used a stolen identity for 43 years, according to prosecutors. They can’t figure out who he really is.",
-          "enlace": "https://www.washingtonpost.com/investigations/2026/12/31/how-an-accused-cult-allegedly-used-gi-bill-bilk-government-out-millions/"
-        },
-        {
-          "titulo": "How Trump’s golf club manager guided the flawed Reflecting Pool renovation",
-          "entradilla": "David Schutzenhofer pressed for particular contractors and materials over Park Service objections, records show. He told The Post he was just making recommendations.",
-          "enlace": "https://www.washingtonpost.com/investigations/2026/12/31/how-trumps-golf-club-manager-guided-flawed-reflecting-pool-renovation/"
         }
       ],
       "analisis": {
-        "resumen": "- **Justicia e instituciones:** un informe estatal sostiene que fallos institucionales permitieron durante décadas abusos en el rancho de Epstein en Nuevo México. El presidente del Tribunal Supremo, John Roberts, defiende la independencia judicial mientras los demócratas impulsan cambios en la corte.\n- **Gobierno de Trump:** firma una ley de seguridad aérea tras la colisión mortal de 2025. Una demanda cuestiona su intento de usar la nacionalidad como base para deportar, con los somalíes como objetivo. Documentos señalan la intervención del gerente de su club de golf en la fallida renovación del estanque reflectante.\n- **Memoria y fraude:** el lugar de la masacre de Tulsa pasa a ser monumento nacional. La fiscalía acusa a un predicador de una presunta secta de estafar millones al Gobierno mediante la GI Bill.\n- **Año Nuevo:** el desfile del Rose Bowl se traslada al 2 de enero, Brooklyn prepara una fiesta de 69 horas y se revisa por qué el efecto 2000 no causó el colapso temido.\n- **Reflexiones:** consejos de un experto en gestión del tiempo para 2027 y lecciones de vida de figuras como Dolly Parton, Gloria Steinem y Jesse Jackson, fallecidas el año anterior.",
-        "populismo": 12,
-        "motivo_populismo": "El tono es mayormente sobrio y atribuye las afirmaciones (\"report says\", \"a lawsuit alleges\", \"according to prosecutors\"), con solo algunos ganchos llamativos como \"mystery-man preacher\", \"bilk government out of millions\" o \"ignored for decades\", sin apelaciones al pueblo contra las élites ni descalificaciones directas.",
-        "sesgo": "Se aprecia una leve inclinación hacia el escrutinio crítico de la administración Trump (deportaciones de somalíes y renovación del estanque) y atención a temas de derechos y memoria histórica, aunque también se informa de forma neutra sobre la firma de la ley aérea y se recoge la respuesta del señalado en el caso del estanque."
+        "resumen": "- **Justicia y pena de muerte:** la Corte Suprema de California rechaza los planes de Newsom para vaciar el corredor de la muerte. El presidente del Tribunal Supremo, John Roberts, defiende la independencia judicial mientras los demócratas impulsan cambios en ese tribunal.\n- **Cambios con el nuevo año:** el 1 de enero trae menores costes de medicamentos, un salario mínimo más alto, regulación de la IA y nuevos requisitos de trabajo para Medicaid. También se anuncian cambios en los préstamos estudiantiles para 2027 y hay división entre gobernadores demócratas sobre un crédito fiscal educativo.\n- **Inmigración e historia:** la administración Trump prueba si la nacionalidad basta para deportar, con los somalíes como objetivo. Se repasa la acogida de europeos blancos en Ellis Island y el lugar de la masacre de Tulsa pasa a ser monumento nacional.\n- **Gobierno y denuncias:** Trump firma una ley de seguridad aérea. Un informe señala que los abusos en el rancho de Epstein en Nuevo México se ignoraron durante décadas.\n- **Otros:** consejos en primera persona sobre los fármacos GLP-1 y el aplazamiento del Desfile de las Rosas al 2 de enero.",
+        "populismo": 8,
+        "motivo_populismo": "Predomina un lenguaje descriptivo y sobrio («rejects», «signs», «report says»), sin apelaciones al pueblo contra las élites ni descalificaciones, con solo algunos ganchos leves como «Nine things I wish I'd done» o «virtual open door».",
+        "sesgo": "La redacción es mayormente neutral, aunque la selección da espacio visible a la inmigración, la raza y la memoria histórica, con enfoques como «White Europeans enjoyed a virtual open door» junto a la noticia sobre los somalíes, lo que puede sugerir una sensibilidad algo progresista. Es un indicio moderado, ya que también recoge sin carga valorativa la firma de una ley por Trump y reveses o divisiones de dirigentes demócratas."
       }
     },
     {
       "nombre": "The Wall Street Journal",
       "web": "https://www.wsj.com",
       "noticias": [
+        {
+          "titulo": "California Court Rejects Newsom Bid to Commute All Death Sentences",
+          "entradilla": "The decision prevents the Democratic governor from acting on about 70% of the state’s death-row cases.",
+          "enlace": "https://www.wsj.com/us-news/law/california-court-rejects-newsom-bid-to-commute-all-death-sentences-686152e0?mod=rss_usnews"
+        },
+        {
+          "titulo": "Why Miami Is the Epicenter of Medicaid’s Autism Spending Explosion",
+          "entradilla": "Nearly 1 in 10 Medicaid patients getting autism treatment in the U.S. are in Miami-Dade County. Fraud and “babysitting” contribute to “total anomaly.”",
+          "enlace": "https://www.wsj.com/health/healthcare/autism-therapy-florida-miami-medicaid-24d48e2c?mod=rss_usnews"
+        },
         {
           "titulo": "Chief Justice Urges ‘Mutual Respect’ Between Political Branches and Courts",
           "entradilla": "In his annual year-end report, John Roberts lamented the rise in threats against judges.",
@@ -204,16 +214,6 @@
           "titulo": "ICE on Patrol: The Deadly Consequences of Trump’s New Task Forces",
           "entradilla": "Watch how routine traffic stops and 911 calls escalated into ICE agents opening fire on U.S. citizens.",
           "enlace": "https://www.wsj.com/us-news/law/ice-on-patrol-the-deadly-consequences-of-trumps-new-task-forces-9f8d5ae0?mod=rss_usnews"
-        },
-        {
-          "titulo": "Pennsylvania Squares Off Against Storefront Psychics in a First Amendment Fight",
-          "entradilla": "A shopkeeper faces prison time under an 1861 law—but aims to convince a judge that “pretending” isn’t the same as fraud.",
-          "enlace": "https://www.wsj.com/us-news/law/fortunetelling-is-a-crime-in-pennsylvania-a-shopkeeper-is-fighting-back-498a34aa?mod=rss_usnews"
-        },
-        {
-          "titulo": "Americans Are Commuting Longer for Far-Flung Houses They Can Afford",
-          "entradilla": "Hybrid work and a hunt for value have driven people to live farther from work than before the pandemic, one researcher says.",
-          "enlace": "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8?mod=rss_usnews"
         },
         {
           "titulo": "Is a $100,000-a-Year College Degree Worth It? How One Family Made the Decision",
@@ -247,10 +247,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Justicia:** John Roberts, presidente del Tribunal Supremo, pide «respeto mutuo» entre poderes y lamenta el aumento de amenazas contra jueces. Pensilvania, además, libra una disputa sobre la Primera Enmienda por los videntes con local.\n- **Seguridad y policía:** Se examinan los nuevos grupos operativos de ICE, con disparos contra ciudadanos estadounidenses, y un programa de pluriempleo policial cuestionado tras un tiroteo masivo.\n- **Tecnología y menores:** Google acepta restringir la IA para niños en un acuerdo de 1.000 millones de dólares con la FTC. Meta, Google y TikTok no logran bloquear la ley californiana sobre redes sociales e infancia.\n- **Educación:** Coste y rentabilidad de la universidad, estrés de las solicitudes, declive de las plazas de profesor titular y sospechas de trampas en un prestigioso examen de matemáticas.\n- **Sociedad y balance del año:** Trayectos más largos al trabajo en busca de vivienda asequible y un repaso a las grandes noticias del año, como la inteligencia artificial, la guerra de Irán y el 250.º aniversario de EE. UU.",
-        "populismo": 14,
-        "motivo_populismo": "Predomina un tono informativo y atribuido, sin apelaciones al pueblo contra las élites, aunque hay toques llamativos como «Deadly Consequences», «We’re Dead Persons Walking», «Rocking» o «Time to Abandon My Dignity».",
-        "sesgo": "No se aprecia un sesgo partidista claro, si bien el titular sobre ICE vincula directamente las consecuencias letales con los grupos operativos «de Trump», un encuadre crítico. La selección da bastante peso a educación, tecnología y preocupaciones económicas de las familias, incluidos gastos como consultores universitarios."
+        "resumen": "- **Justicia y tribunales:** un tribunal de California rechaza el intento de Newsom de conmutar todas las penas de muerte, y el presidente del Supremo, John Roberts, pide «respeto mutuo» entre poderes y lamenta el aumento de amenazas contra jueces.\n- **Tecnología y menores:** Google acepta restringir la IA para niños en un acuerdo de 1.000 millones de dólares con la FTC, y Meta, Google y TikTok no logran bloquear la ley californiana sobre redes sociales e infancia.\n- **Seguridad y policía:** se abordan los tiroteos de agentes del ICE contra ciudadanos estadounidenses y una demanda contra la policía de Nueva York tras un tiroteo masivo en Park Avenue.\n- **Educación:** el coste de la universidad, la admisión, el declive de las plazas de profesor titular y las sospechas de trampas en un prestigioso examen de matemáticas.\n- **Además:** el fuerte gasto de Medicaid en tratamientos de autismo en Miami, con referencias a fraude, y un repaso a las grandes noticias del año.",
+        "populismo": 18,
+        "motivo_populismo": "Predomina un tono informativo y atribuido, sin apelaciones al pueblo contra las élites, aunque hay toques llamativos o emotivos como «Spending Explosion», «Deadly Consequences», «Dead Persons Walking» (cita entrecomillada) o «Abandon My Dignity» (texto en clave personal y humorística).",
+        "sesgo": "No se aprecia una inclinación partidista clara, ya que hay asuntos que pueden incomodar a distintas posiciones (el revés a Newsom, las actuaciones del ICE bajo Trump, el posible fraude en Medicaid). Sí se observa un foco notable en la educación de élite y su coste, además de justicia y grandes tecnológicas, lo que sugiere interés por un público preocupado por esos temas."
       }
     },
     {
@@ -258,29 +258,39 @@
       "web": "https://www.latimes.com",
       "noticias": [
         {
-          "titulo": "El Niño-fueled superstorm tears up SoCal with mudslides, possible tornado",
-          "entradilla": "A powerful atmospheric river storm that inundated the Bay Area this week has arrived in Southern California, triggering flash flood warnings and road closures amid rain, wind and accumulating snow.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm"
+          "titulo": "Arellano: Spencer Pratt leaves L.A., AI unionizes and other can't-miss 2027 predictions",
+          "entradilla": "I once again don my divination Stetson to become Gustradamus, whose predictions have as much chance of coming true as the 6th Street Bridge does of being graffiti-free.",
+          "enlace": "https://www.latimes.com/california/story/2027-01-01/2027-predictions-gustadramus"
         },
         {
-          "titulo": "'Probable' tornado in Altadena leaves one man injured, weather officials say",
-          "entradilla": "As a fierce atmospheric river storm moved into Southern California on Thursday, it whipped up what weather officials said was likely a tornado that left one man in Altadena with a head injury.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-31/probable-tornado-in-altadena-leaves-one-man-injured-officials-say"
+          "titulo": "Despite efforts to address disparity, women still struggle to secure top Hollywood film jobs",
+          "entradilla": "The picture worsened in 2026 for women in high-level film roles, including directors and cinematographers, according to the latest 'The Celluloid Ceiling' survey by San Diego State University.",
+          "enlace": "https://www.latimes.com/entertainment-arts/business/story/2027-01-01/women-directors-hollywood-top-film-jobs-celluloid-ceiling-2026"
         },
         {
-          "titulo": "Tornadoes, flooding, mudslides, wind: Why forecasters are so alarmed by this L.A. storm",
-          "entradilla": "The torrential rain battering California this week underscores the continuing influence of the super El Niño climate pattern that has already brought months of extreme weather to the state.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-31/tornadoes-flooding-mudslides-wind-forecasters-alarmed-by-la-storm"
+          "titulo": "California Supreme Court rejects Newsom's request to commute hundreds of death sentences",
+          "entradilla": "The state's high court issued a contentious decision denying that Gov. Gavin Newsom, who leaves office Monday, has the authority to commute the sentences of hundreds of prisoners from death to life without parole.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling"
         },
         {
-          "titulo": "Restraining orders and dog poop: How an ugly dispute between neighbors spiraled",
-          "entradilla": "After confronting a neighbor over dog waste, a Los Angeles woman said she faced threats and harassment. But getting a restraining order enforced and convincing authorities to take action was far more difficult than she anticipated.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-31/melanie-doe-restraining-order-case"
+          "titulo": "Amid lax federal oversight, California sued a slate of big companies in 2026",
+          "entradilla": "Atty. Gen. Rob Bonta said some cases were brought out of a sense of urgency, others partly due to the lack of robust oversight by the Trump administration.",
+          "enlace": "https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026"
         },
         {
-          "titulo": "Why restraining orders fail in L.A. County: Deputies are often unable to serve paperwork",
-          "entradilla": "Records obtained by The Times show that L.A. County sheriff's deputies failed to find individuals targeted with restraining orders in nearly half of the cases they handled. Sheriff Robert Luna has said the department is reviewing its policies and practices to find ways to improve.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-31/la-county-sheriffs-department-restraining-order-data"
+          "titulo": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
+          "entradilla": "The increase in grocery prices has slowed since 2022, but international conflicts, trade policy and a changing climate have ballooned costs on many staple items.",
+          "enlace": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread"
+        },
+        {
+          "titulo": "The 10 movies we're most looking forward to in 2027",
+          "entradilla": "New movies from Greta Gerwig, Martin Scorsese, Ari Aster and more dominate a calendar loaded with directorial big swings and the potential for surprises.",
+          "enlace": "https://www.latimes.com/entertainment-arts/movies/story/2027-01-01/most-anticipated-2027-movies-gerwig-scorsese-daniels-nancy-meyers-aster"
+        },
+        {
+          "titulo": "Newsom says yes to Trump's school-choice plan, unlocking a funding windfall for private schools",
+          "entradilla": "Newsom had until Jan. 1  to opt in or out of Trump plan for tax credits to fund private school tuition and other education costs.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-31/newsom-trump-school-choice-plan-education-private-schools"
         },
         {
           "titulo": "Why is See's Candies closing stores in its busiest season?",
@@ -293,36 +303,26 @@
           "enlace": "https://www.latimes.com/sports/lakers/story/2026-12-31/kushner-iger-sign-agreement-to-purchase-lakers-for-12-5-billion"
         },
         {
-          "titulo": "A24 is moving in. The indie studio is purchasing the Los Feliz Theatre",
-          "entradilla": "A24, the indie studio behind \"Backrooms,\" has bought L.A.'s historic Los Feliz Theatre. It will stay open until renovations begin in fall 2027.",
-          "enlace": "https://www.latimes.com/entertainment-arts/business/story/2026-12-31/a24-buys-los-feliz-theatre"
+          "titulo": "Restraining orders and dog poop: How an ugly dispute between neighbors spiraled",
+          "entradilla": "After confronting a neighbor over dog waste, a Los Angeles woman said she faced threats and harassment. But getting a restraining order enforced and convincing authorities to take action was far more difficult than she anticipated.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-31/melanie-doe-restraining-order-case"
         },
         {
-          "titulo": "Soaring payments, servicing chaos: Borrowers face hardship in Trump's student loan overhaul",
-          "entradilla": "Californians who took out federal student loans to pay for college are getting forced out of the Biden-era SAVE plan into more expensive repayment options under Trump's changes.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden"
+          "titulo": "Why restraining orders fail in L.A. County: Deputies are often unable to serve paperwork",
+          "entradilla": "Records obtained by The Times show that L.A. County sheriff's deputies failed to find individuals targeted with restraining orders in nearly half of the cases they handled. Sheriff Robert Luna has said the department is reviewing its policies and practices to find ways to improve.",
+          "enlace": "https://www.latimes.com/california/story/2026-12-31/la-county-sheriffs-department-restraining-order-data"
         },
         {
-          "titulo": "Burbank becomes first U.S. city with council majority backed by democratic socialists",
-          "entradilla": "The DSA bloc supports a progressive agenda. One new council member sat during the Pledge of Allegiance, citing solidarity with those 'refused the rights of liberty and justice for all.'",
-          "enlace": "https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority"
-        },
-        {
-          "titulo": "Meow Wolf offers employee buyouts as it expands into L.A. and New York",
-          "entradilla": "Weeks before its Los Angeles opening, immersive art company Meow Wolf has offered employees voluntary buyouts as part of a broader effort to reduce spending in 2027.",
-          "enlace": "https://www.latimes.com/entertainment-arts/story/2026-12-31/meow-wolf-employee-buyouts-la-new-york"
-        },
-        {
-          "titulo": "How digging by a blogger triggered a criminal probe of Ventura County school officials",
-          "entradilla": "A months-long public records campaign by a local blogger culminated in a criminal probe when investigators served a search warrant at the Ventura County Office of Education headquarters seeking evidence of misappropriated public funds.",
-          "enlace": "https://www.latimes.com/california/story/2026-12-31/how-blogger-triggered-criminal-probe-of-socal-school-officials"
+          "titulo": "Altadena resident who survived Eaton fire is swept up by tornado: 'You just deal with it'",
+          "entradilla": "Smith, a design project manager, was already the survivor of one disaster: the Eaton fire, which destroyed his home of 25 years. Now he had survived another natural catastrophe: a tornado.",
+          "enlace": "https://www.latimes.com/california/story/2027-01-01/altadena-resident-who-survived-eaton-fire-is-swept-up-by-tornado"
         }
       ],
       "analisis": {
-        "resumen": "- **Temporal en California:** una tormenta de río atmosférico, vinculada a El Niño, llega al sur del estado con inundaciones, aludes y un probable tornado en Altadena que dejó un hombre herido.\n- **Órdenes de alejamiento:** una disputa vecinal y registros obtenidos por The Times muestran que los agentes del condado de Los Ángeles no localizaron a las personas afectadas en casi la mitad de los casos gestionados.\n- **Negocios y cultura:** Kushner e Iger firman un acuerdo para comprar los Lakers por 12.500 millones de dólares; See's Candies cierra tres tiendas, A24 compra el Los Feliz Theatre y Meow Wolf ofrece bajas voluntarias.\n- **Préstamos estudiantiles:** los cambios de Trump obligan a prestatarios californianos a dejar el plan SAVE por opciones más caras.\n- **Política local:** Burbank tiene una mayoría municipal respaldada por socialistas democráticos y un bloguero impulsa una investigación penal sobre responsables educativos de Ventura.",
-        "populismo": 17,
-        "motivo_populismo": "El tono es en general informativo y atribuye datos a fuentes, aunque hay expresiones alarmistas o llamativas como «superstorm tears up SoCal», «so alarmed», «servicing chaos» o «dog poop», sin apenas apelaciones al pueblo contra las élites ni descalificaciones.",
-        "sesgo": "Predomina el enfoque local californiano y de servicio público, con atención a fallos institucionales. Se aprecia un ligero encuadre crítico en la noticia de los préstamos, que atribuye las dificultades a la reforma de Trump («hardship», «forced out»), y en Burbank se destaca el gesto de una concejala durante el juramento a la bandera; con estos titulares no se observa una línea partidista clara."
+        "resumen": "- **California, política y justicia:** la Corte Suprema estatal rechaza la petición de Newsom de conmutar cientos de penas de muerte. Newsom acepta el plan de elección escolar de Trump, y el fiscal general demandó en 2026 a varias grandes empresas ante lo que describe como una supervisión federal insuficiente.\n- **Economía y negocios:** los precios de los alimentos pesan sobre muchas familias, See's Candies cierra tiendas en plena temporada alta, y Kushner e Iger acuerdan comprar los Lakers por 12.500 millones de dólares, pendiente de la aprobación de la NBA.\n- **Seguridad y sucesos:** las órdenes de alejamiento fallan en el condado de Los Ángeles, con el caso de una disputa vecinal, y un superviviente del incendio Eaton es alcanzado por un tornado.\n- **Cine y cultura:** las mujeres siguen con dificultades para acceder a altos cargos en Hollywood, y se destacan las 10 películas más esperadas de 2027.\n- **Opinión:** Arellano publica en tono humorístico sus predicciones para 2027.",
+        "populismo": 12,
+        "motivo_populismo": "El tono es mayormente informativo y apoyado en datos, encuestas y registros, con solo algunos toques emotivos o llamativos como «luxury food», «ugly dispute» o «You just deal with it», y sin enfrentamiento pueblo contra élites ni descalificaciones.",
+        "sesgo": "Se aprecia un enfoque local centrado en California y Los Ángeles, con atención a temas sociales y de rendición de cuentas (desigualdad de género, coste de vida, fallos policiales). Hay una ligera carga en la formulación «lax federal oversight», que presenta como hecho la laxitud de la supervisión de la Administración Trump, aunque el texto la vincula en parte a las explicaciones del fiscal general."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://nypost.com",
       "noticias": [
         {
-          "titulo": "Knicks discussing Dillon Brooks trade — but there’s a catch",
-          "entradilla": "The Knicks have an agitator on their radar.",
-          "enlace": "https://nypost.com/2026/12/31/sports/knicks-discussing-dillon-brooks-trade-but-theres-a-catch/"
+          "titulo": "Meet the first NYC babies of 2027 — born just seconds apart in the same hospital",
+          "entradilla": "The first Big Apple babies born in the New Year arrived just seconds apart at the same Brooklyn hospital.",
+          "enlace": "https://nypost.com/2027/01/01/us-news/meet-the-first-nyc-babies-of-2027-born-just-seconds-apart/"
         },
         {
-          "titulo": "Is Andy Cohen and Anderson Cooper’s New Year’s Eve show streaming on HBO Max?",
-          "entradilla": "It wouldn't be New Year's Eve without Andy and Anderson.",
-          "enlace": "https://decider.com/2026/12/31/andy-cohen-anderson-cooper-nye-cnn-not-streaming-hbo-max-where-watch/"
+          "titulo": "Andy Cohen & Anderson Cooper’s top New Year’s Eve 2027 moments: engagement update, trash talking, more",
+          "entradilla": "Anderson Cooper and Andy Cohen hosted their 10th annual “New Year’s Eve Live” broadcast on CNN from Times Square. The pair always light up the holiday and this year was no different. From Andy revealing new details about his engagement, to trash talking the competitors, the top moments of the celebr",
+          "enlace": "https://pagesix.com/video/andy-cohen-anderson-coopers-top-new-years-eve-2027-moments/"
         },
         {
-          "titulo": "Announcers’ constant nonsense and platitudes are ruining NFL games",
-          "entradilla": "Sunday night, I snapped. It was those voices in my head. The images on the screen. First time I’d ever abandoned my post.",
-          "enlace": "https://nypost.com/2026/12/31/sports/announcers-constant-nonsense-and-platitudes-are-ruining-nfl-games/"
+          "titulo": "Andy Cohen & Anderson Cooper’s top New Year’s Eve 2027 moments: engagement update, trash talking, more",
+          "entradilla": "Anderson Cooper and Andy Cohen hosted their 10th annual “New Year’s Eve Live” broadcast on CNN from Times Square. The pair always light up the holiday and this year was no different. From Andy revealing new details about his engagement, to trash talking the competitors, the top moments of the celebr",
+          "enlace": "https://pagesix.com/video/andy-cohen-anderson-coopers-top-new-years-eve-2027-moments/"
         },
         {
-          "titulo": "What we learned from USC’s 35-24 loss in Las Vegas Bowl",
-          "entradilla": "LAS VEGAS — The future of USC football got a glimpse of just how much growing up it still has to do. Playing without 25 players who either declared for the NFL draft, entered the transfer portal, or are injured, the freshman-heavy, No. 12 Trojans held their own for much of Thursday’s Las Vegas Bowl.",
-          "enlace": "https://nypost.com/2026/12/31/sports/usc-vs-ole-miss-three-takeaways-from-trojans-35-24-las-vegas-bowl-loss/"
+          "titulo": "USC gets extended commitment from star edge rusher in major coup",
+          "entradilla": "Luke Wafle isn’t just back at USC, he’s staying an extra year. The star freshman edge rusher who briefly considered leaving the Trojans before the Las Vegas Bowl – only to rejoin the team and participate in the game – has agreed to a new two-year contract with the team that will keep him on...",
+          "enlace": "https://nypost.com/2027/01/01/sports/usc-trojans-luke-wafle-agrees-to-new-two-year-deal-after-transfer-drama/"
         },
         {
-          "titulo": "Seahawks all-pro says team felt ‘disrespected’ by controversial Sean McVay call in Rams loss",
-          "entradilla": "Sean McVay has faced plenty of backlash over his decision to go for a quarterback sneak with Matthew Stafford in their 20-13 Christmas Eve loss to the Seahawks, but now the Rams head coach is hearing it from his opponent. Seahawks three-time Pro Bowl defensive tackle Leonard Williams has chimed in o",
-          "enlace": "https://nypost.com/2026/12/31/sports/seahawks-star-felt-disrespected-by-controversial-sean-mcvay-play-call/"
+          "titulo": "Polish ex-MMA champion Marcin Rozalski found dead at 48: ‘Warrior’",
+          "entradilla": "The MMA world is mourning the loss of Marcin \"Rozal\" Rozalski, the former mixed martial arts champion.",
+          "enlace": "https://nypost.com/2027/01/01/sports/polish-ex-mma-champion-marcin-rozalski-found-dead-at-48/"
         },
         {
-          "titulo": "Animated TV interpreter goes viral during Los Angeles storm briefing",
-          "entradilla": "ASL interpreter Susan Wheeler made an impression on viewers with her animated expressions during a Los Angeles County storm briefing on Thursday, but her movements carried meaning.",
-          "enlace": "https://nypost.com/2026/12/31/us-news/california-asl-interpreter-goes-viral-during-la-storm-briefing/"
+          "titulo": "NYC set to see ‘slushy snow showers’ this weekend: ‘Just enough to remind us it’s still winter’",
+          "entradilla": "New York City could see brief slushy snow Saturday morning, but no accumulation is expected before sunny skies and 40-degree highs take over.",
+          "enlace": "https://nypost.com/2027/01/01/us-news/nyc-set-to-see-slushy-snow-showers-this-weekend/"
         },
         {
-          "titulo": "Bill Belichick blew up at daughter-in-law after she had Jordon Hudson ‘scared’ before split",
-          "entradilla": "Bill Belichick defended his then-girlfriend, Jordon Hudson, during a huge blowup argument with his daughter-in-law, Jen, in December 2025.",
-          "enlace": "https://nypost.com/2026/12/31/sports/bill-belichick-blew-up-at-daughter-in-law-who-had-jordon-hudson-scared-before-split/"
+          "titulo": "Retail ‘plague’ shutters stores on once-bustling NYC street: ‘Very confused and concerned’",
+          "entradilla": "Astoria residents are sounding the alarm over a wave of small business closures.",
+          "enlace": "https://nypost.com/2027/01/01/lifestyle/astoria-small-business-closures-ditmars-sees-wave-of-vacancies/"
         },
         {
-          "titulo": "2 years after devastating Palisades Fire, survivors who rebuilt look forward to further progress in 2027",
-          "entradilla": "A new year often brings resolutions and fresh starts. But for Palisades residents, it means watching their community rise from the ashes with renewed hope. Sue Kohl, who has lived in the Palisades since 1994 and served as the president of the Pacific Palisades Community Council when the 2025 fire hi",
-          "enlace": "https://nypost.com/2026/12/31/us-news/2-years-after-devastating-palisades-fire-survivors-who-rebuilt-look-forward-to-further-progress-in-2027/"
+          "titulo": "Truth behind Prince Harry and Meghan Markle’s UK return revealed after California Christmas raised doubts about future",
+          "entradilla": "The Duke and Duchess of Sussex relocated from California to England -- six years after stepping back from royal duties.",
+          "enlace": "https://pagesix.com/2027/01/01/royal-family/truth-behind-prince-harry-and-meghan-markles-uk-return-revealed-after-california-christmas/"
         },
         {
-          "titulo": "Kim Kardashian’s Skims sued over claims push-up bra caused agonizing burns",
-          "entradilla": "A woman alleges the shapewear brand's Ultimate Super Push-Up Bra caused severe chemical burns and permanent scarring in an alarming new lawsuit.",
-          "enlace": "https://pagesix.com/2026/12/31/celebrity-news/kim-kardashians-skims-sued-over-claims-push-up-bra-caused-agonizing-burns/"
+          "titulo": "Truth behind Prince Harry and Meghan Markle’s UK return revealed after California Christmas raised doubts about future",
+          "entradilla": "The Duke and Duchess of Sussex relocated from California to England -- six years after stepping back from royal duties.",
+          "enlace": "https://pagesix.com/2027/01/01/royal-family/truth-behind-prince-harry-and-meghan-markles-uk-return-revealed-after-california-christmas/"
         },
         {
-          "titulo": "Kim Kardashian’s Skims sued over claims push-up bra caused agonizing burns",
-          "entradilla": "A woman alleges the shapewear brand's Ultimate Super Push-Up Bra caused severe chemical burns and permanent scarring in an alarming new lawsuit.",
-          "enlace": "https://pagesix.com/2026/12/31/celebrity-news/kim-kardashians-skims-sued-over-claims-push-up-bra-caused-agonizing-burns/"
+          "titulo": "Truck explodes in NYC, blowing out windows and sending debris flying in terrifying scene",
+          "entradilla": "Images from the scene between First and Second avenues show the vehicle destroyed, and windows on nearby buildings blown out.",
+          "enlace": "https://nypost.com/2027/01/01/us-news/box-truck-explodes-in-nyc-at-least-3-injured/"
         },
         {
-          "titulo": "Ex-Clippers star uses Draymond Green to take a shot at Wizards over lack of winning",
-          "entradilla": "It's unknown what the future holds for Draymond Green after he was featured in a blockbuster trade with the Wizards for Anthony Davis earlier this week.",
-          "enlace": "https://nypost.com/2026/12/31/sports/blake-griffin-uses-draymond-green-to-blast-wizards-on-national-spotlight/"
+          "titulo": "Rutgers star receiver KJ Duff declares for NFL Draft — and could end first-round drought",
+          "entradilla": "Rutgers star wide receiver and Long Island native KJ Duff is declaring for the NFL draft.",
+          "enlace": "https://nypost.com/2027/01/01/sports/rutgers-star-receiver-kj-duff-declares-for-nfl-draft-and-could-end-first-round-drought/"
         },
         {
-          "titulo": "A Rangers pursuit of Nikita Kucherov likely comes with one key trade hurdle",
-          "entradilla": "Another day in the player’s NHL, another franchise player on the move.",
-          "enlace": "https://nypost.com/2026/12/31/sports/a-rangers-pursuit-of-nikita-kucherov-likely-comes-with-one-key-trade-hurdle/"
+          "titulo": "Dazzling Florida castle that took decades to finish finally opens for rentals — with stays from $40K",
+          "entradilla": "Florida couple Lorri and Aldo DiSorbo were looking for “something special” for their wedding venue -- it's now the Castle of Wellington.",
+          "enlace": "https://nypost.com/2027/01/01/real-estate/florida-castle-that-took-30-years-to-finish-opens-for-40k-rentals/"
         }
       ],
       "analisis": {
-        "resumen": "- **Deportes (lo más presente):** los Knicks hablan de un posible traspaso por Dillon Brooks; USC pierde 35-24 el Las Vegas Bowl; un jugador de los Seahawks comenta una polémica decisión de Sean McVay; y se plantean los obstáculos para que los Rangers busquen a Nikita Kucherov.\n- **Más deporte y opinión:** una columna critica a los comentaristas de la NFL, un exjugador de los Clippers usa a Draymond Green para atacar a los Wizards y se relata una discusión de Bill Belichick con su nuera.\n- **Famosos y entretenimiento:** demanda contra Skims, de Kim Kardashian, por presuntas quemaduras causadas por un sujetador (aparece repetida), y dónde ver el especial de Nochevieja de Andy Cohen y Anderson Cooper.\n- **Los Ángeles:** supervivientes del incendio de Palisades que han reconstruido miran con esperanza a 2027, y se hace viral una intérprete de lengua de signos durante un informe sobre una tormenta.",
-        "populismo": 12,
-        "motivo_populismo": "Hay cierto sensacionalismo y lenguaje emocional («agonizing burns», «alarming», «blew up», «huge blowup», «ruining NFL games», «disrespected»), pero casi no se aprecia enfrentamiento entre pueblo y élites ni simplificación de asuntos políticos o sociales.",
-        "sesgo": "No se aprecia un sesgo político; la selección prioriza el deporte, los famosos y el entretenimiento, con atención a Los Ángeles y a equipos de Nueva York, y tiende a destacar la polémica y el conflicto personal para atraer la atención."
+        "resumen": "- **Año Nuevo 2027:** nacen los primeros bebés del año en Nueva York, en un mismo hospital de Brooklyn, y se repasan los momentos de Andy Cohen y Anderson Cooper en la emisión de CNN desde Times Square (noticia repetida).\n- **Sucesos en Nueva York:** un camión explota y revienta ventanas, y vecinos de Astoria alertan de una ola de cierres de pequeños comercios. Se prevé además aguanieve el sábado, sin acumulación.\n- **Deportes:** Luke Wafle amplía su compromiso con USC, KJ Duff (Rutgers) se declara para el draft de la NFL y muere a los 48 años Marcin Rozalski, excampeón polaco de artes marciales mixtas.\n- **Realeza:** se anuncian las claves del regreso de Harry y Meghan al Reino Unido (noticia repetida).\n- **Estilo de vida:** un castillo en Florida, que tardó décadas en terminarse, abre para alquileres desde 40.000 dólares.",
+        "populismo": 22,
+        "motivo_populismo": "Hay sensacionalismo y lenguaje emocional («terrifying scene», «plague», «sounding the alarm», «Truth behind… revealed», «major coup»), pero no se aprecia enfrentamiento entre pueblo y élites, retórica de «nosotros contra ellos» ni descalificaciones, y varios titulares son sobrios.",
+        "sesgo": "No se aprecia un sesgo político; el enfoque prioriza lo local de Nueva York y su entorno, el entretenimiento, los famosos y el deporte, con una redacción orientada a despertar curiosidad o impacto."
       }
     }
   ]

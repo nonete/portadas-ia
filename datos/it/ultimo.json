@@ -1,39 +1,39 @@
 {
   "pais": "Italia",
   "fecha": "2027-01-01",
-  "turno": 8,
-  "generado": "01/01/2027 08:52",
+  "turno": 14,
+  "generado": "01/01/2027 18:41",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Predominan el Año Nuevo, con los heridos por petardos; el primer aniversario de la tragedia de Crans-Montana (la Repubblica, La Stampa, Il Giornale); el discurso de fin de año de Mattarella, sobre guerra, paz, jóvenes e inteligencia artificial (La Stampa, Il Giornale, Il Fatto Quotidiano); y la tensión internacional, especialmente en torno a Cuba, Ucrania e Irán. Solo Corriere della Sera destaca el escándalo de Liguria que implica al gobernador Toti.",
-    "crispacion": 45,
-    "motivo_crispacion": "La tensión se concentra en Corriere: el caso Toti-Spinelli, la supuesta manipulación de datos covid y el choque entre Forza Italia y Lega. Se suman Cuba, Irán y Ucrania. Compensan el clima festivo y el mensaje conciliador de Mattarella, aunque critica la «política de las cañoneras». Atención: la portada de Corriere parece de otra fecha, muy anterior al 1 de enero de 2027; sin ella, la crispación sería claramente menor."
+    "temas": "Destacan el aniversario del incendio de Crans-Montana (Repubblica, La Stampa, Il Giornale e Il Fatto); el naufragio de migrantes frente a Túnez y el ataque estadounidense en Cuba (los tres primeros); y las novedades económicas de 2027. Solo Il Fatto destaca el regreso de Israel a la junta de Unicef. Aviso: la portada del Corriere parece de otra fecha (probablemente mayo de 2024, caso Toti), por lo que queda fuera de la comparación.",
+    "crispacion": 42,
+    "motivo_crispacion": "Hay tensión moderada: el ataque estadounidense en Cuba, los aranceles a Canadá, los insultos a Salvini tras la muerte de su padre y el choque entre el PD y el centroderecha por una fiesta rave en Bolonia. También pesan las exigencias de justicia por Crans-Montana y las críticas de MSF sobre Israel. Compensan el tono las conmemoraciones, el mensaje del Papa, las guías fiscales, la cultura y el deporte. El cálculo excluye al Corriere, cuya portada no parece actual."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Empezamos 2027 y la factura llega a los de siempre. Según *la Repubblica*, el recorte en la revalorización de las pensiones vale casi 15.000 millones en diez años. El mismo día se recuerda, a raíz del mensaje de Mattarella, que hay italianos obligados a decidir qué tratamientos médicos aplazan. No es mala suerte: es una decisión sobre quién paga. A quien ha trabajado toda la vida se le pide paciencia; al gran capital casi nunca se le pide nada. La respuesta es sanidad pública bien financiada y pensiones que no pierdan frente a los precios.\n\nMattarella denuncia el regreso de la política de las cañoneras. Bien dicho. Pues empecemos por Cuba, ante la que Trump desempolva una ley anticomunista de hace setenta años y dice que todas las opciones siguen abiertas. La soberanía no se negocia, y la paz exige que los trabajadores la defiendan organizados."
+      "texto": "Empiezo 2027 leyendo que suben peajes, tabaco y teléfono, y que la energía sigue siendo lo que más pesa en las familias. Habrá rebajas en la luz para algunos, pero la clase trabajadora no puede vivir de descuentos: necesita que la energía, las autopistas y las comunicaciones sean propiedad pública y se gestionen para cubrir necesidades, sin peaje para el accionista. Mientras, una franquicia de baloncesto se valora en 12.500 millones de dólares. Dinero hay; falta decidir quién manda sobre él.\n\nY fuera, el mismo orden enseña los dientes: tras el ataque estadounidense contra Cuba, Washington desempolva una ley anticomunista de 1954. Cuando el capital invoca la libertad, conviene mirar a quién bombardea y a quién persigue. Al menos 25 personas, casi todas mujeres y niños, han muerto entre Túnez y Libia. Para las mercancías hay aranceles; para los pobres, muros y mar."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Desde el Quirinal se nos pide no resignarnos a un mundo regido por la fuerza. Suscribo la frase, pero todo Estado descansa precisamente en ella: ejércitos, fronteras, policía. La cañonera no es una avería del sistema, es su herramienta de siempre. Entre Washington, que mantiene «todas las opciones» sobre Cuba, y las bombas rusas sobre Kiev, los muertos rara vez los ponen quienes deciden.\n\nEn casa ocurre lo mismo con mejores modales. La Repubblica cifra en casi 15.000 millones en diez años el apretón a la revalorización de las pensiones: unos firman arriba, otros hacen cuentas abajo. Y una tribuna en Il Fatto advierte de una escuela de la sospecha, con estudiantes que espían a sus profesores. Nadie aprende libertad aprendiendo a delatar.\n\nMi propósito para 2027: esperar menos de los discursos y más de las asambleas, las cajas de resistencia y los vecinos que se cuidan sin pedir permiso.\n\n---\n\n*Nota al margen de la columna: las noticias que figuran bajo el Corriere della Sera (Toti, el Superbonus, Vovchansk) parecen ser de mayo de 2024, no de hoy, así que no las he usado.*"
+      "texto": "Año nuevo, y el poder no se toma ni el día libre. Frente a Túnez mueren al menos veinticinco personas, casi todas mujeres y niños: no las mata solo el mar, también un mundo de fronteras que empuja a jugarse la vida para cruzarlas. Estados Unidos bombardea Cuba y desempolva una ley anticomunista; La Habana responde que sus drones eran defensivos. Los Estados siempre se defienden, y los pueblos siempre ponen el miedo. En Bolonia unos jóvenes hacen música en un lugar abandonado y la policía identifica a quien sale, mientras los partidos discuten de quién es la culpa. Yo pregunto otra cosa: ¿por qué un espacio vacío molesta menos que un espacio vivo? Negociemos el ruido entre vecinos, cuidémonos sin uniformes. El apoyo mutuo no es una utopía: es lo que practicamos cada vez que dejamos de esperar permiso.\n\n---\n\n*Nota al margen de la columna: las noticias del Corriere della Sera (Toti, Spinelli, el avance hacia Vovchansk) parecen de 2024 y no de hoy, así que no las he usado.*"
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Empiezo el año leyendo en La Repubblica que llegan los «recortes de la Befana»: una revalorización más estrecha de las pensiones, cercana a los 15.000 millones en diez años. Quien cotizó toda su vida descubre que su jubilación depende de lo que decida el Gobierno de turno. Contener el gasto es necesario, pero hacerlo dejando que la inflación muerda es la vía más opaca. Prefiero reglas claras y más ahorro propio, con menos cotizaciones obligatorias para que cada cual pueda construirlo.\n\nEl Corriere advierte contra acumular deuda alegremente sin pensar en quién pagará. Pagarán los jóvenes, esos a quienes tantos discursos de Año Nuevo se dirigen. Mattarella hace bien en rechazar la ley del más fuerte. Yo añadiría que la libertad también se defiende en casa, con un Estado que gaste menos, prometa solo lo que pueda cumplir y trate a los ciudadanos como adultos."
+      "texto": "Empiezo el año con una mala noticia para quien cree que comerciar es un derecho y no un favor del poder: Estados Unidos sube al 35% los aranceles a los coches y componentes canadienses y veta la venta de coches chinos hasta 2042. Un arancel es un impuesto, y suele acabar pagándolo quien compra. Prohibir va más lejos: el Gobierno decide por usted qué puede conducir. El proteccionismo promete defender empleos, pero a menudo protege a unos pocos a costa de todos.\n\nEn Italia, mientras, estrenamos deducciones para reformas, muebles y eficiencia energética. Toda rebaja alivia, pero prefiero tipos bajos para todos a un laberinto de premios para quien gaste como quiere el legislador. Menos excepciones, menos gasto y reglas estables: así cada ciudadano podrá decidir qué hacer con su dinero y responder de sus decisiones."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Empieza 2027 y desde el Quirinal nos hablan de humanidad, de paz y contra la política de las cañoneras. Bien, nadie serio quiere que los fuertes se repartan continentes. Pero la soberanía no se defiende solo con discursos: exige fronteras, fuerzas armadas y un Estado que decida por sí mismo. Y el orden empieza en casa. Una niña de 12 años herida en Nápoles por una bala perdida no es folclore de Nochevieja: alguien disparó, y quiero que responda ante la ley.\n\nMientras los grandes periódicos glosan el mensaje presidencial, muchos jubilados mirarán su paga: la Repubblica cifra el recorte en la revalorización en casi 15.000 millones en diez años. A quienes trabajaron y cotizaron toda su vida se les pide otra vez paciencia. Una nación que honra sus tradiciones empieza por honrar a sus mayores. Lo demás son brindis."
+      "texto": "Empezamos 2027 con una lección: el Estado que no controla su territorio deja de proteger. En Milán, una joven irlandesa denuncia haber sido rodeada y molestada en plena fiesta de Nochevieja; en Bolonia, una rave sigue en un recinto militar tras un intento de desalojo. La ley no puede ser una sugerencia. Quien agrede debe responder ante la justicia, y quien ocupa debe salir.\n\nFrente a Túnez han muerto al menos 25 personas, casi todas mujeres y niños. Es una tragedia, y precisamente por eso hay que cerrar el paso a las travesías: frenar salidas, perseguir a los traficantes y decidir nosotros quién entra. La permisividad disfrazada de compasión alimenta el peligro. Mientras Washington protege su industria del automóvil, Europa debería preguntarse quién defiende la suya. La soberanía no es nostalgia: es la primera obligación de un gobierno."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Empiezo el año de acuerdo con Mattarella: no podemos resignarnos a un mundo regido por la fuerza. Ni cañoneras ni reparto de continentes. Eso vale para Ucrania, agredida por Rusia, y obliga a mirar con preocupación la tensión en torno a Cuba. Se puede detestar un régimen sin libertades y sostener a la vez que \"todas las opciones\" no es una política. El derecho internacional es la protección de quien no tiene el ejército más grande.\n\nPero la autoridad de las democracias también se gana en casa. El recorte en la revalorización de las pensiones, casi quince mil millones en diez años, exige explicaciones claras: quién paga, cuánto y para qué. Cuidar las cuentas es responsable; hacerlo sin un pacto entre generaciones erosiona la confianza. Para 2027 pido menos trincheras y más Parlamento. Los consensos son lentos, sí, pero suelen sobrevivir a quien los firma."
+      "texto": "Empiezo el año preocupado por la facilidad con que se rompen las reglas. Estados Unidos sube al 35% los aranceles a autos y componentes canadienses, ataca suelo cubano y desempolva una ley anticomunista de 1954. Se puede ser muy crítico con el régimen de La Habana, como lo soy, y sostener que la fuerza sin un marco legal claro y la sospecha ideológica debilitan a la democracia que dice defenderse. Los aranceles entre socios acaban pagándolos trabajadores y consumidores.\n\nFrente a eso, reivindico lo aburrido: tratados que se cumplen, negociación, como recuerda el Papa, y controles institucionales. También ante los 25 muertos frente a Túnez, que exigen rescate, vías legales y cooperación europea, además de fronteras ordenadas. Y en casa, con rincares y energía cara, toca proteger a las familias vulnerables sin prometer lo que las cuentas no aguanten.\n\n*Nota fuera de la columna: las noticias del Corriere (caso Toti, Superbonus, avance sobre Járkov) parecen ser de 2024 y no de hoy, así que no las he usado.*"
     }
   ],
   "periodicos": [
@@ -103,10 +103,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Investigación en Liguria:** domina la portada, con las conversaciones y encuentros en un yate entre el gobernador Giovanni Toti y el empresario Spinelli, el desahogo del alcalde de Génova, Marco Bucci, y la presunta manipulación de datos de Covid según los fiscales.\n- **Política económica:** choque en la mayoría por el Superbonus y la Sugar-tax, con Forza Italia pidiendo cambios y la Lega replicando. Aparece además un titular sobre la acumulación de deuda.\n- **Guerra en Ucrania:** el ejército ruso avanza hacia Járkov y Zelensky admite que la situación es extremadamente difícil.\n- **Famosos y justicia:** Fedez es denunciado por el caso Iovino y niega los hechos. El fisco investiga 6 millones de euros en compensaciones de la tenista Camila Giorgi.\n- **Otros temas:** cambios en el Código de circulación, cuestionados por el titular en cuanto a su efecto sobre las víctimas, y consejos para invertir los ahorros.",
-        "populismo": 25,
-        "motivo_populismo": "El tono es mayormente informativo y basado en citas y fuentes, con algunos toques llamativos como «Ecco le immagini», «inseguita dal fisco», «Scoppia il caso», las frases entrecomilladas «Gioco al massacro» o «Io avevo già truccato», y el reproche «Accumulare allegramente debito senza pensare a chi pagherà», sin apenas apelaciones al pueblo contra las élites.",
-        "sesgo": "Se da mucho peso al caso de Liguria, con énfasis en fotos y escuchas que resultan comprometedoras para los implicados, aunque también se recoge la réplica del alcalde. Algunos titulares son valorativos (sobre la deuda y el Código de circulación), pero con estos datos no se aprecia una alineación partidista clara."
+        "resumen": "- **Caso Liguria:** la investigación ocupa gran parte de la portada, con conversaciones atribuidas al gobernador Giovanni Toti y al empresario Spinelli, imágenes de encuentros en un yate, la reacción del alcalde de Génova, Marco Bucci, y la sospecha de la fiscalía de que se manipularon datos del Covid.\n- **Política económica:** choque en la mayoría de gobierno por el Superbonus y el impuesto al azúcar. Forza Italia ataca, la Lega responde y Tajani plantea cambios en el Parlamento.\n- **Guerra en Ucrania:** el ejército ruso avanza hacia Járkov y Zelenski reconoce que la situación es «extremadamente difícil».\n- **Sucesos y famosos:** Fedez, denunciado por el caso Iovino, niega los hechos. Hacienda investiga 6 millones de euros en compensaciones de la tenista Camila Giorgi.\n- **Otros:** el nuevo código de circulación (con la tesis de que no reducirá las víctimas), la deuda pública y consejos para invertir los ahorros.",
+        "populismo": 22,
+        "motivo_populismo": "El tono es mayormente informativo, con algo de sensacionalismo en las citas entrecomilladas y en expresiones como «Gioco al massacro», «Ecco le immagini», «inseguita dal fisco» o «si scatena la rissa» (varias de ellas en boca de los protagonistas), pero sin una oposición clara entre pueblo y élites.",
+        "sesgo": "Destaca con fuerza el caso Liguria, con varias piezas que subrayan elementos comprometedores para los implicados, aunque también recoge la réplica de Bucci. Algunos titulares valorativos («non ridurrà il numero delle vittime», «Accumulare allegramente debito») apuntan a una postura crítica, quizá de piezas de opinión, sin que se aprecie una alineación partidista clara."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.repubblica.it",
       "noticias": [
         {
-          "titulo": "Botti di Capodanno: a Napoli una bambina di 12 anni ferita da un proiettile vagante, gravemente ustionata una ragazza di 18 anni",
-          "entradilla": "Intossicati anche un uomo di 40 anni e suo figlio di 17. Sono 56 i feriti nella notte di San Silvestro in tutta la provincia",
-          "enlace": "https://www.repubblica.it/cronaca/2027/01/01/news/botti_di_capodanno_feriti_ustionati_proiettili_napoli_italia_bilancio-425839068/"
+          "titulo": "L’abbraccio di Milano alle vittime di Crans. Le famiglie: “41 vite calpestate da piedi ingiusti”",
+          "entradilla": "La zia di Achille Barosi parla a nome dei familiari delle vittime dal palco del concerto commemorativo organizzato in piazza Duomo. Il papà di Francesca Nota: “In Comune a Crans dovrebbero dimettersi tutti”",
+          "enlace": "https://milano.repubblica.it/cronaca/2027/01/01/news/concerto_milano_vittime_crans_commemorazione_famiglie_vittime_feriti-425839987/"
         },
         {
-          "titulo": "Da Velázquez a Miró, le grandi mostre da non perdere in Italia e in Europa nel 2027",
-          "entradilla": "Le grandi dell’arte contemporanea, da Cindy Sherman a Louise Bourgeois. I maestri del passato e le icone del Novecento. Ecco tutti gli appuntamenti da non mancare con la grande arte nel nostro Paese e all’estero",
-          "enlace": "https://www.repubblica.it/cultura/2027/01/01/news/mostre_arte_2027_cosa_vedere_in_italia_in_europa-425838336/"
+          "titulo": "Gucci, parla il grande accusatore Carmine Rotondaro: “Voglio svelare il volto nascosto del lusso”",
+          "entradilla": "L’ex manager, in causa con la griffe, aveva diffuso un video con l’ad che indicava i clienti come “mucche da mungere”. Alla Bild spiega: “Non è il frutto di un’amarezza personale”",
+          "enlace": "https://www.repubblica.it/economia/2027/01/01/news/gucci_accusatore_carmine_rotondaro_lusso_ad_luca_de_meo_bild-425839976/"
         },
         {
-          "titulo": "Trump rispolvera una legge anticomunista di 70 anni fa: “Colpire chi cospira con il regime cubano”",
-          "entradilla": "Il presidente Usa si aspetta inoltre che la famiglia Castro “lasci l’isola”. “Tutte le opzioni sono ancora sul tavolo”",
-          "enlace": "https://www.repubblica.it/esteri/2027/01/01/news/trump_legge_anticomunista_70_anni_fa_cuba-425839008/"
+          "titulo": "Cuba, il capodanno triste dell’Avana: tra veglioni nostalgici, cannonate e reggaeton",
+          "entradilla": "Il racconto del passaggio al nuovo anno dall’isola appena colpita dal raid statunitense. La mezzanotte viene accolta secondo il cerimoniale militare con ventuno colpi ma i festeggiamenti sono mesti: “I cubani hanno paura delle bombe di Trump”",
+          "enlace": "https://www.repubblica.it/esteri/2027/01/01/news/cuba_capodanno_2027_avana_reportage-425839961/"
         },
         {
-          "titulo": "Pensioni, ecco i tagli della Befana: chi non recupera l’inflazione e chi ha la clausola di garanzia",
-          "entradilla": "Gli assegni in pagamento il 4 gennaio alle Poste e il 5 in banca. La stretta sulla rivalutazione vale quasi 15 miliardi in dieci anni. Cinque fasce protette per evitare che chi oggi prende di più domani prenda di meno",
-          "enlace": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2027/01/01/news/pensioni_ecco_i_tagli_della_befana_chi_non_recupera_l_inflazione_e_chi_ha_la_clausola_di_garanzia-425838775/"
+          "titulo": "Rave in corso a Bologna dopo il tentato sgombero. La polizia a distanza identifica chi esce",
+          "entradilla": "Il Pd: “Il centrodestra non scarichi sul sindaco responsabilità su aree militari dello Stato che sono del governo”. I partecipanti: “Facciamo musica in un luogo abbandonato, perché sgomberarci?”. La protesta dei residenti",
+          "enlace": "https://bologna.repubblica.it/cronaca/2027/01/01/news/rave_bologna_continua_dopo_tentato_sgombero_polemiche-425839910/"
         },
         {
-          "titulo": "Oroscopo 2027: cosa dicono le stelle?",
-          "entradilla": "Amore, lavoro, salute, famiglia, azzardi, cautela, sorprese. Ecco che cosa consigliano gli astri per il nuovo anno",
-          "enlace": "https://www.repubblica.it/venerdi/2027/01/01/news/oroscopo_2027-425833168/"
+          "titulo": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento",
+          "entradilla": "Una mostra immersiva tutta dedicata alla sua vita e alla sua carriera, organizzata con Claudia Mori, aprirà il 27 febbraio alla Fabbrica del vapore di Milano. L’ennesima trovata di un grande veterano che ha scelto, come Mina, di non comparire, riuscendo però a non scomparire",
+          "enlace": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/adriano_celentano_claudia_mori_dalla_via_gluck_alla_luna_mostra_milano-425839860/"
         },
         {
-          "titulo": "“Esplosioni in Iran”, ma gli Usa negano il raid. Trump: no attacco imminente ma si comportano male",
-          "entradilla": "Il presidente esclude un nuovo raid nelle prossime ore. Secondo Fox News, però, sarebbero atterrati aerei cisterna americani a Tel Aviv",
-          "enlace": "https://www.repubblica.it/esteri/2027/01/01/news/iran_esplosioni_allarme_stati_uniti_negano_attacco_trump-425838997/"
+          "titulo": "La Curia di Bologna difende don Enrico, il parroco in crociera. “Tutto lecito, ma Zuppi perplesso”",
+          "entradilla": "L’arcidiocesi di Bologna spiega la scelta del prete che ha colto di sorpresa il vescovo. E conclude: “Forse, per la cruna dell'ago del tempo sabbatico, è riuscita a passare anche questa vacanza”",
+          "enlace": "https://bologna.repubblica.it/cronaca/2027/01/01/news/parroco_crociera_enrico_petrucci_curia_bologna_zuppi-425839816/"
         },
         {
-          "titulo": "Crans, il dolore un anno dopo: le campane all’1.27, la veglia, la mamma che piange in ginocchio",
-          "entradilla": "Il momento di raccoglimento organizzato davanti al memoriale delle vittime della strage, nel primo anniversario. Un centinaio di familiari presenti",
-          "enlace": "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_montana_incendio_strage_veglia_anniversario-425838981/"
+          "titulo": "Papa Leone: “Grato a chi lavora per superare i conflitti con i negoziati”. Poi ringrazia Mattarella",
+          "entradilla": "Primo Angelus dell’anno. E nel suo messaggio per la Giornata mondiale della pace un monito contro l’uso dell’IA nelle guerre",
+          "enlace": "https://www.repubblica.it/cronaca/2027/01/01/news/papa_leone_angelus_pace_mattarella_ia-425839562/"
         },
         {
-          "titulo": "Cuba, l’azzardo di Trump per il nuovo anno: gli Usa tra guerre, faide interne e fantasmi del passato",
-          "entradilla": "L'America, che ha celebrato il 4 luglio 250 anni di indipendenza, si avvia al 2027 fra due conflitti all’estero e una terza, politica e culturale, in casa",
-          "enlace": "https://www.repubblica.it/esteri/2027/01/01/news/usa_2027_guerre_iran_attacco_cuba_divisioni-425838465/"
+          "titulo": "Le guerriere del Rojava",
+          "entradilla": "Hanno combattuto contro lo Stato islamico e contro Assad. Hanno visto compagne morire e amiche diventare schiave sessuali. Per questo non vogliono deporre le armi, anche se in Siria regna una sorta di pace. La lotta, dicono loro, è soltanto all’inizio",
+          "enlace": "https://www.repubblica.it/venerdi/2027/01/01/news/guerriere_rojava_unita_protezione_donne_siria-425835808/"
         },
         {
-          "titulo": "Capodanno a Vienna e Venezia: ecco dove seguire i concerti più affascinanti delle festività",
-          "entradilla": "Anche il 2027 sarà inaugurato dalle tradizionali dirette della Rai. Polemiche in Austria: il direttore d’orchestra russo attaccato dall’ambasciatore ucraino",
-          "enlace": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/concerto_capodanno_vienna_2027_programma_dove_vederlo-425838340/"
+          "titulo": "Roma, Robinio Vaz è sparito. L’allenatore dell’Hull City: \"Non so dove sia, non lo vedo dal 19 dicembre\"",
+          "entradilla": "Acquistato dal Marsiglia un anno fa per un’operazione da 25 milioni di euro e ceduto in prestito in estate, il 19enne non si presenta più agli allenamenti con il club britannico. A novembre era già stato fermato dalla polizia francese",
+          "enlace": "https://roma.repubblica.it/cronaca/2027/01/01/news/robinio_vaz_sparito_hull_city_roma-425839505/"
         },
         {
-          "titulo": "Dal secondo film di Cortellesi al biopic su Marchionne. Ecco le 7 grandi sfide del cinema del 2027",
-          "entradilla": "Arriveranno anche il fantasy rock di Greta Gerwig e le sfide di Scorsese e Rohrwacher. E la Venezia animata di Enrico Casarosa",
-          "enlace": "https://www.repubblica.it/spettacoli/cinema/2027/01/01/news/cinema_2027_uscite_cortellesi_marchionne_scorsese-425838552/"
+          "titulo": "La sopravvissuta di Crans Charlotte: “Mi sento in colpa per essere viva, anche una candela fa paura”",
+          "entradilla": "Dal palco della commemorazione parla una delle 115 persone ferite: “Mi chiedo perché abbia subito ustioni solo sul 30% del corpo. Non riesco a guardare in faccia i genitori dei miei amici morti. Quella notte siamo entrati in 12 e usciti in 6”",
+          "enlace": "https://milano.repubblica.it/cronaca/2027/01/01/news/charlotte_crans_montana_sopravvissuta_storia-425839468/"
         },
         {
-          "titulo": "I segreti del 27: Yamal e Woltemade, Villeneuve e Sittler, quante storie dietro a un numero",
-          "entradilla": "Il centenario della Roma, la prima maglia di Lamine al Barcellona, quella del centravanti della Juve dedicata alla madre: benvenuto Ventisette. Ma nella Smorfia il significato è imbarazzante",
-          "enlace": "https://www.repubblica.it/sport/calcio/2027/01/01/news/2027_ventisette_numero_significato-425838795/"
+          "titulo": "Chi comanda davvero a Kiev: le ombre sul “gruppo Monaco” e le pressioni sulla stampa ucraina",
+          "entradilla": "L’Ukrainska Pravda denuncia le intimidazione dopo le inchieste su David Arakhamia, capogruppo in Parlamento del partito di Zelennsky e sulla rete di influenza di cui fa parte: politici e imprenditori che hanno acquisito un’influenza crescente sull’economia e la politica ucraine",
+          "enlace": "https://www.repubblica.it/esteri/2027/01/01/news/chi_comanda_davvero_kiev_gruppo_monaco_pressioni_ukrainska_pravda_inchieste-425839394/"
         },
         {
-          "titulo": "Accadde domani: le dieci storie che lo sport racconterà nel 2027",
-          "entradilla": "Dal millesimo gol di Ronaldo al possibile record degli 800 femminili, dall’America’s Cup a Napoli all’atteso ritorno di Sinner: sarà un anno pieno di eventi memorabili",
-          "enlace": "https://www.repubblica.it/sport/2027/01/01/news/sport_2027_eventi_calendario-425838837/"
+          "titulo": "Migranti, strage di Capodanno in mare: almeno 25 morti, quasi tutti donne e bambini",
+          "entradilla": "Il naufragio è avvenuto davanti alla piattaforma petrolifera Didon, tra Tunisia e Libia. Un barcone si è schiantato contro l’impalcatura. 79 persone sono state salvate",
+          "enlace": "https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/"
         }
       ],
       "analisis": {
-        "resumen": "- **Nochevieja en Nápoles:** una niña de 12 años resulta herida por una bala perdida y una joven de 18 sufre quemaduras graves; hay 56 heridos en toda la provincia.\n- **Internacional:** Trump recurre a una ley anticomunista de hace 70 años contra quienes cooperen con el régimen cubano; se informa de «explosiones en Irán», EE. UU. niega un ataque y Trump descarta uno inminente.\n- **Economía y sociedad:** recortes en la revalorización de las pensiones, por casi 15.000 millones en diez años, y homenaje a las víctimas de la tragedia de Crans en su primer aniversario.\n- **Cultura y ocio:** grandes exposiciones y estrenos de cine de 2027, conciertos de Año Nuevo en Viena y Venecia (con polémica por un director ruso) y horóscopo.\n- **Deporte:** historias en torno al número 27 y diez citas deportivas previstas para 2027.",
-        "populismo": 12,
-        "motivo_populismo": "El tono es mayoritariamente informativo, con algunos toques emotivos o llamativos como «tagli della Befana», «la mamma che piange in ginocchio» o «l'azzardo di Trump», pero sin apelaciones al pueblo contra las élites, enfrentamiento «nosotros contra ellos» ni descalificaciones propias.",
-        "sesgo": "No se aprecia un sesgo político claro: predominan los contenidos de servicio, cultura y deporte de comienzo de año, y las declaraciones sobre Cuba e Irán se atribuyen a sus fuentes. Hay cierto enfoque crítico o dramatizador en la redacción sobre las pensiones («tagli», «stretta») y sobre la política de Trump («azzardo»), aunque es leve."
+        "resumen": "- **Crans:** Milán rinde homenaje a las víctimas con un concierto conmemorativo en la plaza del Duomo. Hablan familiares, que piden responsabilidades, y una superviviente.\n- **Internacional:** Año Nuevo en La Habana tras el reciente raid de Estados Unidos, las combatientes kurdas del Rojava y las denuncias de presiones a la prensa en Ucrania.\n- **Migración y paz:** Al menos 25 muertos en un naufragio entre Túnez y Libia, con 79 rescatados. El papa León elogia las negociaciones para superar conflictos.\n- **Italia:** Rave en Bolonia con polémica política tras un intento de desalojo, y la Curia boloñesa defiende a un párroco que se fue de crucero.\n- **Economía, cultura y deporte:** El exdirectivo que acusa a Gucci, los 89 años de Celentano y la desaparición del futbolista Robinio Vaz del club al que estaba cedido.",
+        "populismo": 20,
+        "motivo_populismo": "Predomina un tono informativo, pero hay carga emocional en citas como «41 vite calpestate da piedi ingiusti», «Mi sento in colpa per essere viva» o «strage di Capodanno», y algunos ganchos de intriga o denuncia como «il volto nascosto del lusso» y «Chi comanda davvero a Kiev», sin apelaciones claras al pueblo contra las élites ni descalificaciones propias del medio.",
+        "sesgo": "No se aprecia un sesgo partidista claro: la selección es variada y las opiniones más duras aparecen entrecomilladas y atribuidas. Se observa un enfoque de interés humano y testimonial, y en Bolonia se citan el PD, los participantes y se menciona la protesta vecinal, aunque en el texto dado no figura una respuesta directa del centroderecha."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.lastampa.it",
       "noticias": [
         {
-          "titulo": "Mattarella, l'elogio dell'umanità e l'accusa a chi scatena guerre: “No alle cannoniere”",
-          "entradilla": "Giovani, guerre e Ai al centro del discorso del presidente della Repubblica",
-          "enlace": "https://www.lastampa.it/politica/2026/12/31/news/il_messaggio_di_fine_anno_di_mattarella_un_mondo_senza_prepotenze_e_con_piu_umanita-15840220/"
+          "titulo": "Cuba ammette: nel sito colpito venivano prodotti droni, ma per difesa. Raul Castro: “Supereremo ogni ostacolo”",
+          "entradilla": "Messaggio al suo popolo per il nuovo anno, ma senza riferimenti diretti all'attacco Usa",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/01/news/raul_castro_rompe_il_silenzio_cuba_superera_ogni_ostacolo-15840289/"
         },
         {
-          "titulo": "La magnifica humanitas di Mattarella",
-          "entradilla": "Libertà, solidarietà, comunità, umanità, senso critico nell’utilizzo delle nuove tecnologie. Si diranno tutti d’accordo a parole. La pratica potrebbe produrre non banali crisi di coscienza",
-          "enlace": "https://www.lastampa.it/politica/2026/12/31/news/la_magnifica_humanitas_di_mattarella-15840223/"
+          "titulo": "Gli Usa alzano al 35% i dazi su auto e componenti importati dal Canada",
+          "entradilla": "Dopo la Cina il presidente rilancia la guerra commerciale anche con Ottawa. Il premier Carney: «Misure ingiustificate, così si violano gli accordi»",
+          "enlace": "https://www.lastampa.it/esteri/2026/12/31/news/trump_35_dazi_canada-15840241/"
         },
         {
-          "titulo": "Giovani, guerre e Ai: il discorso integrale del presidente della Repubblica",
-          "entradilla": "Dalle guerre ai rischi legati all'intelligenza artificiale, dalla diffusione dell'odio all'appello rivolto alle giovani generazioni. Il presidente della Repubblica Sergio Mattarella si rivolge agli italiani per il suo dodicesimo messaggio di fine anno, pronunciato dalla Galleria dei Busti del Quirin",
-          "enlace": "https://www.lastampa.it/politica/2026/12/31/video/mattarella_discorso_capodanno_integrale-15840231/"
+          "titulo": "Trump rispolvera la legge anticomunista del 1954: negli Usa torna lo spettro del maccartismo",
+          "entradilla": "Il presidente Usa incarica il Dipartimento di Giustizia di valutare l'applicazione della norma contro persone e gruppi legati a Cuba. Nel mirino anche i Socialisti Democratici americani",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/01/news/trump_legge_comunisti_maccartismo-15840522/"
         },
         {
-          "titulo": "Capodanno nel mondo, le immagini della mezzanotte: il primo Paese a brindare? Un atollo nel Pacifico",
-          "entradilla": "Il nuovo anno è arrivato in primis a Kiribati. Subito dopo, nelle Isole Chatham, in Nuova Zelanda e poi Tonga e Figi",
-          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/capodanno_nel_mondo_le_immagini_della_mezzanotte_il_primo_paese_a_brindare_un_atollo_nel_pacifico-15840253/"
+          "titulo": "Crans, Charlotte un anno dopo: “Eravamo in dodici, siamo usciti in sei. Ora ho paura anche di una candela”",
+          "entradilla": "La testimonianza della giovane ginevrina alla cerimonia in ricordo delle vittime del Constellation. Gli amici perduti, il trauma e le difficoltà di tornare alla normalità. Una sofferenza condivisa dalla sedicenne milanese Sofia Donadio",
+          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana-charlotte-sopravvissuta-rogo-racconto-sei-amici-morti-15840391/"
         },
         {
-          "titulo": "Botti di Capodanno: 56 feriti in Campania. Una 18enne ustionata, 12enne colpita da un proiettile",
-          "entradilla": "Altri due ricoverati insieme alla giovane dopo che alcuni petardi hanno colpito un cartone pieno di fuochi di artificio",
-          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/botti_di_capodanno_bimba_di_12_anni_ferita_da_un_proiettile_a_napoli-15840264/"
+          "titulo": "Crans Montana, Milano ricorda le vittime. I familiari: “L’Italia non ci ha lasciato soli”",
+          "entradilla": "Il padre di Francesca Nota, tra i feriti nel rogo del locale svizzero: “A mezzanotte ha pianto tanto. Ci siamo riuniti in casa, con altre famiglie di suoi amici e compagni del Virgilio”",
+          "enlace": "https://www.lastampa.it/milano/2027/01/01/news/crans_montana_milano_concerto_vittime_testimonianze-15840554/"
         },
         {
-          "titulo": "L'emozione dei fuochi di Capodanno su Torino: una cascata di luci saluta il 2027",
-          "entradilla": "Anche quest'annio, per la terza volta, l’Aero Club Torino ha saluta il 2027 in volo. Ecco le emozionanti immagini del Capodanno visto dal cielo. Il video è strato realizzato da tre aeromobili e dieci partecipanti, tra allievi e soci. Ai comandi i piloti Gianmaria Borsarelli, Silvio Siriotto e France",
-          "enlace": "https://www.lastampa.it/torino/2027/01/01/video/lemozione_dei_fuochi_di_capodanno_su_torino_la_cascata_di_luci_vista_dal_cielo-15840273/"
+          "titulo": "Il presidente Cassis: “Scoprire cos'è successo quella notte”",
+          "entradilla": "L’ambasciatore italiano: «Spero in una sentenza entro il 2028». Davanti al memoriale delle 41 vittime il raccoglimento di parenti e amici dei ragazzi che hanno perso la vita nell’incendio dello scorso Capodanno",
+          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana_un_anno_dopo_veglia_dei_familiari_e_campane_a_lutto_all_ora_della_tragedia-15840306/"
         },
         {
-          "titulo": "Il Colle della Maddalena in fiamme: il Capodanno 2027 rischia di finire in disastro",
+          "titulo": "Crans-Montana, la lettera delle famiglie dei sopravvissuti: “Non abbiamo la forza di tornare lì”",
+          "entradilla": "A un anno dalla strage, quattro famiglie italiane dei sopravvissuti scrivono alle autorità svizzere: «Chiediamo piena luce sulle responsabilità e risposte concrete per i nostri figli. Ogni rinvio pesa due volte»",
+          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana-anniversario-strage-lettera-famiglie-sopravvissuti-verita-giustizia-15840340/"
+        },
+        {
+          "titulo": "Il concerto mancato dei Tamango, la Questura blocca l’esibizione alla bocciofila occupata",
+          "entradilla": "Lo spettacolo si è svolto comunque con gli altri artisti in programma",
+          "enlace": "https://www.lastampa.it/torino/2027/01/01/news/concerto_tamango_bocciofila_occupata_michelotti-15840586/"
+        },
+        {
+          "titulo": "Strage di migranti a Capodanno al largo della Tunisia, donne e bambini tra i 25 morti",
+          "entradilla": "Sea Watch: un gommone ha urtato una piattaforma dismessa, si teme un bilancio più grave",
+          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/strage_di_migranti_a_capodanno_al_largo_della_tunisia_donne_e_bambini_tra_i_25_morti-15840383/"
+        },
+        {
+          "titulo": "Pedaggi, sigarette e telefono: tutti i rincari del 2027. Ma a pesare di più resta l’energia",
+          "entradilla": "Dai caselli alle tabaccherie, passando per treni e bollette: che cosa cambia da oggi per le famiglie, che cosa aumenterà nei prossimi mesi e dove invece si risparmia",
+          "enlace": "https://www.lastampa.it/economia/2027/01/01/news/aumenti_2027_pedaggi_sigarette_telefono_bollette-15840412/"
+        },
+        {
+          "titulo": "Milano, ragazza irlandese circondata e molestata da tre uomini nella folla di Capodanno",
+          "entradilla": "La 27enne sarebbe stata avvicinata in via Mazzini mentre raggiungeva piazza Duomo",
+          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/milano_ragazza_irlandese_circondata_e_molestata_da_tre_uomini_nella_folla_di_capodanno-15840547/"
+        },
+        {
+          "titulo": "Torino, il Colle della Maddalena in fiamme: il Capodanno 2027 rischia di finire in disastro",
           "entradilla": "Al Colle della Maddalena la festa per il Capodanno 2027 ha rischiato di trasformarsi in disastro per l'incoscienza di chi ha acceso i fuochi troppo vicino a piante e rami ormai secchi. A mezzanotte è divampato un incendio che ha richiesto l'intervento dei vigili del fuoco. Il rogo ha rischiato di pr",
           "enlace": "https://www.lastampa.it/torino/2027/01/01/video/il_colle_della_maddalena_in_fiamme_il_capodanno_2027_rischia_di_finire_in_disastro-15840277/"
-        },
-        {
-          "titulo": "Crans-Montana, Meloni a un anno dalla strage: “L’Italia è con voi, non siete soli”",
-          "entradilla": "La premier ricorda i sei ragazzi italiani morti nel rogo di Capodanno e rinnova l’impegno del governo per la verità e la giustizia. Il pensiero ai sopravvissuti: «Portano ancora le ferite, visibili e invisibili, di quella tragica notte»",
-          "enlace": "https://www.lastampa.it/cronaca/2026/12/31/news/crans-montana-strage-anniversario-meloni-vittime-famiglie-verita-giustizia-15840129/"
-        },
-        {
-          "titulo": "Crans Montana, Sofia Donadio: “Devo accettare la nuova me. Voglio giustizia e non smetterò di parlare”",
-          "entradilla": "La giovane è una delle superstiti della strage nel locale svizzero: “Tra me e Leo un supporto reciproco”",
-          "enlace": "https://www.lastampa.it/cronaca/2026/12/31/news/crans_montana_sofia_donadio_intervista-15839784/"
-        },
-        {
-          "titulo": "Crans, lascia il capo dei vigili del fuoco: “Troppo dolore”. Rimossi i teloni davanti al memoriale",
-          "entradilla": "I famigliari delle vittime: “Ma che il Comune abbia messo quella barriera è stata una vergogna”",
-          "enlace": "https://www.lastampa.it/cronaca/2026/12/31/news/crans_montana_memoriale_coperto_familiari_vittime-15840099/"
-        },
-        {
-          "titulo": "Zelensky: anche ferita l’Ucraina è una leonessa e ce la farà. La Russia gallina che si finge aquila",
-          "entradilla": "Bombe e droni, i russi violano la tregua: a Kiev, 6 morti e 15 feriti",
-          "enlace": "https://www.lastampa.it/esteri/2027/01/01/diretta/zelensky_anche_ferita_l_ucraina_e_una_leonessa_e_ce_la_fara_la_russia_gallina_che_si_finge_aquila-15840249/"
-        },
-        {
-          "titulo": "Mansour Abbas: “La sfida degli arabi di Israele: una partnership con gli ebrei per un nuovo Medio Oriente. Hamas terrorista”",
-          "entradilla": "Il leader del partito arabo Raam, decisivo per il governo Eisenkot, ha risposto alle nostre domande: “Lo Stato palestinese ha bisogno di nuovi capi, il modello è l’unità che creò Ben Gurion”",
-          "enlace": "https://www.lastampa.it/esteri/2026/12/31/news/mansour_abbas_israele_arabi_palestinesi_intervista-15839851/"
         }
       ],
       "analisis": {
-        "resumen": "- **Discurso de fin de año de Mattarella:** elogio de la humanidad, crítica a quienes desatan guerras, riesgos de la inteligencia artificial y del odio, y apelación a los jóvenes.\n- **Nochevieja:** llegada de 2027 en el mundo y fuegos sobre Turín, con incidentes: 56 heridos por petardos en Campania y un incendio en el Colle della Maddalena.\n- **Un año de la tragedia de Crans-Montana:** mensaje de la primera ministra Meloni, testimonio de una superviviente, dimisión del jefe de bomberos y retirada de las lonas del memorial.\n- **Ucrania:** Zelensky defiende la resistencia de su país; se informa de que Rusia violó la tregua, con 6 muertos y 15 heridos en Kiev.\n- **Oriente Próximo:** entrevista a Mansour Abbas, líder del partido árabe Raam, sobre una alianza entre árabes y judíos, Hamás y el futuro liderazgo palestino.",
-        "populismo": 12,
-        "motivo_populismo": "El tono es mayoritariamente informativo, con algo de carga emocional («L'emozione dei fuochi», «rischia di finire in disastro», «Troppo dolore», la metáfora citada de Zelensky sobre la leona y la gallina) y un reproche a la «incoscienza» de quienes encendieron fuegos, pero sin apenas oposición entre pueblo y élites ni descalificaciones propias del medio.",
-        "sesgo": "Se aprecia un enfoque favorable al mensaje de Mattarella, al que se dedican tres piezas, una de ellas claramente elogiosa («La magnifica humanitas»), y una mirada cercana a Ucrania y a las víctimas de Crans-Montana. En la selección facilitada no aparecen reacciones críticas al discurso ni un sesgo partidista claro."
+        "resumen": "- **Crans-Montana, un año después:** actos de recuerdo a las 41 víctimas del incendio de Año Nuevo, testimonios de supervivientes y familias que piden aclarar responsabilidades.\n- **Estados Unidos:** sube al 35% los aranceles a autos y componentes de Canadá, y Trump encarga valorar la aplicación de una ley anticomunista de 1954 contra personas y grupos ligados a Cuba.\n- **Cuba:** admite que en el sitio atacado se producían drones, aunque con fines defensivos; Raúl Castro afirma que superarán los obstáculos.\n- **Migración:** 25 muertos, entre ellos mujeres y niños, en un naufragio frente a Túnez; Sea Watch teme que el balance sea mayor.\n- **Italia:** subidas de precios previstas para 2027, una joven irlandesa molestada en Milán, un incendio en Turín por fuegos de Año Nuevo y un concierto bloqueado por la policía.",
+        "populismo": 18,
+        "motivo_populismo": "Predomina un tono informativo, con cierta carga emocional en las citas sobre Crans-Montana («Ahora tengo miedo hasta de una vela») y expresiones llamativas como «Strage», «vuelve el fantasma del macartismo» o «acabar en desastre», pero sin apelaciones al pueblo contra las élites ni descalificaciones relevantes propias del medio.",
+        "sesgo": "Se aprecia un enfoque de interés humano, centrado en las víctimas, y un encuadre algo crítico hacia las medidas de Trump («vuelve el fantasma del macartismo», «relanza la guerra comercial»). Con solo estos titulares no puede afirmarse una orientación política clara."
       }
     },
     {
@@ -258,9 +258,29 @@
       "web": "https://www.ilgiornale.it",
       "noticias": [
         {
-          "titulo": "Crans-Montana, un anno dall’inferno in cui morirono 41 ragazzi. Veglia sotto la neve al Constellation e campane a lutto Meloni alle famiglie delle vittime: “Siamo con voi”",
+          "titulo": "L’Avana ammette: “Nella base colpita dagli Usa venivano prodotti droni, ma solo a scopo difensivo”",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/crans-montana-un-anno-dallinferno-in-cui-morirono-41-ragazzi-veglia-sotto-la-neve-al-constellation-e-campane-a-lutto/"
+          "enlace": "https://www.ilgiornale.it/diretta/guerra/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo-trump-immagino-che-la-sua-famiglia-lascera-il-paese/"
+        },
+        {
+          "titulo": "Milano, Capodanno in piazza dopo 17 anni. Una 27enne irlandese: “Io molestata da due nordafricani” Grave una 18enne per i botti, una 12enne colpita da un proiettile vagante: quasi 300 i feriti in tutta Italia",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/news/nazionale/a-milano-il-capodanno-torna-in-piazza-dopo-17-anni-un-accoltellamento-a-pochi-passi-dal-concerto/"
+        },
+        {
+          "titulo": "“Giornata bellissima”, “Fai veramente schifo”. Gli insulti choc a Salvini dopo la morte del padre Lutto per il vicepremier, è morto a 81 anni il papà Ettore",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/news/interni/giornata-bellissima-fai-veramente-schifo-gli-insulti-choc-a-salvini-dopo-la-morte-del-padre/"
+        },
+        {
+          "titulo": "Strage di migranti al largo della Tunisia, almeno 25 morti tra donne e bambini",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/strage-di-migranti-al-largo-della-tunisia-almeno-25-morti-tra-donne-e-bambini/"
+        },
+        {
+          "titulo": "Milano ricorda i ragazzi di Crans-Montana. Il concerto in Duomo nel segno della memoria - VIDEO Crans-Montana, un anno dall’inferno in cui morirono 41 ragazzi. Veglia sotto la neve al Constellation e campane a lutto",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/news/nazionale/milano-ricorda-i-ragazzi-di-crans-montana-il-concerto-in-duomo-nel-segno-della-memoria-video-in-diretta/"
         },
         {
           "titulo": "I sopravvissuti all’inferno: “Il nostro grazie a chi non c’è più”",
@@ -268,7 +288,7 @@
           "enlace": "https://www.ilgiornale.it/news/attualita/i-sopravvissuti-allinferno-il-nostro-grazie-a-chi-non-ce-piu/"
         },
         {
-          "titulo": "Franz Preis Baruffaldi: “Salvati 12 su 12 ustionati. E inventate nuove cure”",
+          "titulo": "Il primario del Niguarda: “Salvati 12 su 12 ustionati. E inventate nuove cure”",
           "entradilla": "",
           "enlace": "https://www.ilgiornale.it/news/attualita/franz-preis-baruffaldi-salvati-12-su-12-ustionati-e-inventate-nuove-cure/"
         },
@@ -278,51 +298,31 @@
           "enlace": "https://www.ilgiornale.it/news/cronaca-giudiziaria/indagini-lumaca-attesa-maxi-perizia-processo-ai-moretti-forse-solo-nel-2028/"
         },
         {
-          "titulo": "L’IA, la politica delle cannoniere, gli adolescenti coi coltelli e il ricordo di Crans. Mattarella: “non possiamo rassegnarci a un mondo retto dal principio della forza” Il discorso integrale del presidente della Repubblica",
+          "titulo": "Usa, Trump vieta la vendita di auto cinesi fino al 2042. Pechino annuncia ritorsioni",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/quirinale/mattarella-il-messaggio-di-fine-anno-tra-pace-giovani-e-fiducia-nel-futuro/"
+          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/usa-trump-vieta-la-vendita-di-auto-cinesi-fino-al-2042-pechino-annuncia-ritorsioni/"
         },
         {
-          "titulo": "Meloni chiama Mattarella: “Nel messaggio valori che uniscono il nostro Popolo”",
+          "titulo": "Manovra 2027, tutte le misure che scattano da oggi. Cosa sapere Bollette della luce, il taglio da gennaio 2027: ecco di quanto diminuiscono e chi beneficerà degli sconti sulle tariffe",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/politica/meloni-chiama-mattarella-nel-messaggio-valori-che-uniscono-il-nostro-popolo/"
+          "enlace": "https://www.ilgiornale.it/news/cittadini/manovra-2027-da-oggi-in-vigore-la-legge-di-bilancio-tutte-le-novita/"
         },
         {
-          "titulo": "Il discorso dalla Galleria dei Busti, tra le bandiere istituzionali e Annibale",
+          "titulo": "Isee 2027 da rifare: tutte le date, le nuove regole e i documenti da preparare",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/quirinale/il-discorso-dalla-galleria-dei-busti-tra-le-bandiere-istituzionali-e-annibale/"
+          "enlace": "https://www.ilgiornale.it/news/cittadini/isee-2027-scatta-lora-del-rinnovo-tutte-le-date-da-non-mancare-le-nuove-regole-di-calcolo-e-i-documenti-da-preparare/"
         },
         {
-          "titulo": "Cuba, sale la tensione. Trump: “Lavoriamo all’evacuazione degli americani”. E possibili droni su Mar-a-Lago",
+          "titulo": "Fisco, tutte le scadenze di gennaio 2027: dal Canone Rai alla rottamazione",
           "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/politica-estera/cuba-sale-la-tensione-trump-lavoriamo-allevacuazione-degli-americani-e-possibili-droni-su-mar-a-lago/"
-        },
-        {
-          "titulo": "Grave una 18enne per i botti, una 12enne colpita da un proiettile vagante: circa 60 i feriti in tutta Italia",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/nazionale/grave-una-18enne-per-i-botti-una-12enne-colpita-da-un-proiettile-vagante-circa-60-i-feriti-in-tutta-italia/"
-        },
-        {
-          "titulo": "L’anno nuovo del vecchio continente Taccuino 2026: il bilancio delle firme del Giornale",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/politica-internazionale/lanno-nuovo-del-vecchio-continente/"
-        },
-        {
-          "titulo": "Feltri: “Io voglio Bertolaso sindaco di Milano” Dalla chirurgia alle grandi crisi del Paese: chi è",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/interni/io-voglio-bertolaso-sindaco-di-milano/"
-        },
-        {
-          "titulo": "“Prodigio” Elly: ha contro tutti i padri nobili del campo largo",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/interni/prodigio-elly-ha-contro-tutti-i-padri-nobili-del-campo-largo/"
+          "enlace": "https://www.ilgiornale.it/news/cittadini/fisco-tutte-le-scadenze-di-gennaio-2027-dal-canone-rai-alla-rottamazione-il-calendario-completo/"
         }
       ],
       "analisis": {
-        "resumen": "- **Crans-Montana, primer aniversario:** vigilia y luto por los 41 jóvenes fallecidos, mensaje de Meloni a las familias, testimonios de supervivientes y cuidados a los quemados, y una investigación lenta, con un juicio a los Moretti quizá no antes de 2028.\n- **Discurso de fin de año de Mattarella:** rechaza un mundo regido por la fuerza y aborda la IA y los adolescentes con cuchillos; Meloni le llama y destaca los valores que unen al pueblo.\n- **Internacional:** sube la tensión en torno a Cuba, con declaraciones de Trump sobre la evacuación de estadounidenses y posibles drones sobre Mar-a-Lago.\n- **Nochevieja:** unos 60 heridos en Italia, entre ellos una joven de 18 años grave por petardos y una niña de 12 alcanzada por una bala perdida.\n- **Opinión y política:** balance de 2026 por firmas del Giornale, Feltri propone a Bertolaso como alcalde de Milán y una pieza irónica sobre Elly y los referentes del «campo largo».",
-        "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo, con algo de carga emocional («inferno», repetido, «campane a lutto», «indagini lumaca») y un dardo irónico («“Prodigio” Elly»), pero casi sin enfrentamiento entre pueblo y élites ni apelaciones populistas propias (la mención al «Popolo» es una cita de Meloni).",
-        "sesgo": "Se aprecia una inclinación favorable al centroderecha: se da voz destacada a Meloni y al apoyo de Feltri a Bertolaso, mientras que a Elly y al «campo largo» se les presenta con ironía y subrayando sus divisiones. El resto de los titulares, incluidos los del discurso de Mattarella, tiene un enfoque mayormente informativo."
+        "resumen": "- **Año Nuevo:** en Milán vuelve la fiesta en la plaza tras 17 años. Una irlandesa de 27 años denuncia haber sido molestada por dos norteafricanos. En toda Italia hay casi 300 heridos, entre ellos una joven de 18 años grave por petardos y una niña de 12 alcanzada por una bala perdida.\n- **Crans-Montana, un año después:** actos de memoria por los 41 jóvenes fallecidos, testimonios de supervivientes y del médico del hospital Niguarda, y un proceso a los Moretti que quizá no llegue hasta 2028.\n- **Política e internacional:** muere a los 81 años el padre del vicepresidente Salvini, que recibe insultos. La Habana admite que en una base atacada por EE. UU. se fabricaban drones, «solo con fines defensivos». Trump veta la venta de coches chinos hasta 2042 y Pekín anuncia represalias.\n- **Migración:** naufragio frente a Túnez con al menos 25 muertos entre mujeres y niños.\n- **Economía:** medidas de los presupuestos de 2027, rebaja de la factura de la luz, renovación del ISEE (indicador de situación económica) y plazos fiscales de enero.",
+        "populismo": 22,
+        "motivo_populismo": "Predomina un tono informativo, sobre todo en economía e internacional, aunque hay rasgos emocionales y sensacionalistas («insultos choc», «Fai veramente schifo», «inferno», «Indagini lumaca») y se destaca el origen de los presuntos agresores, sin apelaciones claras al pueblo contra las élites.",
+        "sesgo": "No se aprecia una línea partidista clara, pero sí un enfoque de crónica emotiva; mencionar a «dos norteafricanos» en un titular y destacar los insultos contra Salvini puede dar relieve a temas de seguridad, inmigración y agravio político, aunque también se informa de las víctimas del naufragio de migrantes."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://www.ilfattoquotidiano.it",
       "noticias": [
         {
-          "titulo": "Paura del nuovo anno, obiettivi mancati e sensazione di essere in ritardo nella vita: il lato oscuro del Capodanno. La psicologa: “Non spaventa il futuro sconosciuto, ma che non cambi nulla rispetto al presente”",
-          "entradilla": "Se per molti il Capodanno è il momento dei buoni propositi e della speranza di cogliere nuove opportunità, per altri, forse non pochi, l’arrivo di un nuovo anno può suscitare inquietudine, malinconia e persino paura. L’incertezza del futuro, il timore di non riuscire a cambiare, gli obiettivi mancat",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/paura-del-nuovo-anno-obiettivi-mancati-e-sensazione-di-essere-in-ritardo-nella-vita-il-lato-oscuro-del-capodanno-la-psicologa-non-spaventa-il-futuro-sconosciuto-ma-che-non-cambi-nulla-rispetto/8597141/"
+          "titulo": "Casa dolce casa, le agevolazioni fiscali del 2027 per ristrutturazioni, mobili, efficientamento energetico e affitti",
+          "entradilla": "Anno nuovo, agevolazioni sulla casa nuove. O rinnovate. Dalla riduzione della tassazione sugli affitti, al ritorno della cedolare secca per i negozi, alle regole per le agevolazioni sulla prima casa. Ecco cosa prevede la legge di Bilancio per il 2027. Senza contare la definizione delle pratiche di c",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/agevolazioni-fiscali-per-casa-2027/8617448/"
         },
         {
-          "titulo": "“Attenzione a eliminare i carboidrati dopo le Feste e non fate mai le diete proteiche, è un business clamoroso. Siamo drogati dal cibo industriale”: il monito di Franco Berrino",
-          "entradilla": "Dopo le abbuffate natalizie arriva puntuale il senso di colpa. E con lui la promessa di rimediare: meno pane, niente pasta, drastici tagli alle calorie e magari qualche giorno di digiuno. Ma siamo sicuri che mettersi a dieta sia davvero la risposta giusta? “Sono contro le diete dimagranti”, avverte ",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/attenzione-a-eliminare-i-carboidrati-dopo-le-feeste-e-non-fate-mai-le-diete-proteiche-e-un-business-clamoroso-siamo-drogati-dal-cibo-industriale-il-monito-di-franco-berrino/8616164/"
+          "titulo": "Sales morto, il calcio è di nuovo sotto choc: un altro scontro fatale dopo il caso De Miguel",
+          "entradilla": "Due tragedie, due scontri e due giovani calciatori morti. A distanza di meno di due mesi, il mondo del calcio si trova a fare i conti con un’altra morte arrivata dopo un impatto sul terreno di gioco. L’ultima è quella di Arthur Sales, attaccante brasiliano del Mamelodi Sundowns, scomparso a 24 anni ",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/arthur-sales-morto-calcio-reazioni-scontro-jesus-de-miguel/8617472/"
         },
         {
-          "titulo": "Attenzione allo psicologismo esasperato: non tutto merita un’opinione esperta",
-          "entradilla": "Quando mi ero appena laureato in medicina nel 1982 e frequentavo la scuola di specializzazione in psichiatria e psicoterapia andai a Ginevra in Svizzera presso l’ospedale cantonale per apprendere il loro modo di lavorare. Mi colpì il fatto che in quella città il numero degli psicoterapeuti fosse mol",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/caso-garlasco-psicologismo-genetica-commento/8614740/"
+          "titulo": "Israele torna a sedersi nel board dell’Unicef dopo 14 anni. Msf: “Inaccettabile, mina la credibilità delle Nazioni Unite”",
+          "entradilla": "Mentre a Gaza i padri piangono i loro figli uccisi nell’attacco di questa notte, dove sono morti almeno due bambini, Israele festeggia l’ingresso del consiglio esecutivo dell’Unicef. Dal 1 gennaio e per un anno avrà un posto tra i 36 membri del board che detta le linee politiche, programmatiche e de",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/israele-unicef-consiglio-esecutivo-notizie/8617432/"
         },
         {
-          "titulo": "Il nuovo commissario alle aree protette mi ricorda Paasilinna: ecco la transizione del governo",
-          "entradilla": "di Nadia D’Agaro “Qui, al Nord, c’è anche un altro pericolo. Quando l’atmosfera è troppo inquinata, il calore del sole aumenta. I fumi scaldano l’aria esposta ai raggi del sole. Conseguenza: le calotte glaciali si sciolgono e alimentano i mari. Se la Groenlandia fonde, la superficie dell’Oceano Atla",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/commissario-aree-protette-de-conciliis-bonelli-opinione/8617142/"
+          "titulo": "Morto Arthur Sales, calciatore del Mamelodi: aveva 24 anni. Lo scontro in allenamento 4 giorni dopo la finale contro il Psg",
+          "entradilla": "Un grave lutto colpisce il calcio sudafricano e mondiale. È morto a soli 24 anni Arthur de Oliveira Sales, attaccante brasiliano dei Mamelodi Sundowns, arrivato nel 2024 come acquisto record per il club sudafricano dopo un lungo percorso tra Brasile, Belgio e Portogallo. Appena quattro giorni prima ",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/arthur-sales-morto-mamelodi-sundowns-notizie-oggi/8617459/"
         },
         {
-          "titulo": "Perché il 2027 è l’anno giusto per diventare vegani",
-          "entradilla": "di Patrizia Re* Un nuovo anno è alle porte e con esso arriva l’occasione di prendere una decisione che non solo può migliorare la nostra vita, ma anche fare una differenza concreta nel mondo che ci circonda. Sono vegana da oltre vent’anni e posso consigliare con convinzione di scegliere uno stile di",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/perche-il-2027-e-lanno-giusto-per-diventare-vegani/8611571/"
+          "titulo": "“A tutti coloro la cui vita ha preso una svolta nel 2026: mantenete la calma. Ho sentito tutto quest’anno e sono ancora qui”: il messaggio di Monfils",
+          "entradilla": "“A tutti coloro la cui vita ha preso una svolta quest’anno: mantenete la calma. Non vi state spezzando. Vi state rafforzando“. È questo il messaggio che Gael Monfils ha voluto affidare ai social per salutare il 2026, scegliendo parole profonde per raccontare un periodo di grandi cambiamenti personal",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/a-tutti-coloro-la-cui-vita-ha-preso-una-svolta-nel-2026-mantenete-la-calma-ho-sentito-tutto-questanno-e-sono-ancora-qui-il-messaggio-di-monfils/8617445/"
         },
         {
-          "titulo": "L’America Latina entra nel 2027 con un paradosso: cresce la sua importanza strategica, non la sua autonomia",
-          "entradilla": "L’America Latina entra nel 2027 con un paradosso: cresce la sua importanza strategica, non necessariamente la sua autonomia. Tra elezioni, crisi democratiche e competizione per le risorse, la questione non è soltanto chi governerà, ma chi potrà decidere le regole del gioco. Washington punta a consol",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/america-latina-2027-elezioni-autonomia-analisi/8609299/"
+          "titulo": "Il K-Pop incontra Dungeons & Dragons: nasce Idols of the Neon Dark, il gioco di ruolo ispirato alla cultura coreana",
+          "entradilla": "E se per sconfiggere un mostro servisse una coreografia perfetta, eseguita insieme alla propria crew? Dopo aver conquistato classifiche, piattaforme di streaming e videogames, il K-Pop arriva anche sui tavoli da gioco, con un’ambientazione in cui nessuno vince da solo. Lanciato inizialmente su Kicks",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/idols-neon-dark-kpop-dungeons-dragons-notizie/8616092/"
         },
         {
-          "titulo": "“Non possiamo dimenticare chi è costretto a decidere quali cure rimandare”: il pensiero di Mattarella per gli italiani in difficoltà economiche",
-          "entradilla": "“Non possiamo dimenticare chi non può festeggiare perché impegnato al lavoro nell’interesse di tutti o perché si trova in una condizione di fragilità, di sofferenza, di solitudine“. Lo ha detto il presidente della Repubblica, Sergio Mattarella, nel messaggio di fine anno agli italiani. “Neppure poss",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/12/31/mattarella-discorso-fine-anno-cure-difficolta-notizie/8617206/"
+          "titulo": "Gli spaghetti “alla toscana” con latte e salsiccia, quelli da un milione di dollari e quelli “sporchi”: ecco cinque ricette che hanno conquistato gli americani nel 2026",
+          "entradilla": "Ci sono sia la parola “Tuscan” sia la parola “Spaghetti”. C’è chi mostra i video della preparazione sui social e lo fa con un certo orgoglio: sono i “Tuscan Baked Spaghetti“, una delle ricette più apprezzate dai lettori del sito gastronomico statunitense The Kitchn, fondato nel 2005. Ora, che la pas",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/gli-spaghetti-alla-toscana-con-latte-e-salsiccia-quelli-da-un-milione-di-dollari-e-quelli-sporchi-ecco-cinque-ricette-che-hanno-conquistato-gli-americani-nel-2026/8617423/"
         },
         {
-          "titulo": "Il ricordo per le vittime di Crans, gli eccessi dell’intelligenza artificiale e i giovani come filo conduttore: il video integrale del discorso di Mattarella",
-          "entradilla": "Quasi tredici minuti e mezzo di discorso. Un messaggio breve e asciutto quello che il presidente della Repubblica Sergio Mattarella ha voluto rivolgere al Paese nel tradizionale collegamento a reti unificate di Capodanno. Pace e umanità sono state le parole chiave, insieme alla condanna delle “polit",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/12/31/discorso-mattarella-capodanno-video-notizie/8617201/"
+          "titulo": "I Los Angeles Lakers finiscono in mano al fratello del genero di Trump: l’affare miliardario di Josh Kushner",
+          "entradilla": "La cessione dei Los Angeles Lakers entra in una fase decisiva. Josh Kushner e Bob Iger hanno infatti sottoscritto l’accordo definitivo per l’acquisizione della storica franchigia NBA, sulla base di una valutazione complessiva di 12,5 miliardi di dollari, pari a circa 11,8 miliardi di euro. La notizi",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/los-angeles-lakers-vendita-kushner-iger-donald-trump-fratello-genero-cifra-record-spesa/8617411/"
         },
         {
-          "titulo": "Dalle guerre all’intelligenza artificiale: il discorso di fine anno del Presidente della Repubblica | il testo integrale",
-          "entradilla": "Care concittadine e cari concittadini, le ore che chiudono un anno e ne annunciano uno nuovo offrono una occasione di riflessione su ciò che ci lasciamo alle spalle e sulle attese e le speranze che affidiamo al futuro. Sono momenti che desideriamo vivere nella serenità delle nostre relazioni: in fam",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/12/31/discorso-fine-anno-presidente-repubblica-testo-integrale-notizie/8617190/"
+          "titulo": "Crans-Montana, la nonna di Achille Barosi: “Lo sento sempre vicino, ora aspettiamo la giustizia”",
+          "entradilla": "“Io come nonna ce l’ho sempre vicino: io lo sento, mi manda segnali. Non dico che Achille era, ma che Achille è”. Così la nonna di Achille Barosi, una delle due vittime milanesi della strage di Crans-Montana, il rogo nel locale Le Constellation che lo scorso Capodanno provocò la morte di 41 persone ",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-nonna-achille-barosi-notizie/8617419/"
         },
         {
-          "titulo": "Mattarella: “Siamo tornati alla politica delle cannoniere e a forme di nuovo colonialismo. Non accettiamo che Paesi forti si spartiscano i Continenti. La pace non è vassallaggio”",
-          "entradilla": "La condanna del “nuovo colonialismo” e della “politica delle cannoniere”, con i Paesi più forti che “si spartiscono i Continenti”. Il richiamo diretto alla pace, concepita non come un concetto vago e non come “vassallaggio”. E poi un appello ai giovani, i più turbati dai tempi drammatici che viviamo",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/12/31/mattarella-tornati-indietro-alla-politica-delle-cannoniere-e-nuovo-colonialismo-pace-non-va-confusa-con-vassallaggio/8617183/"
+          "titulo": "“Deve prestare attenzione, è mal consigliato. Gianetti? A fare il manager è bravissimo, ma ha scheletri nell’armadio”: Riccò punge ancora Pogacar",
+          "entradilla": "La nuova puntata del dissing tra Riccardo Riccò e Tadej Pogacar apre il 2027 del ciclismo e si allarga anche a Mauro Gianetti, riaccendendo un botta e risposta che già a novembre aveva scosso l’ambiente. Nell’intervista pubblicata nel giorno di Capodanno da OA Sport, Riccò ha alzato il tiro nei conf",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/deve-prestare-attenzione-e-mal-consigliato-gianetti-a-fare-il-manager-e-bravissimo-ma-ha-scheletri-nellarmadio-ricco-punge-ancora-pogacar/8617402/"
         },
         {
-          "titulo": "Papa Leone al Te Deum di fine anno: “Mondo attratto da potere e ricchezza. Dobbiamo guardare con gli occhi di chi soffre”",
-          "entradilla": "“Mentre il mondo è attratto da ciò che è potente, ricco ed efficiente“, la Chiesa è chiamata capovolgere questa logica e “a convertire il suo modo di pensare e di giudicare secondo la logica di colui che per rivestirci si è spogliato e per arricchirci si è fatto povero“. Sono le parole pronunciate d",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/12/31/papa-leone-te-deum-chiesa-notizie/8617154/"
+          "titulo": "“Quando ho scoperto di avere una malattia che mi avrebbe reso cieco ero certo di dover rinunciare allo skateboard. Oggi invece ci salgo di nuovo. La parte più difficile? Essere sottovalutato dagli altri”: la storia di Dan Mancina",
+          "entradilla": "Appassionato di skateboard fin da bambino, quando a Dan Mancina è stata diagnosticata la retinite pigmentosa, una malattia degenerativa della retina che lo avrebbe portato a perdere progressivamente la vista, era certo di non poter più praticare quello sport tanto amato. Aveva 13 anni. “Non pensavo ",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/quando-ho-scoperto-di-avere-una-malattia-che-mi-avrebbe-reso-cieco-ero-certo-di-dover-rinunciare-allo-skateboard-oggi-invece-ci-salgo-di-nuovo-la-parte-piu-difficile-essere-sottovalutato-la-storia/8617405/"
         },
         {
-          "titulo": "Studenti che spiano i prof: ecco la scuola del sospetto secondo Valditara",
-          "entradilla": "di Massimo Vittorio Il sospetto, la spia, la segnalazione, il controllo, la sorveglianza, la punizione. Non sono esattamente le parole che mi vengono in mente quando penso all’educazione. Eppure, ascoltando le recenti dichiarazioni del ministro Valditara, viene da chiedersi quale idea di relazione e",
-          "enlace": "https://www.ilfattoquotidiano.it/2026/12/31/valditara-sorveglianza-scuola-sospetto-opinione/8617150/"
+          "titulo": "“Parlare di queste cose qua mi brucia. Potrei scontentare i tifosi, la rabbia la tengo dentro di me”: così Gattuso",
+          "entradilla": "Capolista con 42 punti in 16 partite, una “favola” fin qui in pieno stile Leicester, ma senza tifosi al seguito. O meglio, solo in trasferta e con una piccola tregua nel mese di dicembre. Il paradosso della Lazio. La formazione biancoceleste infatti non gode del supporto dei tifosi, che ormai in pie",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/parlare-di-queste-cose-qua-mi-brucia-potrei-scontentare-i-tifosi-la-rabbia-la-tengo-dentro-di-me-cosi-gattuso/8617375/"
         }
       ],
       "analisis": {
-        "resumen": "- **Discurso de fin de año de Mattarella:** condena el «nuevo colonialismo» y la «política de las cañoneras», defiende la paz sin «vasallaje» y apela a los jóvenes. También aborda las guerras, la inteligencia artificial, las víctimas de Crans y las dificultades económicas.\n- **Iglesia e internacional:** en el Te Deum, el Papa León pide mirar el mundo con los ojos de quien sufre. Un análisis sostiene que América Latina gana peso estratégico en 2027, pero no necesariamente autonomía.\n- **Año nuevo, salud y bienestar:** miedo y ansiedad ante el Año Nuevo, advertencias de Franco Berrino sobre las dietas tras las fiestas y una reflexión contra el exceso de psicologismo.\n- **Opinión:** una crítica a las declaraciones del ministro Valditara por fomentar una «escuela de la sospecha», una invitación a hacerse vegano en 2027 y un texto sobre el nuevo comisario de áreas protegidas y la transición del gobierno.",
-        "populismo": 22,
-        "motivo_populismo": "Predomina un tono informativo o reflexivo, con algunos rasgos emocionales o alarmistas como «Paura del nuovo anno», «business clamoroso», «drogati dal cibo industriale» o «scuola del sospetto», varios de ellos en citas u opiniones, y apenas hay enfrentamiento entre pueblo y élites.",
-        "sesgo": "La selección y la redacción sugieren una sensibilidad social, pacifista y ecologista: se destacan las críticas al colonialismo, la atención a quienes sufren dificultades, el veganismo y un texto de opinión contrario al ministro Valditara. El discurso de Mattarella recibe mucho espacio y en esta muestra no aparecen voces que defiendan al Gobierno frente a las críticas."
+        "resumen": "- **Vivienda:** las ventajas fiscales previstas en la ley de Presupuestos para 2027 en reformas, muebles, eficiencia energética y alquileres.\n- **Luto en el fútbol:** muere a los 24 años Arthur Sales, delantero brasileño del Mamelodi Sundowns, tras un choque en el terreno de juego; el tema ocupa dos noticias.\n- **Internacional y sucesos:** Israel vuelve a la junta de Unicef tras 14 años, con críticas de MSF; la abuela de una víctima del incendio de Crans-Montana espera justicia.\n- **Deporte:** el hermano del yerno de Trump, Josh Kushner, firma con Bob Iger la compra de los Lakers; Riccò vuelve a atacar a Pogacar, Monfils despide 2026 y se aborda la situación de la Lazio, líder sin el apoyo de su afición en casa.\n- **Ocio e historias personales:** un juego de rol inspirado en el K-pop, recetas de espaguetis populares en Estados Unidos y el skater Dan Mancina, que sigue patinando pese a la pérdida de visión.",
+        "populismo": 18,
+        "motivo_populismo": "El tono es mayormente informativo, con algunos recursos emocionales o sensacionalistas («di nuovo sotto choc», «scontro fatale», «scheletri nell’armadio», el contraste entre los padres de Gaza que lloran y el Israel que «festeggia»), pero casi sin apelaciones al pueblo frente a las élites.",
+        "sesgo": "En la noticia sobre Unicef se aprecia un encuadre crítico hacia Israel, al yuxtaponer las muertes de niños en Gaza con su «celebración» y destacar en el titular el rechazo de MSF, sin que el fragmento recoja la posición israelí. En el resto, con predominio de deporte, historias personales y temas de servicio, no se aprecia un sesgo claro, aunque destacar el parentesco del comprador de los Lakers con Trump añade un ángulo político."
       }
     }
   ]
