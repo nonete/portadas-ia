@@ -1,39 +1,39 @@
 {
   "pais": "Rusia",
-  "fecha": "2026-12-31",
-  "turno": 14,
-  "generado": "31/12/2026 12:09",
+  "fecha": "2027-01-01",
+  "turno": 8,
+  "generado": "01/01/2027 08:56",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Predominan el Año Nuevo (celebraciones, mensajes, consejos) y los balances de 2026 con previsiones para 2027. También se repite la guerra en Ucrania: tregua navideña, canje de prisioneros, negociaciones y víctimas en Lgov. El derrumbe en una cueva de Krasnoyarsk aparece en Rossíiskaya Gazeta y Meduza. Solo Meduza destaca que Trump estudia reanudar los ataques masivos contra Irán.",
-    "crispacion": 42,
-    "motivo_crispacion": "La tensión procede sobre todo de la guerra: Rossíiskaya Gazeta informa de 21 muertos en Lgov por un ataque ucraniano y recoge que Defensa rusa acusa a Kiev de 420 violaciones de la tregua. Meduza sostiene que la contraofensiva ucraniana sume a Rusia en una crisis y que Trump sopesa atacar Irán. Compensan el canje de 350 prisioneros por bando, la nueva ronda de negociaciones prevista en Abu Dabi y el abundante contenido festivo y de balance anual, con poco choque político interno."
+    "temas": "Lo que más se repite es la llegada del Año Nuevo: celebraciones, balances de 2026, consejos y nacimientos de la noche. También coinciden el mensaje de Putin (Védomosti y Meduza), la guerra y la diplomacia sobre Ucrania (Védomosti y Meduza) y el hockey, este último solo en Rossíiskaya Gazeta. Como tema exclusivo, Meduza destaca el ataque ucraniano contra Lgov, con más de 20 muertos.",
+    "crispacion": 32,
+    "motivo_crispacion": "La tensión procede sobre todo de la guerra: Meduza informa de un ataque ucraniano contra Lgov con más de 20 muertos, de combatientes ucranianos en Sudán y del boicot televisivo al concierto de Viena por su director ruso, además de sátiras críticas con el Gobierno. Se suman el despliegue estonio en Narva y un debate entre ministerios en la Duma. Lo compensan el ambiente festivo, la tregua de Año Nuevo, el canje de prisioneros y el anuncio de nuevas negociaciones."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Despido el año leyendo quién paga y quién decide. En Lgov, según la prensa rusa, un ataque ucraniano ha dejado 21 muertos; arriba, las cúpulas anuncian por teléfono otra ronda de negociación en Abu Dabi, mientras en Washington se sopesa volver a bombardear Irán. Celebro cada prisionero que vuelve a casa y cada hora de tregua, pero la paz no puede ser un reparto entre potencias y magnates: los pueblos, que ponen los muertos, deben tener la palabra.\n\nLa economía tampoco es neutral. Los pequeños empresarios temen que caiga el consumo, que no es otra cosa que bolsillos obreros vacíos. Entretanto, el gigante metalúrgico TMK pacta con los bancos refinanciar 335.000 millones de rublos y se prepara un «Davos ruso» en un centro turístico. Para 2027 deseo salarios dignos, servicios públicos fuertes y que la banca y la gran industria sean de quienes trabajan."
+      "texto": "El año empieza en Rusia con una ley para seguir los precios de 24 productos alimentarios desde el productor hasta la tienda. Bienvenida sea la luz, pero mirar no es intervenir: quien llena la cesta necesita precios topados y una distribución en manos públicas, no solo un registro de cómo se encarece el pan. Mientras, el mercado de fusiones y adquisiciones creció un 5% hasta octubre, con menos operaciones grandes: más dinero en menos movimientos. El capital sabe organizarse; los trabajadores debemos hacerlo mejor.\n\nY la guerra. Hay tregua de Año Nuevo, canje de prisioneros y nuevas conversaciones previstas en Abu Dabi, tras un ataque contra Lgov con más de veinte muertos, según Meduza. Ojalá llegue la paz. Los pueblos ponen los muertos y los sacrificios; no pueden quedar como espectadores de lo que decidan los gobiernos. Pan, paz y propiedad común."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "El año se despide con una tregua, un canje de 350 prisioneros por cada bando y el anuncio de nuevas negociaciones en enero, en Abu Dabi. Celebro cada persona que vuelve a casa y cada hora sin bombas. Pero miremos quién administra ese alivio: los mismos Estados que hacen la guerra deciden cuándo se detiene y cuándo sigue. El Ministerio de Defensa ruso ya denuncia 420 violaciones ucranianas; en Lgov, según la prensa rusa, un ataque de Ucrania dejó 21 muertos. Mientras, Trump sopesa volver a bombardear Irán y China estrecha la vigilancia sobre trabajadores de instituciones y empresas. El poder siempre encuentra un enemigo, fuera o dentro.\n\nNo espero la paz de sus cumbres. La espero de quien se niega a disparar, de quien da refugio al desertor, de la gente que se organiza y se cuida sin pedir permiso. Eso sí sería año nuevo."
+      "texto": "Año nuevo, viejas tutelas. El presidente ruso pide unidad y agradece el apoyo a los militares; en vísperas, un ataque ucraniano contra Lgov dejó más de veinte muertos. Estonia estrena brigada permanente en Narva. Los gobiernos llaman seguridad a acumular soldados, pero quienes quedan bajo el fuego rara vez deciden algo. Ahora anuncian otra ronda de negociaciones en Abu Dabi, tras una llamada entre dos presidentes. Ojalá calle las armas, pero una paz administrada desde arriba deja intacto el poder de reanudar la guerra. Celebro cada uno de los 350 prisioneros que vuelven por cada lado: ninguna bandera vale su encierro.\n\nY mientras, Rusia vigilará por ley los precios de 24 alimentos. Vigilar no es llenar la mesa. Cooperativas de productores y consumidores, asambleas de barrio, redes de apoyo mutuo: quien cultiva, transporta y come puede organizarse sin esperar permiso."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Cierro el año mirando una noticia menos ruidosa que las campanadas: según Védomosti, la mayoría de los empresarios rusos solo aspira en 2027 a mantener su tamaño o su rentabilidad. A los pequeños y medianos les preocupan los costes, la mayor presión fiscal y la caída del consumo. Cuando quien arriesga su patrimonio se conforma con resistir, algo falla. Cada rublo que se lleva el fisco es un rublo que no se invierte ni paga un sueldo mejor. Y discutir qué ministerio debe regular los materiales de construcción importa menos que preguntarse cuánta regulación sobra.\n\nLa libertad necesita además paz. El canje de 350 prisioneros por cada bando devuelve personas a sus casas, y eso merece celebrarse. Una tregua y nuevas conversaciones abren una puerta. Ojalá 2027 devuelva a la gente el derecho más básico: planear su propia vida sin miedo."
+      "texto": "Empiezo el año leyendo que en Rusia entra en vigor una ley para seguir los precios de 24 productos en cada etapa, desde el productor hasta la tienda. Vigilar no es todavía fijar precios, pero conozco la tentación: cuando el Estado mira cada margen, pronto quiere corregirlo. Un precio es información. Dice qué escasea, dónde conviene producir y cuánto cuesta hacerlo. Quien lo trata como sospechoso acaba desanimando al que invierte.\n\nEl mismo día, *Védomosti* cuenta que a los pequeños y medianos empresarios les preocupan los costes, la mayor carga fiscal y la caída de la demanda, y que la mayoría se conforma con mantenerse. Ahí está la verdadera alarma. Una economía donde emprender consiste en resistir necesita menos impuestos, reglas estables y competencia. La prosperidad nace de millones de personas libres para arriesgar, equivocarse y quedarse con el fruto de su esfuerzo."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Me quedo con una imagen de este fin de año: Rusia, Ucrania y Estados Unidos preparan en Abu Dabi otra ronda de negociaciones, y Europa no figura en la mesa. Ahí tienen el resultado de unas élites que confundieron soberanía con comunicados. Quien no defiende sus intereses con voz propia acaba leyendo en la prensa lo que otros deciden sobre su continente. Hasta Bild reprocha al canciller alemán haber esquivado en su mensaje de Año Nuevo lo que preocupa a millones de ciudadanos. ¿Les sorprende la desconfianza?\n\nMientras, China refuerza su contrainteligencia. No envidio su régimen, pero sí advierto que las potencias serias protegen sus instituciones. Y la guerra sigue: la prensa rusa cifra en 21 los muertos en Lgov, y Moscú denuncia violaciones de la tregua. Para 2027 pido fronteras firmes, paz negociada, familia en la mesa y gobernantes que escuchen a su pueblo."
+      "texto": "Empiezo el año con una noticia que muchos despacharán en dos líneas: Estonia despliega de forma permanente una brigada en Narva, frente a Rusia. Guste o no en Moscú, una nación que se toma en serio su frontera hace lo primero que debe hacer. La soberanía se guarda con presencia, no con comunicados. También se anuncian nuevas conversaciones sobre Ucrania en Abu Dabi. Bienvenida sea la paz, siempre que no la diseñen despachos lejanos a espaldas de los pueblos que ponen los muertos.\n\nY me quedo con algo aparentemente menor: las viejas postales de Año Nuevo, sustituidas por imágenes generadas con inteligencia artificial. Elegir una tarjeta y escribir a los parientes era mantener unida a la familia. Las élites llaman progreso a casi cualquier renuncia. Yo prefiero conservar lo que nos hace un pueblo: la casa, la memoria y la frontera."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Despido el año con una esperanza prudente. El canje de 350 prisioneros por bando, el alto el fuego de Año Nuevo y la nueva ronda anunciada para enero en Abu Dabi no son la paz, pero sí el tipo de pasos pequeños que la hacen posible. Conviene no engañarse: Moscú ya denuncia 420 violaciones ucranianas, y una tregua sin verificación independiente se convierte pronto en un duelo de reproches. Y una paz duradera no puede premiar la invasión. Las muertes de civiles, como las que la prensa rusa reporta en Lgov, exigen investigación y nos recuerdan la urgencia.\n\nMe preocupa que, a la vez, Washington sopese, según The New York Times, volver a golpear Irán a gran escala. Proteger la navegación en Ormuz es legítimo; escalar sin agotar la diplomacia y sin control parlamentario, no. Para 2027 pido menos épica y más instituciones."
+      "texto": "Empiezo el año con una noticia que merece cautela y esperanza: Putin y Trump han acordado, según el asesor ruso Ushakov, una nueva ronda de conversaciones en enero, en Abu Dabi, entre Rusia, Ucrania y Estados Unidos. El intercambio de 350 prisioneros por cada lado demuestra que hablar sirve. Pero una negociación seria no se mide por las llamadas entre grandes potencias: Ucrania debe sentarse como parte plena, y Europa no puede resignarse a mirar. La paz duradera exige garantías, no solo fotografías.\n\nTambién me fijo en el control de precios de 24 grupos de alimentos que estrena Rusia. Observar la cadena, del productor a la tienda, puede aportar transparencia. Convertir esa vigilancia en precios dictados sería otra cosa, y suele acabar mal. Proteger el bolsillo requiere competencia, ayudas bien dirigidas e instituciones que rindan cuentas. Ese equilibrio, menos vistoso que las grandes proclamas, es el que yo deseo para 2027."
     }
   ],
   "periodicos": [
@@ -48,10 +48,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Repaso fotográfico del año:** la única noticia facilitada es un balance del año que termina a través de las imágenes de los fotógrafos de «Ъ».\n- **Variedad de sucesos:** los corresponsales captaron momentos alegres y tristes.\n- **Lo efímero y lo histórico:** se mezclan hechos puntuales con otros que dejarán huella.\n- **Invitación al lector:** se propone recordar lo vivido durante el año.",
-        "populismo": 3,
-        "motivo_populismo": "El título «Снимите меня отсюда» es un juego de palabras llamativo (puede leerse como «fotografíenme» o «sáquenme de aquí»), pero el texto es sobrio y reflexivo, sin alarmismo, enfrentamientos, apelaciones al pueblo ni descalificaciones.",
-        "sesgo": "No se aprecia sesgo: es una presentación genérica de un resumen fotográfico anual que no menciona hechos, actores ni posturas concretas, y una sola noticia no permite valorar el enfoque general de la portada."
+        "resumen": "- **Tema único:** repaso del año que termina a través de las imágenes de los fotógrafos de «Ъ».\n- **Titular:** «Снимите меня отсюда», un juego de palabras que puede leerse como «Fotografíenme desde aquí» o «Sáquenme de aquí».\n- **Contenido:** acontecimientos muy diversos captados por sus corresponsales: alegres, tristes, pasajeros y otros que quedarán en la historia.\n- **Propósito:** invitar al lector a recordar lo vivido y superado durante el año.",
+        "populismo": 5,
+        "motivo_populismo": "El texto es sobrio y reflexivo, sin alarmismo, descalificaciones ni enfrentamientos; solo el titular con doble sentido y el «чем мы жили и что пережили» («de qué vivimos y qué superamos») aportan un leve tono emotivo.",
+        "sesgo": "No se aprecia un sesgo claro: es una presentación de un balance fotográfico que no menciona hechos, actores ni posiciones concretas, y con una sola noticia no se puede valorar la selección informativa."
       }
     },
     {
@@ -59,71 +59,71 @@
       "web": "https://rg.ru",
       "noticias": [
         {
-          "titulo": "Синоптик рассказал, где в России этой зимой уже наблюдались 60-градусные морозы",
-          "entradilla": "Полюс холода в России этой зимой никуда не переместился - город Оймякон по-прежнему держит пальму первенство в борьбе с Верхоянском. Этой зимой морозы там уже доходили до отметки в минус 60 градусов, сообщил РИА Новости ведущий специалист центра погода \"Фобос\" Евгений Тишковец.",
-          "enlace": "https://rg.ru/2026/12/31/reg-dfo/sinoptik-rasskazal-gde-v-rossii-etoj-zimoj-uzhe-nabliudalis-60-gradusnye-morozy.html"
+          "titulo": "В новогоднюю ночь в Сочи родились две девочки",
+          "entradilla": "В Сочи минувшей праздничной ночью на свет появились две девочки. Об этом рассказал мэр города-курорта Андре Прошунин.",
+          "enlace": "https://rg.ru/2027/01/01/reg-ufo/rodilis-dve-devochki.html"
         },
         {
-          "titulo": "Гонщик \"Формулы-1\" Кими Антонелли и футболистка Алексия Путельяс - лучшие спортсмены мира 2026 года",
-          "entradilla": "Начнем с приятного для россиян. В десятку лучших спортсменок вошла и наша Мирра Андреева. Теннисистка заняла почетное шестое место. А сильнейшей признана с большим преимуществом испанская футболистка Алексия Путельяс. Она опередила уроженку Москвы, теннисистку Елену Рыбакину, выступающую за Казахста",
-          "enlace": "https://rg.ru/2026/12/31/gonshchik-formuly-1-kimi-antonelli-i-futbolistka-aleksiia-putelias-luchshie-sportsmeny-mira-2026-goda.html"
+          "titulo": "В Сахалинской области из-за циклона ограничили движение транспорта",
+          "entradilla": "Из-за ухудшения погодных условий в Сахалинской области 1 января ограничено движение всех видов транспорта на региональных автодорогах. Об этом сообщает пресс-служба правительства региона.",
+          "enlace": "https://rg.ru/2027/01/01/reg-dfo/v-sahalinskoj-oblasti-iz-za-ciklona-ogranichili-dvizhenie-transporta.html"
         },
         {
-          "titulo": "Еще два человека скончались после удара ВСУ по Льгову, общее число жертв достигло 21",
-          "entradilla": "При украинской атаке на Льгов погибли 21 человек, 38 ранены. Траур по погибшим объявлен на 2 января. На месте удара организован стихийный мемориал.",
-          "enlace": "https://rg.ru/2026/12/31/eshche-dva-cheloveka-skonchalis.html"
+          "titulo": "Пехотная бригада ВС Эстонии заступила на дежурство в Нарве на границе с РФ",
+          "entradilla": "Первая пехотная бригада Сил обороны Эстонии 1 января 2027 года приступила к постоянной службе в приграничной Нарве. Об этом сообщил эстонский портал ERR.",
+          "enlace": "https://rg.ru/2027/01/01/pehotnaia-brigada-vs-estonii-zastupila-na-dezhurstvo-v-narve-na-granice-s-rf.html"
         },
         {
-          "titulo": "Китай усилит контрразведывательный контроль в госучреждениях и компаниях",
-          "entradilla": "В Китае усилят контрразведывательный контроль за деятельностью государственных учреждений, предприятий и общественных организаций, включая их сотрудников. Особое внимание будет уделяться международным контактам, зарубежным командировкам, проверке работников при назначении на ответственные должности ",
-          "enlace": "https://rg.ru/2026/12/31/kitaj-usilit-kontrrazvedyvatelnyj-kontrol-v-gosuchrezhdeniiah-i-kompaniiah.html"
+          "titulo": "В России с 1 января начнут отслеживать цены на 24 группы продуктов",
+          "entradilla": "В России с 1 января 2027 года власти будут отслеживать цены на 24 вида продуктов, причем на всех этапах движения - от производителей до магазинов. С нового года вступил в силу соответствующий закон .",
+          "enlace": "https://rg.ru/2027/01/01/v-rossii-s-1-ianvaria-nachnut-otslezhivat-ceny-na-produkty-po-vsej-cepochke.html"
         },
         {
-          "titulo": "На матче НХЛ с участием Овечкина и Сорокина включили песню \"Дискотеки Аварии\"",
-          "entradilla": "Организаторы домашнего матча \"Нью-Йорк Айлендерс\" против \"Вашингтон Кэпиталз\" в регулярном чемпионате Национальной хоккейной лиги (НХЛ) устроили для российских игроков обеих команд новогодний музыкальный сюрприз.",
-          "enlace": "https://rg.ru/2026/12/31/na-matche-nhl-s-uchastiem-ovechkina-i-sorokina-vkliuchili-pesniu-diskoteki-avarii.html"
+          "titulo": "Овечкин сократил отставание до рекорда НХЛ по общему числу шайб",
+          "entradilla": "Форвард \"Вашингтона\" Александр Овечкин прервал серию из шести встреч без голов, отличившись в игре Национальной хоккейной лиги (НХЛ) против \"Коламбуса\" (8:3).",
+          "enlace": "https://rg.ru/2027/01/01/ovechkin-sokratil-otstavanie-do-rekorda-nhl-po-obshchemu-chislu-shajb.html"
         },
         {
-          "titulo": "Что известно о ЧП под Красноярском, где в пещере с туристами обвалился грунт",
-          "entradilla": "Группа из 15 туристов сегодня спустилась в пещеру \"Подарок\" в Красноярском крае, после чего вход в пещеру начало засыпать. Четверо туристов успели выбраться наружу, а еще 11 оказались отрезаны от выхода. ТАСС со ссылкой на оперативные службы сообщает, что спасатели слышат голоса туристов и даже спус",
-          "enlace": "https://rg.ru/2026/12/31/reg-sibfo/chto-izvestno-o-chp-pod-krasnoiarskom-gde-v-peshchere-s-turistami-obvalilsia-grunt.html"
+          "titulo": "Ангелы, партизаны, снеговики: Как менялся облик новогодних открыток",
+          "entradilla": "В советское время люди покупали иногда по сто новогодних открыток, чтобы поздравить родственников в дальних городах огромной страны. Сейчас их заменили сгенерированные ИИ картинки. Но как все же приятно было получать теплые послания с любовно выбранными изображениями Деда Мороза и Снегурочки. Во мно",
+          "enlace": "https://rg.ru/2027/01/01/angely-partizany-snegoviki-kak-menialsia-oblik-novogodnih-otkrytok.html"
         },
         {
-          "titulo": "Новогодний стол при онкозаболевании: советы диетолога Эльвиры Ибрагимовой",
-          "entradilla": "Врач-диетолог Эльвира Ибрагимова рассказывает, как организовать новогодний стол при онкозаболевании. Рекомендации по выбору продуктов и приготовлению блюд.",
-          "enlace": "https://rg.ru/2026/12/31/reg-urfo/novogodnij-stol-pri-onkozabolevanii-sovety-dietologa-elviry-ibragimovoj.html"
+          "titulo": "Врачи рассказали, почему от мандаринов может болеть живот",
+          "entradilla": "Омские гастроэнтерологи объяснили, почему после \"мандариновой загрузки\" может заболеть живот.",
+          "enlace": "https://rg.ru/2027/01/01/reg-sibfo/ot-mandarinov-bolit-zhivot.html"
         },
         {
-          "titulo": "\"Вы кое-что забыли\": Газета Bild напомнила Мерцу о важной для немцев теме",
-          "entradilla": "Немецкая газета Bild раскритиковала новогоднее обращение канцлера Германии Фридриха Мерца. В статье \"Вы кое-что забыли, господин канцлер!\" издание отметило, что глава правительства обошел главные темы, которые волнуют миллионы жителей ФРГ.",
-          "enlace": "https://rg.ru/2026/12/31/vy-koe-chto-zabyli-gazeta-bild-napomnila-mercu-o-vazhnoj-dlia-nemcev-teme.html"
+          "titulo": "В Сочи за сутки изъято около 2,8 тысячи штук запрещенной пиротехники",
+          "entradilla": "Перед новым годом сочинские полицейские регулярно проверяли торговые точки с пиротехникой. Нарушения зафиксировали в Адлерском и Лазаревском районах. Об этом сообщили в пресс-службе ГУ МВД России по Краснодарскому краю.",
+          "enlace": "https://rg.ru/2027/01/01/reg-ufo/pirotehnika.html"
         },
         {
-          "titulo": "Белорусские полярники поздравили страну с Новым годом",
-          "entradilla": "Из самой далекой точки южного полушария пришло новогодние послание в адрес жителей Беларуси от команды 19-й национальной антарктической экспедиции. Об этом сообщили 31 декабря в Академии наук.",
-          "enlace": "https://rg.ru/2026/12/31/belorusskie-poliarniki-pozdravili-stranu-s-novym-godom.html"
+          "titulo": "Определились пары 1/4 финала молодежного ЧМ по хоккею",
+          "entradilla": "Состоялись заключительные матчи молодежного чемпионата мира по хоккею, который проходит в эти дни в Канаде.",
+          "enlace": "https://rg.ru/2027/01/01/opredelilis-pary-14-finala-molodezhnogo-chm-po-hokkeiu.html"
         },
         {
-          "titulo": "Во сколько обойдется техпомощь на дороге в праздники. Обзор \"РГ\"",
-          "entradilla": "Россияне все чаще предпочитают путешествовать за рулем: новогодние каникулы - тоже повод вырваться куда-нибудь, в том числе на автомобиле. Но страховщики напоминают: поломка машины на трассе обходится на треть дороже обычного ремонта. Самые частые причины обращений за помощью - застревание в снегу и",
-          "enlace": "https://rg.ru/2026/12/31/vo-skolko-obojdetsia-tehpomoshch-na-doroge-v-prazdniki-obzor-rg.html"
+          "titulo": "Полярники из Антарктиды записали поздравления с Новым годом",
+          "entradilla": "Российские ученые, работающие сейчас на континенте вечного льда, поздравили всех с Новым годом. Видео поздравления опубликовал Арктический и антарктический научно-исследовательский институт.",
+          "enlace": "https://rg.ru/2027/01/01/reg-szfo/antarktida-s-novym-godom.html"
         },
         {
-          "titulo": "ВС РФ с начала режима перемирия зафиксировали 420 нарушений со стороны ВСУ",
-          "entradilla": "ВС Украины с начала действия режима прекращения огня нарушили его 420 раз. Об этом сообщило Минобороны РФ.",
-          "enlace": "https://rg.ru/2026/12/31/vs-rf-s-nachala-rezhima-peremiriia-zafiksirovali-420-narushenij-so-storony-vsu.html"
+          "titulo": "\"Аль-Наср\" может прервать матч, в котором Роналду забьет 1000-й мяч",
+          "entradilla": "Саудовский \"Аль-Наср\" готовится провести специальную церемонию в честь 1000-го гола форварда команды Криштиану Роналду в профессиональной карьере.",
+          "enlace": "https://rg.ru/2027/01/01/al-nasr-mozhet-prervat-match-v-kotorom-ronaldu-zabet-1000-j-miach.html"
         },
         {
-          "titulo": "В США водитель такси взял с 90-летней женщины 26 тысяч долларов вместо 18",
-          "entradilla": "Водитель такси из Флориды взял с 90-летней женщины более 26 500 долларов за поездку домой из парикмахерской, которая должна была стоить менее 18 долларов, и сообщил полиции, что нацелился на нее, потому что у пожилых людей \"обычно есть деньги\".",
-          "enlace": "https://rg.ru/2026/12/31/v-ssha-voditel-taksi-vzial-s-90-letnej-zhenshchiny-26-tysiach-dollarov-vmesto-18.html"
+          "titulo": "Сколько малышей родилось в новогоднюю ночь в Сибири",
+          "entradilla": "В новогоднюю ночь в Омской области появились на свет семь малышей.",
+          "enlace": "https://rg.ru/2027/01/01/reg-sibfo/malyshi-v-sibiri.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Guerra con Ucrania:** el ataque ucraniano sobre Lgov deja ya 21 muertos y 38 heridos, con luto el 2 de enero. El Ministerio de Defensa ruso informa de 420 violaciones del alto el fuego por parte de las fuerzas ucranianas.\n- **Sucesos:** un derrumbe en la cueva «Podarok», en Krasnoyarsk, deja aislados a 11 turistas, a quienes los rescatistas oyen. En EE. UU., un taxista cobró más de 26.000 dólares a una anciana de 90 años.\n- **Internacional:** China reforzará el control de contrainteligencia en organismos y empresas, y el diario Bild critica el discurso de Año Nuevo del canciller Merz.\n- **Deportes:** Kimi Antonelli y Alexia Putellas figuran como mejores deportistas de 2026, con Mirra Andreeva en sexto puesto. En un partido de la NHL sonó música rusa para Ovechkin y Sorokin.\n- **Año Nuevo y vida práctica:** frío de hasta -60 °C en Oimiakón, coste de la asistencia en carretera, consejos de dieta para pacientes oncológicos y felicitación de los polares bielorrusos.",
-        "populismo": 12,
-        "motivo_populismo": "Predomina un tono informativo, con cifras y fuentes, y solo hay toques leves de gancho o cercanía, como «Вы кое-что забыли», «приятного для россиян» o «наша Мирра Андреева», sin apelaciones al pueblo contra las élites ni descalificaciones propias.",
-        "sesgo": "Se aprecia un enfoque favorable a la perspectiva rusa: las noticias bélicas recogen solo los ataques e incumplimientos atribuidos a Ucrania, con el Ministerio de Defensa ruso como fuente en el caso del alto el fuego, y se destaca una crítica al canciller alemán. El resto es una mezcla bastante neutra de sucesos, deportes y temas festivos, con algún matiz patriótico."
+        "resumen": "- **Año Nuevo:** nacimientos en la noche de fin de año (dos niñas en Sochi, siete bebés en la región de Omsk), felicitaciones de investigadores rusos desde la Antártida y un repaso histórico a las postales navideñas.\n- **Economía:** desde el 1 de enero de 2027, las autoridades rusas seguirán los precios de 24 grupos de alimentos en toda la cadena, desde el productor hasta la tienda.\n- **Frontera:** una brigada de infantería de Estonia inicia su servicio permanente en Narva, junto a Rusia, según el portal estonio ERR.\n- **Deportes:** Ovechkin marca y rompe una racha de seis partidos sin goles, se definen los cuartos del Mundial juvenil de hockey y Al-Nassr prepara el gol 1000 de Ronaldo.\n- **Sucesos y servicios:** restricciones de transporte en Sajalín por un ciclón, unos 2.800 artículos pirotécnicos prohibidos incautados en Sochi y consejos médicos sobre el consumo de mandarinas.",
+        "populismo": 5,
+        "motivo_populismo": "Los titulares son descriptivos y atribuyen la información a fuentes, sin alarmismo, descalificaciones ni enfrentamiento entre pueblo y élites, y solo hay leves toques emotivos o de enganche, como la nostalgia por las postales soviéticas o «por qué puede doler la barriga por las mandarinas».",
+        "sesgo": "No se aprecia un sesgo claro: predominan temas festivos, locales, deportivos y de servicio, y la noticia militar sobre Estonia se redacta de forma sobria. El texto sobre las postales muestra cierta nostalgia por la época soviética frente a las imágenes actuales generadas por IA."
       }
     },
     {
@@ -136,6 +136,16 @@
       "nombre": "Védomosti",
       "web": "https://www.vedomosti.ru",
       "noticias": [
+        {
+          "titulo": "25 крупнейших в России сделок 2026 года",
+          "entradilla": "Объем российского рынка слияний и поглощений (M&A) за 10 месяцев (январь – октябрь) 2026 г. вырос на 5%: с $29,5 млрд до $30,9 млрд, рассказали «Ведомостям» в информационном агентстве AK&M. При этом число крупных сделок сократилось с 318 до 295. Иную динамику зафиксировал проект Mergers.ru: за девят",
+          "enlace": "https://www.vedomosti.ru/business/selection/2027/01/01/1425145-25-krupneishih"
+        },
+        {
+          "titulo": "Главное из новогоднего обращения Путина",
+          "entradilla": "Президент России Владимир Путин выступил с традиционным новогодним обращением к гражданам страны – первыми поздравление президента с наступающим 2027 годом увидели жители Камчатки и Чукотки. Глава государства заявил о единстве российского народа, поблагодарил граждан за поддержку участников спецопер",
+          "enlace": "https://www.vedomosti.ru/politics/articles/2026/12/31/1425452-glavnoe-iz-obrascheniya"
+        },
         {
           "titulo": "Чего ждут предприниматели от 2027 года",
           "entradilla": "Большинство предпринимателей в будущем году намерены сохранить текущий масштаб бизнеса или его прибыльность, не рассчитывая на существенное расширение. Представителей малого и среднего бизнеса больше всего беспокоит увеличение издержек, рост налоговой нагрузки и снижение потребительского спроса. При",
@@ -185,23 +195,13 @@
           "titulo": "ТМК договорилась о рефинансировании кредитного портфеля на 335 млрд рублей",
           "entradilla": "Трубная металлургическая компания (ТМК) подписала с банками-кредиторами договор синдицированного кредита по рефинансированию текущего долгового портфеля, говорится в сообщении компании 30 декабря.",
           "enlace": "https://www.vedomosti.ru/business/news/2026/12/30/1425212-tmk-dogovorilas"
-        },
-        {
-          "titulo": "Минпромторг покинет один из замминистров, курирующий международную деятельность",
-          "entradilla": "Заместитель министра промышленности и торговли Алексей Груздев, курирующий международную деятельность, покидает свой пост. Об этом «Ведомостям» рассказали двое собеседников, близких к правительству.",
-          "enlace": "https://www.vedomosti.ru/politics/articles/2026/12/30/1425257-minpromtorg-pokinet"
-        },
-        {
-          "titulo": "Более четверти россиян не планируют смотреть новый сериал о Гарри Поттере",
-          "entradilla": "Первый сезон сериала о Гарри Поттере от американской компании HBO не планируют смотреть 27% россиян старше 12 лет, проживающих в городах-миллионниках. К таким результатам в ходе опроса пришла исследовательская компания «Ванта груп», которая специализируется на аналитике и консалтинге в индустрии раз",
-          "enlace": "https://www.vedomosti.ru/media/articles/2026/12/30/1425118-serial-o-pottere"
         }
       ],
       "analisis": {
-        "resumen": "- **Diplomacia:** Trump y Putin acordaron por teléfono una nueva ronda de negociaciones sobre Ucrania entre Rusia, Ucrania y EE. UU. en enero en Abu Dabi, según el asesor presidencial Yuri Ushakov.\n- **Economía y empresas:** la mayoría de los empresarios prevé mantener en 2027 su escala o rentabilidad, con preocupación por costes, impuestos y demanda. TMK refinancia una cartera de deuda de 335.000 millones de rublos.\n- **Gobierno e instituciones:** la Duma debate las competencias del Ministerio de Construcción y del de Industria y Comercio, y el viceministro de Industria Alexéi Gruzdev deja su cargo. En enero habrá reuniones del «Diálogo Abierto» en Manzherok (Altái), el «Davos ruso».\n- **Fin de año:** planes de vacaciones de personas citadas por el diario, celebraciones en pueblos y regiones de Rusia, los discursos de Año Nuevo de Putin en cifras y un balance de lo más leído en «Védomosti» en 2026.\n- **Otros:** Roscosmos explica la suspensión de la venta de un motor de la nave «Buran», y el 27 % de los encuestados en ciudades de más de un millón de habitantes no planea ver la nueva serie de Harry Potter.",
-        "populismo": 5,
-        "motivo_populismo": "Los titulares son descriptivos y sobrios («explicó», «debatieron», «acordaron», «en cifras y gráficos»), sin alarmismo, descalificaciones ni apelaciones al pueblo contra las élites; solo alguno, como «Política contra economía» o el apodo «Davos ruso», añade un leve gancho.",
-        "sesgo": "No se aprecia un sesgo claro en la redacción, que es informativa y atribuye a fuentes, con un enfoque orientado a economía, empresas y administración. En la selección predominan las fuentes oficiales, empresariales o cercanas al Gobierno y la Presidencia, aunque con estos titulares y entradillas no basta para atribuirle una orientación política."
+        "resumen": "- **Año Nuevo y Putin:** mensaje presidencial de fin de año, con énfasis en la unidad del pueblo y el agradecimiento por el apoyo a los participantes de la operación especial, y un repaso en cifras y gráficos de sus discursos anteriores.\n- **Diplomacia:** tras una conversación telefónica entre Putin y Trump, Ushakov anunció una nueva ronda de negociaciones entre Rusia, Ucrania y EE. UU. en enero en Abu Dabi.\n- **Economía y empresas:** el mercado de fusiones y adquisiciones creció un 5 % en enero-octubre de 2026, según AK&M; los empresarios no esperan gran expansión en 2027; TMK refinancia deuda por 335.000 millones de rublos.\n- **Política e instituciones:** debate en la Duma sobre competencias de los ministerios de Construcción e Industria, foro «Diálogo Abierto» en Manzherok y explicación de Roskosmos sobre la venta suspendida de un motor del Burán.\n- **Fiestas y balance:** planes de vacaciones de las fuentes habituales del diario, celebraciones en las regiones de Rusia y los autores más leídos de «Vedomosti» en 2026.",
+        "populismo": 6,
+        "motivo_populismo": "Los titulares son descriptivos y sobrios («25 mayores operaciones», «En la Duma discutieron sobre las competencias»), sin alarmismo, descalificaciones ni oposición entre pueblo y élites; la apelación a la unidad del pueblo aparece solo al recoger el discurso de Putin.",
+        "sesgo": "Predomina un enfoque económico e institucional, y las noticias políticas se apoyan en buena parte en fuentes oficiales o cercanas al poder, reproducidas con su terminología («operación especial») y sin voces críticas en los fragmentos disponibles. Los textos están truncados, por lo que no puede valorarse el contenido completo."
       }
     },
     {
@@ -209,12 +209,52 @@
       "web": "https://meduza.io",
       "noticias": [
         {
+          "titulo": "WSJ: украинские военные воевали в Судане на стороне повстанцев, которых обвиняют в массовых убийствах",
+          "entradilla": "Украинские военнослужащие воевали в Судане на стороне повстанческой группировки Силы быстрого реагирования, которая противостоит поддерживаемым Россией властям страны. Об этом сообщает The Wall Street Journal со ссылкой на суданских повстанцев и украинских военных.",
+          "enlace": "https://meduza.io/news/2026/12/31/wsj-ukrainskie-voennye-voevali-v-sudane-na-storone-povstantsev-kotoryh-obvinyayut-v-massovyh-ubiystvah"
+        },
+        {
+          "titulo": "Телеканалы Украины и стран Балтии отказались от показа новогоднего концерта Венской филармонии из-за участия российского дирижера",
+          "entradilla": "Телекомпании Латвии, Литвы и Эстонии, а также украинский вещатель «Суспільне» не будут транслировать ежегодный концерт Венского филармонического оркестра, который традиционно идет в прямом эфире 1 января.",
+          "enlace": "https://meduza.io/news/2026/12/31/telekanaly-ukrainy-i-stran-baltii-otkazalis-ot-pokaza-novogodnego-kontserta-venskoy-filarmonii-iz-za-uchastiya-rossiyskogo-dirizhera"
+        },
+        {
+          "titulo": "Надоели скучные новогодние огоньки? Жми сюда — обещаем музыкальную вечеринку на любой вкус!",
+          "entradilla": "Вас тоже пугает перспектива в новогоднюю ночь включать телевизор и смотреть унылое поздравление президента, а затем жевать салаты под официозные «голубые огоньки»? Понимаем! Мы решили найти альтернативу. Редакторы «Медузы» вспомнили любимые концерты и выбрали музыкальные видео, которые подойдут для ",
+          "enlace": "https://meduza.io/slides/nadoeli-skuchnye-novogodnie-ogonki-zhmi-syuda-obeschaem-muzykalnuyu-vecherinku-na-lyuboy-vkus"
+        },
+        {
+          "titulo": "Как открыть шампанское и не потерять зрение? Вот как! Распечатайте этот плакат и повесьте на видном месте, чтобы в разгар праздника не пришлось ехать в больницу",
+          "entradilla": "Снова и снова люди травмируют глаза, открывая шампанское. Новогоднее веселье заканчивается разрывом сетчатки, глаукомой, смещением хрусталика и другими повреждениями. Иногда серьезных последствий не возникает (особенно если человек получил нужную медицинскую помощь быстро). Иногда — в результате чел",
+          "enlace": "https://meduza.io/feature/2026/12/31/kak-otkryt-shampanskoe-i-ne-poteryat-zrenie-vot-kak"
+        },
+        {
+          "titulo": "В Екатеринбурге возле МФЦ появился знак «Росстрел». Он провисел меньше суток. Это работа уличного художника Митеньки ПСЛЧ по мотивам мема о расстреле россиян с 1 января",
+          "entradilla": "Екатеринбургский уличный художник Митенька ПСЛЧ в своем телеграм-канале опубликовал фотографии таблички «Росстрел», которую он повесил возле одного из центров «Мои документы». Знак оформлен как название государственного ведомства — под словом «Росстрел» более мелким шрифтом написано: «Региональное о",
+          "enlace": "https://meduza.io/feature/2026/12/31/v-ekaterinburge-vozle-mfts-poyavilsya-znak-rosstrel-znak-provisel-menshe-sutok"
+        },
+        {
+          "titulo": "Война. 1772-й день. Началось новогоднее перемирие. Накануне ВСУ ударили по Льгову — погибли более 20 человек. Это крупнейшая атака на российский город за три года",
+          "entradilla": "«Медуза» с 24 февраля 2022 года в прямом эфире рассказывает о российско-украинской войне. Мы ежедневно публикуем ваши письма, потому что уверены: о войне нужно продолжать говорить. Поделитесь с нами мыслями о войне. Какие чувства вы испытываете? Как война влияет на вашу жизнь и ваше отношение к миру",
+          "enlace": "https://meduza.io/feature/2026/12/31/voyna"
+        },
+        {
+          "titulo": "Путин выступил с новогодним обращением. Он поблагодарил россиян за «умение отвечать на вызовы времени» и «всенародную поддержку» военных",
+          "entradilla": "Президент России Владимир Путин выступил в Кремле с обращением к россиянам по случаю наступающего 2027 года. Днем 31 декабря по московскому времени его показали в эфире российских телеканалов на Дальнем Востоке. Первыми обращение президента услышали жители Камчатки и Чукотки.",
+          "enlace": "https://meduza.io/news/2026/12/31/putin-vystupil-s-novogodnim-obrascheniem-on-poblagodaril-rossiyan-za-umenie-otvechat-na-vyzovy-vremeni-i-vsenarodnuyu-podderzhku-voennyh"
+        },
+        {
+          "titulo": "Этот старый советский мультфильм советуют посмотреть в новогоднюю ночь. Сомнительно, ведь праздничного настроения он вам точно не добавит",
+          "entradilla": "«Если 31 декабря ровно в 23:54:17 включить мультфильм „Будет ласковый дождь“, то в полночь робот поздравит вас с новым 2027 годом». Такие рекомендации стали появляться на днях в соцсетях.",
+          "enlace": "https://meduza.io/feature/2026/12/31/etot-staryy-sovetskiy-multfilm-sovetuyut-posmotret-v-novogodnyuyu-noch"
+        },
+        {
           "titulo": "Россия и Украина провели последний в 2026 году обмен пленными. Стороны передали друг другу по 350 человек",
           "entradilla": "В Беларуси прошел последний этап крупнейшего обмена военнопленными между Россией и Украиной. Москва и Киев передали друг другу по 350 человек.",
           "enlace": "https://meduza.io/news/2026/12/31/rossiya-i-ukraina-proveli-posledniy-v-2026-godu-obmen-plennymi-storony-peredali-drug-drugu-po-350-chelovek"
         },
         {
-          "titulo": "В Красноярском крае в пещере с туристами обвалился грунт. Внутри могут быть 11 человек",
+          "titulo": "В Красноярском крае в пещере с туристами обвалился грунт. 11 человек спасли",
           "entradilla": "В Красноярском крае в пещере «Подарок» обвалился грунт, сообщили в МЧС региона. По предварительным данным ведомства, внутри находятся 11 человек.",
           "enlace": "https://meduza.io/news/2026/12/31/v-krasnoyarskom-krae-v-peschere-s-turistami-obvalilsya-grunt-vnutri-mogut-byt-11-chelovek"
         },
@@ -227,53 +267,13 @@
           "titulo": "В США запретили делать на рынках прогнозов ставки на войну и смерть людей",
           "entradilla": "Президент США Дональд Трамп подписал «Закон о ставках на смерть» (Death Bets Act). Он запрещает делать ставки, связанные с терроризмом, убийствами политиков, войной, а также военными операциями США, на регулируемых федеральными властями рынках прогнозов, включая Polymarket.",
           "enlace": "https://meduza.io/news/2026/12/31/v-ssha-zapretili-delat-na-rynkah-prognozov-stavki-na-voynu-i-smert-lyudey"
-        },
-        {
-          "titulo": "Вечный вопрос, который будет мучить многих из нас 1 января: почему с возрастом становится так тяжело веселиться до утра? И можно ли заново научить себя праздновать всю ночь, если тебе 40?",
-          "entradilla": "Вам уже совсем не 20 лет, но вы хотите продержаться до утра, отмечая Новый год? Есть два варианта. Первый: принять ограничения своего организма, посочувствовать себе и лечь спать, когда захочется. Второй: воспользоваться несколькими советами из нашего материала. Ничего не гарантируем, но это лучшее,",
-          "enlace": "https://meduza.io/feature/2026/12/31/vechnyy-vopros-kotoryy-budet-muchit-mnogih-iz-nas-1-yanvarya-pochemu-s-vozrastom-stanovitsya-tak-tyazhelo-veselitsya-do-utra"
-        },
-        {
-          "titulo": "Трамп обсуждает возобновление масштабных ударов по Ирану. Он вернулся к этой идее из-за иранских атак на суда в Ормузском проливе",
-          "entradilla": "Президент США Дональд Трамп «всерьез» рассматривает возможность возобновить масштабные удары по Ирану, сообщает The New York Times со ссылкой на источники среди американских и израильских чиновников.",
-          "enlace": "https://meduza.io/news/2026/12/31/tramp-obsuzhdaet-vozobnovlenie-masshtabnyh-udarov-po-iranu-on-vernulsya-k-etoy-idee-iz-za-iranskih-atak-na-suda-v-ormuzskom-prolive"
-        },
-        {
-          "titulo": "Чего ждут от 2027 года банки, управляющие триллионами долларов? Изучаем прогнозы, на которые стоит обратить внимание. Мир в Украине, победа Ле Пен и бунт против ИИ",
-          "entradilla": "В декабре крупнейшие западные банки и управляющие компании традиционно делятся ожиданиями на следующий год. Пишут они в основном об экономике и финансах, но в их прогнозах немало того, что касается не только инвесторов. Что Трамп сможет сделать после поражения республиканцев на промежуточных выборах",
-          "enlace": "https://meduza.io/feature/2026/12/31/mir-v-ukraine-pobeda-le-pen-i-bunt-protiv-ii-chego-zhdut-ot-2027-goda-banki-upravlyayuschie-trillionami-dollarov"
-        },
-        {
-          "titulo": "В Anthropic заявили, что предотвратили попытку взлома. В результате похожей атаки у Google похитили код ИИ-моделей",
-          "entradilla": "Компания Anthropic, разработчик ИИ-ассистента Claude, предотвратила попытки взлома своих систем, рассказал Reuters источник, знакомый с ситуацией. По его словам, атака была похожа на ту, о которой ранее сообщили в Google.",
-          "enlace": "https://meduza.io/news/2026/12/31/v-anthropic-zayavili-chto-predotvratili-popytku-vzloma-ranee-haker-pohitil-u-google-kod-ii-modeley"
-        },
-        {
-          "titulo": "В Турции туристический автобус упал в овраг. Погибли 23 человека",
-          "entradilla": "На востоке Турции туристический автобус потерял управление и сорвался с обрыва высотой около 50 метров. В результате аварии погибли 23 человека, еще 25 получили травмы, сообщает агентство Anadolu со ссылкой на местные власти.",
-          "enlace": "https://meduza.io/news/2026/12/31/v-turtsii-turisticheskiy-avtobus-upal-v-uschelie-pogibli-23-cheloveka"
-        },
-        {
-          "titulo": "Было / стало: как прошел год на войне. Было: Россия наступает и бьет по украинскому тылу, Кремль верит в «дух Анкориджа». Стало: Украина идет в контратаку и погружает Россию в кризис",
-          "entradilla": "Россия, перебросив войска от границы Курской и Сумской областей, продолжает два главных наступления — на север Донбасса (агломерация Краматорска и Славянска) и на востоке Запорожья. «Дух Анкориджа» подразумевает, что война закончится обменом территорий, и Москва получит Донбасс. Командование ВС РФ с",
-          "enlace": "https://meduza.io/feature/2026/12/31/bylo-stalo-kak-proshel-god-na-voyne"
-        },
-        {
-          "titulo": "Пока все готовятся сменить календарь на 2027-й, художница Лиза Могильнер сделала свой, отрывной. Каждый день — одно «абсурдное и до боли знакомое» фото из России. Полистайте эти страницы, читая ее интервью!",
-          "entradilla": "Российская художница из Обнинска Калужской области Лиза Могильнер сейчас живет в Португалии. Один из ее новых проектов — отрывной календарь с фотографиями из России. Могильнер называет свой календарь «абсурдным, своеобразным, жутким и до боли знакомым»: страница за страницей в нем сменяются снимки м",
-          "enlace": "https://meduza.io/feature/2026/12/31/poka-vse-gotovyatsya-smenit-kalendar-na-2027-y-hudozhnitsa-liza-mogilner-sdelala-svoy-otryvnoy-kazhdyy-den-odno-absurdnoe-i-do-boli-znakomoe-foto-iz-rossii"
-        },
-        {
-          "titulo": "Началось новогоднее перемирие между Россией и Украиной",
-          "entradilla": "Официально началось новогоднее перемирие между Россией и Украиной.",
-          "enlace": "https://meduza.io/news/2026/12/31/nachalos-novogodnee-peremirie-mezhdu-rossiey-i-ukrainoy"
         }
       ],
       "analisis": {
-        "resumen": "- **Guerra Rusia–Ucrania:** último canje de prisioneros de 2026 en Bielorrusia (350 por cada parte) e inicio oficial de la tregua de Año Nuevo. Un balance anual sostiene que Ucrania ha pasado al contraataque y ha sumido a Rusia en una crisis.\n- **Sucesos:** derrumbe en la cueva «Podarok», en la región de Krasnoyarsk, con 11 personas que estarían dentro. En el este de Turquía, un autobús turístico cae a un barranco y deja 23 muertos y 25 heridos.\n- **EE. UU. e internacional:** según The New York Times, Trump se plantea reanudar ataques a gran escala contra Irán. También firma una ley que prohíbe apostar sobre guerra, terrorismo y asesinatos en los mercados de predicción regulados.\n- **Tecnología y previsiones:** Anthropic habría frenado un intento de hackeo, según una fuente citada por Reuters. Se repasan además las previsiones de grandes bancos occidentales para 2027.\n- **Año Nuevo:** historias de lectores de «Medusa», consejos para aguantar la fiesta pasados los 40 y el calendario de una artista rusa con fotos del país.",
-        "populismo": 12,
-        "motivo_populismo": "Predomina un tono informativo, con cifras y fuentes, sin apelaciones al pueblo contra las élites ni descalificaciones; la nota sube algo por fórmulas como «Ставки на войну и смерть людей», «погружает Россию в кризис» o «абсурдное и до боли знакомое», y por el estilo coloquial y emotivo de las piezas festivas.",
-        "sesgo": "Se aprecia un enfoque crítico hacia la situación en Rusia y la marcha de la guerra: el balance anual presenta a Ucrania al contraataque y a Rusia en crisis, se habla del Kremlin que «cree en el espíritu de Anchorage» y se destaca un calendario que retrata el país como «absurdo» y «inquietante». Las noticias breves sobre el canje, la tregua y los sucesos están redactadas de forma neutral."
+        "resumen": "- **Guerra Rusia-Ucrania:** en el día 1772 comienza una tregua de Año Nuevo; la víspera, un ataque ucraniano sobre Lgov dejó más de 20 muertos. Además, ambos países intercambiaron 350 prisioneros cada uno.\n- **Discurso de Año Nuevo de Putin:** agradeció a los rusos su capacidad de responder a los retos y el «apoyo de todo el pueblo» a los militares.\n- **Internacional:** según el WSJ, militares ucranianos combatieron en Sudán junto a las Fuerzas de Apoyo Rápido; televisiones bálticas y ucraniana no emitirán el concierto de Viena por su director ruso; EE. UU. prohíbe apostar sobre guerras y muertes en mercados de predicción regulados.\n- **Sucesos y protesta:** rescate de 11 personas tras un derrumbe en una cueva de Krasnoyarsk; un artista callejero colgó en Ekaterimburgo un cartel satírico de «Rosfusilamiento» (Росстрел).\n- **Fiestas:** selección musical alternativa a la televisión oficial, consejos para no lesionarse los ojos con el champán, un dibujo animado soviético y relatos de lectores.",
+        "populismo": 18,
+        "motivo_populismo": "Las noticias duras usan un lenguaje mayormente sobrio y con atribución de fuentes, aunque hay ganchos informales o sensacionalistas («Жми сюда», «не потерять зрение»), adjetivos despectivos sobre la televisión festiva («унылое», «официозные») y alguna fórmula llamativa («массовых убийствах»), sin apenas apelaciones al pueblo contra las élites.",
+        "sesgo": "Se aprecia un enfoque distante y crítico hacia el oficialismo ruso, visible en la burla del saludo presidencial y de los programas «oficialistas» y en el espacio dado a una sátira sobre fusilamientos. En la guerra también se recogen hechos desfavorables a Ucrania, como las víctimas en Lgov y su presunta participación en Sudán."
       }
     }
   ]
