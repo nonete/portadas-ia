@@ -1,39 +1,39 @@
 {
   "pais": "Italia",
-  "fecha": "2027-01-01",
-  "turno": 14,
-  "generado": "01/01/2027 18:41",
+  "fecha": "2027-01-02",
+  "turno": 8,
+  "generado": "02/01/2027 08:50",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Destacan el aniversario del incendio de Crans-Montana (Repubblica, La Stampa, Il Giornale e Il Fatto); el naufragio de migrantes frente a Túnez y el ataque estadounidense en Cuba (los tres primeros); y las novedades económicas de 2027. Solo Il Fatto destaca el regreso de Israel a la junta de Unicef. Aviso: la portada del Corriere parece de otra fecha (probablemente mayo de 2024, caso Toti), por lo que queda fuera de la comparación.",
-    "crispacion": 42,
-    "motivo_crispacion": "Hay tensión moderada: el ataque estadounidense en Cuba, los aranceles a Canadá, los insultos a Salvini tras la muerte de su padre y el choque entre el PD y el centroderecha por una fiesta rave en Bolonia. También pesan las exigencias de justicia por Crans-Montana y las críticas de MSF sobre Israel. Compensan el tono las conmemoraciones, el mensaje del Papa, las guías fiscales, la cultura y el deporte. El cálculo excluye al Corriere, cuya portada no parece actual."
+    "temas": "Domina el ataque de EE. UU. e Israel contra Irán y la respuesta de Teherán (La Repubblica, La Stampa, Il Giornale, Il Fatto). También se repite Cuba y sus drones (La Repubblica, La Stampa, Il Giornale). Corriere della Sera no recoge Irán y se centra en el escándalo Toti en Liguria; sus titulares parecen de otra fecha. Solo Il Giornale destaca los insultos a Salvini tras la muerte de su padre.",
+    "crispacion": 80,
+    "motivo_crispacion": "La tensión es muy alta por la ofensiva contra Irán, las represalias sobre varios países y el choque de Trump con el Congreso. En Italia pesan el caso Toti, las disputas dentro de la mayoría por el Superbonus y la Sugar-tax y los insultos a Salvini. Se suman el clima descrito como de guerra civil en Israel y la crisis cubana. Apenas compensan las piezas sobre ahorro, rebajas, cultura o la conmemoración de Crans-Montana."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Empiezo 2027 leyendo que suben peajes, tabaco y teléfono, y que la energía sigue siendo lo que más pesa en las familias. Habrá rebajas en la luz para algunos, pero la clase trabajadora no puede vivir de descuentos: necesita que la energía, las autopistas y las comunicaciones sean propiedad pública y se gestionen para cubrir necesidades, sin peaje para el accionista. Mientras, una franquicia de baloncesto se valora en 12.500 millones de dólares. Dinero hay; falta decidir quién manda sobre él.\n\nY fuera, el mismo orden enseña los dientes: tras el ataque estadounidense contra Cuba, Washington desempolva una ley anticomunista de 1954. Cuando el capital invoca la libertad, conviene mirar a quién bombardea y a quién persigue. Al menos 25 personas, casi todas mujeres y niños, han muerto entre Túnez y Libia. Para las mercancías hay aranceles; para los pobres, muros y mar."
+      "texto": "Abro el año y las portadas huelen a pólvora. Estados Unidos e Israel bombardean Irán, Teherán responde y el incendio alcanza el Golfo. Nos hablan de seguridad y de deber, pero yo pregunto quién pone los muertos y quién hace caja cuando se habla de la «guerra del barril». La clase trabajadora, iraní, israelí o italiana, no gana nada con esto. Ninguna democracia cae del cielo dentro de una bomba, y vale también para Cuba, amenazada con que «toda opción» está sobre la mesa. Su pueblo, que hoy carga agua a cuestas, necesita soberanía y medios para vivir.\n\nEn casa, el 2027 llega con subidas, de la telefonía al túnel del Mont Blanc. Y después nos pedirán sacrificios. Mi respuesta es paz, salarios que alcancen y servicios esenciales en manos públicas. El dinero de la guerra es el que le falta al barrio."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Año nuevo, y el poder no se toma ni el día libre. Frente a Túnez mueren al menos veinticinco personas, casi todas mujeres y niños: no las mata solo el mar, también un mundo de fronteras que empuja a jugarse la vida para cruzarlas. Estados Unidos bombardea Cuba y desempolva una ley anticomunista; La Habana responde que sus drones eran defensivos. Los Estados siempre se defienden, y los pueblos siempre ponen el miedo. En Bolonia unos jóvenes hacen música en un lugar abandonado y la policía identifica a quien sale, mientras los partidos discuten de quién es la culpa. Yo pregunto otra cosa: ¿por qué un espacio vacío molesta menos que un espacio vivo? Negociemos el ruido entre vecinos, cuidémonos sin uniformes. El apoyo mutuo no es una utopía: es lo que practicamos cada vez que dejamos de esperar permiso.\n\n---\n\n*Nota al margen de la columna: las noticias del Corriere della Sera (Toti, Spinelli, el avance hacia Vovchansk) parecen de 2024 y no de hoy, así que no las he usado.*"
+      "texto": "Amanece enero con bombas sobre Irán y misiles de respuesta hacia Israel y el Golfo. Los gobiernos deciden y quienes corren al refugio son otros. Nos piden confiar en amenazas e informes que, según La Stampa, Washington ni siquiera ha publicado. Algunos esperan que el Congreso estadounidense cierre el grifo. Ojalá frene algo, pero una libertad que depende de que unos pocos corrijan a otro aún más poderoso es una libertad prestada. La guerra es el Estado sin maquillaje.\n\nMientras, en Italia se anuncian subidas para 2027 y los partidos discuten fechas electorales y umbrales de primarias. Nos ofrecen elegir quién manda, nunca si hace falta que alguien mande tanto. Mi propuesta es menos vistosa: asambleas en el barrio y en el trabajo, cajas de resistencia, cooperativas, objeción a toda guerra. El apoyo mutuo no necesita pedir permiso. Empecemos por la escalera de casa."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Empiezo el año con una mala noticia para quien cree que comerciar es un derecho y no un favor del poder: Estados Unidos sube al 35% los aranceles a los coches y componentes canadienses y veta la venta de coches chinos hasta 2042. Un arancel es un impuesto, y suele acabar pagándolo quien compra. Prohibir va más lejos: el Gobierno decide por usted qué puede conducir. El proteccionismo promete defender empleos, pero a menudo protege a unos pocos a costa de todos.\n\nEn Italia, mientras, estrenamos deducciones para reformas, muebles y eficiencia energética. Toda rebaja alivia, pero prefiero tipos bajos para todos a un laberinto de premios para quien gaste como quiere el legislador. Menos excepciones, menos gasto y reglas estables: así cada ciudadano podrá decidir qué hacer con su dinero y responder de sus decisiones."
+      "texto": "El año empieza como tantos: pagando más. La Repubblica anuncia subidas en 2027, de la telefonía al tabaco, que costará unos siete céntimos más por cajetilla ahora y otros seis en julio. No todo encarecimiento es un impuesto, pero cuando el Estado recurre al fumador conviene desconfiar del sermón sanitario: el vicio ajeno es una caja muy cómoda. Un adulto informado tiene derecho a decidir y el deber de asumir las consecuencias.\n\nMientras, en Il Fatto Quotidiano se reprocha que los presupuestos miren a las urnas y no al futuro. El riesgo es conocido: alivios con fecha de caducidad y facturas sin ella. Un liberal pide otra cosa: impuestos bajos, estables y sencillos, financiados con menos gasto y no con más deuda. Las familias y las empresas planifican a años vista. Sus gobernantes deberían intentar mirar, al menos, más allá de las próximas elecciones."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Empezamos 2027 con una lección: el Estado que no controla su territorio deja de proteger. En Milán, una joven irlandesa denuncia haber sido rodeada y molestada en plena fiesta de Nochevieja; en Bolonia, una rave sigue en un recinto militar tras un intento de desalojo. La ley no puede ser una sugerencia. Quien agrede debe responder ante la justicia, y quien ocupa debe salir.\n\nFrente a Túnez han muerto al menos 25 personas, casi todas mujeres y niños. Es una tragedia, y precisamente por eso hay que cerrar el paso a las travesías: frenar salidas, perseguir a los traficantes y decidir nosotros quién entra. La permisividad disfrazada de compasión alimenta el peligro. Mientras Washington protege su industria del automóvil, Europa debería preguntarse quién defiende la suya. La soberanía no es nostalgia: es la primera obligación de un gobierno."
+      "texto": "Empieza 2027 y las portadas retratan a una Europa que no manda ni en su casa. En Milán vuelve la fiesta de Nochevieja a la plaza y una joven irlandesa denuncia que dos norteafricanos la molestaron. Que se investigue y, si es cierto, que haya castigo: una plaza donde una mujer no está segura no es del pueblo. Frente a Túnez mueren al menos 25 migrantes, entre ellos mujeres y niños. Controlar las fronteras y cerrar el paso a los traficantes es también un deber humanitario. Mientras, Estados Unidos e Israel atacan Irán, se habla de posibles atentados en Occidente y aquí nos anuncian subidas para 2027. Italia no necesita aplaudir guerras ajenas ni esperar instrucciones. Necesita proteger sus calles, sus fronteras y el bolsillo de sus familias. Eso es soberanía, aunque a ciertos salones les suene antiguo.\n\n---\n\n*Nota al margen de la columna:* varios titulares atribuidos al Corriere (el caso Toti o el avance hacia Vovchansk) parecen ser de 2024, no de hoy. Conviene revisar esa fuente. No los he usado."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Empiezo el año preocupado por la facilidad con que se rompen las reglas. Estados Unidos sube al 35% los aranceles a autos y componentes canadienses, ataca suelo cubano y desempolva una ley anticomunista de 1954. Se puede ser muy crítico con el régimen de La Habana, como lo soy, y sostener que la fuerza sin un marco legal claro y la sospecha ideológica debilitan a la democracia que dice defenderse. Los aranceles entre socios acaban pagándolos trabajadores y consumidores.\n\nFrente a eso, reivindico lo aburrido: tratados que se cumplen, negociación, como recuerda el Papa, y controles institucionales. También ante los 25 muertos frente a Túnez, que exigen rescate, vías legales y cooperación europea, además de fronteras ordenadas. Y en casa, con rincares y energía cara, toca proteger a las familias vulnerables sin prometer lo que las cuentas no aguanten.\n\n*Nota fuera de la columna: las noticias del Corriere (caso Toti, Superbonus, avance sobre Járkov) parecen ser de 2024 y no de hoy, así que no las he usado.*"
+      "texto": "Hoy me preocupa una forma de decidir. Estados Unidos e Israel atacan Irán, Teherán responde con misiles y el Golfo se ve arrastrado. Nadie sensato quiere un régimen iraní con armas nucleares o químicas, pero una amenaza así se demuestra, se debate y se somete al Congreso. Actuar justo antes de que las nuevas cámaras puedan frenarte debilita la legitimidad que una democracia necesita para sostener una guerra. Europa debe pedir contención, pruebas y una vuelta a la negociación, sin ingenuidad ante Teherán y sin cheques en blanco a Washington.\n\nEn Italia, con la fecha de las elecciones en el aire, conviene la misma disciplina: presupuestos que miren más allá de las urnas y reformas que duren más que una legislatura. Y ante los insultos a Salvini tras la muerte de su padre, decencia. Al adversario se le discute; su duelo se respeta."
     }
   ],
   "periodicos": [
@@ -103,10 +103,10 @@
         }
       ],
       "analisis": {
-        "resumen": "- **Caso Liguria:** la investigación ocupa gran parte de la portada, con conversaciones atribuidas al gobernador Giovanni Toti y al empresario Spinelli, imágenes de encuentros en un yate, la reacción del alcalde de Génova, Marco Bucci, y la sospecha de la fiscalía de que se manipularon datos del Covid.\n- **Política económica:** choque en la mayoría de gobierno por el Superbonus y el impuesto al azúcar. Forza Italia ataca, la Lega responde y Tajani plantea cambios en el Parlamento.\n- **Guerra en Ucrania:** el ejército ruso avanza hacia Járkov y Zelenski reconoce que la situación es «extremadamente difícil».\n- **Sucesos y famosos:** Fedez, denunciado por el caso Iovino, niega los hechos. Hacienda investiga 6 millones de euros en compensaciones de la tenista Camila Giorgi.\n- **Otros:** el nuevo código de circulación (con la tesis de que no reducirá las víctimas), la deuda pública y consejos para invertir los ahorros.",
-        "populismo": 22,
-        "motivo_populismo": "El tono es mayormente informativo, con algo de sensacionalismo en las citas entrecomilladas y en expresiones como «Gioco al massacro», «Ecco le immagini», «inseguita dal fisco» o «si scatena la rissa» (varias de ellas en boca de los protagonistas), pero sin una oposición clara entre pueblo y élites.",
-        "sesgo": "Destaca con fuerza el caso Liguria, con varias piezas que subrayan elementos comprometedores para los implicados, aunque también recoge la réplica de Bucci. Algunos titulares valorativos («non ridurrà il numero delle vittime», «Accumulare allegramente debito») apuntan a una postura crítica, quizá de piezas de opinión, sin que se aprecie una alineación partidista clara."
+        "resumen": "- **Caso Liguria:** la investigación ocupa buena parte de la portada, con las conversaciones y fotos de los encuentros entre el gobernador Giovanni Toti y el empresario Spinelli en un yate, la petición de aclaraciones del alcalde de Génova, Marco Bucci, y la supuesta manipulación de datos del Covid según los fiscales.\n- **Política económica:** choque en la mayoría de gobierno por el Superbonus y el impuesto al azúcar, con críticas de Forza Italia y respuesta de la Lega. También figura un titular sobre la acumulación de deuda.\n- **Guerra en Ucrania:** el ejército ruso avanza hacia Járkov y Zelenski admite que la situación es «extremadamente difícil».\n- **Famosos y sucesos:** Fedez, denunciado por el caso Iovino, niega los hechos; Hacienda reclama a la tenista Camila Giorgi, con 6 millones de euros en compensaciones bajo la lupa.\n- **Otros:** cambios en el código de circulación, que según el titular no reducirán las víctimas, y tres planes para invertir los ahorros.",
+        "populismo": 23,
+        "motivo_populismo": "Predomina un tono informativo basado en citas y atribuciones («según los fiscales»), aunque hay rasgos de sensacionalismo como «Ecco le immagini» sobre el yate, el entrecomillado «Io avevo già truccato», expresiones como «Gioco al massacro» (cita) o «inseguita dal fisco» y el valorativo «Accumulare allegramente debito», sin un marco claro de pueblo contra élites.",
+        "sesgo": "La selección da mucho peso al caso judicial de Liguria, destacando frases interceptadas e imágenes comprometedoras, si bien recoge también la versión del alcalde. Algunos titulares incorporan valoraciones (que la reforma vial no reducirá las víctimas, o la crítica a endeudarse «alegremente»), pero no se aprecia una inclinación partidista clara."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.repubblica.it",
       "noticias": [
         {
-          "titulo": "L’abbraccio di Milano alle vittime di Crans. Le famiglie: “41 vite calpestate da piedi ingiusti”",
-          "entradilla": "La zia di Achille Barosi parla a nome dei familiari delle vittime dal palco del concerto commemorativo organizzato in piazza Duomo. Il papà di Francesca Nota: “In Comune a Crans dovrebbero dimettersi tutti”",
-          "enlace": "https://milano.repubblica.it/cronaca/2027/01/01/news/concerto_milano_vittime_crans_commemorazione_famiglie_vittime_feriti-425839987/"
+          "titulo": "Dalla telefonia alle sigarette: tutti i rincari del 2027",
+          "entradilla": "Per le “bionde” aumenti di circa 7 centesimi a pacchetto ora e altri 6 a luglio. Più caro il passaggio per il traforo del Monte Bianco",
+          "enlace": "https://www.repubblica.it/economia/2027/01/02/news/rincari_2027_tariffe_telefoni_sigarette_autostrade_monte_bianco-425840486/"
         },
         {
-          "titulo": "Gucci, parla il grande accusatore Carmine Rotondaro: “Voglio svelare il volto nascosto del lusso”",
-          "entradilla": "L’ex manager, in causa con la griffe, aveva diffuso un video con l’ad che indicava i clienti come “mucche da mungere”. Alla Bild spiega: “Non è il frutto di un’amarezza personale”",
-          "enlace": "https://www.repubblica.it/economia/2027/01/01/news/gucci_accusatore_carmine_rotondaro_lusso_ad_luca_de_meo_bild-425839976/"
+          "titulo": "Madame: “Ho rischiato di andare fuori di testa. Ora voglio solo pace”",
+          "entradilla": "Ama gli inizi e insegue il piacere senza sosta, la cosa a cui non rinuncerebbe mai è la fantasia. Il 15 gennaio esce “Notti bianche” il quarto album in studio della cantautrice. Poi il tour. “Mi sento un po’ stronza, un po’ cogliona. E credo proprio che non ci sia niente di male”",
+          "enlace": "https://www.repubblica.it/spettacoli/musica/2027/01/02/news/madame_intervista_nuovo_album-425840168/"
         },
         {
-          "titulo": "Cuba, il capodanno triste dell’Avana: tra veglioni nostalgici, cannonate e reggaeton",
-          "entradilla": "Il racconto del passaggio al nuovo anno dall’isola appena colpita dal raid statunitense. La mezzanotte viene accolta secondo il cerimoniale militare con ventuno colpi ma i festeggiamenti sono mesti: “I cubani hanno paura delle bombe di Trump”",
-          "enlace": "https://www.repubblica.it/esteri/2027/01/01/news/cuba_capodanno_2027_avana_reportage-425839961/"
+          "titulo": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare",
+          "entradilla": "L’emergenza immediata, prima delle armi atomiche, è però quella degli arsenali missilistici iraniani: gli Stati Uniti devono fermarli prima che le rappresaglie colpiscano Israele e le monarchie arabe del Golfo",
+          "enlace": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/"
         },
         {
-          "titulo": "Rave in corso a Bologna dopo il tentato sgombero. La polizia a distanza identifica chi esce",
-          "entradilla": "Il Pd: “Il centrodestra non scarichi sul sindaco responsabilità su aree militari dello Stato che sono del governo”. I partecipanti: “Facciamo musica in un luogo abbandonato, perché sgomberarci?”. La protesta dei residenti",
-          "enlace": "https://bologna.repubblica.it/cronaca/2027/01/01/news/rave_bologna_continua_dopo_tentato_sgombero_polemiche-425839910/"
+          "titulo": "Trump una belva ferita, la guerra come via di fuga alle pressioni del Congresso",
+          "entradilla": "L’attacco, ordinato dal presidente, arriva alla vigilia dell’insediamento del nuovo Congresso guidato dai democratici, decisi a limitare il raggio d’azione di Trump. I dem chiederanno l’impeachment",
+          "enlace": "https://www.repubblica.it/esteri/2027/01/02/news/trump_una_belva_ferita_la_guerra_come_via_di_fuga_alle_pressioni_del_congresso-425840686/"
         },
         {
-          "titulo": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento",
-          "entradilla": "Una mostra immersiva tutta dedicata alla sua vita e alla sua carriera, organizzata con Claudia Mori, aprirà il 27 febbraio alla Fabbrica del vapore di Milano. L’ennesima trovata di un grande veterano che ha scelto, come Mina, di non comparire, riuscendo però a non scomparire",
-          "enlace": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/adriano_celentano_claudia_mori_dalla_via_gluck_alla_luna_mostra_milano-425839860/"
+          "titulo": "La vita blindata di Eisenkot: minacciato dall’estrema destra. In Israele clima da guerra civile",
+          "entradilla": "Anche Golan nel mirino. La polizia scorta i bus guidati da arabi. L’“Intifada di Netanyahu” ricorda l’omicidio Rabin",
+          "enlace": "https://www.repubblica.it/esteri/2027/01/02/news/gadi_eisenkot_minacce_estrema_destra_netanyahu_israele-425840422/"
         },
         {
-          "titulo": "La Curia di Bologna difende don Enrico, il parroco in crociera. “Tutto lecito, ma Zuppi perplesso”",
-          "entradilla": "L’arcidiocesi di Bologna spiega la scelta del prete che ha colto di sorpresa il vescovo. E conclude: “Forse, per la cruna dell'ago del tempo sabbatico, è riuscita a passare anche questa vacanza”",
-          "enlace": "https://bologna.repubblica.it/cronaca/2027/01/01/news/parroco_crociera_enrico_petrucci_curia_bologna_zuppi-425839816/"
+          "titulo": "Cuba, il carretto con l’acqua e i maiali nel cortile: così tirano avanti i Roldán",
+          "entradilla": "Junior fa l’acquaiolo per i palazzi dell’Avana dove l’impianto idrico non funziona più. Barbara si occupa del nipotino: “Il pavimento è bucato, devo evitare che ci cada dentro”",
+          "enlace": "https://www.repubblica.it/esteri/2027/01/02/news/cuba_costo_vita_crisi_economica_famiglia_reportage-425840579/"
         },
         {
-          "titulo": "Papa Leone: “Grato a chi lavora per superare i conflitti con i negoziati”. Poi ringrazia Mattarella",
-          "entradilla": "Primo Angelus dell’anno. E nel suo messaggio per la Giornata mondiale della pace un monito contro l’uso dell’IA nelle guerre",
-          "enlace": "https://www.repubblica.it/cronaca/2027/01/01/news/papa_leone_angelus_pace_mattarella_ia-425839562/"
+          "titulo": "Cuba: “Ecco i droni, difensivi”. Trump rinnova la minaccia: “Ogni opzione è sul tavolo”",
+          "entradilla": "L’isola ammette la produzione dei quadricotteri: “Però non servono ad attaccare”. Intanto Raúl Castro torna a parlare e avverte: “Supereremo tutti gli ostacoli",
+          "enlace": "https://www.repubblica.it/esteri/2027/01/02/news/trump_minaccia_cuba_raul_castro_droni-425840390/"
         },
         {
-          "titulo": "Le guerriere del Rojava",
-          "entradilla": "Hanno combattuto contro lo Stato islamico e contro Assad. Hanno visto compagne morire e amiche diventare schiave sessuali. Per questo non vogliono deporre le armi, anche se in Siria regna una sorta di pace. La lotta, dicono loro, è soltanto all’inizio",
-          "enlace": "https://www.repubblica.it/venerdi/2027/01/01/news/guerriere_rojava_unita_protezione_donne_siria-425835808/"
+          "titulo": "“Il regime era in difficoltà, il raid ha allontanato la svolta”",
+          "entradilla": "Il dissidente Manuel Cuesta Morúa parla dagli arresti domiciliari: “La democrazia si costruisce con il dialogo tra popolo e governo, non con bombe straniere”",
+          "enlace": "https://www.repubblica.it/esteri/2027/01/02/news/manuel_cuesta_morua_intervista_dissidente_cuba_regime_trump-425840051/"
         },
         {
-          "titulo": "Roma, Robinio Vaz è sparito. L’allenatore dell’Hull City: \"Non so dove sia, non lo vedo dal 19 dicembre\"",
-          "entradilla": "Acquistato dal Marsiglia un anno fa per un’operazione da 25 milioni di euro e ceduto in prestito in estate, il 19enne non si presenta più agli allenamenti con il club britannico. A novembre era già stato fermato dalla polizia francese",
-          "enlace": "https://roma.repubblica.it/cronaca/2027/01/01/news/robinio_vaz_sparito_hull_city_roma-425839505/"
+          "titulo": "Panetta: “Il Congresso agisca, gli tagli i fondi per le guerre come ai tempi del Vietnam”",
+          "entradilla": "Intervista a Leon Panetta, ex capo della Cia e del Pentagono. “A Cuba non c’era una minaccia, il presidente ha violato la legge. Serve una intesa bipartisan per fermarlo”",
+          "enlace": "https://www.repubblica.it/esteri/2027/01/02/news/leon_panetta_intervista_cuba_trump_congresso_tagli_fondi-425840258/"
         },
         {
-          "titulo": "La sopravvissuta di Crans Charlotte: “Mi sento in colpa per essere viva, anche una candela fa paura”",
-          "entradilla": "Dal palco della commemorazione parla una delle 115 persone ferite: “Mi chiedo perché abbia subito ustioni solo sul 30% del corpo. Non riesco a guardare in faccia i genitori dei miei amici morti. Quella notte siamo entrati in 12 e usciti in 6”",
-          "enlace": "https://milano.repubblica.it/cronaca/2027/01/01/news/charlotte_crans_montana_sopravvissuta_storia-425839468/"
+          "titulo": "Riccardi: “Umanesimo e solidarietà accomunano Leone e Mattarella”",
+          "entradilla": "Lo storico e fondatore di Sant’Egidio: “Il capo dello Stato è di una generazione anziana ma ha una chiara idea di futuro e non si rassegna all’idea di un’Italia decadente”",
+          "enlace": "https://www.repubblica.it/politica/2027/01/02/news/andrea_riccardi_papa_leone_mattarella_intervista-425840532/"
         },
         {
-          "titulo": "Chi comanda davvero a Kiev: le ombre sul “gruppo Monaco” e le pressioni sulla stampa ucraina",
-          "entradilla": "L’Ukrainska Pravda denuncia le intimidazione dopo le inchieste su David Arakhamia, capogruppo in Parlamento del partito di Zelennsky e sulla rete di influenza di cui fa parte: politici e imprenditori che hanno acquisito un’influenza crescente sull’economia e la politica ucraine",
-          "enlace": "https://www.repubblica.it/esteri/2027/01/01/news/chi_comanda_davvero_kiev_gruppo_monaco_pressioni_ukrainska_pravda_inchieste-425839394/"
+          "titulo": "Incognita data del voto: il Colle attende Meloni. No a governi elettorali",
+          "entradilla": "Il tema non è stato ancora affrontato con il Quirinale ma in caso di dimissioni anticipate non ci sarebbero maggioranze alternative",
+          "enlace": "https://www.repubblica.it/politica/2027/01/02/news/incognita_data_voto_colle_attende_meloni-425840383/"
         },
         {
-          "titulo": "Migranti, strage di Capodanno in mare: almeno 25 morti, quasi tutti donne e bambini",
-          "entradilla": "Il naufragio è avvenuto davanti alla piattaforma petrolifera Didon, tra Tunisia e Libia. Un barcone si è schiantato contro l’impalcatura. 79 persone sono state salvate",
-          "enlace": "https://www.repubblica.it/cronaca/2027/01/01/news/naufragio_migranti_strage_capodanno-425839284/"
+          "titulo": "Primarie, trattativa tra Pd e 5S sulla soglia per il doppio turno",
+          "entradilla": "L’idea dei dem è escludere il ballottaggio solo se uno dei candidati raggiunge il 50%, i contiani vogliono un’asticella più bassa. Ipotesi 12mila gazebo",
+          "enlace": "https://www.repubblica.it/politica/2027/01/02/news/primarie_trattativa_pd_m5s_doppio_turno-425840495/"
         }
       ],
       "analisis": {
-        "resumen": "- **Crans:** Milán rinde homenaje a las víctimas con un concierto conmemorativo en la plaza del Duomo. Hablan familiares, que piden responsabilidades, y una superviviente.\n- **Internacional:** Año Nuevo en La Habana tras el reciente raid de Estados Unidos, las combatientes kurdas del Rojava y las denuncias de presiones a la prensa en Ucrania.\n- **Migración y paz:** Al menos 25 muertos en un naufragio entre Túnez y Libia, con 79 rescatados. El papa León elogia las negociaciones para superar conflictos.\n- **Italia:** Rave en Bolonia con polémica política tras un intento de desalojo, y la Curia boloñesa defiende a un párroco que se fue de crucero.\n- **Economía, cultura y deporte:** El exdirectivo que acusa a Gucci, los 89 años de Celentano y la desaparición del futbolista Robinio Vaz del club al que estaba cedido.",
-        "populismo": 20,
-        "motivo_populismo": "Predomina un tono informativo, pero hay carga emocional en citas como «41 vite calpestate da piedi ingiusti», «Mi sento in colpa per essere viva» o «strage di Capodanno», y algunos ganchos de intriga o denuncia como «il volto nascosto del lusso» y «Chi comanda davvero a Kiev», sin apelaciones claras al pueblo contra las élites ni descalificaciones propias del medio.",
-        "sesgo": "No se aprecia un sesgo partidista claro: la selección es variada y las opiniones más duras aparecen entrecomilladas y atribuidas. Se observa un enfoque de interés humano y testimonial, y en Bolonia se citan el PD, los participantes y se menciona la protesta vecinal, aunque en el texto dado no figura una respuesta directa del centroderecha."
+        "resumen": "- **Ataque de EE. UU. a Irán:** uso de la «Madre de todas las bombas» contra la «montaña nuclear», urgencia de frenar los arsenales de misiles y presión del nuevo Congreso demócrata sobre Trump, incluida la petición de impeachment anunciada y la entrevista a Leon Panetta.\n- **Cuba:** la isla admite producir drones, que califica de defensivos; Trump renueva su amenaza; se suman las penurias de una familia en La Habana y las críticas de un disidente a las «bombas extranjeras».\n- **Política italiana:** incógnita sobre la fecha del voto, negociación entre PD y M5S sobre las primarias y entrevista a Riccardi sobre León y Mattarella.\n- **Israel:** Eisenkot, amenazado por la extrema derecha, en un clima que el titular describe como de «guerra civil».\n- **Economía y cultura:** subidas de precios previstas para 2027 (telefonía, tabaco, túnel del Mont Blanc) y entrevista a la cantante Madame.",
+        "populismo": 23,
+        "motivo_populismo": "Predomina un tono informativo, con algunas expresiones emocionales o alarmistas como «Trump una belva ferita» (una fiera herida), «clima da guerra civile» o «Madre di tutte le bombe», pero apenas hay apelaciones al pueblo contra las élites ni un planteamiento de «nosotros contra ellos» propio del periódico.",
+        "sesgo": "Se aprecia un enfoque crítico hacia Trump y su acción militar: se le llama «belva ferita», se presenta la guerra como una vía de escape a la presión del Congreso y las voces destacadas (Panetta, el disidente cubano) cuestionan los ataques. La expresión «Intifada di Netanyahu» apunta también a una mirada crítica hacia el Gobierno israelí."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.lastampa.it",
       "noticias": [
         {
+          "titulo": "Usa e Israele attacco l’Iran, sganciata la “madre di tutte le bombe”: “Dubbi sulla fine di Khamenei”. Esplosioni a Tel Aviv e Dubai",
+          "entradilla": "Trump dà il via libera all’offensiva: «Era mio dovere agire. Attacco di una portata raramente vista nell’era militare moderna». Teheran risponde con i missili",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/diretta/usa_israele_attacco_iran_diretta-15840948/"
+        },
+        {
+          "titulo": "Il blitz di Donald per evitare l’alt del Congresso: “Mio dovere agire. Volevano spargere fentanyl nell'aria”",
+          "entradilla": "Una riedizione, in un format più limitato, dell’attacco a sorpresa del 28 febbraio. Gli oltre 70 raid sull’Iran, che hanno preso di mira sia postazioni missilistiche, di difese ...",
+          "enlace": "https://www.lastampa.it/editoriali/lettere-e-idee/2027/01/02/news/israele_palestina_stato_ora_la_palla_e_nel_campo_israeliano_giordano_stabile-15840669/"
+        },
+        {
+          "titulo": "Trump scavalca i consiglieri e attacca l’Iran: le tre ragioni dei raid",
+          "entradilla": "La rabbia per quanto si comportano male gli iraniani, il nucleare e il passaggio di consegne al Congresso dietro il raid voluto dal presidente Usa",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/news/trump_iran_ragioni_attacco-15840958/"
+        },
+        {
+          "titulo": "Così è nata “Vera Alleanza”, il nome in codice per la nuova offensiva Usa-Israele",
+          "entradilla": "Teheran risponde con i missili su Israele",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/news/usa_israele_cosi_e_nata_vera_alleanza_attacco_iran-15840963/"
+        },
+        {
+          "titulo": "Iran, perché Trump ha riaperto la guerra: il dossier Usa sulle armi chimiche e biologiche",
+          "entradilla": "Un alto funzionario dell’Amministrazione americana rivela a La Stampa i retroscena dell’offensiva: dai negoziati falliti alla presunta minaccia delle armi di distruzione di massa. L’intelligence declassificata da Washington non è stata ancora resa pubblica. L’operazione militare durerà giorni",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/news/iran-trump-guerra-dossier-usa-armi-chimiche-biologiche-15840974/"
+        },
+        {
+          "titulo": "Iran, cos’è la “madre di tutte le bombe” Moab sganciata dagli Usa e perché Trump l’ha usata",
+          "entradilla": "Per la prima volta nel conflitto contro Teheran gli Stati Uniti impiegano la Moab, uno dei più potenti ordigni convenzionali del loro arsenale. Nel mirino un avamposto dei Pasdaran nel Golfo Persico. Il precedente in Afghanistan nel 2017",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/news/iran-madre-tutte-bombe-moab-cosa-e-trump-isola-farsi-15840989/"
+        },
+        {
+          "titulo": "Missili iraniani, la notte di fuoco nei cieli della Giordania: lampi ed esplosioni",
+          "entradilla": "Il buio della notte squarciato da lampi improvvisi e scie di fuoco. Le immagini mostrano il passaggio dei missili iraniani nei cieli della Giordania durante la nuova offensiva in Medio Oriente. Il video racconta l’estensione del conflitto oltre i confini dell’Iran.",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/video/missili_iraniani_la_notte_di_fuoco_nei_cieli_della_giordania_lampi_ed_esplosioni-15841006/"
+        },
+        {
+          "titulo": "Vucic: “L’Europa rischia una grande guerra”",
+          "entradilla": "L’ex presidente serbo: “Studenti allo sbando, la gente si stuferà. Col dialogo Mosca avrebbe agito diversamente”",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/news/vucic_serbia_europa_rischia_grande_guerra-15840837/"
+        },
+        {
+          "titulo": "L’inafferrabile Donbass che per 15 volte lo Zar non è riuscito a conquistare",
+          "entradilla": "Il presidente russo lascia che siano i militari a fallire le previsioni. Per l’Istituto di studi sulla guerra Usa “sono scollegate dalla realtà”",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/news/donbass_russia_putin_ucraina_guerra_zelensky-15840863/"
+        },
+        {
+          "titulo": "La Stella di David e il tappetino verde: Mansour Abbas, un leader sorprendente e ambiguo",
+          "entradilla": "Provocatorio ma dialogante, capace di capire gli avversari e di usare sempre le parole giuste",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/news/mansour_abbas_israele_hamas_palestinesi_netanyahu_eisenkot-15840802/"
+        },
+        {
+          "titulo": "Cuba, il tramonto di una dinastia. L’ultimo Castro custode del potere e della rivoluzione appassita",
+          "entradilla": "La saga della famiglia di Fidel si avvia alla fine dopo la sfida di Donald Trump",
+          "enlace": "https://www.lastampa.it/esteri/2027/01/02/news/cuba_tramonto_dinastia_castro_potere_rivoluzione-15840829/"
+        },
+        {
           "titulo": "Cuba ammette: nel sito colpito venivano prodotti droni, ma per difesa. Raul Castro: “Supereremo ogni ostacolo”",
           "entradilla": "Messaggio al suo popolo per il nuovo anno, ma senza riferimenti diretti all'attacco Usa",
           "enlace": "https://www.lastampa.it/esteri/2027/01/01/news/raul_castro_rompe_il_silenzio_cuba_superera_ogni_ostacolo-15840289/"
-        },
-        {
-          "titulo": "Gli Usa alzano al 35% i dazi su auto e componenti importati dal Canada",
-          "entradilla": "Dopo la Cina il presidente rilancia la guerra commerciale anche con Ottawa. Il premier Carney: «Misure ingiustificate, così si violano gli accordi»",
-          "enlace": "https://www.lastampa.it/esteri/2026/12/31/news/trump_35_dazi_canada-15840241/"
-        },
-        {
-          "titulo": "Trump rispolvera la legge anticomunista del 1954: negli Usa torna lo spettro del maccartismo",
-          "entradilla": "Il presidente Usa incarica il Dipartimento di Giustizia di valutare l'applicazione della norma contro persone e gruppi legati a Cuba. Nel mirino anche i Socialisti Democratici americani",
-          "enlace": "https://www.lastampa.it/esteri/2027/01/01/news/trump_legge_comunisti_maccartismo-15840522/"
-        },
-        {
-          "titulo": "Crans, Charlotte un anno dopo: “Eravamo in dodici, siamo usciti in sei. Ora ho paura anche di una candela”",
-          "entradilla": "La testimonianza della giovane ginevrina alla cerimonia in ricordo delle vittime del Constellation. Gli amici perduti, il trauma e le difficoltà di tornare alla normalità. Una sofferenza condivisa dalla sedicenne milanese Sofia Donadio",
-          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana-charlotte-sopravvissuta-rogo-racconto-sei-amici-morti-15840391/"
-        },
-        {
-          "titulo": "Crans Montana, Milano ricorda le vittime. I familiari: “L’Italia non ci ha lasciato soli”",
-          "entradilla": "Il padre di Francesca Nota, tra i feriti nel rogo del locale svizzero: “A mezzanotte ha pianto tanto. Ci siamo riuniti in casa, con altre famiglie di suoi amici e compagni del Virgilio”",
-          "enlace": "https://www.lastampa.it/milano/2027/01/01/news/crans_montana_milano_concerto_vittime_testimonianze-15840554/"
-        },
-        {
-          "titulo": "Il presidente Cassis: “Scoprire cos'è successo quella notte”",
-          "entradilla": "L’ambasciatore italiano: «Spero in una sentenza entro il 2028». Davanti al memoriale delle 41 vittime il raccoglimento di parenti e amici dei ragazzi che hanno perso la vita nell’incendio dello scorso Capodanno",
-          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana_un_anno_dopo_veglia_dei_familiari_e_campane_a_lutto_all_ora_della_tragedia-15840306/"
-        },
-        {
-          "titulo": "Crans-Montana, la lettera delle famiglie dei sopravvissuti: “Non abbiamo la forza di tornare lì”",
-          "entradilla": "A un anno dalla strage, quattro famiglie italiane dei sopravvissuti scrivono alle autorità svizzere: «Chiediamo piena luce sulle responsabilità e risposte concrete per i nostri figli. Ogni rinvio pesa due volte»",
-          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/crans-montana-anniversario-strage-lettera-famiglie-sopravvissuti-verita-giustizia-15840340/"
-        },
-        {
-          "titulo": "Il concerto mancato dei Tamango, la Questura blocca l’esibizione alla bocciofila occupata",
-          "entradilla": "Lo spettacolo si è svolto comunque con gli altri artisti in programma",
-          "enlace": "https://www.lastampa.it/torino/2027/01/01/news/concerto_tamango_bocciofila_occupata_michelotti-15840586/"
-        },
-        {
-          "titulo": "Strage di migranti a Capodanno al largo della Tunisia, donne e bambini tra i 25 morti",
-          "entradilla": "Sea Watch: un gommone ha urtato una piattaforma dismessa, si teme un bilancio più grave",
-          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/strage_di_migranti_a_capodanno_al_largo_della_tunisia_donne_e_bambini_tra_i_25_morti-15840383/"
-        },
-        {
-          "titulo": "Pedaggi, sigarette e telefono: tutti i rincari del 2027. Ma a pesare di più resta l’energia",
-          "entradilla": "Dai caselli alle tabaccherie, passando per treni e bollette: che cosa cambia da oggi per le famiglie, che cosa aumenterà nei prossimi mesi e dove invece si risparmia",
-          "enlace": "https://www.lastampa.it/economia/2027/01/01/news/aumenti_2027_pedaggi_sigarette_telefono_bollette-15840412/"
-        },
-        {
-          "titulo": "Milano, ragazza irlandese circondata e molestata da tre uomini nella folla di Capodanno",
-          "entradilla": "La 27enne sarebbe stata avvicinata in via Mazzini mentre raggiungeva piazza Duomo",
-          "enlace": "https://www.lastampa.it/cronaca/2027/01/01/news/milano_ragazza_irlandese_circondata_e_molestata_da_tre_uomini_nella_folla_di_capodanno-15840547/"
-        },
-        {
-          "titulo": "Torino, il Colle della Maddalena in fiamme: il Capodanno 2027 rischia di finire in disastro",
-          "entradilla": "Al Colle della Maddalena la festa per il Capodanno 2027 ha rischiato di trasformarsi in disastro per l'incoscienza di chi ha acceso i fuochi troppo vicino a piante e rami ormai secchi. A mezzanotte è divampato un incendio che ha richiesto l'intervento dei vigili del fuoco. Il rogo ha rischiato di pr",
-          "enlace": "https://www.lastampa.it/torino/2027/01/01/video/il_colle_della_maddalena_in_fiamme_il_capodanno_2027_rischia_di_finire_in_disastro-15840277/"
         }
       ],
       "analisis": {
-        "resumen": "- **Crans-Montana, un año después:** actos de recuerdo a las 41 víctimas del incendio de Año Nuevo, testimonios de supervivientes y familias que piden aclarar responsabilidades.\n- **Estados Unidos:** sube al 35% los aranceles a autos y componentes de Canadá, y Trump encarga valorar la aplicación de una ley anticomunista de 1954 contra personas y grupos ligados a Cuba.\n- **Cuba:** admite que en el sitio atacado se producían drones, aunque con fines defensivos; Raúl Castro afirma que superarán los obstáculos.\n- **Migración:** 25 muertos, entre ellos mujeres y niños, en un naufragio frente a Túnez; Sea Watch teme que el balance sea mayor.\n- **Italia:** subidas de precios previstas para 2027, una joven irlandesa molestada en Milán, un incendio en Turín por fuegos de Año Nuevo y un concierto bloqueado por la policía.",
-        "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo, con cierta carga emocional en las citas sobre Crans-Montana («Ahora tengo miedo hasta de una vela») y expresiones llamativas como «Strage», «vuelve el fantasma del macartismo» o «acabar en desastre», pero sin apelaciones al pueblo contra las élites ni descalificaciones relevantes propias del medio.",
-        "sesgo": "Se aprecia un enfoque de interés humano, centrado en las víctimas, y un encuadre algo crítico hacia las medidas de Trump («vuelve el fantasma del macartismo», «relanza la guerra comercial»). Con solo estos titulares no puede afirmarse una orientación política clara."
+        "resumen": "- **Ataque de EE. UU. e Israel contra Irán:** Washington emplea la bomba MOAB, Teherán responde con misiles y se informa de explosiones en Tel Aviv y Dubái. Los titulares mencionan además \"dudas sobre el fin de Jameneí\".\n- **Razones de Trump:** defiende que era su \"deber actuar\"; se citan el programa nuclear, supuestas armas químicas y biológicas (inteligencia aún no publicada) y el deseo de evitar el freno del Congreso.\n- **Extensión del conflicto:** imágenes de misiles iraníes sobre Jordania y relato sobre \"Vera Alleanza\", nombre en clave de la nueva ofensiva.\n- **Europa, Rusia y Oriente Próximo:** Vucic advierte del riesgo de una gran guerra, se analiza la resistencia del Donbás ante los intentos rusos de conquista y se perfila al líder Mansour Abbas.\n- **Cuba:** reconoce que en el lugar atacado se fabricaban drones \"para defensa\"; Raúl Castro promete superar los obstáculos y se aborda el ocaso de la dinastía Castro.",
+        "populismo": 23,
+        "motivo_populismo": "Predomina un registro informativo y explicativo, con toques sensacionalistas como \"madre di tutte le bombe\", \"la notte di fuoco\" o \"squarciato da lampi\", pero casi sin apelaciones al pueblo contra las élites ni descalificaciones propias, y las frases más contundentes son en general citas atribuidas.",
+        "sesgo": "No se aprecia una toma de partido clara: se recoge la justificación de Trump, pero también se señala que esquiva al Congreso y a sus asesores y que la inteligencia no se ha publicado. El enfoque se centra en la dimensión militar y en las decisiones de los líderes, con poca presencia en estos titulares de las víctimas civiles o de la versión iraní."
       }
     },
     {
@@ -258,12 +258,42 @@
       "web": "https://www.ilgiornale.it",
       "noticias": [
         {
-          "titulo": "L’Avana ammette: “Nella base colpita dagli Usa venivano prodotti droni, ma solo a scopo difensivo”",
+          "titulo": "Gli Usa e Israele attaccano l’Iran. Tel Aviv: “Raso al suolo l’edificio dove si trovava Khamenei”. Teheran reagisce con missili, Pezeshkian: “La risposta sarà devastante” \"Volevano spargere il fentanyl nell'aria\". Ecco perché sono ripresi i raid",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/diretta/cronaca-internazionale/gli-usa-e-israele-attaccano-liran-khamenei-nel-mirino-teheran-risponde-con-lanci-di-missili-un-morto-a-dubai/"
+        },
+        {
+          "titulo": "Scoppi e sirene, l’attacco visto dal rifugio con anziani e bambini. Il racconto della notte di Israele Allarmi in Israele, le voci da Tel Aviv",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/news/guerra/scoppi-e-sirene-lattacco-visto-dal-rifugio-con-anziani-e-bambini-il-racconto-della-notte-di-israele/"
+        },
+        {
+          "titulo": "La guerra del barile, l’altro fronte dell’attacco all’Iran",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/news/guerra/la-guerra-del-barile-laltro-fronte-dellattacco-alliran/"
+        },
+        {
+          "titulo": "La guerra che può cambiare l’ordine mondiale",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/news/guerra/la-guerra-che-puo-cambiare-lordine-mondiale/"
+        },
+        {
+          "titulo": "La rappresaglia iraniana: commando suicidi, miliziani sciiti e attentati in Occidente",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/news/guerra/rappresaglia-iraniana-non-solo-droni-e-missili-commando-suicidi-miliziani-sciiti-e-lopzione-attentati-in-occidente/"
+        },
+        {
+          "titulo": "Il fascismo che piace alla sinistra",
+          "entradilla": "",
+          "enlace": "https://www.ilgiornale.it/news/interni/il-fascismo-che-piace-alla-sinistra/"
+        },
+        {
+          "titulo": "L’Avana ammette: “Droni nella base colpita dagli Usa”. E il Pentagono muove nuovi mezzi per possibili raid",
           "entradilla": "",
           "enlace": "https://www.ilgiornale.it/diretta/guerra/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo-trump-immagino-che-la-sua-famiglia-lascera-il-paese/"
         },
         {
-          "titulo": "Milano, Capodanno in piazza dopo 17 anni. Una 27enne irlandese: “Io molestata da due nordafricani” Grave una 18enne per i botti, una 12enne colpita da un proiettile vagante: quasi 300 i feriti in tutta Italia",
+          "titulo": "Milano, Capodanno in piazza dopo 17 anni. Una 27enne irlandese: “Io molestata da due nordafricani” Un morto e quasi 300 feriti per i botti: 57 minori coinvolti, mani amputate e un 17enne gravissimo",
           "entradilla": "",
           "enlace": "https://www.ilgiornale.it/news/nazionale/a-milano-il-capodanno-torna-in-piazza-dopo-17-anni-un-accoltellamento-a-pochi-passi-dal-concerto/"
         },
@@ -286,43 +316,13 @@
           "titulo": "I sopravvissuti all’inferno: “Il nostro grazie a chi non c’è più”",
           "entradilla": "",
           "enlace": "https://www.ilgiornale.it/news/attualita/i-sopravvissuti-allinferno-il-nostro-grazie-a-chi-non-ce-piu/"
-        },
-        {
-          "titulo": "Il primario del Niguarda: “Salvati 12 su 12 ustionati. E inventate nuove cure”",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/attualita/franz-preis-baruffaldi-salvati-12-su-12-ustionati-e-inventate-nuove-cure/"
-        },
-        {
-          "titulo": "Indagini lumaca: attesa maxi perizia, processo ai Moretti forse solo nel 2028",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/cronaca-giudiziaria/indagini-lumaca-attesa-maxi-perizia-processo-ai-moretti-forse-solo-nel-2028/"
-        },
-        {
-          "titulo": "Usa, Trump vieta la vendita di auto cinesi fino al 2042. Pechino annuncia ritorsioni",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/cronaca-internazionale/usa-trump-vieta-la-vendita-di-auto-cinesi-fino-al-2042-pechino-annuncia-ritorsioni/"
-        },
-        {
-          "titulo": "Manovra 2027, tutte le misure che scattano da oggi. Cosa sapere Bollette della luce, il taglio da gennaio 2027: ecco di quanto diminuiscono e chi beneficerà degli sconti sulle tariffe",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/cittadini/manovra-2027-da-oggi-in-vigore-la-legge-di-bilancio-tutte-le-novita/"
-        },
-        {
-          "titulo": "Isee 2027 da rifare: tutte le date, le nuove regole e i documenti da preparare",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/cittadini/isee-2027-scatta-lora-del-rinnovo-tutte-le-date-da-non-mancare-le-nuove-regole-di-calcolo-e-i-documenti-da-preparare/"
-        },
-        {
-          "titulo": "Fisco, tutte le scadenze di gennaio 2027: dal Canone Rai alla rottamazione",
-          "entradilla": "",
-          "enlace": "https://www.ilgiornale.it/news/cittadini/fisco-tutte-le-scadenze-di-gennaio-2027-dal-canone-rai-alla-rottamazione-il-calendario-completo/"
         }
       ],
       "analisis": {
-        "resumen": "- **Año Nuevo:** en Milán vuelve la fiesta en la plaza tras 17 años. Una irlandesa de 27 años denuncia haber sido molestada por dos norteafricanos. En toda Italia hay casi 300 heridos, entre ellos una joven de 18 años grave por petardos y una niña de 12 alcanzada por una bala perdida.\n- **Crans-Montana, un año después:** actos de memoria por los 41 jóvenes fallecidos, testimonios de supervivientes y del médico del hospital Niguarda, y un proceso a los Moretti que quizá no llegue hasta 2028.\n- **Política e internacional:** muere a los 81 años el padre del vicepresidente Salvini, que recibe insultos. La Habana admite que en una base atacada por EE. UU. se fabricaban drones, «solo con fines defensivos». Trump veta la venta de coches chinos hasta 2042 y Pekín anuncia represalias.\n- **Migración:** naufragio frente a Túnez con al menos 25 muertos entre mujeres y niños.\n- **Economía:** medidas de los presupuestos de 2027, rebaja de la factura de la luz, renovación del ISEE (indicador de situación económica) y plazos fiscales de enero.",
-        "populismo": 22,
-        "motivo_populismo": "Predomina un tono informativo, sobre todo en economía e internacional, aunque hay rasgos emocionales y sensacionalistas («insultos choc», «Fai veramente schifo», «inferno», «Indagini lumaca») y se destaca el origen de los presuntos agresores, sin apelaciones claras al pueblo contra las élites.",
-        "sesgo": "No se aprecia una línea partidista clara, pero sí un enfoque de crónica emotiva; mencionar a «dos norteafricanos» en un titular y destacar los insultos contra Salvini puede dar relieve a temas de seguridad, inmigración y agravio político, aunque también se informa de las víctimas del naufragio de migrantes."
+        "resumen": "- **Ataque de EE. UU. e Israel contra Irán:** Tel Aviv afirma haber arrasado el edificio donde estaba Jamenei y Teherán responde con misiles. Se recogen relatos desde los refugios en Israel y análisis sobre el petróleo, el orden mundial y posibles represalias en Occidente.\n- **Otros focos internacionales:** La Habana admite que había drones en una base atacada por EE. UU., y un naufragio frente a Túnez deja al menos 25 muertos, entre ellos mujeres y niños.\n- **Nochevieja:** En Milán, una irlandesa de 27 años denuncia abusos por parte de dos norteafricanos. Los petardos dejan un muerto y casi 300 heridos.\n- **Política italiana:** Muere a los 81 años el padre de Salvini y se registran insultos contra el vicepresidente. Aparece además el titular «El fascismo que gusta a la izquierda».\n- **Crans-Montana:** Milán y la localidad suiza recuerdan, un año después, a las víctimas del incendio, en el que murieron 41 jóvenes.",
+        "populismo": 40,
+        "motivo_populismo": "Hay dramatismo y sensacionalismo («Raso al suolo», «inferno», «insulti choc», «mani amputate», la cita «Fai veramente schifo»), destaca el origen «nordafricani» de los presuntos agresores y contrapone a la izquierda con «Il fascismo che piace alla sinistra», aunque muchos titulares son informativos y no hay apelaciones claras al pueblo frente a las élites.",
+        "sesgo": "Se aprecia un enfoque crítico hacia la izquierda («Il fascismo che piace alla sinistra») y una selección que resalta amenazas a la seguridad, el origen de presuntos agresores y los insultos contra Salvini. En la cobertura de la guerra predomina la perspectiva desde Israel y el riesgo de represalias iraníes, aunque también se cita al presidente iraní Pezeshkian."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://www.ilfattoquotidiano.it",
       "noticias": [
         {
-          "titulo": "Casa dolce casa, le agevolazioni fiscali del 2027 per ristrutturazioni, mobili, efficientamento energetico e affitti",
-          "entradilla": "Anno nuovo, agevolazioni sulla casa nuove. O rinnovate. Dalla riduzione della tassazione sugli affitti, al ritorno della cedolare secca per i negozi, alle regole per le agevolazioni sulla prima casa. Ecco cosa prevede la legge di Bilancio per il 2027. Senza contare la definizione delle pratiche di c",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/agevolazioni-fiscali-per-casa-2027/8617448/"
+          "titulo": "Gli Usa e Israele bombardano l’Iran: “Volevano uccidere Trump”. Teheran colpisce Dubai, Oman, Bahrein e Qatar",
+          "entradilla": "L'articolo Gli Usa e Israele bombardano l’Iran: “Volevano uccidere Trump”. Teheran colpisce Dubai, Oman, Bahrein e Qatar proviene da Il Fatto Quotidiano .",
+          "enlace": "https://www.ilfattoquotidiano.it/mondo/live-post/2027/01/02/attacco-iran-usa-israele-golfo-notizie/8617737/"
         },
         {
-          "titulo": "Sales morto, il calcio è di nuovo sotto choc: un altro scontro fatale dopo il caso De Miguel",
-          "entradilla": "Due tragedie, due scontri e due giovani calciatori morti. A distanza di meno di due mesi, il mondo del calcio si trova a fare i conti con un’altra morte arrivata dopo un impatto sul terreno di gioco. L’ultima è quella di Arthur Sales, attaccante brasiliano del Mamelodi Sundowns, scomparso a 24 anni ",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/arthur-sales-morto-calcio-reazioni-scontro-jesus-de-miguel/8617472/"
+          "titulo": "Usa e Israele attaccano l’Iran. Axios: “Per Tel Aviv Khamenei è stato ucciso”. Dubai intercetta missile di Teheran, un morto",
+          "entradilla": "L'articolo Usa e Israele attaccano l’Iran. Axios: “Per Tel Aviv Khamenei è stato ucciso”. Dubai intercetta missile di Teheran, un morto proviene da Il Fatto Quotidiano .",
+          "enlace": "https://www.ilfattoquotidiano.it/mondo/live-post/2027/01/02/usa-e-israele-attaccano-liran-axios-per-tel-aviv-khamenei-e-stato-ucciso-dubai-intercetta-missile-di-teheran-un-morto/8617744/"
         },
         {
-          "titulo": "Israele torna a sedersi nel board dell’Unicef dopo 14 anni. Msf: “Inaccettabile, mina la credibilità delle Nazioni Unite”",
-          "entradilla": "Mentre a Gaza i padri piangono i loro figli uccisi nell’attacco di questa notte, dove sono morti almeno due bambini, Israele festeggia l’ingresso del consiglio esecutivo dell’Unicef. Dal 1 gennaio e per un anno avrà un posto tra i 36 membri del board che detta le linee politiche, programmatiche e de",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/israele-unicef-consiglio-esecutivo-notizie/8617432/"
+          "titulo": "Bellissimo discorso",
+          "entradilla": "Un bellissimo discorso – la mia vignetta per la prima pagina de il Fatto Quotidiano oggi in edicola! #mattarella #annonuovo #vignetta #satira #natangelo Ogni giovedì le mie vignette, rubriche e notizie in esclusiva direttamente nella tua casella di posta. Gratis, per giunta. \u000b-Iscriviti a La Settima",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/02/bellissimo-discorso-vignetta-natangelo-2-gennaio-l/8617738/"
         },
         {
-          "titulo": "Morto Arthur Sales, calciatore del Mamelodi: aveva 24 anni. Lo scontro in allenamento 4 giorni dopo la finale contro il Psg",
-          "entradilla": "Un grave lutto colpisce il calcio sudafricano e mondiale. È morto a soli 24 anni Arthur de Oliveira Sales, attaccante brasiliano dei Mamelodi Sundowns, arrivato nel 2024 come acquisto record per il club sudafricano dopo un lungo percorso tra Brasile, Belgio e Portogallo. Appena quattro giorni prima ",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/arthur-sales-morto-mamelodi-sundowns-notizie-oggi/8617459/"
+          "titulo": "Assumere a dicembre è davvero la soluzione?",
+          "entradilla": "A dicembre, in molte piccole imprese gli ordini aumentano e parecchi clienti vogliono la consegna prima delle feste. Si fanno straordinari, si spostano le consegne e, quando nemmeno così si riesce a stare dietro al lavoro, il titolare si fa una domanda: “Siamo in pochi o, quando siamo pieni di lavor",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/02/piccole-imprese-assunzioni-capacita-produttiva/8614496/"
         },
         {
-          "titulo": "“A tutti coloro la cui vita ha preso una svolta nel 2026: mantenete la calma. Ho sentito tutto quest’anno e sono ancora qui”: il messaggio di Monfils",
-          "entradilla": "“A tutti coloro la cui vita ha preso una svolta quest’anno: mantenete la calma. Non vi state spezzando. Vi state rafforzando“. È questo il messaggio che Gael Monfils ha voluto affidare ai social per salutare il 2026, scegliendo parole profonde per raccontare un periodo di grandi cambiamenti personal",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/a-tutti-coloro-la-cui-vita-ha-preso-una-svolta-nel-2026-mantenete-la-calma-ho-sentito-tutto-questanno-e-sono-ancora-qui-il-messaggio-di-monfils/8617445/"
+          "titulo": "Saldi invernali 2027: come capire se un vestito è davvero di qualità",
+          "entradilla": "Si avvicinano i saldi invernali: si parte martedì 5 gennaio 2027 in quasi tutte le regioni d’Italia. Chi segue questa rubrica sa bene che, per parlare di sostenibilità nella moda, bisogna innanzitutto produrre meno e meglio e acquistare consapevolmente. Approfittare dei saldi solo per lo gusto dello",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/02/saldi-invernali-qualita-durabilita-abbigliamento-come-scegliere-rulli/8610291/"
         },
         {
-          "titulo": "Il K-Pop incontra Dungeons & Dragons: nasce Idols of the Neon Dark, il gioco di ruolo ispirato alla cultura coreana",
-          "entradilla": "E se per sconfiggere un mostro servisse una coreografia perfetta, eseguita insieme alla propria crew? Dopo aver conquistato classifiche, piattaforme di streaming e videogames, il K-Pop arriva anche sui tavoli da gioco, con un’ambientazione in cui nessuno vince da solo. Lanciato inizialmente su Kicks",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/idols-neon-dark-kpop-dungeons-dragons-notizie/8616092/"
+          "titulo": "La manovra guarda alle urne più che al futuro. E sulla sicurezza solo una pezza",
+          "entradilla": "Leggendo la legge di bilancio appena approvata mi sono chiesto quale relazione esista tra la durata di alcune agevolazioni fiscali e quella della legislatura. Non sono un esperto di finanza pubblica. Confesso tuttavia che, da cittadino, le iniziali perplessità si sono presto trasformate in disappunt",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/02/legge-bilancio-2027-manovra-elettorale-sicurezza-opinione/8616849/"
         },
         {
-          "titulo": "Gli spaghetti “alla toscana” con latte e salsiccia, quelli da un milione di dollari e quelli “sporchi”: ecco cinque ricette che hanno conquistato gli americani nel 2026",
-          "entradilla": "Ci sono sia la parola “Tuscan” sia la parola “Spaghetti”. C’è chi mostra i video della preparazione sui social e lo fa con un certo orgoglio: sono i “Tuscan Baked Spaghetti“, una delle ricette più apprezzate dai lettori del sito gastronomico statunitense The Kitchn, fondato nel 2005. Ora, che la pas",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/gli-spaghetti-alla-toscana-con-latte-e-salsiccia-quelli-da-un-milione-di-dollari-e-quelli-sporchi-ecco-cinque-ricette-che-hanno-conquistato-gli-americani-nel-2026/8617423/"
+          "titulo": "Due anni fa un’emorragia al cervello. Da allora ho imparato tante cose",
+          "entradilla": "Il 17 febbraio 2024 chi scrive è stato colpito da una emorragia al cervello che di solito non dà scampo. Da allora ho imparato tante cose, più in due anni che nel resto della vita. Il mondo è cambiato e ne sono riconoscente. Ad esempio ho capito che la malattia fa parte della vita, ma […] L'articolo",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/02/emorragia-cerebrale-disabilita-riabilitazione-testimonianza-sergio-noto/8617061/"
         },
         {
-          "titulo": "I Los Angeles Lakers finiscono in mano al fratello del genero di Trump: l’affare miliardario di Josh Kushner",
-          "entradilla": "La cessione dei Los Angeles Lakers entra in una fase decisiva. Josh Kushner e Bob Iger hanno infatti sottoscritto l’accordo definitivo per l’acquisizione della storica franchigia NBA, sulla base di una valutazione complessiva di 12,5 miliardi di dollari, pari a circa 11,8 miliardi di euro. La notizi",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/los-angeles-lakers-vendita-kushner-iger-donald-trump-fratello-genero-cifra-record-spesa/8617411/"
+          "titulo": "Usa e Israele attaccano l’Iran, Eisenkot: “L’obiettivo di questa operazione è colpire le loro capacità nucleari”",
+          "entradilla": "“Poco fa lo Stato di Israele, insieme agli Stati Uniti, ha avviato un’operazione congiunta, intensa e mirata, il cui obiettivo è colpire in modo significativo e duraturo le capacità nucleari e militari del regime iraniano”. Lo ha dichiarato il premier israeliano Gadi Eisenkot in un messaggio video r",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/02/eisenkot-attacchi-usa-israele-iran-video-messaggio-colpire-capacita-nucleari/8617726/"
         },
         {
-          "titulo": "Crans-Montana, la nonna di Achille Barosi: “Lo sento sempre vicino, ora aspettiamo la giustizia”",
-          "entradilla": "“Io come nonna ce l’ho sempre vicino: io lo sento, mi manda segnali. Non dico che Achille era, ma che Achille è”. Così la nonna di Achille Barosi, una delle due vittime milanesi della strage di Crans-Montana, il rogo nel locale Le Constellation che lo scorso Capodanno provocò la morte di 41 persone ",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/incendio-crans-montana-nonna-achille-barosi-notizie/8617419/"
+          "titulo": "Attacco missilistico di Usa e Israele contro l’Iran. Trump rivendica e Eisenkot conferma: “Operazione congiunta”. Teheran risponde, esplosioni anche a Tel Aviv",
+          "entradilla": "“Questa sera gli Stati Uniti hanno colpito la Repubblica islamica dell’Iran con un attacco missilistico, aereo e con droni di una portata raramente vista nell’era militare moderna”. Con queste parole Donald Trump ha confermato la notizia di un attacco congiunto, chiamato “Operazione vera alleanza” d",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/02/missili-di-usa-e-israele-contro-liran-trump-conferma-sferrato-attacco-di-rara-potenza-teheran-risponde-esplosioni-anche-a-tel-aviv/8617703/"
         },
         {
-          "titulo": "“Deve prestare attenzione, è mal consigliato. Gianetti? A fare il manager è bravissimo, ma ha scheletri nell’armadio”: Riccò punge ancora Pogacar",
-          "entradilla": "La nuova puntata del dissing tra Riccardo Riccò e Tadej Pogacar apre il 2027 del ciclismo e si allarga anche a Mauro Gianetti, riaccendendo un botta e risposta che già a novembre aveva scosso l’ambiente. Nell’intervista pubblicata nel giorno di Capodanno da OA Sport, Riccò ha alzato il tiro nei conf",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/deve-prestare-attenzione-e-mal-consigliato-gianetti-a-fare-il-manager-e-bravissimo-ma-ha-scheletri-nellarmadio-ricco-punge-ancora-pogacar/8617402/"
+          "titulo": "Gli esplode un petardo in mano: morto un 28enne a Pompei",
+          "entradilla": "Fa esplodere un petardo in mano e muore. Tragedia nel giorno di Capodanno, quando nel pomeriggio di oggi, la polizia è intervenuta nel rione Fontanelle a Pompei, per la morte di un giovane di 28 anni, che ha perso la vita dopo l’esplosione di un petardo, appunto. Il 28enne, mentre si trovava nel pro",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/petardo-esploso-mano-pompei-notizie/8617525/"
         },
         {
-          "titulo": "“Quando ho scoperto di avere una malattia che mi avrebbe reso cieco ero certo di dover rinunciare allo skateboard. Oggi invece ci salgo di nuovo. La parte più difficile? Essere sottovalutato dagli altri”: la storia di Dan Mancina",
-          "entradilla": "Appassionato di skateboard fin da bambino, quando a Dan Mancina è stata diagnosticata la retinite pigmentosa, una malattia degenerativa della retina che lo avrebbe portato a perdere progressivamente la vista, era certo di non poter più praticare quello sport tanto amato. Aveva 13 anni. “Non pensavo ",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/quando-ho-scoperto-di-avere-una-malattia-che-mi-avrebbe-reso-cieco-ero-certo-di-dover-rinunciare-allo-skateboard-oggi-invece-ci-salgo-di-nuovo-la-parte-piu-difficile-essere-sottovalutato-la-storia/8617405/"
+          "titulo": "Cade dal balcone dopo i festeggiamenti per Capodanno: morto 49enne nell’Anconetano",
+          "entradilla": "Era tornato in casa dopo i festeggiamenti notturni di Capodanno, poi è morto precipitando dal balcone di casa sua. È successo a Marzocca di Senigallia (Ancona), dove un uomo di 49 anni è deceduto dopo essere caduto da un’altezza di dieci metri. Secondo le prime ricostruzioni, il 49enne era rientrato",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/caduta-balcone-capodanno-senigallia-morto-ancona/8617521/"
         },
         {
-          "titulo": "“Parlare di queste cose qua mi brucia. Potrei scontentare i tifosi, la rabbia la tengo dentro di me”: così Gattuso",
-          "entradilla": "Capolista con 42 punti in 16 partite, una “favola” fin qui in pieno stile Leicester, ma senza tifosi al seguito. O meglio, solo in trasferta e con una piccola tregua nel mese di dicembre. Il paradosso della Lazio. La formazione biancoceleste infatti non gode del supporto dei tifosi, che ormai in pie",
-          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/parlare-di-queste-cose-qua-mi-brucia-potrei-scontentare-i-tifosi-la-rabbia-la-tengo-dentro-di-me-cosi-gattuso/8617375/"
+          "titulo": "Iran: Trump chiama Eisenkot, “Israele in stato d’allerta per un nuovo attacco”. Londra richiama il personale dell’Ambasciata",
+          "entradilla": "Donald Trump ha parlato con il primo ministro israeliano Gadi Eisenkot per discutere della situazione in Iran e della possibilità di riprendere le operazioni militari contro Teheran. Lo riferiscono ad Axios due funzionari statunitensi e una terza fonte, secondo cui la telefonata è avvenuta mentre si",
+          "enlace": "https://www.ilfattoquotidiano.it/2027/01/01/trump-iran-attacchi-militari-londra-ritiro-ambasciata/8617514/"
         }
       ],
       "analisis": {
-        "resumen": "- **Vivienda:** las ventajas fiscales previstas en la ley de Presupuestos para 2027 en reformas, muebles, eficiencia energética y alquileres.\n- **Luto en el fútbol:** muere a los 24 años Arthur Sales, delantero brasileño del Mamelodi Sundowns, tras un choque en el terreno de juego; el tema ocupa dos noticias.\n- **Internacional y sucesos:** Israel vuelve a la junta de Unicef tras 14 años, con críticas de MSF; la abuela de una víctima del incendio de Crans-Montana espera justicia.\n- **Deporte:** el hermano del yerno de Trump, Josh Kushner, firma con Bob Iger la compra de los Lakers; Riccò vuelve a atacar a Pogacar, Monfils despide 2026 y se aborda la situación de la Lazio, líder sin el apoyo de su afición en casa.\n- **Ocio e historias personales:** un juego de rol inspirado en el K-pop, recetas de espaguetis populares en Estados Unidos y el skater Dan Mancina, que sigue patinando pese a la pérdida de visión.",
+        "resumen": "- **Ataque contra Irán:** Estados Unidos e Israel lanzan una operación conjunta con misiles, aviones y drones. Trump la reivindica y el primer ministro israelí, Eisenkot, señala como objetivo las capacidades nucleares y militares iraníes.\n- **Respuesta y repercusiones:** Irán ataca Dubái, Omán, Baréin y Catar, y se informa de explosiones en Tel Aviv y un muerto. Axios recoge que, según Tel Aviv, Jamenei ha muerto. Otra noticia habla de una posible reanudación de las operaciones y de la retirada de personal de la embajada por parte de Londres.\n- **Sucesos de Año Nuevo:** un joven de 28 años muere en Pompeya al estallarle un petardo y un hombre de 49 fallece al caer de un balcón en la provincia de Ancona.\n- **Política y economía:** un texto de opinión critica la ley de presupuestos por mirar más a las urnas que al futuro, y otro cuestiona si contratar en diciembre es la solución en las pequeñas empresas.\n- **Otros contenidos:** una viñeta sobre un discurso (con la etiqueta de Mattarella), consejos para las rebajas de invierno de 2027 y un testimonio personal tras una hemorragia cerebral.",
         "populismo": 18,
-        "motivo_populismo": "El tono es mayormente informativo, con algunos recursos emocionales o sensacionalistas («di nuovo sotto choc», «scontro fatale», «scheletri nell’armadio», el contraste entre los padres de Gaza que lloran y el Israel que «festeggia»), pero casi sin apelaciones al pueblo frente a las élites.",
-        "sesgo": "En la noticia sobre Unicef se aprecia un encuadre crítico hacia Israel, al yuxtaponer las muertes de niños en Gaza con su «celebración» y destacar en el titular el rechazo de MSF, sin que el fragmento recoja la posición israelí. En el resto, con predominio de deporte, historias personales y temas de servicio, no se aprecia un sesgo claro, aunque destacar el parentesco del comprador de los Lakers con Trump añade un ángulo político."
+        "motivo_populismo": "Predominan los titulares informativos y con atribución de fuentes, con algunos toques de impacto como «“Volevano uccidere Trump”», «bombardano» o «Gli esplode un petardo in mano», y una crítica política en «La manovra guarda alle urne più che al futuro», sin apelaciones claras al pueblo contra las élites ni descalificaciones.",
+        "sesgo": "La selección está dominada por el ataque contra Irán, narrado sobre todo con declaraciones y fuentes estadounidenses e israelíes, aunque también se recoge la respuesta de Teherán. En política interna se aprecia un enfoque crítico hacia los presupuestos en un texto de opinión, insuficiente para atribuir una orientación clara al conjunto de la portada."
       }
     }
   ]

@@ -1,39 +1,39 @@
 {
   "pais": "España",
-  "fecha": "2027-01-01",
-  "turno": 14,
-  "generado": "01/01/2027 18:32",
+  "fecha": "2027-01-02",
+  "turno": 8,
+  "generado": "02/01/2027 08:45",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Lo más repetido es Cuba tras el bombardeo estadounidense (El País, El Mundo, ABC y Público). También se repiten el Año Nuevo (campanadas, primeros bebés, Concierto de Viena), el balance de 2026 y las perspectivas de 2027, el relevo político en España (ABC, Público, OKdiario y, en parte, El Mundo) y el nuevo entrenador del Barça (El Mundo y ABC). Solo OKdiario destaca el servicio militar para los nacidos en 2009.",
-    "crispacion": 47,
-    "motivo_crispacion": "La tensión procede sobre todo del exterior: el bombardeo estadounidense sobre La Habana, las amenazas de Trump y la disputa comercial con China. En España hay roces por el relevo de gobierno, las negociaciones entre PP y Vox, la denuncia del PP sobre los agentes en Ceuta y el lenguaje polarizado de algunos titulares. La compensan muchas noticias ligeras de Año Nuevo: campanadas, primeros bebés, deportes, calendario laboral, viajes y mejor calidad del aire en Madrid."
+    "temas": "Predominan los ataques de EE. UU. e Israel contra Irán y la respuesta iraní (El País, El Mundo, ABC), la ofensiva sobre Cuba y el nuevo ciclo político español: la llegada del PP, el dilema de Vox sobre entrar en el Gobierno, el futuro del PSOE y sus causas judiciales. OKdiario es el único centrado en horóscopos, consejos prácticos y consumo, sin noticias políticas en la selección facilitada.",
+    "crispacion": 72,
+    "motivo_crispacion": "La tensión es alta sobre todo por la escalada bélica entre EE. UU., Israel e Irán, los ataques a Cuba y la propuesta demócrata de juicio político a Trump. En España pesan las causas judiciales que afectan al PSOE y al entorno de Sánchez, la sentencia de Kitchen contra el PP, el veto a Bildu y el debate sobre Vox. Los contenidos de cultura, televisión, tecnología y, especialmente, los de servicio de OKdiario rebajan el tono general."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "Empiezo el año mirando quién paga la cuenta. Mientras las pantallas repartían 100.000 euros como espectáculo, había repartidores en huelga, con un seguimiento que CCOO califica de amplio. Ahí está la noticia: quienes llevan la cena a casa tienen que parar en Año Nuevo para que se les escuche. Y la edad legal de jubilación llega a los 67: dos años más de vida entregados al trabajo, que se nos presentan como simple aritmética. Con PP y Vox negociando gobierno, toca defender pensiones y servicios públicos en la calle, sin esperar a las urnas.\n\nFuera, Washington bombardea el puerto de La Habana y avisa de que todas las opciones siguen abiertas. Los cubanos dicen merecer vivir mejor, y es verdad. Pero ese futuro les corresponde decidirlo a ellos, sin bombas ni tutelas. La soberanía de un pueblo no se negocia a punta de misil."
+      "texto": "Abro el año y las portadas huelen a pólvora: Estados Unidos e Israel vuelven a bombardear Irán, tras atacar también Cuba. Se invocan armas químicas sin mostrar pruebas y se desempolva una doctrina de hace doscientos años. Yo lo llamo imperialismo: la fuerza militar al servicio del dominio sobre territorios, recursos y rutas. Quien defiende a la clase trabajadora no necesita simpatizar con el régimen iraní para saber que las bombas no liberan a nadie y que los muertos y la factura suelen recaer sobre los de abajo.\n\nAquí, mientras tanto, el debate gira en torno a juzgados, vetos y sillones. Quiero oír hablar de alquileres, salarios, sanidad y escuela pública, y de quién se opone a que España acompañe esta escalada. Ante un gobierno del PP, con Vox aplaudiendo a Trump y llamando a la puerta, toca organizarse en el trabajo y en el barrio. La paz también es una conquista obrera."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Año nuevo, amos de siempre. En La Habana, la gente grita que merece vivir mejor, atrapada entre las bombas de Washington y un régimen que le pide resistir en nombre de una revolución que hace mucho se convirtió en Estado. No hay que elegir verdugo: ni intervención ni partido único. La isla es de quienes la habitan. Aquí se anuncia relevo en la Moncloa y se negocian coaliciones, como si cambiar de gestor fuera cambiar de vida. Mientras tanto, la jubilación llega a los 67: trece años subiendo el listón bajo gobiernos de distinto color. La noticia que me interesa es otra: los repartidores pararon en Año Nuevo y CCOO habla de amplio seguimiento. Ojalá las riendas las lleven sus asambleas y no los despachos. Lo que cambia las cosas no se delega: se organiza entre iguales."
+      "texto": "Amanece 2027 y los Estados hacen lo que mejor saben: bombardear. Washington e Israel atacan Irán, Teherán responde con misiles, y quienes corren a los refugios o mueren no han decidido nada. Me repugna el régimen iraní y me repugna que pretendan liberarnos de él desde un bombardero. Que los demócratas planteen un juicio político está muy bien, pero un poder capaz de abrir una guerra así es el problema, lo ocupe quien lo ocupe.\n\nAquí nos ofrecen relevo: juicios, vetos, pactos para repartirse gobiernos. Cambian los inquilinos y el edificio sigue en pie. Yo miro a esos vecinos que pelean contra un McDonald's gigante junto a un colegio. No esperaron a un salvador: se juntaron, y hasta un gobierno tuvo que moverse. Ahí está la política que me interesa. Organicémonos en el barrio, en el trabajo, entre iguales. Sin pedir permiso."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Empieza 2027 y Cuba cumple 68 años de revolución con un grito que lo resume todo: «¡Merecemos vivir mejor!». Claro que lo merecen. Casi siete décadas de partido único y economía dirigida han negado a los cubanos lo elemental: decidir, emprender, prosperar y protestar sin miedo. Pero la libertad difícilmente llega a bombazos. El futuro de la isla deben escribirlo sus ciudadanos.\n\nY Washington, que dice defender el libre mercado, veta por ley los coches chinos hasta 2042. Pekín promete contramedidas y denuncia proteccionismo, curiosa lección viniendo de donde viene. La factura la pagará, como siempre, el consumidor: menos opciones, menos competencia y precios previsiblemente más altos. Si hay un riesgo real de seguridad, que se acredite y se acote. Blindar una industria durante quince años es decirle al ciudadano que otros elegirán por él. Mal propósito de Año Nuevo."
+      "texto": "Según ABC, el Gobierno gastó 94.000 millones en dos meses antes del 29-N. No era dinero del Consejo de Ministros: era de quienes trabajan, ahorran y emprenden, o de sus hijos, si se financia con deuda. Estar en funcionamiento no autoriza a comprometer el futuro a golpe de martes. A quien llega ahora conviene exigirle algo más que cambiar de beneficiarios: revisar cada partida, poner límites al gasto y bajar impuestos. La responsabilidad que se pide a cualquier familia debe empezar en la Moncloa.\n\nY fuera, prudencia. El régimen iraní no merece ninguna nostalgia, y su veto a los petroleros amenaza un comercio del que depende el bolsillo de todos. Pero quien desconfía del poder sin freno debe hacerlo también cuando ese poder bombardea. Un Estado limitado lo es igualmente en la guerra: con controles, explicaciones y pruebas."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Empieza 2027 y, mientras las televisiones nos entretienen con vestidos luminosos y concursos telefónicos, lo importante pasa casi de puntillas. El PP denuncia que Ceuta pierde policías y guardias civiles. Una nación que no protege su frontera está renunciando a ejercer como tal, y los ceutíes no son españoles de segunda. En Melilla, en cambio, los nuevos Regulares recibieron su tarbush: tradición, disciplina y servicio, justo lo que muchos despachos consideran antiguallas.\n\nFuera, Estados Unidos cierra su mercado a los coches chinos y Pekín protesta. Se llama defender la industria propia, y Europa debería tomar nota. Y el Papa recuerda a los cristianos decapitados en Mozambique, una atrocidad que merece portadas enteras.\n\nPP y Vox negocian gobierno. No queremos un simple relevo de sillones: queremos fronteras seguras, control de la inmigración y un Estado que no vuelva a pedir perdón por existir."
+      "texto": "Mientras medio mundo contiene el aliento porque Irán veta la carga de petroleros en el Golfo, conviene preguntarse qué puede hacer España por sí misma. Poco, si seguimos dependiendo de lo que decidan otros. Soberanía es tener energía segura, fronteras vigiladas y defensa propia, y no entrar en guerras ajenas por seguidismo, tampoco por seguir a Washington.\n\nEn casa toca limpiar. Según ABC, el Gobierno gastó 94.000 millones en dos meses antes del 29-N. Que se audite hasta el último euro, y que los tribunales lleguen hasta donde tengan que llegar en los casos que cercan al PSOE.\n\nA Vox le diría que los sillones no bastan. Si entra en el Gobierno, que sea con compromisos firmados sobre inmigración, seguridad y familia. Las élites mediáticas, tan preocupadas ahora por que entre o no entre, sobrevivirán al disgusto. España necesita un cambio de rumbo."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Empiezo 2027 con una preocupación: la fuerza gana terreno a las reglas. El bombardeo de La Habana no traerá por sí solo la libertad a los cubanos. El régimen que les niega derechos merece una condena sin matices, pero eso no convierte un ataque militar en una política democrática. España y Europa deben defender una salida negociada, con libertades verificables y sin tutelas.\n\nEn casa se abre otro ciclo. Si Feijóo va a gobernar, le pediría ambición institucional y prudencia en las alianzas: pactar con Vox puede dar números, pero las reformas duraderas exigen hablar también con quien queda enfrente. Y la jubilación a los 67, culminada tras trece años de subida gradual, recuerda algo poco vistoso: los cambios difíciles se digieren mejor con plazos y previsión. Necesitamos menos revancha y más acuerdos que sobrevivan al siguiente Gobierno."
+      "texto": "Empiezo el año preocupado. Nadie que crea en la democracia puede sentir simpatía por el régimen iraní, pero una ofensiva de esta magnitud, que apunta a su líder supremo, exige pruebas, un objetivo claro, respaldo legal y control parlamentario. Acusar no es demostrar. Con misiles cruzando la región y el crudo del Golfo amenazado, la fuerza sin estrategia es una apuesta temeraria. Europa debe pedir contención y defender el Derecho internacional, también cuando incomoda a un aliado.\n\nEn España estrenamos ciclo y convendría no estrenar también trincheras. Los tribunales deben trabajar sin presiones ni condenas anticipadas. El Reglamento del Congreso puede reformarse, pero buscando acuerdos que sirvan igual cuando se esté en la oposición. Y al PP le pediría que gobierne mirando al centro: las mayorías dan derecho a decidir, no a prescindir de los demás. La alternancia funciona cuando nadie confunde ganar con arrasar."
     }
   ],
   "periodicos": [
@@ -42,71 +42,71 @@
       "web": "https://elpais.com",
       "noticias": [
         {
-          "titulo": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
-          "entradilla": "El despliegue militar en La Habana tras el bombardeo de Estados Unidos marca un fin de año aciago en el que el miedo se mezcla con el hartazgo entre los habitantes de la isla",
-          "enlace": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html"
+          "titulo": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
+          "entradilla": "Trump apunta sus bombardeos al líder supremo iraní, Mojtaba Jameiní y a otros altos cargos. Teherán responde disparando misiles contra Israel, que cierra su espacio aéreo",
+          "enlace": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
         },
         {
-          "titulo": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
-          "entradilla": "El Ministerio de Comercio chino califica la ley que prohíbe coches chinos en EE UU hasta 2042 de “unilateral y proteccionista”",
-          "enlace": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html"
+          "titulo": "El líder supremo iraní, Mojtaba Jameneí, era el objetivo del nuevo ataque de EE UU contra Irán",
+          "entradilla": "Los bombardeos matan a uno de los negociadores del programa nuclear iraní, Sayed Jalili, según ha confirmado Trump, mientras se desconoce el paradero del número uno del régimen",
+          "enlace": "https://elpais.com/internacional/2027-01-02/el-lider-supremo-irani-mojtaba-jamenei-era-el-objetivo-del-nuevo-ataque-de-ee-uu-contra-iran.html"
         },
         {
-          "titulo": "Concierto de Año Nuevo 2027: Tugan Sokhiev, más ocupado que inspirado en los valses y polcas",
-          "entradilla": "El maestro ruso debuta con una dirección clara y ordenada, que brilla más en Chaikovski que en los Strauss, en una edición marcada por la protesta de Ucrania. En 2028 volverá el letón Andris Nelsons",
-          "enlace": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html"
+          "titulo": "Última hora del ataque de EE UU e Israel contra Irán, en directo | Irán afirma haber destruido infraestructuras de la Quinta Flota de EE UU en Baréin",
+          "entradilla": "Al menos un muerto y tres heridos en Emiratos Árabes al interceptar ataques iraníes",
+          "enlace": "https://elpais.com/internacional/2027-01-02/ultima-hora-del-ataque-de-ee-uu-e-israel-contra-iran-en-directo.html"
         },
         {
-          "titulo": "“A los que quieren entrar con lanzallamas... Os recordamos que hay timbre” y otros de los mejores carteles del ‘Cachitos’ de Nochevieja",
-          "entradilla": "El especial de La 2, esta vez presentado por Grison, ha repasado la actualidad del año como si fuera la última, con una sensación inequívoca de fin del mundo",
-          "enlace": "https://elpais.com/television/2027-01-01/a-los-que-quieren-entrar-con-lanzallamas-os-recordamos-que-hay-timbre-y-otros-de-los-mejores-carteles-del-cachitos-de-nochevieja.html"
+          "titulo": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
+          "entradilla": "En una extensa publicación en la red social Truth, el presidente alega sin mostrar pruebas que Teherán tenía un plan de magnicidio",
+          "enlace": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html"
         },
         {
-          "titulo": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
-          "entradilla": "Pedroche y compañía entregaron 100.000 euros en un concurso como lo de ‘El hormiguero’, pero con seres humanos en vez de muñecos de felpa. Quizá en la cabeza de los estrategas sonaba fenomenal, pero fue regular cuando llegó el directo",
-          "enlace": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html"
+          "titulo": "Un Trump desatado reaviva el conflicto de Irán en vísperas de perder poder político en Washington",
+          "entradilla": "El presidente estadounidense desafía al nuevo Congreso entrante, de mayoría demócrata, y lanza ataques contra Cuba y Teherán",
+          "enlace": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html"
         },
         {
-          "titulo": "“Ande o no ande”: los incómodos minutos en los que nadie cogió el teléfono a Cristina Pedroche y Alberto Chicote en las campanadas",
-          "entradilla": "La estrategia de Atresmedia, ‘Campanadas a lo grande’, un concurso telefónico en el que entregaron 100.000 euros a una persona, desesperó a los presentadores y al público",
-          "enlace": "https://elpais.com/television/2027-01-01/ande-o-no-ande-los-incomodos-minutos-en-los-que-nadie-cogio-el-telefono-a-cristina-pedroche-y-alberto-chicote-en-las-campanadas.html"
+          "titulo": "Los demócratas plantean abrir un juicio político a Trump tras el nuevo ataque a Irán",
+          "entradilla": "El congresista Ro Khanna anuncia que presentará una moción el domingo, cuando se inicie el nuevo congreso",
+          "enlace": "https://elpais.com/internacional/2027-01-02/los-democratas-planean-abrir-un-juicio-politico-a-trump-tras-el-nuevo-ataque-a-iran.html"
         },
         {
-          "titulo": "El vestido de Cristina Pedroche en las Campanadas 2026: un diseño lumínico inspirado en las luces y las sombras de su vida",
-          "entradilla": "La presentadora, en homenaje a la Asociación Española Contra el Cáncer, se ha unido a la firma Isabel Sanchís y a AITEX para lucir un estilismo con cuatro piezas y las luces LED como protagonistas, que ha requerido más de 200 horas de trabajo. “Incluso en los momentos de mayor felicidad pueden exist",
-          "enlace": "https://elpais.com/gente/2026-12-31/el-vestido-de-cristina-pedroche-en-las-campanadas-2026-un-diseno-luminico-inspirado-en-las-luces-y-las-sombras-de-su-vida.html"
+          "titulo": "Estados Unidos lanza la “madre de todas las bombas” sobre Irán",
+          "entradilla": "El artefacto explosivo mide como un autobús urbano, pesa 9,8 toneladas y no puede arrojarse desde un bombardero corriente",
+          "enlace": "https://elpais.com/us/2027-01-02/estados-unidos-lanza-la-madre-de-todas-las-bombas-sobre-iran.html"
         },
         {
-          "titulo": "Rubén, el joven obligado a matricularse en un colegio especial cuando era niño que inspira a cientos de familias",
-          "entradilla": "Los padres del joven, que recibió un premio de manos de la Reina, llegaron a estar imputados por negarse a aceptar su salida de la enseñanza ordinaria",
-          "enlace": "https://elpais.com/educacion/2027-01-01/ruben-el-joven-obligado-a-matricularse-en-un-colegio-especial-cuando-era-nino-que-inspira-a-cientos-de-familias.html"
+          "titulo": "Taiwán teme un efecto dominó tras los ataques de Trump a Cuba e Irán",
+          "entradilla": "Las alertas han saltado en la isla que Pekín considera parte de su territorio después de que el presidente de Estados Unidos llamara a Taiwán “China”",
+          "enlace": "https://elpais.com/us/2027-01-02/taiwan-teme-un-efecto-domino-tras-el-ataque-de-trump-a-cuba.html"
         },
         {
-          "titulo": "27 planes divididos por meses para un 2027 viajero: del eclipse del siglo a las fiestas populares",
-          "entradilla": "Una carrera de caballos que paraliza Siena o una isla iluminada por el fuego de las tradiciones vikingas. Aquí va una agenda viajera para que no falte dónde elegir",
-          "enlace": "https://elpais.com/elviajero/escapadas/2027-01-01/27-planes-divididos-por-meses-para-un-2027-viajero-del-eclipse-del-siglo-a-las-fiestas-populares.html"
+          "titulo": "Qué es la doctrina ‘Donroe’ que Trump invoca tras atacar Cuba",
+          "entradilla": "El presidente de EE UU ha reformulado una estrategia de seguridad de hace 200 años para extender su influencia en el del continente",
+          "enlace": "https://elpais.com/internacional/2027-01-02/que-es-la-doctrina-donroe-que-trump-invoca-tras-atacar-cuba.html"
         },
         {
-          "titulo": "El calendario laboral de 2027: dos fines de semana largos, un posible ‘superpuente’ y varios festivos en sábado",
-          "entradilla": "Todos los Santos y el Día de la Constitución caerán en lunes, mientras que el Primero de Mayo y Navidad se celebrarán en sábado",
-          "enlace": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html"
+          "titulo": "La intensa agenda judicial marca el arranque de la nueva legislatura con el PSOE en el disparadero",
+          "entradilla": "El PP de Feijóo, golpeado por la sentencia de Kitchen, prevé aprovechar el acelerón del ‘caso Leire Díez’, que se reanuda este enero con los interrogatorios de la exmilitante socialista y Santos Cerdán después de que la UCO apuntase contra Pedro Sánchez",
+          "enlace": "https://elpais.com/espana/2027-01-02/la-intensa-agenda-judicial-marca-el-arranque-de-la-nueva-legislatura-con-el-psoe-en-el-disparadero.html"
         },
         {
-          "titulo": "Zohran Mamdani, el alcalde que revolucionó Nueva York, arrasó en las redes y sorprendió por su buena relación con Trump",
-          "entradilla": "El primer alcalde musulmán y socialista de la ciudad se convierte en una estrella de la izquierda con sus medidas sociales, pero afronta la preocupación por la seguridad tras la muerte de un cocinero chino en el metro",
-          "enlace": "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html"
+          "titulo": "Cómo han ido cambiando las reglas de juego del Congreso",
+          "entradilla": "El Reglamento de la Cámara, que Álvarez de Toledo ha anunciado que se reformará, ha experimentado 199 cambios en 45 años, pero solo una treintena han sido de fondo. Algunas de las decisiones que han alterado el ‘statu quo’ parlamentario se adoptaron sin  tocar siquiera un coma de la norma",
+          "enlace": "https://elpais.com/espana/2027-01-02/como-han-ido-cambiando-las-reglas-del-poder-en-el-congreso.html"
         },
         {
-          "titulo": "Gemma D’Auria, experta en lujo: “Por primera vez hay gente que ha sustituido el comprar un bolso por una pieza de joyería”",
-          "entradilla": "La evolución de la industria del lujo dice mucho de los cambios sociales si se sabe cómo mirar, defiende la consultora Gemma d’Auria. Del desafío de la inteligencia artificial a las paradojas de la sobreexposición",
-          "enlace": "https://elpais.com/smoda/moda/2027-01-01/gemma-dauria-experta-en-lujo-por-primera-vez-hay-gente-que-ha-sustituido-el-comprar-un-bolso-por-una-pieza-de-joyeria.html"
+          "titulo": "El veto del PP a Bildu enfrenta al PSOE con sus antiguos socios",
+          "entradilla": "ERC, Junts y BNG no acudirán a la cita con Feijóo mientras Frente Amplio se lo piensa",
+          "enlace": "https://elpais.com/espana/2027-01-02/el-veto-del-pp-a-bildu-enfrenta-al-psoe-con-sus-antiguos-socios.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Internacional:** Cuba celebra 68 años de Revolución entre incertidumbre, miedo y hartazgo, tras el bombardeo de Estados Unidos citado en la noticia. China anuncia «contramedidas» al veto estadounidense a sus coches.\n- **Nochevieja y Año Nuevo:** varias piezas sobre las Campanadas (el concurso de Antena 3 y el vestido de Pedroche), el ‘Cachitos’ de La 2 y el Concierto de Año Nuevo.\n- **Mirada a 2027:** calendario laboral con sus festivos y 27 planes de viaje.\n- **Sociedad y política local:** la historia de Rubén, obligado de niño a matricularse en un colegio especial, y el perfil del alcalde de Nueva York, Zohran Mamdani.\n- **Economía y estilo:** entrevista a la experta en lujo Gemma D’Auria sobre los cambios en el sector.",
-        "populismo": 12,
-        "motivo_populismo": "El tono es mayoritariamente informativo, con algunos toques emotivos o llamativos («¡Merecemos vivir mejor!» en una cita, «miedo», «desesperó», «revolucionó», «arrasó», «el eclipse del siglo»), pero sin enfrentar al pueblo con las élites ni descalificar a adversarios.",
-        "sesgo": "No se aprecia un sesgo político claro, aunque hay enfoques valorativos: las críticas al concurso de Antena 3 y al director del concierto son opinativas, y Mamdani se presenta en términos mayormente favorables («estrella de la izquierda»), si bien se menciona la preocupación por la seguridad. La selección da mucho peso al entretenimiento televisivo y a contenidos de servicio propios de estas fechas."
+        "resumen": "- **Ataque contra Irán:** EE UU e Israel lanzan una nueva ola de bombardeos con el líder supremo, Mojtaba Jameneí, como objetivo. Trump confirma la muerte del negociador nuclear Sayed Jalili y se desconoce el paradero del líder.\n- **Respuesta y escalada:** Irán dispara misiles contra Israel y afirma haber dañado infraestructuras de la Quinta Flota en Baréin. Hay al menos un muerto y tres heridos en Emiratos, y EE UU lanza la “madre de todas las bombas”.\n- **Política en EE UU:** Trump justifica el ataque acusando a Irán, según el texto sin pruebas en el caso del supuesto plan de magnicidio, y los demócratas plantean abrirle un juicio político.\n- **Repercusión internacional:** Trump también ataca Cuba e invoca la doctrina ‘Donroe’, mientras Taiwán teme un efecto dominó.\n- **España:** la legislatura arranca marcada por la agenda judicial (‘caso Leire Díez’, sentencia de Kitchen), la reforma del Reglamento del Congreso y el veto del PP a Bildu.",
+        "populismo": 20,
+        "motivo_populismo": "El tono es mayoritariamente informativo y con atribución de fuentes, aunque expresiones como “Un Trump desatado”, “en el disparadero” o el destaque de la “madre de todas las bombas” añaden carga emocional, sin apelaciones al pueblo contra las élites ni un marco de “nosotros contra ellos”.",
+        "sesgo": "Se aprecia un enfoque crítico hacia Trump (“desatado”, “alega sin mostrar pruebas”, énfasis en su pérdida de poder y en el posible juicio político). En la política española no se aprecia una inclinación clara, ya que recoge asuntos incómodos tanto para el PSOE como para el PP."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.elmundo.es",
       "noticias": [
         {
-          "titulo": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
-          "entradilla": "El 36% opina que España debe ser neutral y el 31% pide defender la integridad de la isla Leer",
-          "enlace": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html"
+          "titulo": "EEUU e Israel atacan de nuevo Irán, que dispara misiles contra territorio israelí",
+          "entradilla": "De acuerdo con los medios iraníes, entre los fallecidos figura Saeed Jalili, asesor principal del líder supremo y antiguo negociador nuclear Leer",
+          "enlace": "https://www.elmundo.es/internacional/2027/01/02/6b38322ce85ecee05d8b4581.html"
         },
         {
-          "titulo": "Trump bombardea lo menos valioso de Cuba",
-          "entradilla": "El ataque estadounidense destruyó drones baratos pero dejó intactos el verdadero activo de La Habana, su temida Inteligencia, y las antenas de escucha de Rusia y China. Si fracasan las negociaciones, el riesgo de una segunda ofensiva es real Leer",
-          "enlace": "https://www.elmundo.es/internacional/2026/12/31/6b360d27e9cf4ab8098b45bc.html"
+          "titulo": "Irán responde a la ofensiva de EEUU e Israel vetando el atraque de petroleros en todo el Golfo y amenaza con arrastrar a la región",
+          "entradilla": "Teherán prohíbe descargar y cargar crudo en las terminales del golfo Pérsico y del golfo de Omán, mientras sus misiles alcanzan a varios vecinos y el país, en respuesta a la oleada de bombardeos de EEUU e Israel Leer",
+          "enlace": "https://www.elmundo.es/internacional/2027/01/02/6b389e0efc6c8358148b4573.html"
         },
         {
-          "titulo": "Maduro despide en redes sociales 2026, \"un año de pruebas duras y dolorosas para nuestro pueblo\"",
-          "entradilla": "El dictador venezolano difunde su mensaje desde su celda neoyorquina en vísperas del primer aniversario de su captura, mientras Delcy Rodríguez apela a la reconciliación sin mencionar a su predecesor Leer",
-          "enlace": "https://www.elmundo.es/internacional/2027/01/01/6b37cb0de4d4d8183f8b4588.html"
+          "titulo": "Trump afirma que el ataque contra Irán ha tenido como objetivo una reunión del líder supremo con el comandante de la Guardia Revolucionaria",
+          "entradilla": "El presidente estadounidense acusa al régimen iraní de desarrollar armas químicas para usar sobre \"grandes centros de población\" Leer",
+          "enlace": "https://www.elmundo.es/internacional/2027/01/02/6b388841fdddff2d5d8b456f.html"
         },
         {
-          "titulo": "Rosalía y el Mundial de fútbol refuerzan el poder blando de España: es la hora de convertir la reputación en influencia real",
-          "entradilla": "España nunca ha tenido mejor reputación mundial. El nuevo Gobierno tiene la misión de proteger e incentivar ese gran capital y de aprovechar la mayor capacidad de influencia Leer",
-          "enlace": "https://www.elmundo.es/cultura/2027/01/01/6b2faa0ffc6c834b0b8b4573.html"
+          "titulo": "El régimen cubano cambia su versión y asegura ahora que Estados Unidos atacó una fábrica de drones defensivos",
+          "entradilla": "La Habana admite que desarrollaba drones anfibios y aéreos en las instalaciones bombardeadas por Washington, mientras el castrismo celebra a duras penas el 68º aniversario de la Revolución cubana Leer",
+          "enlace": "https://www.elmundo.es/internacional/2027/01/01/6b37e015e4d4d86d178b4570.html"
         },
         {
-          "titulo": "Una oposición muda",
-          "entradilla": "Leer",
-          "enlace": "https://www.elmundo.es/espana/2026/12/31/6b369353fc6c8377718b4585.html"
+          "titulo": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+          "entradilla": "Sólo el 19,6% contempla que se quede al margen. El 90% de los electores de derechas cree que PP y Vox se entenderán durante toda la legislatura Leer",
+          "enlace": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html"
         },
         {
-          "titulo": "El PP denuncia la reducción de agentes de Policía y Guardia Civil en Ceuta",
-          "entradilla": "\"Nos abandonaron cuando Ceuta más necesitaba al Estado y se marchan abandonándonos otra vez\", señalan los 'populares' Leer",
-          "enlace": "https://www.elmundo.es/espana/2027/01/01/6b3798bd21efa0f77b8b45ab.html"
+          "titulo": "Una media de 240 alumnos solicita cada curso desde 2020 cambiar de género en las aulas andaluzas",
+          "entradilla": "El número de estudiantes que transicionan hacia el género masculino es el doble que los que lo hacen hacia el género femenino Leer",
+          "enlace": "https://www.elmundo.es/andalucia/2027/01/02/6b368bb3fc6c837e7a8b458c.html"
         },
         {
-          "titulo": "El plan de Isidro para acabar con las matanzas del lobo en Castilla y León: \"Lo volvería a escribir con letras más grandes, que lo lean en Madrid\"",
-          "entradilla": "Comenzó de 'morralero', anotando las leyendas y conjuros de pastores y cazadores. Ahora tiene 26 cámaras de fototrampeo y lleva 40 años analizando al lobo, para el que presenta un polémico plan de extracción Leer",
-          "enlace": "https://www.elmundo.es/cronica/2027/01/01/6b2bfcd1e4d4d86e168b4570.html"
+          "titulo": "El mapa del ya diezmado poder territorial que el PSOE defenderá el 23-M: \"Nos jugamos la palanca con la que levantar al partido\"",
+          "entradilla": "Tratará de retener tres comunidades, 11 capitales de provincia, otras 12 ciudades de más de 100.000 habitantes y 12 diputaciones provinciales Leer",
+          "enlace": "https://www.elmundo.es/espana/2027/01/02/6b21674a21efa0c4028b459d.html"
         },
         {
-          "titulo": "Bodhana Sivanandan, la niña prodigio del ajedrez que se ha convertido en una cuestión de Estado en Reino Unido",
-          "entradilla": "A los 11 años, Sivanandan lidera la selección inglesa y cuenta con el apoyo del Gobierno británico para alcanzar su sueño: ser campeona del mundo. Leer",
-          "enlace": "https://www.elmundo.es/deportes/2026/12/31/6b355de4fc6c839f0a8b45aa.html"
+          "titulo": "La clave iberoamericana entre poder y Derecho",
+          "entradilla": "Los aliados y el Derecho internacional son activos distintivos de Estados Unidos. Iberoamérica reúne con Europa masa crítica para defender la universalidad Leer",
+          "enlace": "https://www.elmundo.es/internacional/2027/01/02/6b355250e4d4d8e3788b4591.html"
         },
         {
-          "titulo": "2026, el año que sacudió los cimientos de América Latina",
-          "entradilla": "La caída de Nicolás Maduro, el renovado intervencionismo de Washington y el auge de las fuerzas conservadoras han redibujado el mapa político de un continente en el que Cuba y Nicaragua afrontan un futuro incierto Leer",
-          "enlace": "https://www.elmundo.es/internacional/2027/01/01/6b2ac191e9cf4aeb3a8b4592.html"
+          "titulo": "Charlotte Eisner (Bolt): \"La tecnología para los coches sin conductor está preparada   y la situación mejoraría si hubiera una única regulación en Europa\"",
+          "entradilla": "La responsable lamenta la falta de cohesión de las políticas europeas y subraya que en el mundo de los coches autónomos los conductores profesionales seguirán teniendo un rol \"esencial\" Leer",
+          "enlace": "https://www.elmundo.es/economia/empresas/2027/01/01/6b350059e9cf4ab6338b45aa.html"
         },
         {
-          "titulo": "Hackers de Corea del Norte utilizaron IA estadounidense para robar rostros, archivos y criptomonedas",
-          "entradilla": "Un gran volumen de datos de los propios agentes muestra que utilizaron chatbots en prácticamente todas las fases de una operación que afectó a más de 1.400 víctimas y que, según el FBI, robó 400 millones de dólares Leer",
-          "enlace": "https://www.elmundo.es/papel/futuro/2026/12/31/6b33eaaee9cf4ae66e8b456e.html"
+          "titulo": "Dellafuente vuelve más libre que nunca: \"Vivir como un artista es una mentira; yo soy un trabajador de la música\"",
+          "entradilla": "Reacio a las entrevistas, el granadino rompe su silencio para hablar de un 2027 lleno de sorpresas: \"Nunca había tenido tantas canciones nuevas para sacar, va a ser un año bisagra\" Leer",
+          "enlace": "https://www.elmundo.es/la-lectura/2027/01/01/6b2bcbd6e4d4d8201f8b459c.html"
         },
         {
-          "titulo": "Paolo Galbiati, carisma italiano para resucitar al Barça",
-          "entradilla": "Tras el despido de Sekulic, el equipo azulgrana ficha al ex del Baskonia, al que ya pretendió en verano. Es el sexto entrenador en cinco años. Su primera misión, clasificar al equipo para la Copa Leer",
-          "enlace": "https://www.elmundo.es/deportes/baloncesto/2027/01/01/6b37d0a4fdddff844c8b4597.html"
+          "titulo": "Buzos, patriotas y una modelo erótica en un velero de alquiler: la historia secreta del mayor sabotaje del siglo",
+          "entradilla": "El periodista Bojan Pancevski narra en un fascinante libro de investigación cómo un peculiar comando ucraniano voló el gasoducto Nord Stream en 2022 pese a la oposición de la CIA Leer",
+          "enlace": "https://www.elmundo.es/papel/historias/2027/01/01/6b33a40021efa0167e8b45b1.html"
         },
         {
-          "titulo": "La madrileña Vera y la valenciana Aitana, primeras bebés del 2027 en España",
-          "entradilla": "Solo un minuto después de sonar las campanadas se ha producido el nacimiento de otro bebé, en este caso en Almería Leer",
-          "enlace": "https://www.elmundo.es/espana/2027/01/01/6b378c48e85ece4d1e8b4570.html"
+          "titulo": "La tormenta Eric causa grandes estragos en Francia con más de 60 departamentos en alerta naranja",
+          "entradilla": "Los avisos se extienden sobre todo a los departamentos costeros, con olas en el Atlántico de hasta siete metros en Biarritz Leer",
+          "enlace": "https://www.elmundo.es/internacional/2027/01/01/6b3797e3e4d4d82f178b4580.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Cuba y EEUU:** el 69% cree que el castrismo caerá por la presión estadounidense, pero solo el 25% defiende apoyar a Trump. Un análisis señala que el ataque de EEUU dejó intactos la Inteligencia cubana y las antenas de Rusia y China.\n- **América Latina:** balance de 2026, marcado por la caída de Maduro, que envía un mensaje desde su celda en Nueva York, el intervencionismo de Washington y el auge conservador.\n- **España:** se destacan el \"poder blando\" del país y la denuncia del PP por la reducción de policías y guardias civiles en Ceuta, además de un titular sobre \"una oposición muda\".\n- **Tecnología y sociedad:** hackers norcoreanos usaron IA estadounidense para robar datos y criptomonedas; plan polémico sobre el lobo en Castilla y León; primeras bebés de 2027.\n- **Deportes:** Paolo Galbiati, nuevo entrenador del Barça, y la niña prodigio del ajedrez Bodhana Sivanandan.",
+        "resumen": "- **Guerra con Irán:** EEUU e Israel atacan de nuevo y Teherán responde con misiles y el veto a la carga de crudo en los golfos Pérsico y de Omán. Trump afirma que el objetivo era una reunión del líder supremo con el jefe de la Guardia Revolucionaria.\n- **Cuba:** La Habana cambia su versión y sostiene que EEUU atacó una fábrica de drones defensivos.\n- **Política española:** tres de cada cuatro votantes de Vox quieren que el partido entre en el Gobierno del PP, y el PSOE se juega el 23-M parte de su ya mermado poder territorial.\n- **Sociedad y meteorología:** una media de 240 alumnos pide cada curso cambiar de género en las aulas andaluzas, y la tormenta Eric pone en alerta naranja a más de 60 departamentos franceses.\n- **Otros:** una tribuna sobre Iberoamérica y el Derecho internacional, entrevistas sobre coches autónomos y con el músico Dellafuente, y un libro sobre el sabotaje del Nord Stream.",
         "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo y con datos, con algunos rasgos expresivos o valorativos como \"Trump bombardea lo menos valioso de Cuba\", \"su temida Inteligencia\", \"sacudió los cimientos\", \"El dictador venezolano\" o la cita del PP \"Nos abandonaron\", sin apenas apelaciones al pueblo contra las élites.",
-        "sesgo": "Se aprecia una línea crítica con los gobiernos de Cuba y Venezuela (\"castrismo\", \"dictador\") y cierta atención a los reproches del PP en Ceuta, aunque también se cuestiona la eficacia del ataque estadounidense. Con solo estos titulares, el sesgo parece moderado y no permite atribuir con seguridad una orientación general."
+        "motivo_populismo": "El tono es mayoritariamente informativo, con datos y atribución de fuentes, aunque hay algunas expresiones llamativas como «amenaza con arrastrar a la región», «a duras penas», «grandes estragos» o «Buzos, patriotas y una modelo erótica», sin apelaciones al pueblo contra las élites.",
+        "sesgo": "Se aprecia un sesgo leve en la redacción, crítico con el Gobierno cubano («régimen», «castrismo», «celebra a duras penas») y con un énfasis en la debilidad del PSOE («ya diezmado poder territorial»). La selección destaca además las expectativas de los votantes de Vox y de la derecha sobre su entendimiento con el PP."
       }
     },
     {
@@ -186,71 +186,71 @@
       "web": "https://www.abc.es",
       "noticias": [
         {
-          "titulo": "Galbiati recoge a un Barça moribundo",
-          "entradilla": "Insostenible la situación, 12 derrotas en los últimos 15 partidos, el Barcelona al fin destituyó a Aleksander Sekulic. Lo hizo en las primeras horas de 2027, ansioso de una redención de la que ahora tendrá que encargarse Paolo Galbiati, nuevo entrenador azulgrana hasta verano de 2029 según el contra",
-          "enlace": "https://www.abc.es/deportes/baloncesto/galbiati-recoge-barca-moribundo-20270101175354-nt.html"
+          "titulo": "Trump lanza una ofensiva masiva contra la cúpula del régimen iraní y sus arsenales",
+          "entradilla": "Donald Trump ha ordenado este viernes, día de Año Nuevo, volver a bombardear Irán en una operación conjunta con los israelíes en la que estos han intentado matar al guía supremo de la República Islámica, el ayatolá Mojtaba Jameneí . Hacía más de tres meses que las fuerzas armadas de ambos países no ",
+          "enlace": "https://www.abc.es/internacional/israel-intenta-matar-lider-supremo-iran-nueva-20270102002134-nt.html"
         },
         {
-          "titulo": "Trump resucita una ley del macartismo para investigar vínculos con el castrismo en EE.UU.",
-          "entradilla": "Donald Trump ha resucitado una ley de la época conocida como la caza de brujas para perseguir en suelo norteamericano a quienes conspiren con el régimen comunista cubano. En Nochevieja, apenas tres días después del bombardeo del puerto de La Habana, el presidente ordenó al fiscal general, Todd Blanc",
-          "enlace": "https://www.abc.es/internacional/trump-resucita-ley-macartismo-investigar-vinculos-castrismo-20270101173432-nt.html"
+          "titulo": "Audiencias TV: El sorteo de los 100.000 euros de Pedroche y Chicote da a Antena 3 la victoria en las Campanadas",
+          "entradilla": "Nunca antes se habían puesto tantas ganas en regalar 100.000 euros en Nochevieja. Cristina Pedroche y Alberto Chicote tuvieron que hacer más de 50 llamadas antes de encontrar a alguien que descolgara el teléfono y respondiera correctamente a la pregunta. El afortunado fue José Villa, que estrenó 202",
+          "enlace": "https://www.abc.es/play/television/noticias/audiencias-sorteo-100000-euros-pedroche-chicote-antena-20270102081413-nt.html"
         },
         {
-          "titulo": "Feijóo hereda de Sánchez un país institucionalmente debilitado",
-          "entradilla": "Alberto Núñez Feijóo será presidente del Gobierno el próximo 14 de enero. Eso ha quedado claro tras la ronda de contactos con el Rey que los principales partidos han mantenido esta semana. Si será un gobierno en solitario o en coalición es una duda que se despejará en los próximos días.Los avances c",
-          "enlace": "https://www.abc.es/espana/feijoo-hereda-sanchez-pais-institucionalmente-debilitado-20270101010310-nt.html"
+          "titulo": "Salinger ya no tiene la última palabra: sus míticas prohibiciones empiezan a caer",
+          "entradilla": "Puede que no haya en la literatura reciente una figura tan enigmática como la de J. D. Salinger . Enemigo de la exposición pública, tras el abrumador éxito de 'El guardián entre el centeno' , el autor impuso a sus editores la férrea condición de comercializar sus obras con cubiertas desnudas, sin il",
+          "enlace": "https://www.abc.es/cultura/salinger-ultima-palabra-20270102020825-nt.html"
         },
         {
-          "titulo": "Tugán Sokhiev triunfa en el Concierto de Año Nuevo entre el vals y el silencio",
-          "entradilla": "Por mucho que se trate de adornar con flores, el Concierto de Año Nuevo de Viena es esencialmente un acto político, y la edición de 2027 ha venido a ratificarlo en medio de las tensiones de un mundo empeñado en convertirse en una catástrofe. La presencia en el podio del director ruso de origen oseti",
-          "enlace": "https://www.abc.es/cultura/tugan-sokhiev-triunfa-concierto-ano-nuevo-viena-20270101170106-nt.html"
+          "titulo": "El eclipse del siglo, oposiciones planetarias y un asteroide que se acerca: los fenómenos de 2027",
+          "entradilla": "Si 2026 fue el año del eclipse total de Sol en España, 2027 no se quedará atrás. El 2 de agosto llegará el segundo de la tríada de eclipses consecutivos visibles desde nuestro país, un acontecimiento que ya se conoce como el «eclipse del siglo» por su extraordinaria duración (más de cuatro minutos e",
+          "enlace": "https://www.abc.es/ciencia/dos-eclipses-solares-asteroide-acerca-intensas-perseidas-20270102015843-nt.html"
         },
         {
-          "titulo": "El dolor marca el primer aniversario del incendio mortal de Crans-Montana",
-          "entradilla": "Las celebraciones de Año Nuevo en Suiza han estado marcadas por el duelo a raíz del incendio del año pasado en el bar Le Constellation , ubicado en la estación de esquí Crans-Montana. Entre los asistentes a la fiesta de Nochevieja, la mitad de nacionalidades francesa e italiana, fallecieron unas 41 ",
-          "enlace": "https://www.abc.es/internacional/dolor-marca-primer-aniversario-incendio-mortal-cransmontana-20270101172318-nt.html"
+          "titulo": "El año arranca con el juicio contra Begoña Gómez en el horizonte y la imputación del PSOE y Pedro Sánchez en el aire",
+          "entradilla": "El PSOE está a punto de salir del Gobierno tras el resultado electoral que dio como triunfador al popular Alberto Núñez Feijóo, pero las investigaciones por casos de corrupción que afectan a quienes estuvieron al lado de Pedro Sánchez durante su liderazgo protagonizarán también 2027. El juez de la A",
+          "enlace": "https://www.abc.es/espana/2027-arranca-juicio-begona-gomez-horizonte-imputacion-20270102015920-nt.html"
         },
         {
-          "titulo": "Alcaraz, Oriol Cardona y Sandra Sánchez, medalla de oro al Mérito Deportivo",
-          "entradilla": "Es momento de balances y de recoger los frutos de lo sembrado, también en el deporte. De ahí que el Consejo Superior de Deportes haya resuelto las últimas medallas de oro al Mérito Deportivo antes del cambio en los despachos. Por el momento, es José Manuel Rodríguez Uribes, presidente del CSD en fun",
-          "enlace": "https://www.abc.es/deportes/alcaraz-oriol-cardona-sandra-sanchez-medalla-oro-20270101171546-nt.html"
+          "titulo": "El Gobierno gastó 94.000 millones en dos meses en la traca final previa al 29-N",
+          "entradilla": "«El Gobierno no está en funciones, está funcionando», proclamaba el PSOE desde sus medios de difusión oficiales en plena precampaña electoral para dar lustre a las medidas que atropelladamente iba aprobando martes tras martes en el Consejo de Ministros para «mejorar la vida de los españoles y españo",
+          "enlace": "https://www.abc.es/economia/gobierno-gasto-94000-millones-dos-meses-traca-20270102014947-nt.html"
         },
         {
-          "titulo": "El Papa pide proteger el derecho a la vida y a la libertad religiosa en su primera intervención de 2027",
-          "entradilla": "El Papa ha comenzado el año 2027 con una misa en el Vaticano y un ángelus ante miles de personas en la plaza de San Pedro para rezar por la paz en el mundo y recordar las guerras olvidadas. Por eso, León XIV ha denunciado la reciente decapitación de cristianos en el norte de Mozambique y ha pedido q",
-          "enlace": "https://www.abc.es/sociedad/papa-abre-2027-denunciando-decapitacion-cristianos-norte-20270101132152-nt.html"
+          "titulo": "Josie y el vestido de Cristina Pedroche en las Campanadas: «Nadie ha llevado nunca algo así»",
+          "entradilla": "¿Qué llevará Cristina Pedroche ? Cada 31 de diciembre, esta pregunta se abre paso en conversaciones y redes sociales antes de que millones de españoles se preparen para tomar las doce uvas. Desde su debut en las Campanadas de La Sexta, en 2014, junto a Frank Blanco, la presentadora y colaboradora de",
+          "enlace": "https://www.abc.es/gente/josie-sobre-vestido-cristina-pedroche-campanadas-2026-20261226010114-nt.html"
         },
         {
-          "titulo": "Madrid reduce la contaminación un 37% respecto a 2019",
-          "entradilla": "Madrid empieza el 2027 con una atmósfera más limpia. Por quinto año consecutivo, la capital ha cumplido con los objetivos de la directiva europea de calidad del aire (2008/50/CE) y ha cerrado el año con los niveles de dióxido de nitrógeno (NO2) más bajos de toda la serie histórica: un 37,2% inferior",
-          "enlace": "https://www.abc.es/espana/madrid/madrid-reduce-contaminacion-respecto-2019-20270101171720-nt.html"
+          "titulo": "Arabia Saudí exige a EE.UU. ser una potencia nuclear a cambio de reconocer a Israel",
+          "entradilla": "Donald Trump tiene dos años por delante para entrar en la historia y baraja cuatro cartas: una transición democrática en Venezuela, el derribo del régimen cubano, el fin de la guerra de Ucrania, o algún paso de gigante en el proceso de paz en Oriente Próximo.De todos estos escenarios, la Casa Blanca",
+          "enlace": "https://www.abc.es/internacional/arabia-saudi-exige-eeuu-potencia-nuclear-cambio-20270102013840-nt.html"
         },
         {
-          "titulo": "Castro asegura que los cubanos vencerán «todos los obstáculos» mientras Díaz-Canel ofrece diálogo",
-          "entradilla": "Los medios oficiales cubanos difundieron un mensaje de felicitación por el nuevo año atribuido al exgobernante Raúl Castro, sin acompañarlo con imágenes actuales del general, cuya última aparición pública presencial documentada se produjo hace casi cuatro meses. «Con la convicción de que un mejor 20",
-          "enlace": "https://www.abc.es/internacional/raul-castro-afirma-cuba-puede-superar-obstaculos-20270101104924-nt.html"
+          "titulo": "Israel, de nuevo bajo las alarmas tras atacar a Irán por desarrollar «armas químicas»",
+          "entradilla": "Apenas se confirmaba el lanzamiento de una oleada de ataques contra Irán , las alarmas comenzaban a sonar en Jerusalén, Tel Aviv y otras ciudades israelíes. La respuesta llegaba incluso antes de que los medios iraníes comenzaran a informar sobre el número de muertos y heridos, pero la alerta ya reco",
+          "enlace": "https://www.abc.es/internacional/israel-nuevo-bajo-alarmas-tras-atacar-iran-20270102063127-nt.html"
         },
         {
-          "titulo": "Rescatada 'in extremis' una pareja que subió a la Sierra a pesar del pésimo temporal",
-          "entradilla": "Las continuas advertencias de las autoridades por el mal tiempo no han servido para que, como en tantas ocasiones anteriores , una pareja de excursionistas se lanzara a subir los montes de Peñalara en pleno 31 de diciembre. Tuvieron que ser rescatados 'in extremis' por los servicios de Montaña de la",
-          "enlace": "https://www.abc.es/espana/madrid/rescatadas-dos-personas-bajo-condiciones-adversas-ventisca-20270101155834-nt.html"
+          "titulo": "Un año de la captura de Nicolás Maduro",
+          "entradilla": "El 3 de enero de 2026 alteró una certeza sobre la que se había asentado el poder en Venezuela: Nicolás Maduro parecía capaz de sobrevivir a cualquier sanción, denuncia o derrota electoral. Su captura por fuerzas estadounidenses quebró aquella apariencia de invulnerabilidad. Al acercarse el primer an",
+          "enlace": "https://www.abc.es/opinion/enrique-alvarado-ano-captura-nicolas-maduro-20270101185544-nt.html"
         },
         {
-          "titulo": "Vera, Aitana, Suihuan, Pablo... los primeros bebés del año en España",
-          "entradilla": "España ha dado la bienvenida al 2027 con una potente borrasca , bonitos momentos entre allegados y mucha alegría entre aquellos que han recibido el nuevo año en el hospital conociendo a sus nuevos familiares poco después de la medianoche. Vera ha sido una de las más puntuales. Ella ha sido el primer",
-          "enlace": "https://www.abc.es/sociedad/vera-aitana-alejandra-suihuan-pablo-malen-primeros-20270101104808-nt.html"
+          "titulo": "El fantasma de las Navidades pasadas visita a Abascal",
+          "entradilla": "2027 empieza como terminó 2026, con el dilema sin resolver de Santiago Abascal: entrar o no entrar en el Gobierno, he ahí la cuestión. En Vox llama la atención que sus mayores 'haters', quienes defendían hasta ayer el cordón sanitario, ahora muestren tanta ansiedad porque acepten formar parte del Co",
+          "enlace": "https://www.abc.es/opinion/ketty-garat-fantasma-navidades-pasadas-visita-abascal-20270101014523-nt.html"
         },
         {
-          "titulo": "Así será la IA de tu móvil en 2027: Gemini quiere coger tu móvil y Siri, hacerte los recados",
-          "entradilla": "El próximo móvil que compremos podría necesitar mucho menos nuestros dedos. Y no porque vaya a tener menos botones, sino porque aspira a pulsarlos él mismo. Buscar un vuelo, reorganizar una agenda, encargar la compra o cambiar una reserva son algunas de las tareas que los fabricantes quieren que, a ",
-          "enlace": "https://www.abc.es/tecnologia/ia-movil-2027-gemini-quiere-coger-movil-20270101170506-nt.html"
+          "titulo": "Roger Hinojo, el heredero de Jarque: «Sarabia nos ha ayudado a aumentar la competitividad»",
+          "entradilla": "Nacido en Sallent de Llobregat y criado en Cabrianes, Roger Hinojo (2005) representa la esencia de La21. Tras curtirse en las categorías inferiores del RCD Espanyol y madurar durante su cesión en la Cultural Leonesa en Segunda división, el polivalente futbolista —capaz de actuar como lateral, centra",
+          "enlace": "https://www.abc.es/deportes/futbol/roger-hinojo-heredero-jarque-desafia-barca-sentimiento-20270102023105-nt.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Política nacional:** la portada afirma que Alberto Núñez Feijóo será presidente del Gobierno el 14 de enero y que hereda de Sánchez un país «institucionalmente debilitado»; queda por despejar si gobernará en solitario o en coalición.\n- **EE. UU. y Cuba:** Trump recupera una ley de la época del macartismo para investigar vínculos con el castrismo, tras el bombardeo del puerto de La Habana; Raúl Castro asegura que los cubanos vencerán los obstáculos y Díaz-Canel ofrece diálogo.\n- **Internacional y cultura:** primer aniversario del incendio de Crans-Montana, llamamiento del Papa por la paz, la vida y la libertad religiosa, y Concierto de Año Nuevo de Viena dirigido por Tugán Sokhiev.\n- **Sociedad y España:** primeros bebés de 2027 en plena borrasca, rescate de dos excursionistas en Peñalara y descenso de la contaminación en Madrid.\n- **Deporte y tecnología:** el Barça releva a Sekulic por Galbiati, se conceden medallas al Mérito Deportivo (entre otros, a Alcaraz) y se analiza la IA en los móviles de 2027.",
-        "populismo": 18,
-        "motivo_populismo": "El tono es mayoritariamente informativo, con algunas expresiones emotivas o valorativas («Barça moribundo», «Insostenible la situación», «país institucionalmente debilitado», «caza de brujas», «empeñado en convertirse en una catástrofe»), pero sin apelaciones al pueblo contra las élites ni un discurso sostenido de «nosotros contra ellos».",
-        "sesgo": "Se aprecia cierto enfoque crítico hacia la etapa de Sánchez, al presentar como hecho que deja un país «institucionalmente debilitado», y un tono favorable a la gestión en Madrid, destacando sus logros ambientales sin matices en el fragmento disponible. En el resto no se observa una orientación clara y constante, y el análisis se limita a titulares y entradillas incompletas."
+        "resumen": "- **Oriente Próximo:** Trump ordena volver a bombardear Irán junto a Israel, con un intento de matar a Mojtaba Jameneí; suenan las alarmas en ciudades israelíes. Arabia Saudí exige ser potencia nuclear a cambio de reconocer a Israel.\n- **Política española:** el año arranca con el juicio contra Begoña Gómez en el horizonte y la posible imputación del PSOE y Pedro Sánchez; se informa de un gasto de 94.000 millones en dos meses antes del 29-N y del dilema de Vox sobre entrar en el Gobierno.\n- **Venezuela:** se acerca el primer aniversario de la captura de Nicolás Maduro.\n- **Televisión:** Antena 3 gana en las Campanadas y se comenta el vestido de Cristina Pedroche.\n- **Cultura, ciencia y deporte:** caen prohibiciones sobre la obra de Salinger, llegan los fenómenos astronómicos de 2027 y se entrevista al futbolista Roger Hinojo.",
+        "populismo": 25,
+        "motivo_populismo": "Predomina un tono informativo, pero hay expresiones cargadas o llamativas como «traca final», «atropelladamente», «difusión oficiales» aplicado a los medios del PSOE, «haters», «ofensiva masiva» o «eclipse del siglo», sin apelaciones claras al pueblo frente a las élites.",
+        "sesgo": "Se aprecia un enfoque crítico hacia el PSOE y el Gobierno de Pedro Sánchez, visible en el énfasis en la corrupción y en una redacción valorativa sobre el gasto preelectoral («traca final», comillas irónicas a «mejorar la vida de los españoles»). En el resto de los temas no se observa un sesgo tan marcado."
       }
     },
     {
@@ -258,29 +258,54 @@
       "web": "https://www.publico.es",
       "noticias": [
         {
-          "titulo": "La causa por apalear el muñeco de Sánchez en la Nochevieja de 2023 se eterniza sin apenas avances",
+          "titulo": "La adhesión incondicional de Vox a Trump tras el ataque a Cuba crea una brecha entre Abascal y sus aliados europeos",
           "entradilla": "",
-          "enlace": "https://www.publico.es/politica/tribunales/causa-apalear-muneco-sanchez-nochevieja-2023-eterniza-apenas-avances.html"
+          "enlace": "https://www.publico.es/politica/partidos/adhesion-incondicional-vox-trump-ataque-cuba-abre-grieta-abascal-aliados-europeos.html"
         },
         {
-          "titulo": "Los tuiteros dictan sentencia con el concurso de los 100.000 euros de Antena 3: \"¿A quien están intentando llamar Chicote y Pedroche? ¿A Mazón?\"",
+          "titulo": "La llegada de Feijóo a Moncloa y unas municipales con Aliança al acecho inauguran un nuevo ciclo político en Catalunya",
           "entradilla": "",
-          "enlace": "https://www.publico.es/tremending/tuiteros-dictan-sentencia-concurso-100-000-euros-antena-3-intentando-llamar-chicote-pedroche-mazon.html"
+          "enlace": "https://www.publico.es/politica/llegada-feijoo-moncloa-municipales-alianca-acecho-abren-nuevo-ciclo-politico-catalunya.html"
         },
         {
-          "titulo": "\"A los que quieren entrar en RTVE con lanzallamas os recordamos que hay timbre\": los mejores rótulos de 'Cachitos' en Nochevieja",
+          "titulo": "Unas redes cada vez menos sociales: los algoritmos sustituyen a nuestros amigos por contenidos de desconocidos y de la IA",
           "entradilla": "",
-          "enlace": "https://www.publico.es/tremending/ave-cachiteros-morir-os-saludan-mejores-rotulos-cachitos-nochevieja.html"
+          "enlace": "https://www.publico.es/sociedad/redes-cada-vez-sociales-algoritmos-sustituyen-amigos-contenidos-desconocidos-ia.html"
         },
         {
-          "titulo": "Eurídice Cabañes, filósofa: \"Vivimos un genocidio en directo en las redes sociales entre tutoriales de maquillaje y anuncios\"",
+          "titulo": "La lucha vecinal contra un McDonald’s gigante junto a un colegio empuja al Gobierno vasco a estudiar cambios legales",
           "entradilla": "",
-          "enlace": "https://www.publico.es/sociedad/vivimos-genocidio-directo-redes-sociales-tutoriales-maquillaje-anuncios.html"
+          "enlace": "https://www.publico.es/sociedad/educacion/lucha-ciudadana-abre-puerta-cerrar-vacio-legal-permitido-abrir-mcdonald-s-gigante-colegio.html"
         },
         {
-          "titulo": "2026, el año en que la fuerza se hizo norma",
+          "titulo": "El catalán sobra en el Congreso de Cayetana",
           "entradilla": "",
-          "enlace": "https://www.publico.es/opinion/2026-ano-fuerza-hizo-norma.html"
+          "enlace": "https://www.publico.es/opinion/columnas/catalan-sobra-congreso-cayetana.html"
+        },
+        {
+          "titulo": "No tengo balance de 2026",
+          "entradilla": "",
+          "enlace": "https://www.publico.es/opinion/columnas/tengo-balance-2026.html"
+        },
+        {
+          "titulo": "Por qué cayó el Gobierno de coalición: más allá de los tres factores",
+          "entradilla": "",
+          "enlace": "https://www.publico.es/opinion/columnas/cayo-gobierno-coalicion-tres-factores.html"
+        },
+        {
+          "titulo": "Cosecha del 26: el cine español firma un año de película mientras espera con incertidumbre la llegada de PP y Vox",
+          "entradilla": "",
+          "enlace": "https://www.publico.es/culturas/cine-tv/cosecha-26-cine-espanol-firma-ano-pelicula-espera-incertidumbre-llegada-pp-vox.html"
+        },
+        {
+          "titulo": "Claudia Pagès, artista: \"La izquierda española ha pecado de hablar siempre desde la moral\"",
+          "entradilla": "",
+          "enlace": "https://www.publico.es/culturas/arte/claudia-pages-artista-izquierda-espanola-pecado-hablar-siempre-moral.html"
+        },
+        {
+          "titulo": "Del regreso de 'The Pitt' al estreno de 'Los vigilantes de la playa': qué series ver en enero en las plataformas",
+          "entradilla": "",
+          "enlace": "https://www.publico.es/mira/estrenos-ver-enero-2027-netflix-prime-video-disney-hbo-max-apple-tv.html"
         },
         {
           "titulo": "Patria o muerte 68 años después: la revolución cubana resiste a la espera del próximo zarpazo de EEUU",
@@ -288,41 +313,16 @@
           "enlace": "https://www.publico.es/internacional/america-latina/patria-muerte-68-anos-despues-revolucion-cubana-resiste-espera-proximo-zarpazo-eeuu.html"
         },
         {
-          "titulo": "Trump asegura que en Cuba \"todas las opciones están abiertas\" y Raúl Castro se pronuncia tras el ataque",
-          "entradilla": "",
-          "enlace": "https://www.publico.es/internacional/eeuu/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-pronuncia-ataque.html"
-        },
-        {
           "titulo": "Las claves del nuevo ciclo político: ultras en Moncloa, un PSOE sin Sánchez y el primer examen en las urnas",
           "entradilla": "",
           "enlace": "https://www.publico.es/politica/claves-nuevo-ciclo-politico-ultras-moncloa-psoe-sanchez-primer-examen-urnas.html"
-        },
-        {
-          "titulo": "La IA, si es lista, será socialista",
-          "entradilla": "",
-          "enlace": "https://www.publico.es/opinion/columnas/ia-lista-sera-socialista.html"
-        },
-        {
-          "titulo": "La crisis de los 40 a los 60",
-          "entradilla": "",
-          "enlace": "https://www.publico.es/opinion/crisis-40-60.html"
-        },
-        {
-          "titulo": "La edad legal de jubilación llega a los 67 años después de 13 años de alza progresiva",
-          "entradilla": "",
-          "enlace": "https://www.publico.es/economia/edad-legal-jubilacion-llega-67-anos-despues-13-anos-alza-progresiva.html"
-        },
-        {
-          "titulo": "CCOO valora el \"amplio seguimiento\" de la huelga de repartidores a domicilio de Año Nuevo",
-          "entradilla": "",
-          "enlace": "https://www.publico.es/sociedad/ccoo-valora-amplio-seguimiento-huelga-repartidores-domicilio-ano-nuevo.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Cuba y EEUU:** Trump afirma que \"todas las opciones están abiertas\", Raúl Castro se pronuncia tras el ataque y se aborda la resistencia de la revolución cubana 68 años después.\n- **Política española:** claves del nuevo ciclo (ultras en Moncloa, un PSOE sin Sánchez y el primer examen en las urnas) y la causa por apalear un muñeco de Sánchez, que apenas avanza.\n- **Laboral y social:** la edad legal de jubilación llega a los 67 años y CCOO valora el seguimiento de la huelga de repartidores de Año Nuevo.\n- **Nochevieja y televisión:** reacciones en redes al concurso de Antena 3, con alusión a Mazón, y los rótulos de 'Cachitos' en RTVE.\n- **Opinión y reflexión:** balance de 2026, la IA y el socialismo, la crisis de los 40 a los 60 y el \"genocidio en directo\" en redes sociales.",
-        "populismo": 32,
-        "motivo_populismo": "Predomina un tono informativo, pero hay expresiones emotivas o de confrontación como \"dictan sentencia\", \"Patria o muerte\", \"el próximo zarpazo de EEUU\", \"ultras en Moncloa\" o \"genocidio en directo\" (esta última, en una cita), sin apelaciones claras al pueblo frente a las élites.",
-        "sesgo": "Se aprecia un enfoque cercano a posiciones de izquierda: se usa \"ultras\" para referirse a fuerzas políticas, se presenta a Cuba como la que \"resiste\" un \"zarpazo\" de EEUU, se publica la tesis \"La IA, si es lista, será socialista\" y se recoge la valoración sindical de la huelga. La selección de citas y rótulos televisivos con carga política refuerza ese enfoque."
+        "resumen": "- **Nuevo ciclo político:** la portada anticipa la llegada de Feijóo a Moncloa, «ultras en Moncloa», un PSOE sin Sánchez, las municipales en Catalunya con Aliança al acecho y las causas de la caída del Gobierno de coalición.\n- **Internacional:** el apoyo de Vox a Trump tras el ataque a Cuba abre una brecha entre Abascal y sus aliados europeos, y Cuba aparece a la espera de un «próximo zarpazo de EEUU».\n- **Sociedad y tecnología:** los algoritmos y la IA desplazan a los amigos en las redes, y la protesta vecinal contra un McDonald's lleva al Gobierno vasco a estudiar cambios legales.\n- **Cultura:** el buen año del cine español ante la incertidumbre por la llegada de PP y Vox, una entrevista a la artista Claudia Pagès y las series de enero.\n- **Otros titulares:** «El catalán sobra en el Congreso de Cayetana» y «No tengo balance de 2026».",
+        "populismo": 25,
+        "motivo_populismo": "Predomina un tono informativo o analítico, pero hay expresiones cargadas y de confrontación como «ultras en Moncloa», «Aliança al acecho», «próximo zarpazo de EEUU», «Patria o muerte» (lema de la revolución cubana) o «El catalán sobra en el Congreso de Cayetana».",
+        "sesgo": "Se aprecia un enfoque próximo a posiciones progresistas o de izquierda y crítico con PP, Vox y EEUU, visible en términos como «ultras», «zarpazo» o «resiste» y en presentar la llegada de PP y Vox como motivo de incertidumbre. También destaca la atención a Catalunya y a la defensa del catalán."
       }
     },
     {
@@ -330,71 +330,71 @@
       "web": "https://okdiario.com",
       "noticias": [
         {
-          "titulo": "Ya está confirmado por el Gobierno y el BOE: en 2027 dará comienzo en España el Servicio Militar para los jóvenes nacidos en el año 2009",
-          "entradilla": "La llegada de 2027 ha vuelto a despertar el debate sobre el regreso de la antigua mili en España. Diferentes publicaciones han difundido que los jóvenes nacidos en 2009 tendrán que realizar el servicio militar al cumplir los 18 años, una información que ha generado dudas entre miles de familias. Sin",
-          "enlace": "https://okdiario.com/sociedad/ya-esta-confirmado-gobierno-oficial-2027-dara-comienzo-espana-servicio-militar-jovenes-nacidos-ano-2009-2-21500880"
+          "titulo": "Predicción del horóscopo para Sagitario hoy, sábado 2 de enero de 2027",
+          "entradilla": "Sagitario, tu horóscopo señala un día favorable para comprender mejor tus pensamientos y emociones. Aunque no puedas controlar todo lo que sucede, sí puedes elegir cómo responder y avanzar con más paciencia. Tu predicción invita a cuestionar esas ideas que te frenan y dar pequeños pasos hacia una vi",
+          "enlace": "https://okdiario.com/horoscopo/prediccion-del-horoscopo-para-sagitario-hoy-sabado-2-de-enero-de-2027-21503011"
         },
         {
-          "titulo": "Última hora de la actualidad política, en directo hoy: siguen las negociaciones entre PP y Vox para un gobierno de coalición",
-          "entradilla": "El primer día de este nuevo 2027 nos trae como foco de actualidad política el balance del panorama social que ayer realizaron algunos dirigentes de distintos gobiernos regionales en su tradicional Mensaje de Fin de Año. Es el caso de la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, que  a",
-          "enlace": "https://okdiario.com/espana/ultima-hora-actualidad-politica-directo-hoy-siguen-negociaciones-pp-vox-gobierno-coalicion-3-21500025"
+          "titulo": "La Ley de Arrendamientos Urbanos lo confirma y ya está en vigor: puedes quedarte en el piso de alquiler hasta 5 años aunque hayas firmado por menos tiempo",
+          "entradilla": "Firmar por un año el alquiler de la vivienda habitual permite al inquilino vivir en ese piso durante doce meses más pero si quiere puede vivir más tiempo ya que si ambas partes están de acuerdo, el contrato se prorroga por otro año sin que se tenga que firmar de nuevo. Ese primer año además … Contin",
+          "enlace": "https://okdiario.com/economia/ley-arrendamientos-urbanos-lo-confirma-ya-esta-vigor-puedes-quedarte-piso-alquiler-hasta-5-anos-aunque-hayas-firmado-menos-tiempo-21493206"
         },
         {
-          "titulo": "Final explicado de ‘La bola negra’: qué significa la escena de la nieve y los esquiadores",
-          "entradilla": "Tras recaudar más dinero en la cartelera española que La odisea o Spider-Man: Brand New Day, La bola negra está disponible desde hoy mismo en el catálogo de Movistar Plus. Un hogar en el streaming español que coincidirá con la ceremonia de los Goya 2027, donde está nominada en 20 candidaturas, su in",
-          "enlace": "https://okdiario.com/cool/television/final-explicado-bola-negra-que-significa-escena-nieve-esquiadores-21493443"
+          "titulo": "Juan Antonio Aguado, veterinario: «Los perros que duermen en una caseta en invierno deben tener buen pelaje con una capa de pelo inferior, como los mastines o samoyedos»",
+          "entradilla": "Con la llegada del frío, muchos dueños se preguntan si su perro puede seguir durmiendo en la caseta del jardín. Juan Antonio Aguado, veterinario y docente en la Facultad de Veterinaria de la Universidad Complutense de Madrid, responde que no cualquier perro sirve para pasar la noche a la intemperie:",
+          "enlace": "https://okdiario.com/mascotas/juan-antonio-aguado-veterinario-perros-que-duermen-caseta-invierno-deben-tener-buen-pelaje-capa-pelo-inferior-como-mastines-o-samoyedos-21337708"
         },
         {
-          "titulo": "Novak Djokovic sobre Cristiano Ronaldo: «Todos esperamos con muchas ganas su gol número 1.000, y ojalá pueda llegar muy pronto»",
-          "entradilla": "Novak Djokovic, gracias a su enorme dedicación y talento, que le ha llevado a ser el tenista con más Grand Slams de la historia, se ha acabado ganando los elogios de todos los aficionados y profesionales del tenis. Un genio incomprendido, que ha tenido que enfrentarse en gran parte de su carrera a l",
-          "enlace": "https://okdiario.com/deportes/novak-djokovic-sobre-cristiano-ronaldo-todos-esperamos-muchas-ganas-gol-numero-1-000-ojala-pueda-llegar-muy-pronto-21498174"
+          "titulo": "Los expertos en salud y longevidad coinciden: entrenar en un gimnasio está bien pero «subir escaleras todos los días aporta más beneficios»",
+          "entradilla": "Mantenerse activo es una de las claves para cuidar el cuerpo a corto y largo plazo. Una rutina en el gimnasio permite trabajar diferentes grupos musculares y adaptar los entrenamientos en función de los objetivos, pero no todo el mundo dispone de esa posibilidad. No siempre es necesario disponer de ",
+          "enlace": "https://okdiario.com/salud/expertos-salud-longevidad-coinciden-entrenar-gimnasio-esta-bien-pero-subir-escaleras-todos-dias-aporta-mas-beneficios-21487113"
         },
         {
-          "titulo": "Melilla entrega el tarbush a los nuevos Regulares de su unidad, la más laureada del Ejército español",
-          "entradilla": "En una ceremonia cargada de simbolismo y tradición celebrada en la Base Alfonso XIII de Melilla, los nuevos soldados del primer ciclo de 2026 del Grupo de Regulares de Melilla nº 52 (GREG 52) han recibido el tradicional tarbush. Esta característica prenda de cabeza de color rojo, de origen norteafri",
-          "enlace": "https://okdiario.com/espana/melilla-entrega-tarbush-nuevos-regulares-unidad-mas-laureada-del-ejercito-espanol-21501456"
+          "titulo": "Predicción del horóscopo para Escorpio hoy, sábado 2 de enero de 2027",
+          "entradilla": "Escorpio, tu horóscopo y la predicción para este día anuncian una conversación más agradable de lo que imaginas. Una llamada inesperada puede acercarte a alguien que te aprecia y ayudarte a despejar la mente. Disfruta del momento sin apresurarte a buscar segundas intenciones; la conexión crecerá con",
+          "enlace": "https://okdiario.com/horoscopo/prediccion-del-horoscopo-para-escorpio-hoy-sabado-2-de-enero-de-2027-21502999"
         },
         {
-          "titulo": "Muere a los 24 años Arthur Sales, futbolista del Mamelodi Sundowns",
-          "entradilla": "El mundo del fútbol abre 2027 con una noticia trágica. Arthur Sales, jugador del Mamelodi Sundowns, ha fallecido a los 24 años tras sufrir un golpe en la cabeza durante un entrenamiento el pasado 19 de diciembre. Un incidente que se produjo sólo tres días después de disputar la final de la Copa Inte",
-          "enlace": "https://okdiario.com/deportes/muere-24-anos-arthur-sales-futbolista-del-mamelodi-sundowns-21501509"
+          "titulo": "La antigua frase en latín que explica por qué las personas inteligentes no pierden el tiempo en asuntos insignificantes: «Aquila non capit muscas»",
+          "entradilla": "Hay personas que pierden el tiempo en cosas pequeñas, menos importantes y que carecen de un significado importante y lo que hacen es perder los nervios por nada. Esto lo explica muy bien la antigua frase en latín: Aquila non capit muscas. Se traduce como Águila no caza moscas, atribuida al humanista",
+          "enlace": "https://okdiario.com/curiosidades/antigua-frase-latin-que-explica-que-personas-inteligentes-no-pierden-tiempo-asuntos-insignificantes-aquila-non-capit-muscas-21501376"
         },
         {
-          "titulo": "Cómo sacar Cl@ve Móvil desde casa con un vídeo y tenerla lista para la Renta",
-          "entradilla": "Casi todo el mundo se acuerda de Cl@ve el día que la necesita, con el borrador de la Renta a medias y sin forma de entrar. Ese apuro se puede quitar de en medio en enero, porque el alta ya se hace desde el móvil y sin cita previa. La Agencia Tributaria ofrece el registro … Continuar leyendo \"Cómo sa",
-          "enlace": "https://okdiario.com/tecnologia/como-sacar-clave-movil-videoidentificacion-dni-casa-21500556"
+          "titulo": "Javier Bardem, sobre la crianza de sus hijos con Penélope Cruz: «En nuestra casa hay algo innegociable y no lo vamos a cambiar»",
+          "entradilla": "Javier Bardem y Penélope Cruz son dos estrellas internacionales con una agenda llena de proyectos así que para organizar su familia, cuentan con una condición que aplican a los rodajes que los obligan a viajar. Mientras uno trabaja fuera, el otro se queda con Leo y Luna. Algo que Bardem explicó en u",
+          "enlace": "https://okdiario.com/cool/famosos/javier-bardem-sobre-crianza-sus-hijos-penelope-cruz-nuestra-casa-hay-algo-innegociable-no-lo-vamos-cambiar-21493528"
         },
         {
-          "titulo": "Los psicólogos expertos coinciden sobre los propósitos de Año Nuevo: «Conviene empezar en diciembre, no el 1 de enero»",
-          "entradilla": "Benjamin Gardner, profesor de Psicología de la Universidad de Surrey, en Reino Unido, considera que uno de los errores más habituales es esperar al 1 de enero para empezar a cumplir los propósitos de año nuevo. Según explica, introducir poco a poco pequeños cambios durante noviembre o diciembre favo",
-          "enlace": "https://okdiario.com/curiosidades/psicologos-expertos-coinciden-sobre-propositos-ano-nuevo-conviene-empezar-diciembre-no-1-enero-21495180"
+          "titulo": "María Cristina Clemente, notaria, aclara qué derechos tiene una viuda sobre la herencia de su marido aunque exista testamento: «No tiene derecho a heredar los bienes»",
+          "entradilla": "Todos los abogados y notarios suelen aconsejar que hagamos testamento para que, llegado el momento, no haya problema a la hora de repartir la herencia. Sin embargo puede darse el caso de que por derecho alguien pueda heredar al margen de lo que haya dejado escrito la persona fallecida. Es el caso po",
+          "enlace": "https://okdiario.com/economia/maria-cristina-clemente-notaria-aclara-que-derechos-tiene-viuda-sobre-herencia-marido-aunque-exista-testamento-no-tiene-derecho-heredar-bienes-21492925"
         },
         {
-          "titulo": "Rocío Jurado, mítica cantante y artista española, sobre la tristeza: «Temo más a los dolores del alma, creo que dejan más huella que los del cuerpo»",
-          "entradilla": "Rocío Jurado siempre destacó por dar grandes declaraciones, y algunas de las mejores se las dio a Jesús Quintero. Cuando le preguntó qué le daba más miedo, el dolor físico o el del alma, ella ya conocía las consecuencias de una enfermedad grave. Sin embargo, su respuesta se detuvo en otro tipo de he",
-          "enlace": "https://okdiario.com/curiosidades/rocio-jurado-mitica-cantante-artista-espanola-sobre-tristeza-temo-mas-dolores-del-alma-creo-que-dejan-mas-huella-que-del-cuerpo-21330729"
+          "titulo": "Los fontaneros explican por qué hay que dejar un grifo goteando cuando hace mucho frío: no es para evitar que el agua se congele, sino para proteger las tuberías",
+          "entradilla": "Puede que con las bajas temperaturas y las heladas de invierno que se producen en muchos puntos de España, el se congele en un tramo de tubería que pasa por ejemplo por un garaje y que, sin embargo, la fuga aparezca varios metros más allá, cerca de la cocina. Para entender cómo es posible que … Cont",
+          "enlace": "https://okdiario.com/curiosidades/fontaneros-explican-que-hay-que-dejar-grifo-goteando-cuando-hace-mucho-frio-no-evitar-que-agua-congele-sino-proteger-tuberias-21492090"
         },
         {
-          "titulo": "John Steinbeck, escritor y premio Nobel, sobre la comprensión: «Conocer bien a una persona nunca conduce al odio y casi siempre lleva al amor»",
-          "entradilla": "Juzgar a una persona sin conocer su historia es algo que hacemos más veces de las que pensamos. En ocasiones, basta con una primera impresión, una discusión o una opinión diferente para construir una imagen negativa de alguien. Sin embargo, el escritor estadounidense John Steinbeck defendía una mane",
-          "enlace": "https://okdiario.com/curiosidades/john-steinbeck-escritor-premio-nobel-sobre-comprension-conocer-bien-persona-nunca-conduce-odio-casi-siempre-lleva-amor-21494638"
+          "titulo": "Predicción del horóscopo para Libra hoy, sábado 2 de enero de 2027",
+          "entradilla": "La predicción para Libra señala un día para avanzar paso a paso y centrarte en lo que sí puedes cambiar. Pedir ayuda o aprender algo nuevo podría abrirte una puerta. En el amor, escucha a la otra persona y busca acercarte sin enfocarte solo en lo que no funciona. El horóscopo de Libra también te … C",
+          "enlace": "https://okdiario.com/horoscopo/prediccion-del-horoscopo-para-libra-hoy-sabado-2-de-enero-de-2027-21502878"
         },
         {
-          "titulo": "Los lectores de OKDIARIO eligen a Marc Márquez como el mejor deportista español de 2026",
-          "entradilla": "El año de Marc Márquez lo ha tenido todo. El piloto ilerdense volvió a coronarse como campeón de MotoGP, superando los siete títulos de Valentino Rossi e igualando los ocho de Agostini. Tras ganarlo en Portimao, anunció su retirada en Valencia, cerrando una de las trayectorias deportivas más legenda",
-          "enlace": "https://okdiario.com/deportes/lectores-okdiario-eligen-marc-marquez-como-mejor-deportista-espanol-2026-21501430"
+          "titulo": "Va a haber colas en Lidl por el set de gimnasio para hacer deporte sin moverte de casa y cumplir los propósitos del 2027",
+          "entradilla": "Apuntarse al gimnasio en enero y dejar de ir a las pocas semanas o meses, es algo que seguramente le haya pasado a más de uno. Y no siempre por falta de ganas. A veces salimos tan tarde de trabajar que lo último que nos apetece es pasar una hora en el gimnasio antes de … Continuar leyendo \"Va a habe",
+          "enlace": "https://okdiario.com/economia/consumo/va-haber-colas-lidl-set-gimnasio-hacer-deporte-sin-moverte-casa-cumplir-propositos-del-2027-21492279"
         },
         {
-          "titulo": "Las fotografías de un vecino ‘cazan’ in situ a los ladrones de un coche en Palma",
-          "entradilla": "A plena luz del día el último día del año. Uno con gorra y el otro con una capucha. Un vecino fotografía a poca distancia a dos ladrones justo en el momento en que roban y se llevan un coche en el Camí de Son Fangos, en Palma. El vehículo robado es un Volkswagen Tiguan … Continuar leyendo \"Las fotog",
-          "enlace": "https://okdiario.com/baleares/fotografias-vecino-cazan-in-situ-ladrones-coche-palma-21501455"
+          "titulo": "Una de las frases más reveladoras de Julio César sobre el comportamiento humano: «Los hombres casi siempre creen fácilmente aquello que desean»",
+          "entradilla": "Mucho antes de que la psicología moderna definiera el sesgo de confirmación, Julio César ya había identificado uno de sus principales fundamentos. En sus relatos sobre la guerra de las Galias recogió una idea reveladora: «Los hombres casi siempre creen fácilmente aquello que desean». El sesgo de con",
+          "enlace": "https://okdiario.com/curiosidades/frases-mas-reveladoras-julio-cesar-sobre-comportamiento-humano-hombres-casi-siempre-creen-facilmente-aquello-que-desean-21496524"
         }
       ],
       "analisis": {
-        "resumen": "- **Servicio militar:** el titular asegura que está confirmado que los nacidos en 2009 harán la mili desde 2027. El extracto habla de dudas generadas por publicaciones que lo han difundido y se corta antes de aclararlo.\n- **Política:** siguen las negociaciones entre PP y Vox para un gobierno de coalición, y se repasan los mensajes de Fin de Año de dirigentes regionales, como Isabel Díaz Ayuso.\n- **Deportes:** Djokovic habla del gol 1.000 de Cristiano Ronaldo, muere a los 24 años el futbolista Arthur Sales y los lectores de OKDIARIO eligen a Marc Márquez mejor deportista español de 2026.\n- **Cultura y estilo de vida:** final de «La bola negra», propósitos de Año Nuevo y citas de Rocío Jurado y John Steinbeck.\n- **Otros:** entrega del tarbush a los nuevos Regulares en Melilla, alta en Cl@ve Móvil para la Renta y robo de un coche en Palma fotografiado por un vecino.",
+        "resumen": "- **Horóscopos:** predicciones para Sagitario, Escorpio y Libra del sábado 2 de enero de 2027.\n- **Vivienda y herencias:** permanencia de hasta 5 años en un alquiler aunque se firme por menos, y derechos de una viuda sobre la herencia según una notaria.\n- **Consejos de invierno, mascotas y salud:** grifos goteando para proteger tuberías, perros que duermen en caseta y beneficios de subir escaleras.\n- **Frases célebres:** el proverbio latino «Aquila non capit muscas» y una cita de Julio César sobre creer lo que se desea.\n- **Famosos y consumo:** la crianza de los hijos de Javier Bardem y Penélope Cruz, y un set de gimnasio de Lidl.",
         "populismo": 12,
-        "motivo_populismo": "El tono es mayoritariamente informativo, sin enfrentamiento entre pueblo y élites ni descalificaciones, aunque hay ganchos sensacionalistas como «Ya está confirmado por el Gobierno y el BOE» sobre la mili o «'cazan' in situ a los ladrones».",
-        "sesgo": "No se aprecia un sesgo político claro en los titulares; predomina un enfoque orientado a atraer clics (mili, citas de famosos, guías prácticas), y la atención al Ejército y la mención destacada de Ayuso no bastan por sí solas para atribuir una orientación."
+        "motivo_populismo": "No hay enfrentamiento entre pueblo y élites ni descalificaciones, y la nota se debe solo a ganchos algo sensacionalistas como «Va a haber colas en Lidl», «algo innegociable» o «lo confirma y ya está en vigor».",
+        "sesgo": "No se aprecia sesgo político; la selección prioriza contenido de servicio y entretenimiento (horóscopos, consejos, famosos, consumo) frente a la actualidad informativa, con titulares pensados para despertar la curiosidad y atraer clics."
       }
     }
   ]

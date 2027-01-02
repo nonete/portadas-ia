@@ -1,39 +1,39 @@
 {
   "pais": "Francia",
-  "fecha": "2027-01-01",
-  "turno": 14,
-  "generado": "01/01/2027 18:34",
+  "fecha": "2027-01-02",
+  "turno": 8,
+  "generado": "02/01/2027 08:46",
   "modelo": "Claude Sonnet",
   "general": {
-    "temas": "Lo más repetido es la tempestad Eric, con cortes de luz y trastornos en el transporte, presente en Le Monde, Le Figaro, Libération y Le Parisien. También destacan la elección presidencial de 2027, el balance y los últimos deseos de Macron, la reapertura del RER B, los cambios del 1 de enero y Cuba, Ucrania o Lituania en el plano internacional. Solo Ouest-France destaca el ciberataque contra Michelin.",
-    "crispacion": 38,
-    "motivo_crispacion": "La tensión es moderada y procede sobre todo de la precampaña presidencial, las críticas al doble mandato de Macron, las incertidumbres en la izquierda, una dimisión en el Gobierno y la polémica por las excepciones a pesticidas prohibidos. Fuera, pesan los bombardeos estadounidenses en Cuba y la guerra en Ucrania, pese a una tregua discutida. Compensan la tempestad, sin enfrentamiento político central, y abundantes noticias de servicio, cultura, deporte, viajes y ciencia."
+    "temas": "Se repiten sobre todo los nuevos bombardeos de Estados Unidos e Israel contra Irán y la réplica iraní (Le Monde, Le Figaro, Libération y Le Parisien); la tempestad Éric en Francia; el nuevo Congrès demócrata frente a Trump; y los ataques contra Cuba. Ouest-France se centra en deportes y asuntos prácticos. Como tema exclusivo, Le Monde destaca la contaminación por PFAS de la fábrica Solvay en Salindres.",
+    "crispacion": 68,
+    "motivo_crispacion": "La tensión se debe sobre todo a la reanudación de la guerra con Irán, con amenazas cruzadas y ataques a países del Golfo, y al choque entre Trump y los demócratas, que quieren frenarlo. Suman los bombardeos sobre Cuba y Gaza, y en Francia las dudas sobre el presupuesto y la campaña presidencial. Lo compensan en parte la tempestad Éric, grave pero sin enfrentamiento político, y abundantes noticias de deporte, cultura y vida cotidiana, sobre todo en Ouest-France y Le Parisien."
   },
   "opiniones": [
     {
       "id": "comunista",
       "nombre": "Un comunista",
-      "texto": "El año empieza retratando quién paga. Este 1 de enero Francia rebaja reembolsos de la Seguridad Social, cambia el precio del gas y cobra 14,90 euros por ir en transporte público a los aeropuertos de París. Se hablará de cuentas degradadas, pero un ajuste nunca es neutro: recortar cobertura sanitaria traslada la factura a quien vive de su sueldo. Mientras, una tormenta deja 400.000 hogares sin luz y el RER B reabre tras dos semanas cortado y trabajos día y noche. Quienes sostienen el país son esos trabajadores, y los servicios públicos exigen inversión, plantillas y propiedad colectiva, no tijera.\n\nFuera, Estados Unidos bombardea La Habana. Se piense lo que se piense del Gobierno cubano, ninguna potencia tiene derecho a decidir su futuro a bombazos. En la campaña de 2027 habrá muchas promesas de soberanía. La nuestra empieza por la mayoría trabajadora mandando sobre la economía."
+      "texto": "Washington y Tel Aviv vuelven a bombardear Irán, días después de que golpes estadounidenses alcanzaran también La Habana. No necesito simpatizar con el régimen iraní para saber quién paga estas guerras: los trabajadores que mueren bajo las bombas, en Irán o en los países alcanzados por la respuesta, mientras el imperialismo decide quién tiene derecho a ser soberano. Que los demócratas intenten frenarla está bien, pero la paz no puede depender solo de un pulso en el Congreso: exige movilización obrera.\n\nY en Francia, la misma lógica sin misiles. En Salindres, Solvay cierra la fábrica, pero la contaminación por PFAS continúa, y el gigante se resiste por coste a cumplir lo que exige el Estado. El beneficio es privado; el veneno, colectivo. Luego nos hablan de un Estado impotente. Quiero uno capaz de obligar, y una industria química en manos públicas, bajo control de trabajadores y vecinos."
     },
     {
       "id": "anarquista",
       "nombre": "Un anarquista",
-      "texto": "Año nuevo, y la prensa francesa ya nos convoca a salvarnos en las urnas. Unos esperan un «sursaut», otros barajan candidatos, y el propio primer ministro admite que el próximo quinquenio podría ser el peor. ¡Qué invitación tan entusiasta! Mientras, el Estado al que llaman «impotente» recorta reembolsos sanitarios y su ejecutivo empuja excepciones para pesticidas prohibidos pese a la indignación ciudadana. Para eso nunca le faltan fuerzas.\n\nLa tormenta Eric deja 400.000 hogares sin luz. Ante eso, organicémonos: asambleas de barrio, cajas comunes, redes de vecinos que sepan quién vive solo y quién necesita ayuda, sin esperar al próximo salvador. Y en Cuba, ni las bombas de Washington ni el mando de un régimen que reprime: la libertad de un pueblo la decide ese pueblo. Votar cada cinco años es delegar. Vivir libres exige ocuparnos cada día."
+      "texto": "Empieza 2027 y los Estados hacen lo que mejor saben: la guerra. Washington e Israel bombardean Irán, Teherán responde contra varios países de la región, y a la gente que queda debajo nadie le ha consultado. Los demócratas anuncian una ley para detenerla. Ojalá lo logren, pero que algo así dependa de qué partido ocupe los escaños retrata el problema: hemos delegado hasta la decisión sobre la vida y la muerte.\n\nEn Francia la lección es parecida. En Salindres, la fábrica cerrada de Solvay sigue contaminando el agua con PFAS pese a las medidas que exige el Estado, porque cumplirlas cuesta dinero. Y ya nos piden ilusionarnos con las presidenciales. No necesitamos un piloto mejor, sino que quienes viven junto a esa agua tengan poder para decidir sobre ella, y que ante temporales como Éric haya redes vecinales organizadas. El apoyo mutuo empieza en la escalera, no en el Elíseo."
     },
     {
       "id": "liberal",
       "nombre": "Un liberal",
-      "texto": "Empieza 2027 y el balance del último quinquenio que hace Le Monde incluye la degradación de las cuentas públicas. Esa es la herencia que más me preocupa, porque la deuda son impuestos aplazados que pagará alguien que hoy quizá ni vota. Y mientras se debate si el Estado es un «Gulliver encadenado», yo sostengo que su problema es querer hacerlo todo y acabar haciendo a medias lo esencial. Seguridad, justicia e infraestructuras fiables primero; lo demás, con mucha más modestia.\n\nDel otro lado del canal llega una generación a la que se prohibirá comprar tabaco de por vida. Fumar es una pésima idea, y precisamente por eso hay que informar, proteger a los menores y no obligar a otros a respirar el humo. Pero un adulto no deja de serlo por haber nacido en 2009. La libertad incluye el derecho a equivocarse y el deber de cargar con las consecuencias."
+      "texto": "Francia estrena año con un presupuesto que, según Le Monde, se apoya en parte en un compromiso reversible y daña su credibilidad ante los mercados. No me sorprende: quien gasta prometiendo que ya corregirá acaba pagando la desconfianza, y la factura llega al contribuyente. Se lamenta la impotencia de un Estado al que se exige hacer cada vez más. Mi respuesta es pedirle menos cosas y que las haga bien. Gastar con contención permite bajar impuestos y devolver a cada cual la capacidad de decidir.\n\nMiren Kisvarda, en Hungría: cuadras sin caballos y una residencia de lujo sin ancianos. El dinero público y europeo, sin control, engorda el capricho del poder. Y ser liberal también obliga con la empresa: si Solvay vierte ilegalmente PFAS en Salindres, como informa Le Monde, debe cesar y responder. La libertad sin responsabilidad es privilegio."
     },
     {
       "id": "extrema_derecha",
       "nombre": "Uno de extrema derecha",
-      "texto": "Francia estrena 2027 con cientos de miles de hogares a oscuras por la tormenta, reembolsos de la Seguridad Social a la baja y el recuerdo aún vivo de los disturbios del 17 de octubre. Mientras, el presidente se despide defendiendo un balance que hasta Le Monde, poco sospechoso de compartir mis ideas, ve marcado por fracasos como el deterioro de las cuentas públicas. Las élites nos pidieron confianza durante diez años. Esta es la factura.\n\nPor eso comparto la pregunta de Le Figaro sobre si tras el naufragio llegará el sobresalto. En abril no se elige un simple gestor: se decide si Francia seguirá siendo una nación soberana, dueña de sus fronteras, capaz de garantizar el orden y de vivir según sus costumbres. El sondeo lo dice claro: poder adquisitivo, seguridad e inmigración. Quien aspire al Elíseo que responda, sin sermones."
+      "texto": "Empieza 2027 y el mundo arde: Washington y Jerusalén vuelven a bombardear Irán, Teherán responde contra media región y el riesgo de escalada es real. Mi postura es sencilla: esta no es nuestra guerra. Francia no debe dejarse arrastrar por decisiones tomadas en otras capitales. Nuestros soldados, como los que velaron en Évreux en Nochevieja, están para defender primero a los franceses.\n\n¿Y en casa? Cientos de miles de hogares sin luz por la tormenta y un presupuesto salvado con un compromiso que deja la incertidumbre intacta. Luego las élites se preguntan por qué se habla de declive. Un Estado que quiere ocuparse de todo acaba fallando en lo esencial: proteger, asegurar, decidir. La elección presidencial no va de caras ni de encuestas. Va de si Francia seguirá siendo una nación soberana, dueña de sus fronteras y de su destino."
     },
     {
       "id": "centro",
       "nombre": "Una demócrata de centro",
-      "texto": "Empiezo el año preocupado y, a la vez, convencido de que hay margen. Francia llega a la presidencial de 2027 hablando de declive e impotencia del Estado, con las cuentas públicas deterioradas según el balance que hace Le Monde del doble quinquenio. La tentación será prometer rupturas. Yo desconfío: un Estado al que se le exige todo necesita prioridades, presupuestos creíbles y mayorías que duren más que un eslogan. La reforma gradual entusiasma poco, pero resiste los cambios de gobierno. Protección social y disciplina fiscal se necesitan mutuamente.\n\nFuera, la lección es parecida. La tregua en Ucrania parece sostenerse a medias, los bombardeos estadounidenses sobre La Habana dividen incluso a los opositores cubanos, y Lituania asume la presidencia del Consejo de la UE. Por repudiable que sea un régimen, no me fío de cambios impuestos desde fuera por las bombas. Europa debe responder con derecho, unidad y capacidad de defensa propia."
+      "texto": "La reanudación de los bombardeos contra Irán, a pocas horas de que el nuevo Congreso tome posesión, me parece una decisión grave. No siento la menor simpatía por el régimen de Teherán, pero una guerra de esta magnitud exige debate parlamentario, objetivos claros y una salida diplomática. Los demócratas hacen bien en llevarlo a la Cámara: el control del poder ejecutivo vale también cuando estorba. Y Europa debería pedir contención con una sola voz.\n\nEn Francia, que haya presupuesto es una buena noticia; el compromiso no es una rendición. Pero un acuerdo reversible deja dudas, y los mercados las cobran. A quienes aspiren al Elíseo les pediría menos épica del declive y más cuentas: qué reformas, en qué plazos, con qué protección para quien pierda con ellas. El Estado no necesita un salvador, sino mayorías pacientes que cumplan lo que firman."
     }
   ],
   "periodicos": [
@@ -42,34 +42,34 @@
       "web": "https://www.lemonde.fr",
       "noticias": [
         {
-          "titulo": "EN DIRECT, la tempête Eric quitte la Bretagne et se dirige vers l’est ; des craintes autour des déplacements des vacanciers en montagne",
-          "entradilla": "La tempête touche vendredi plus des deux tiers de la France hexagonale : une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis.",
-          "enlace": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html"
+          "titulo": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+          "entradilla": "Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ». Téhéran a répliqué avec des tirs visant l’Etat hébreu, ainsi que les Emirats arabes unis, le Koweït, Bahr",
+          "enlace": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html"
         },
         {
-          "titulo": "Dorothée Schmid, géopolitiste : « Le futur équilibre du monde dépendra beaucoup de l’issue des guerres en Ukraine et en Iran »",
-          "entradilla": "Dans un entretien au « Monde », la spécialiste des questions stratégiques revient sur l’architecture d’un système international en pleine recomposition.",
-          "enlace": "https://www.lemonde.fr/international/article/2027/01/01/dorothee-schmid-geopolitiste-le-futur-equilibre-du-monde-dependra-beaucoup-de-l-issue-des-guerres-en-ukraine-et-en-iran_6827307_3210.html"
+          "titulo": "EN DIRECT, tempête Eric : Météo France annonce la fin de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en orange",
+          "entradilla": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.",
+          "enlace": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html"
         },
         {
-          "titulo": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
-          "entradilla": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de ",
-          "enlace": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html"
+          "titulo": "Budget 2027 : la France sort de l’impasse budgétaire mais reste dans l’incertitude avant la présidentielle",
+          "entradilla": "Le premier ministre, Sébastien Lecornu, est parvenu à faire passer son budget grâce à un compromis qui repose en partie sur sa rétractibilité, mais qui nuit également à sa crédibilité sur les marchés.",
+          "enlace": "https://www.lemonde.fr/politique/article/2027/01/02/budget-2027-la-france-sort-de-l-impasse-budgetaire-mais-reste-dans-l-incertitude-avant-la-presidentielle_6827444_823448.html"
         },
         {
-          "titulo": "Kisvarda, en Hongrie, la ville devenue emblème de la corruption jusqu’à l’absurde des années Viktor Orban",
-          "entradilla": "Une luxueuse maison de retraite sans retraités, des écuries sans chevaux, une académie de tennis délaissée… Les infrastructures de la ville en disent long sur un régime qui se serait servi de l’argent public et des subventions européennes pour construire des complexes sans usage et démesurés dans le",
-          "enlace": "https://www.lemonde.fr/international/article/2027/01/01/kisvarda-en-hongrie-la-ville-devenue-embleme-de-la-corruption-jusqu-a-l-absurde-des-annees-viktor-orban_6827316_3210.html"
+          "titulo": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
+          "entradilla": "Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes ont été ouvertes par la justice.",
+          "enlace": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html"
         },
         {
-          "titulo": "Les jeux vidéo préférés des lecteurs du « Monde » en 2026",
-          "entradilla": "« Grand Theft Auto VI », « The Legend of Zelda : Ocarina of Time », « Cairn »… Voici les jeux vidéo qui vous ont le plus marqués cette année.",
-          "enlace": "https://www.lemonde.fr/les-decodeurs/article/2027/01/01/les-jeux-video-preferes-des-lecteurs-du-monde-en-2026_6827317_4355770.html"
+          "titulo": "A Kiev, des adieux à un soldat dans un cimetière à une soirée festive en club techno, un réveillon entre gravité et détermination : « J’aimerais que ça aille mieux en 2027, mais on n’y croit plus vraiment »",
+          "entradilla": "Au cours des trois derniers jours de l’année 2026, « Le Monde » a sillonné les rues de la capitale ukrainienne, en guerre depuis près de cinq ans. Rencontre avec des habitants d’une ville plongée dans le noir, à la suite des intenses bombardements russes qui ont précédé la trêve du Nouvel An.",
+          "enlace": "https://www.lemonde.fr/international/article/2027/01/01/a-kiev-des-adieux-a-un-soldat-dans-un-cimetiere-a-une-soiree-festive-en-club-techno-un-reveillon-entre-gravite-et-determination-j-aimerais-que-ca-aille-mieux-en-2027-mais-on-n-y-croit-plus-vraiment_6827337_3210.html"
         },
         {
-          "titulo": "Les 15 photos de science les plus marquantes de l’année 2026",
-          "entradilla": "La rédaction Science & Médecine du « Monde » a retenu pour vous les clichés marquants qui ont jalonné une année riche dans de nombreux domaines scientifiques.",
-          "enlace": "https://www.lemonde.fr/sciences/article/2027/01/01/les-15-photos-de-science-les-plus-marquantes-de-l-annee-2026_6827331_1650684.html"
+          "titulo": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+          "entradilla": "Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’ils n’avaient cessé de battre des records en 2025.",
+          "enlace": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html"
         },
         {
           "titulo": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
@@ -77,36 +77,36 @@
           "enlace": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html"
         },
         {
-          "titulo": "Les échecs du double quinquennat d’Emmanuel Macron",
-          "entradilla": "Lors de ses derniers vœux depuis l’Elysée, jeudi, le chef de l’Etat a défendu son bilan. Mais ses réponses volontaristes à la pandémie de Covid-19 et à la guerre en Ukraine ne sauraient masquer ses nombreuses défaites, telles que la dégradation des comptes publics, son renoncement sur l’environnemen",
-          "enlace": "https://www.lemonde.fr/idees/article/2027/01/01/les-echecs-du-double-quinquennat-d-emmanuel-macron_6827325_3232.html"
+          "titulo": "Que faire, que voir, où aller ? L’agenda culturel et lifestyle à partir du 2 janvier",
+          "entradilla": "Chaque samedi, « Le Goût du Monde » vous propose sa sélection de rendez-vous et d’adresses, à Paris et partout en France. Cette semaine, une boutique éphémère de l’enseigne de luxe Mytheresa à Courchevel, une exposition mêlant des œuvres textiles de l’artiste belge Edith Dekyndt et des pièces du cou",
+          "enlace": "https://www.lemonde.fr/m-styles/article/2027/01/02/que-faire-que-voir-ou-aller-l-agenda-culturel-et-lifestyle-a-partir-du-2-janvier_6827447_4497319.html"
         },
         {
-          "titulo": "A Lyon, l’hôpital de la Croix-Rousse instaure un parcours de soins spécifique pour les interruptions spontanées de grossesse",
-          "entradilla": "Depuis juillet 2026, des patientes ayant subi une « fausse couche » sont reçues dans une consultation spécialisée, pour leur éviter un passage aux urgences en maternité. La prise en charge se fait dans un cadre plus adapté, avec un suivi psychologique proposé en milieu hospitalier.",
-          "enlace": "https://www.lemonde.fr/sante/article/2027/01/01/a-lyon-l-hopital-de-la-croix-rousse-instaure-un-parcours-de-soins-specifique-pour-les-interruptions-spontanees-de-grossesse_6827311_1651302.html"
+          "titulo": "« Devant les lions de la grotte Chauvet, bouleversé, je tombe accroupi » : le jour où Jamy a pleuré de joie",
+          "entradilla": "« Larmes heureuses ». Dans l’enfance ou à l’âge adulte, un petit bonheur du quotidien ou une joie plus profonde les a submergés. Jamy Pruvot, 68 ans, illustrateur à La Ville-aux-Dames, en Indre-et-Loire, se rappelle son « choc émotionnel » face à des peintures préhistoriques.",
+          "enlace": "https://www.lemonde.fr/intimites/article/2027/01/01/devant-les-lions-de-la-grotte-chauvet-bouleverse-je-tombe-accroupi-le-jour-ou-jamy-a-pleure-de-joie_6827329_6190330.html"
         },
         {
-          "titulo": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
-          "entradilla": "Accusée par l’armée ukrainienne d’avoir rompu la trêve par des attaques de drones et des bombardements, qui ont fait six morts parmi les civils, l’armée russe accuse l’Ukraine d’avoir violé le cessez-le-feu à « 4 007 reprises ».",
-          "enlace": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html"
+          "titulo": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+          "entradilla": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de ",
+          "enlace": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html"
         },
         {
-          "titulo": "« Grand-Père Gel », le Père Noël russe, fait pour la première fois une tournée en Afrique",
-          "entradilla": "Du Congo à Madagascar, le personnage a sillonné les Maisons russes sur le continent et rencontré les militaires d’Africa Corps. Une opération de séduction à l’égard des soldats, mais aussi des populations de pays africains où Moscou cherche à renforcer son influence.",
-          "enlace": "https://www.lemonde.fr/afrique/article/2027/01/01/grand-pere-gel-le-pere-noel-russe-fait-pour-la-premiere-fois-une-tournee-en-afrique_6827313_3212.html"
+          "titulo": "Entre spas pour chevaux et toboggan de mille mètres, la ville de Kisvarda est devenue l’emblème de la corruption jusqu’à l’absurde des années Orban en Hongrie",
+          "entradilla": "Une luxueuse maison de retraite sans retraités, des écuries sans chevaux, une académie de tennis délaissée… Les infrastructures de la ville en disent long sur un régime qui se serait servi de l’argent public et des subventions européennes pour construire des complexes sans usage et démesurés dans le",
+          "enlace": "https://www.lemonde.fr/international/article/2027/01/01/entre-spas-pour-chevaux-et-toboggan-de-mille-metres-la-ville-de-kisvarda-est-devenue-l-embleme-de-la-corruption-jusqu-a-l-absurde-des-annees-orban-en-hongrie_6827316_3211.html"
         },
         {
-          "titulo": "Ces civils lituaniens qui se préparent à la guerre, les armes à la main : « Je n’ai plus peur, notre unité agit comme un aimant »",
-          "entradilla": "« Les Baltes dans le viseur de Moscou » (3/3). Fondée en 1919, l’Union des tireurs de Lituanie compte de plus en plus de membres depuis l’invasion de l’Ukraine par la Russie, en 2022. Un phénomène comparable s’est produit dans les deux autres Etats baltes, où existent des organisations similaires.",
-          "enlace": "https://www.lemonde.fr/international/article/2027/01/01/ces-civils-lituaniens-qui-se-preparent-a-la-guerre-les-armes-a-la-main-je-n-ai-plus-peur-notre-unite-agit-comme-un-aimant_6827291_3210.html"
+          "titulo": "Un apéro avec Sabrina Ouazani : « Je me suis toujours battue pour sortir des cases »",
+          "entradilla": "Chaque semaine, « L’Epoque » paie son coup. L’actrice originaire de La Courneuve, en Seine-Saint-Denis, revient sur son riche parcours depuis le début de sa carrière, à 13 ans. La prochaine étape : une pièce, « Hier encore », au théâtre dès le 28 janvier.",
+          "enlace": "https://www.lemonde.fr/m-perso/article/2027/01/01/un-apero-avec-sabrina-ouazani-je-me-suis-toujours-battue-pour-sortir-des-cases_6827330_4497916.html"
         }
       ],
       "analisis": {
-        "resumen": "- **Tempestad Eric:** sale de Bretaña hacia el este; unos sesenta departamentos en alerta naranja o roja y 400.000 hogares sin electricidad a las 15 h, según Enedis.\n- **Política francesa:** balance crítico de los dos mandatos de Emmanuel Macron y un análisis sobre el «declive» y la supuesta impotencia del Estado de cara a las presidenciales de 2027.\n- **Conflictos y geopolítica:** la tregua de Año Nuevo en Ucrania parece mantenerse pese a acusaciones mutuas; entrevista sobre el equilibrio mundial, civiles lituanos que se preparan para la guerra y Cuba habla de drones «defensivos» en instalaciones bombardeadas por Estados Unidos.\n- **Internacional:** la corrupción asociada a los años de Viktor Orban en Kisvarda (Hungría) y la gira africana del «Abuelo del Frío» como operación de influencia rusa.\n- **Sociedad y cultura:** atención específica a los abortos espontáneos en un hospital de Lyon, las fotos científicas del año y los videojuegos preferidos de los lectores.",
+        "resumen": "- **Guerra e internacional:** Estados Unidos e Israel lanzan una nueva serie de bombardeos contra Irán, que responde con ataques a Israel y a países del Golfo. Cuba afirma que las instalaciones de La Habana bombardeadas por EE. UU. fabricaban drones «defensivos», y Kiev vive el Año Nuevo entre gravedad y determinación.\n- **Francia:** la tempestad Éric deja heridos, cortes y trastornos en los trenes; termina la alerta roja en Gironda y Las Landas, pero 13 departamentos siguen en naranja.\n- **Política y economía:** Lecornu saca adelante el presupuesto de 2027, aunque persiste la incertidumbre antes de las presidenciales. También se analizan el debate sobre el declive e impotencia del Estado y la caída de las criptomonedas en 2026.\n- **Medio ambiente y corrupción:** la fábrica cerrada de Solvay en Salindres sigue contaminando el agua con PFAS, con investigaciones judiciales abiertas. Un reportaje aborda la corrupción en Hungría durante los años de Orbán a través de la ciudad de Kisvarda.\n- **Cultura y sociedad:** agenda cultural y de estilo de vida, un testimonio de Jamy Pruvot sobre la cueva Chauvet y una entrevista con la actriz Sabrina Ouazani.",
         "populismo": 12,
-        "motivo_populismo": "El tono es mayoritariamente informativo, con cifras y fuentes atribuidas, y solo algunas expresiones cargadas como «los fracasos del doble quinquenio», «corrupción hasta el absurdo», «declive» o «civiles que se preparan para la guerra», sin apelaciones al pueblo contra las élites ni descalificaciones sistemáticas.",
-        "sesgo": "Se aprecia un enfoque crítico en algunas piezas, que presentan como hechos los «fracasos» de Macron y el uso indebido de fondos bajo Orban, y subrayan la estrategia de influencia o la amenaza de Rusia. La selección da mucho peso a la actualidad internacional y al análisis; con solo titulares y entradillas no puede determinarse con firmeza una orientación partidista."
+        "motivo_populismo": "Predominan los titulares informativos y explicativos, con solo algunos giros expresivos o de carga valorativa («continúa contaminando masivamente», «corrupción hasta el absurdo», «Jamy lloró de alegría») y sin apelaciones al pueblo contra las élites ni un marco de «nosotros contra ellos».",
+        "sesgo": "Se aprecia un enfoque mayormente analítico, con atención a la actualidad internacional, las instituciones, el medio ambiente y la cultura. En algunas piezas la redacción es valorativa y crítica, sobre todo hacia el Gobierno de Orbán y hacia Solvay, y el compromiso presupuestario se presenta también por su coste en credibilidad ante los mercados."
       }
     },
     {
@@ -114,71 +114,71 @@
       "web": "https://www.lefigaro.fr",
       "noticias": [
         {
+          "titulo": "EN DIRECT - Bombardements en Iran : le président Pezeshkian accuse les États-Unis et Israël de vouloir «soumettre» son pays",
+          "entradilla": "Une nouvelle salve de frappes massives a été lancée par les États-Unis et Israël, une attaque «rarement vue dans l’ère militaire moderne», selon Donald Trump. L’Iran a revendiqué des frappes sur Israël, le Koweït, les Émirats, le Qatar et l’Arabie saoudite",
+          "enlace": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101"
+        },
+        {
+          "titulo": "«Mère de toutes les bombes», guide suprême ciblé, pays du Golfe touchés : le récit de la nuit où la guerre en Iran a redémarré",
+          "entradilla": "Les États-Unis et Israël ont lancé l’opération «True Alliance» avec des bombardements massifs contre l’Iran dans la nuit de vendredi à samedi. Le régime a répliqué en ciblant tous les pays de la région.",
+          "enlace": "https://www.lefigaro.fr/international/mere-de-toutes-les-bombes-guide-supreme-cible-pays-du-golfe-touches-le-recit-de-la-nuit-ou-la-guerre-en-iran-a-redemarre-20270102"
+        },
+        {
+          "titulo": "Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
+          "entradilla": "RÉCIT - La reprise des bombardements, moins de quarante-huit heures avant que le Congrès ne passe sous le contrôle d’une majorité démocrate, est un geste de défi du président américain à ses adversaires.",
+          "enlace": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102"
+        },
+        {
+          "titulo": "États-Unis : les démocrates présenteront une loi pour mettre fin à la guerre en Iran la semaine prochaine",
+          "entradilla": "Hakeem Jeffries annonce un texte contraignant à la Chambre des représentants dès la semaine prochaine. Au Sénat, Chuck Schumer réclame la fin «immédiate» de la guerre, après les nouvelles frappes américaines.",
+          "enlace": "https://www.lefigaro.fr/international/etats-unis-les-democrates-presenteront-un-texte-pour-mettre-fin-a-la-guerre-en-iran-des-la-semaine-prochaine-20270102"
+        },
+        {
+          "titulo": "David Khalfa : «Après les nouvelles frappes en Iran, il y a un risque réel d’escalade horizontale et d’extension géographique du conflit»",
+          "entradilla": "ENTRETIEN - Le chercheur analyse les conséquences de cette nouvelle campagne militaire «intensive, massive et multidimensionnelle» lancée par les États-Unis et Israël.",
+          "enlace": "https://www.lefigaro.fr/international/david-khalfa-apres-les-nouvelles-frappes-en-iran-il-y-a-un-risque-reel-d-escalade-horizontale-et-d-extension-geographique-du-conflit-20270102"
+        },
+        {
+          "titulo": "Frappes en Iran : Washington a utilisé la «mère de toutes les bombes» contre Téhéran",
+          "entradilla": "L’armée américaine a bien utilisé sa plus puissante bombe conventionnelle en Iran. Des bombardiers stratégiques supersoniques ont également été mobilisés, a affirmé Donald Trump.",
+          "enlace": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102"
+        },
+        {
+          "titulo": "Qui était Saïd Jalili, ancien négociateur du nucléaire iranien, tué dans les frappes américano-israéliennes ?",
+          "entradilla": "Figure de l’aile ultraconservatrice du régime iranien, cet homme de 61 ans représentait le guide suprême Mojtaba Khamenei au sein de la plus haute instance sécuritaire du pays.",
+          "enlace": "https://www.lefigaro.fr/international/qui-etait-said-jalili-ancien-negociateur-du-nucleaire-iranien-tue-dans-les-frappes-americano-israeliennes-20270102"
+        },
+        {
+          "titulo": "Ukraine, Sahel, Iran, Corée du Nord… Ces conflits et crises qui menacent le monde en 2027",
+          "entradilla": "<strong>CARTE</strong> - L’année à venir s’annonce sous le signe des conflits. En Ukraine, au Sahel ou encore au Soudan, les guerres s’enlisent, tandis que des statu quo en Iran ou<br>en Corée du Nord restent fragiles. L’Europe fait face à la montée du nationalisme.",
+          "enlace": "https://www.lefigaro.fr/fig-data/ukraine-sahel-iran-coree-du-nord-ces-conflits-et-crises-qui-menacent-le-monde-en-2027-20261231/"
+        },
+        {
+          "titulo": "EN DIRECT - Tempête Eric : fin de vigilance rouge en Gironde et dans les Landes, 13 départements en orange ce samedi",
+          "entradilla": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric. «550.000 foyers sont actuellement privés d’électricité», a déclaré vendredi soir sur X le premier ministre Sébastien Lecornu.",
+          "enlace": "https://www.lefigaro.fr/actualite-france/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi-20270102"
+        },
+        {
+          "titulo": "Vents violents, pluies « exceptionnelles », avalanches… La France entame l’année sous les assauts de la tempête Éric",
+          "entradilla": "La Gironde et les Landes sont placées en vigilance rouge pluie-inondation tandis que 17 autres départements sont sous surveillance pour vents violents, neige et fortes précipitations. Trois personnes ont été blessées.",
+          "enlace": "https://www.lefigaro.fr/meteo/vents-violents-pluies-exceptionnelles-avalanches-la-france-entame-l-annee-sous-les-assauts-de-la-tempete-eric-20270101"
+        },
+        {
           "titulo": "Les vœux du Figaro, par Alexis Brézet : «Après le naufrage, le sursaut en 2027 ?»",
           "entradilla": "Pour le directeur des rédactions du Figaro, ce qui se joue lors de l’élection présidentielle, c’est la continuation de notre pays en tant que nation indépendante et souveraine, l’avenir de notre peuple et la sauvegarde de son unité au sein d’une communauté de destin.",
           "enlace": "https://www.lefigaro.fr/vox/politique/les-voeux-du-figaro-par-alexis-brezet-apres-le-naufrage-le-sursaut-en-2027-20270101"
         },
         {
-          "titulo": "EN DIRECT - Tempête Eric : 400.000 clients privés d’électricité, indique Enedis",
-          "entradilla": "Cette tempête, qui concerne 40 départements placés en «vigilance orange», a entraîné des rafales de vent jusqu’à 130 km/h. Des cumuls de pluie jusqu’à 150 millimètres sont attendus dans le Sud-Ouest",
-          "enlace": "https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101"
-        },
-        {
-          "titulo": "«On a connu pire, ça devrait aller», dans le Cotentin, les habitants se préparent sans inquiétude particulière à la tempête Eric",
-          "entradilla": "REPORTAGE - Alors que les premières rafales attendues ont commencé à balayer l’ouest de la France dans la nuit de jeudi à vendredi, plus aucun train ne circule en Normandie, tandis que la population est invitée à éviter les sorties non essentielles.",
-          "enlace": "https://www.lefigaro.fr/meteo/on-a-connu-pire-ca-devrait-aller-dans-le-cotentin-les-habitants-se-preparent-sans-inquietude-particuliere-a-la-tempete-eric-20270101"
-        },
-        {
-          "titulo": "«Il est possible que le pire quinquennat de la Ve République soit le prochain»: depuis la Guyane, les confidences de Sébastien Lecornu",
-          "entradilla": "REPORTAGE - Le premier ministre a effectué une visite éclair en Guyane, où il a passé le réveillon du Nouvel An auprès des forces armées engagées dans la lutte contre l’orpaillage illégal.",
-          "enlace": "https://www.lefigaro.fr/politique/on-sait-ce-que-l-on-perd-pas-ce-que-l-on-gagne-en-guyane-sebastien-lecornu-defend-son-action-20270101"
-        },
-        {
-          "titulo": "Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
-          "entradilla": "L’ancien président de la République ne s’est toujours pas déclaré candidat mais multiplie les prises de parole et initiatives politiques, créant l’incertitude dans le camp social-démocrate.",
-          "enlace": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101"
-        },
-        {
-          "titulo": "Pourquoi Sabrina Roubache, macroniste de la première heure, a démissionné du gouvernement",
-          "entradilla": "Fidèle historique du président, la ministre déléguée à l’Enseignement professionnel et à l’Apprentissage a annoncé son départ, officiellement pour retrouver son activité professionnelle.",
-          "enlace": "https://www.lefigaro.fr/marseille/pourquoi-sabrina-roubache-macroniste-de-la-premiere-heure-a-demissionne-du-gouvernement-20261231"
-        },
-        {
-          "titulo": "Après une «mauvaise» année 2026, les Français comptent sur Marine Le Pen ou David Lisnard pour inverser la tendance en 2027",
-          "entradilla": "SONDAGE EXCLUSIF - Toujours marqué par les violentes émeutes du 17 octobre, le pays attend des candidats à la présidentielle une rapide reprise en main en matière de pouvoir d’achat, de sécurité et d’immigration notamment, selon notre étude Odoxa-Backbone pour Le Figaro.",
-          "enlace": "https://www.lefigaro.fr/elections/presidentielles/sondages/apres-une-mauvaise-annee-2026-les-francais-comptent-sur-marine-le-pen-ou-david-lisnard-pour-inverser-la-tendance-en-2027-20261231"
-        },
-        {
-          "titulo": "RER B : coupée depuis deux semaines après un incendie, la ligne va rouvrir samedi matin",
-          "entradilla": "Une centaine de câbles avaient été endommagés, dont certains avaient totalement fondu, après l’incendie d’un local technique à Massy-Palaiseau.",
-          "enlace": "https://www.lefigaro.fr/conjoncture/rer-b-coupee-depuis-deux-semaines-apres-un-incendie-la-ligne-va-rouvrir-samedi-matin-20270101"
-        },
-        {
-          "titulo": "Hausse du passe Navigo : à partir de combien de trajets l’abonnement devient-il plus rentable qu’un Liberté+ ?",
-          "entradilla": "Depuis l’arrivée du Navigo Liberté+, qui facture à tarif réduit les trajets effectués à la fin du mois, prendre un abonnement mensuel ou annuel n’est plus forcément la meilleure solution.",
-          "enlace": "https://www.lefigaro.fr/conso/hausse-du-passe-navigo-a-partir-de-combien-de-trajets-l-abonnement-devient-il-plus-rentable-qu-un-liberte-20270101"
-        },
-        {
-          "titulo": "Orly, Roissy : avec la hausse des tarifs en 2027, à partir de combien de passagers le taxi devient-il moins cher que le métro ?",
-          "entradilla": "Depuis ce 1er janvier, le ticket pour rejoindre les aéroports parisiens coûte 14,90 euros. À plusieurs, emprunter la ligne 14 ou le RER B peut revenir plus cher que de prendre un taxi. Nous avons fait les calculs.",
-          "enlace": "https://www.lefigaro.fr/voyages/conseils/orly-roissy-avec-la-hausse-des-tarifs-en-2027-a-partir-de-combien-de-passagers-le-taxi-devient-il-moins-cher-que-le-metro-20270101"
-        },
-        {
-          "titulo": "Où voyager en 2027 ? Notre sélection de 30 destinations incontournables",
-          "entradilla": "EXCLUSIF - Réouvertures de musée, grands anniversaires, effervescence culturelle… Le Figaro a fait le tour du monde pour identifier les lieux où il fera bon poser ses valises en France et à l’étranger cette année.",
-          "enlace": "https://www.lefigaro.fr/voyages/ou-voyager-en-2027-notre-selection-de-30-destinations-incontournables-20270101"
-        },
-        {
-          "titulo": "Notre sélection de 60 hôtels magiques et inattendus qui vont ouvrir en 2027 dans le monde",
-          "entradilla": "EXCLUSIF - Les journalistes du Figaro ont déniché 60 nouvelles adresses, situées dans des lieux originaux ou mythiques. Ce sont des joyaux hôteliers où séjourner dès leur ouverture avant que ces adresses ne deviennent trop convoitées.",
-          "enlace": "https://www.lefigaro.fr/voyages/hotels/hotels-notre-tour-du-monde-des-60-ouvertures-les-plus-attendues-en-2027-20261226"
+          "titulo": "Top 14 : «Les supporters prennent feu», le Stade Toulousain veut en finir avec sa malédiction à Jean-Dauger",
+          "entradilla": "Les quadruples champions de France restent sur trois défaites de rang hors de leurs bases et sont forcément sous pression avant de se déplacer, samedi soir, à Bayonne où ils ne se sont imposés qu’une fois depuis 2012.",
+          "enlace": "https://www.lefigaro.fr/sports/rugby/top-14/top-14-les-supporters-prennent-feu-le-stade-toulousain-veut-en-finir-avec-sa-malediction-a-jean-dauger-20270102"
         }
       ],
       "analisis": {
-        "resumen": "- **Presidenciales de 2027:** editorial de Año Nuevo de Alexis Brézet sobre lo que está en juego; un sondeo Odoxa-Backbone señala que los franceses cuentan con Marine Le Pen o David Lisnard para revertir la situación, y Boris Vallaud asegura que François Hollande acabará uniéndose a Raphaël Glucksmann.\n- **Tempestad Eric:** 400.000 clientes sin electricidad según Enedis, 40 departamentos en alerta naranja y trenes detenidos en Normandía; un reportaje recoge la calma de los habitantes del Cotentin.\n- **Gobierno:** Sébastien Lecornu advierte desde la Guayana que el próximo quinquenio podría ser el peor de la V República, y la ministra delegada Sabrina Roubache dimite.\n- **Transporte en París:** el RER B reabre el sábado tras un incendio, y se comparan las tarifas del Navigo y del trayecto a los aeropuertos frente al taxi.\n- **Viajes:** selecciones de 30 destinos y 60 nuevos hoteles para 2027.",
+        "resumen": "- **Guerra en Irán:** EE. UU. e Israel lanzan nuevos bombardeos masivos (operación «True Alliance»), con uso de la «madre de todas las bombas» y la muerte de Saïd Jalili. Irán afirma haber atacado Israel y varios países del Golfo.\n- **Choque político en EE. UU.:** Trump reactiva la guerra antes de que el Congrès pase a mayoría demócrata. Los demócratas anuncian una ley para ponerle fin.\n- **Tempestad Éric en Francia:** termina la alerta roja en Gironda y Las Landas, con 13 departamentos en naranja, heridos, cortes de electricidad y trenes afectados.\n- **Perspectivas para 2027:** un mapa de conflictos y crisis en el mundo y el editorial de año nuevo de Alexis Brézet sobre la elección presidencial y el futuro del país.\n- **Deporte:** el Stade Toulousain visita Bayona con la presión de tres derrotas seguidas fuera de casa.",
         "populismo": 18,
-        "motivo_populismo": "Predomina un tono informativo y práctico, aunque el editorial apela a «nuestro pueblo», la nación soberana y el «naufrage», y se destacan fórmulas dramáticas como «el peor quinquenio» o «violentas revueltas», sin un enfrentamiento claro entre pueblo y élites ni descalificaciones.",
-        "sesgo": "Se aprecia un enfoque conservador y soberanista, sobre todo en el editorial (independencia nacional, unidad del pueblo) y en el sondeo, que presenta el año como «malo» y destaca a Le Pen y Lisnard junto a la seguridad y la inmigración. El resto de las noticias tiene una redacción mayoritariamente informativa o de servicio."
+        "motivo_populismo": "Predomina un tono informativo con fuentes atribuidas, aunque hay expresiones de impacto («Mère de toutes les bombes», «sous les assauts de la tempête») y el editorial apela al «peuple», la soberanía y el «naufrage».",
+        "sesgo": "Las noticias informativas atribuyen las declaraciones y recogen tanto las acciones de EE. UU. e Israel como la respuesta iraní y la oposición demócrata. El editorial destacado muestra un enfoque soberanista, centrado en la nación independiente, la unidad del pueblo y la idea de un país en «naufrage» que necesita recuperarse."
       }
     },
     {
@@ -186,29 +186,39 @@
       "web": "https://www.liberation.fr",
       "noticias": [
         {
-          "titulo": "Budget, Ukraine, élections… La Lituanie hérite d’une présidence décisive pour l’avenir de l’Europe",
-          "entradilla": "A partir de ce vendredi 1er janvier, le pays balte assure la présidence tournante du Conseil de l’UE. Un semestre qui s’annonce délicat, entre dossiers sensibles et échéances électorales.",
-          "enlace": "https://www.liberation.fr/international/europe/budget-ukraine-elections-la-lituanie-herite-dune-presidence-decisive-pour-lavenir-de-leurope-20261231_4I2HMXP6QFBEDNZQQ7RATYFXHQ/"
+          "titulo": "EN DIRECT – Guerre au Moyen-Orient : les Etats-Unis et Israël bombardent massivement l’Iran, Téhéran riposte",
+          "entradilla": "Trump et Eisenkot ont lancé ce samedi 2 janvier une nouvelle série de bombardements d’envergure contre Téhéran. L’Iran, qui a riposté contre plusieurs pays de la région, promet de «mettre à genoux» ses ennemis.",
+          "enlace": "https://www.liberation.fr/international/moyen-orient/en-direct-guerre-au-moyen-orient-les-etats-unis-et-israel-bombardent-massivement-liran-teheran-riposte-20270102_DTL4JDROVNC6LFHZ24DVZUKLXQ/"
         },
         {
-          "titulo": "2027 : entre turbulences et surprises, une campagne présidentielle plus que jamais indécise",
-          "entradilla": "L’irruption de David Lisnard dans le paysage démontre une fois de plus que les scénarios trop écrits à l’avance se produisent rarement. Alors que la vraie campagne va démarrer, revue des troupes et des enjeux majeurs de la bataille pour l’Elysée, cruciale pour l’avenir du pays.",
-          "enlace": "https://www.liberation.fr/politique/elections/2027-entre-turbulences-et-surprises-une-campagne-presidentielle-plus-que-jamais-indecise-20270101_MANZ4Z3HGFGBJLXC23ETQSR5MU/"
+          "titulo": "Les États-Unis et Israël ont à nouveau frappé l’Iran dans la nuit de vendredi à samedi",
+          "entradilla": "Donald Trump a confirmé que son pays avait ciblé Téhéran, qualifiant l’attaque de «rarement vue dans l’ère militaire moderne», et menaçant d’«anéantir» le secteur énergétique iranien en cas de riposte.",
+          "enlace": "https://www.liberation.fr/international/moyen-orient/les-etats-unis-et-israel-ont-a-nouveau-frappe-liran-dans-la-nuit-de-vendredi-a-samedi-20270102_JDKQYVSJYFAG3PU4LX7BPZWMSE/"
         },
         {
-          "titulo": "Pour les derniers vœux de Macron, une audience moyenne et des héritiers mutiques",
-          "entradilla": "Si cet ultime rendez-vous du 31 décembre a suscité des critiques attendues à gauche, elle a laissé de glace bon nombre de figures du macronisme, à commencer par les anciens Premier ministres et candidats à la présidentielle, Edouard Philippe et Gabriel Attal.",
-          "enlace": "https://www.liberation.fr/politique/pour-les-derniers-voeux-de-macron-une-audience-moyenne-et-des-heritiers-mutiques-20270101_QJI5WM5SZBGHXKUPW64G57HCVQ/"
+          "titulo": "Au Congrès, Donald Trump va devoir apprendre à vivre avec ses opposants",
+          "entradilla": "Forts de leur victoire aux élections de mi-mandat, les démocrates prennent ce dimanche 3 janvier le contrôle du Sénat et de la Chambre des représentants. Les frappes contre Cuba leur offrent une première occasion d’exercer leurs nouveaux pouvoirs.",
+          "enlace": "https://www.liberation.fr/international/amerique/au-congres-donald-trump-va-devoir-apprendre-a-vivre-avec-ses-opposants-20270101_TVBPCYSCHRAMNJJ3SABMXDMZLA/"
         },
         {
-          "titulo": "EN DIRECT – Tempête Eric : 400 000 foyers sont privés d’électricité en France, selon Enedis",
-          "entradilla": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements.",
-          "enlace": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/"
+          "titulo": "A la base aérienne d’Evreux, un réveillon sur le pied de guerre pour les équipages",
+          "entradilla": "Dans cette vaste emprise de l’armée de l’air, pilotes, navigateurs, mécaniciens et techniciens sont en alerte permanente et prêts à faire décoller leurs Rafale en moins de dix minutes. Jeudi 31 décembre, quand la France passait à table, les personnels s’entraînaient encore.",
+          "enlace": "https://www.liberation.fr/economie/a-la-base-aerienne-devreux-un-reveillon-sur-le-pied-de-guerre-pour-les-equipages-20270101_AJKJYEGCRJGDJD7YG2U7FNBRRY/"
         },
         {
-          "titulo": "Clotilde Courau, liberté chérie",
-          "entradilla": "Farouche indépendante, l’actrice a mis du temps à oser écrire son tout premier roman.",
-          "enlace": "https://www.liberation.fr/portraits/clotilde-courau-liberte-cherie-20270101_Z7ZT3XLFKJFOND7NEP7WTYWQ54/"
+          "titulo": "Santé, salaire, immigration, relations internationales… Le plan de bataille des démocrates au Congrès",
+          "entradilla": "Pressé par son aile gauche et contraint de composer avec Donald Trump, le parti veut faire du quotidien des Américains le moteur de son action politique. Un test grandeur nature pour préparer la reconquête de la Maison Blanche en 2028.",
+          "enlace": "https://www.liberation.fr/international/amerique/sante-salaire-immigration-relations-internationales-le-plan-de-bataille-des-democrates-au-congres-20270101_TR2WQUV76NGAJCKSPLU4ZOSFNI/"
+        },
+        {
+          "titulo": "Tempête Eric : 13 départements toujours en vigilance orange ce samedi, des routes coupées et des évacués en Gironde",
+          "entradilla": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessés depuis vendredi, et 200 ont été évacuées.",
+          "enlace": "https://www.liberation.fr/environnement/climat/tempete-eric-13-departements-toujours-en-vigilance-orange-ce-samedi-des-routes-coupees-et-des-evacues-en-gironde-20270102_X5ERW2OODZAZ3PNLLCYYQQQVFQ/"
+        },
+        {
+          "titulo": "Tempête Eric : «Ce matin, la baie de Lampaul avait des allures de Cap Horn»",
+          "entradilla": "Vents, pluies, grêles : l’année 2027 a démarré avec un phénomène météorologique d’ampleur. Vendredi 1er janvier, 68 départements étaient placés en vigilance orange, et deux en rouge. Aperçu, de la Bretagne à la Gironde.",
+          "enlace": "https://www.liberation.fr/environnement/climat/tempete-eric-ce-matin-la-baie-de-lampaul-avait-des-allures-de-cap-horn-20270101_SSEXQAHU5RHZHJVYFAFJO6FQRE/"
         },
         {
           "titulo": "Joseph Incardona, Richard Morgiève et Louise Mey : l’art du roman noir",
@@ -216,41 +226,31 @@
           "enlace": "https://www.liberation.fr/culture/joseph-incardona-richard-morgieve-et-louise-mey-lart-du-noir-20270101_QYCJPXO5IJDOBB2OXC5DIOFI5A/"
         },
         {
-          "titulo": "Dégel du permafrost dans les Pyrénées : «Il y a un risque imminent de fracturation et de chutes de blocs rocheux»",
-          "entradilla": "Omniprésents en Sibérie, ces sols gelés toute l’année existent aussi dans les Pyrénées, mais le dégel de ce «ciment des montagnes» peut multiplier les risques de chutes de blocs rocheux, avertit Muriel Gasc, membre d’une équipe de chercheurs qui étudient le phénomène.",
-          "enlace": "https://www.liberation.fr/environnement/climat/degel-du-permafrost-dans-les-pyrenees-il-y-a-un-risque-imminent-de-fracturation-et-de-chutes-de-blocs-rocheux-20270101_KYBVEUMK7BHQPO44K6GEOQNRTI/"
+          "titulo": "Clotilde Courau, liberté chérie",
+          "entradilla": "Farouche indépendante, l’actrice a mis du temps à oser écrire son tout premier roman.",
+          "enlace": "https://www.liberation.fr/portraits/clotilde-courau-liberte-cherie-20270101_Z7ZT3XLFKJFOND7NEP7WTYWQ54/"
         },
         {
-          "titulo": "«La cigarette a franchi la ligne culturelle qui séparait le plaisir du danger» : le Royaume-Uni s’apprête à créer une génération «sans tabac»",
-          "entradilla": "A partir de ce 1er janvier 2027, l’âge légal pour acheter du tabac va continuellement augmenter chaque année outre-Manche. Les Britanniques nés à partir de 2009 vont donc être interdits de fumer, une mesure majoritairement approuvée par l’opinion publique.",
-          "enlace": "https://www.liberation.fr/international/europe/la-cigarette-a-franchi-la-ligne-culturelle-qui-separait-le-plaisir-du-danger-le-royaume-uni-sapprete-a-creer-une-generation-sans-tabac-20270101_7XP4JGMCNFCPDKCJKAEL4JUVPY/"
+          "titulo": "Gaza : 18 morts dont deux enfants dans les pires frappes israéliennes depuis l’arrivée au pouvoir d’Eisenkot",
+          "entradilla": "Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025.",
+          "enlace": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/"
         },
         {
-          "titulo": "Ce qui change au 1er janvier 2027 : prix du gaz et des cigarettes, réduction des taux de remboursement de la Sécu, calcul du DPE, Erasmus+…",
-          "entradilla": "Plusieurs nouveautés en France (et en Europe) interviennent à compter de ce vendredi. «Libération» résume pour vous ce qui va évoluer.",
-          "enlace": "https://www.liberation.fr/economie/conso/ce-qui-change-au-1er-janvier-2027-prix-du-gaz-et-des-cigarettes-reduction-des-taux-de-remboursement-de-la-secu-calcul-du-dpe-erasmus-20261230_SZ7IFPELA5A37CEVLMTI7QWKGM/"
+          "titulo": "Bombardements des Etats-Unis sur La Havane : Cuba reconnaît la fabrication de drones «défensifs» dans les installations touchées",
+          "entradilla": "Lors d’une visite ouverte à la presse d’un entrepôt frappé par Washington, un militaire cubain a expliqué ce vendredi que son pays y fabriquait des engins «aériens» et «navals» à vocation uniquement «défensive».",
+          "enlace": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/"
         },
         {
-          "titulo": "Dans la Bosnie-Herzégovine morcelée, «la rivière Una unit les gens»",
-          "entradilla": "Le cours d’eau rassemble ceux que la politique et les divisions ethniques séparent. Sur les rives de la Una, scientifiques, pêcheurs et militants se mobilisent pour préserver un écosystème exceptionnel.",
-          "enlace": "https://www.liberation.fr/international/europe/dans-la-bosnie-herzegovine-morcelee-la-riviere-una-unit-les-gens-20260926_4LDOXFFEPVCLDANSNGTUR2IPVQ/"
-        },
-        {
-          "titulo": "Ce jeu vidéo qui a changé ma vie : «J’essaie de lui faire comprendre que je suis amoureuse mais en vain»",
-          "entradilla": "Dans le sixième épisode de notre série, Marc et Carole se souviennent de «Ragnarök Online», ce jeu qui leur a réservé bien plus que quelques quêtes.",
-          "enlace": "https://www.liberation.fr/lifestyle/hightech/ce-jeu-video-qui-a-change-ma-vie-jessaie-de-lui-faire-comprendre-que-je-suis-amoureuse-mais-en-vain-20270101_YSDFAP62A5BQ7L423G5VTTOXLM/"
-        },
-        {
-          "titulo": "«Flupyradifurone» et «acétamipride» : retenez le nom de ces pesticides interdits, vous risquez d’en avaler dans vos mets et boissons sucrées en 2027",
-          "entradilla": "Malgré la colère citoyenne, l’exécutif pousse pour que des dérogations soient accordées à ces insecticides toxiques pour les cultures de betteraves à sucre et dans certains vergers. Quitte à s’affranchir d’une garantie constitutionnelle.",
-          "enlace": "https://www.liberation.fr/environnement/pollution/flupyradifurone-et-acetamipride-retenez-le-nom-de-ces-pesticides-interdits-vous-risquez-den-avaler-dans-vos-mets-et-boissons-sucrees-en-2027-20261231_JDNK4JA6CNFQJA2GVCMUQ4RCIY/"
+          "titulo": "2027 : entre turbulences et surprises, une campagne présidentielle plus que jamais indécise",
+          "entradilla": "L’irruption de David Lisnard dans le paysage démontre une fois de plus que les scénarios trop écrits à l’avance se produisent rarement. Alors que la vraie campagne va démarrer, revue des troupes et des enjeux majeurs de la bataille pour l’Elysée, cruciale pour l’avenir du pays.",
+          "enlace": "https://www.liberation.fr/politique/elections/2027-entre-turbulences-et-surprises-une-campagne-presidentielle-plus-que-jamais-indecise-20270101_MANZ4Z3HGFGBJLXC23ETQSR5MU/"
         }
       ],
       "analisis": {
-        "resumen": "- **Campaña presidencial de 2027 y fin de ciclo de Macron:** carrera muy indecisa, con la irrupción de David Lisnard. Los últimos deseos de fin de año del presidente dejaron fríos a muchos de sus herederos políticos, como Édouard Philippe y Gabriel Attal.\n- **Tempestad Eric (en directo):** 400.000 hogares sin electricidad en Francia según Enedis, se prevén perturbaciones en el transporte y el gobierno pide limitar los desplazamientos.\n- **Novedades del 1 de enero:** cambios en el precio del gas y del tabaco, reembolsos de la Seguridad Social, DPE y Erasmus+. El Reino Unido empieza a elevar cada año la edad para comprar tabaco y Lituania asume la presidencia del Consejo de la UE.\n- **Medio ambiente y salud:** riesgo de desprendimientos por el deshielo del permafrost en los Pirineos, polémica por las excepciones a pesticidas prohibidos y movilización por el río Una en Bosnia-Herzegovina.\n- **Cultura y ocio:** la primera novela de Clotilde Courau, tres autores de novela negra y un testimonio sobre el videojuego «Ragnarök Online».",
-        "populismo": 18,
-        "motivo_populismo": "El tono es mayoritariamente informativo y sobrio, pero el titular sobre los pesticidas usa lenguaje alarmista («vous risquez d’en avaler») y contrapone la «colère citoyenne» al ejecutivo, y hay algún otro realce dramático menor, como «risque imminent» (en una cita de una investigadora) o «présidence décisive».",
-        "sesgo": "Se aprecia una atención destacada a temas medioambientales y sanitarios, y en la noticia de los pesticidas la redacción es claramente crítica con el gobierno («Quitte à s’affranchir d’une garantie constitutionnelle»). La pieza sobre Macron subraya la tibia acogida de su discurso, mientras que el resto presenta un enfoque en general informativo."
+        "resumen": "- **Oriente Próximo:** Estados Unidos e Israel bombardean de nuevo Irán; Teherán responde contra varios países de la región. En Gaza, 18 muertos, entre ellos dos niños, por ataques israelíes.\n- **Política de EE. UU.:** los demócratas toman el control del Congreso este 3 de enero y preparan su agenda; los ataques contra Cuba serán una primera prueba. Cuba reconoce que fabricaba drones «defensivos» en instalaciones bombardeadas.\n- **Tormenta Eric:** 13 departamentos siguen en alerta naranja, con carreteras cortadas, al menos cinco heridos y 200 evacuados.\n- **Francia:** la campaña presidencial de 2027 se presenta muy abierta, con la irrupción de David Lisnard. Reportaje sobre la Nochevieja en alerta en la base aérea de Evreux.\n- **Cultura:** novela negra (Incardona, Morgiève y Mey) y la primera novela de la actriz Clotilde Courau.",
+        "populismo": 8,
+        "motivo_populismo": "El tono es mayoritariamente informativo, sin oposición entre pueblo y élites ni descalificaciones propias, y la intensidad se limita a expresiones como «bombardean massivement», «pied de guerre», «plan de bataille» o «cruciale pour l’avenir du pays», mientras que las más duras («anéantir», «mettre à genoux») son citas atribuidas.",
+        "sesgo": "No se aprecia un sesgo partidista claro, y el enfoque prioriza la actualidad internacional, sobre todo militar y estadounidense. Hay algunos matices de redacción, como destacar las víctimas infantiles y «las peores» ofensivas en Gaza desde la llegada de Eisenkot, o entrecomillar «defensivos» para atribuir (y quizá distanciarse de) la versión cubana."
       }
     },
     {
@@ -258,71 +258,71 @@
       "web": "https://www.leparisien.fr",
       "noticias": [
         {
-          "titulo": "« L’équipe apprécie ce soutien » : pourquoi Mauricio Pochettino remercie Paul Pogba d’avoir défendu les joueurs de Manchester United",
+          "titulo": "« C’est la quatrième fois que je viens ! » : huit ans après sa fermeture, le retour de Quick déchaîne les passions dans cette ville de l’Oise",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/sports/football/lequipe-apprecie-ce-soutien-pourquoi-mauricio-pochettino-remercie-paul-pogba-davoir-defendu-les-joueurs-de-manchester-united-01-01-2027-O4G2Z3K4AFBMNMUZMWXLGRVY5Q.php"
+          "enlace": "https://www.leparisien.fr/oise-60/cest-la-quatrieme-fois-que-je-viens-huit-ans-apres-sa-fermeture-le-retour-de-quick-dechaine-les-passions-dans-cette-ville-de-loise-02-01-2027-MQW2DKCSXZEIXD5SNSWGD55YMU.php"
         },
         {
-          "titulo": "Fin de galère sur le RER B : après deux semaines de travaux jour et nuit, les trains vont de nouveau circuler sur toute la ligne",
+          "titulo": "« Star Academy » : qui va être repêché pour la tournée ? Voici nos pronostics",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/fin-de-galere-sur-le-rer-b-apres-deux-semaines-de-travaux-jour-et-nuit-les-trains-vont-de-nouveau-circuler-sur-toute-la-ligne-01-01-2027-4FOUNJAUJNATJAGUZZVFVNYWXQ.php"
+          "enlace": "https://www.leparisien.fr/culture-loisirs/tv/star-academy-qui-va-etre-repeche-pour-la-tournee-voici-nos-pronostics-02-01-2027-CBMW5P3PYFAQTFNY7LJC6JZUC4.php"
         },
         {
-          "titulo": "« Apparemment, tous les trains sont supprimés ! » : face à la tempête Éric, ces voyageurs nous racontent leurs galères",
+          "titulo": "Immobilier : ces villes d’Île-de-France où il est plus intéressant d’acheter que de louer, notre classement exclusif",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/societe/apparemment-tous-les-trains-sont-supprimes-face-a-la-tempete-eric-ces-voyageurs-nous-racontent-leurs-galeres-01-01-2027-JJRSCPRZ3REA5FZHVICELKUWUE.php"
+          "enlace": "https://www.leparisien.fr/immobilier/immobilier-ces-villes-dile-de-france-ou-il-est-plus-interessant-dacheter-que-de-louer-notre-classement-exclusif-02-01-2027-A5MQHX7J7ZEXVDYQNO7EFJAIPI.php"
         },
         {
-          "titulo": "Haute-Savoie : une femme tuée lors de la nuit du réveillon du Nouvel An, son conjoint en garde à vue",
+          "titulo": "Cuba, Iran… Le nouveau Congrès démocrate pourra-t-il empêcher Donald Trump de bombarder à sa guise ?",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/faits-divers/haute-savoie-une-femme-tuee-lors-de-la-nuit-du-reveillon-du-nouvel-an-son-conjoint-en-garde-a-vue-01-01-2027-AEULMJ5INZFNXKZTGJIZOZZRKI.php"
+          "enlace": "https://www.leparisien.fr/international/cuba-iran-le-nouveau-congres-democrate-pourra-t-il-empecher-donald-trump-de-bombarder-a-sa-guise-02-01-2027-UKOBYJN7JVG2VPVDXMIVA45W3Q.php"
         },
         {
-          "titulo": "Explosion à Montataire : quand une tradition non-officielle vire au drame",
+          "titulo": "« Ça a marqué les esprits » : après la gifle avant les fêtes, le Red Star attend un sursaut d’orgueil à Rodez",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/video/actualites/faits-divers/explosion-a-montataire-quand-une-tradition-non-officielle-vire-au-drame-01-01-2027-RMM6FMF3BZBY7GAT4MVRVRLPXA.php"
+          "enlace": "https://www.leparisien.fr/sports/football/ca-a-marque-les-esprits-apres-la-gifle-avant-les-fetes-le-red-star-attend-un-sursaut-dorgueil-a-rodez-02-01-2027-M36QI5JYIRDB7BHSVCH2DSLHVI.php"
         },
         {
-          "titulo": "Jusqu’à quand le site des impôts sera-t-il inaccessible ?",
+          "titulo": "Tempête Éric : cinq personnes blessées, la vigilance rouge levée en Gironde et dans les Landes",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/economie/jusqua-quand-le-site-des-impots-sera-t-il-inaccessible-01-01-2027-3RXJUSD7YZD6ZBOQ6YNS3RQTHE.php"
+          "enlace": "https://www.leparisien.fr/meteo/tempete-eric-la-gironde-et-les-landes-maintenus-en-vigilance-rouge-aux-pluies-et-inondations-21-departements-en-vigilance-orange-02-01-2027-DYHN6AYSFVCYHLIVRQNQX4CLDU.php"
         },
         {
-          "titulo": "Nouvel an : pourquoi la vie de Sénèque peut nous inspirer en 2027",
+          "titulo": "« J’y consacrerai toute mon énergie » : réseaux sociaux, budget... Emmanuel Macron, 100 derniers jours pour tenter de doper son bilan",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/podcasts/code-source/nouvel-an-pourquoi-la-vie-de-seneque-peut-nous-inspirer-en-2027-01-01-2027-SUVA4CYQ3RH25BCFQ2M2X6PAYM.php"
+          "enlace": "https://www.leparisien.fr/politique/jy-consacrerai-toute-mon-energie-reseaux-sociaux-budget-emmanuel-macron-100-derniers-jours-pour-tenter-de-doper-son-bilan-02-01-2027-EAGRTYBMERANZKIRJ6EMDBTG5I.php"
         },
         {
-          "titulo": "Présidentielle 2027 : doit-on craindre des cyberattaques sur le vote électronique ?",
+          "titulo": "« Chaque jour, on a peur » : à Nanterre, sur la piste du mystérieux pyromane qui terrorise une barre d’immeuble",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-doit-on-craindre-des-cyberattaques-sur-le-vote-electronique-01-01-2027-O5HRCMPLJNCI3MNXIYJBM33A5I.php"
+          "enlace": "https://www.leparisien.fr/faits-divers/chaque-jour-on-a-peur-a-nanterre-sur-la-piste-du-mysterieux-pyromane-qui-terrorise-une-barre-dimmeuble-02-01-2027-6D5HHHZRMVAVZP6QAXNRMU5UUU.php"
         },
         {
-          "titulo": "FC Barcelone : « Il pourra jouer », Lamine Yamal, blessé depuis début décembre, reçoit une bonne nouvelle avant le derby face à l’Espanyol",
+          "titulo": "Un sanglier, des lamas de cirque et une poule d’Élie Semoun : à Groslay, les étonnants pensionnaires d’un refuge situé au bord de la Nationale 1",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/sports/football/fc-barcelone-il-pourra-jouer-lamine-yamal-blesse-depuis-debut-decembre-recoit-une-bonne-nouvelle-avant-le-derby-face-a-lespanyol-01-01-2027-GQFUASAKLJAOXLJY3LMPINHXII.php"
+          "enlace": "https://www.leparisien.fr/val-d-oise-95/un-sanglier-des-lamas-de-cirque-et-une-poule-delie-semoun-a-groslay-les-etonnants-pensionnaires-dun-refuge-situe-au-bord-de-la-nationale-1-02-01-2027-WTVK6PHTNVHQLEXTVTK4RL47AA.php"
         },
         {
-          "titulo": "New York, Sydney, Kiev, Rio… Le passage à l’année 2027 en images",
+          "titulo": "DIRECT. Guerre au Moyen-Orient : le président iranien accuse Washington de vouloir « soumettre » l'Iran",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/societe/new-york-sydney-kiev-rio-le-passage-a-lannee-2027-en-images-01-01-2027-XEK5SLGKYJG5JDWG37MQWJ4GPE.php"
+          "enlace": "https://www.leparisien.fr/international/iran/direct-guerre-en-iran-donald-trump-confirme-des-frappes-teheran-demande-une-reunion-durgence-de-lonu-02-01-2027-UGNFWGEX2NFU5DOVNHWO3DCI5M.php"
         },
         {
-          "titulo": "« 1 + 1 = 3 » : l’actrice Camille Lou enceinte de son premier enfant",
+          "titulo": "Accusation de complot contre l’État, dénonciation, santé fragile : le cauchemar d’un chirurgien franco-malgache incarcéré à Madagascar",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/culture-loisirs/cinema/1-1-3-lactrice-camille-lou-enceinte-de-son-premier-enfant-01-01-2027-HLRZZEPG4RAPXKGE5OTN2JHQOU.php"
+          "enlace": "https://www.leparisien.fr/faits-divers/accusation-de-complot-contre-letat-denonciation-sante-fragile-le-cauchemar-dun-chirurgien-franco-malgache-incarcere-a-madagascar-02-01-2027-3BBS3MLM5RDEHDZ664MJC4XQIM.php"
         },
         {
-          "titulo": "« C’est déjà fini ? » : redoutée après le traumatisme de Ciaran, la tempête Éric surprend le Finistère… par sa rapidité",
+          "titulo": "Prix des carburants dans les Hauts-de-Seine : où trouver les stations les moins chères ce samedi 2 janvier ?",
           "entradilla": "",
-          "enlace": "https://www.leparisien.fr/finistere-29/cest-deja-fini-redoutee-apres-le-traumatisme-de-ciaran-la-tempete-eric-surprend-le-finistere-par-sa-rapidite-01-01-2027-A2FNACNT3FAL5JANBJO7M3WEEA.php"
+          "enlace": "https://www.leparisien.fr/economie/consommation/prix-des-carburants-dans-les-hauts-de-seine-ou-trouver-les-stations-les-moins-cheres-ce-samedi-2-janvier-02-01-2027-VJQ6QNLUVJELPGMM55TK3XXYLQ.php"
         }
       ],
       "analisis": {
-        "resumen": "- **Temporal Éric:** trenes suprimidos y viajeros afectados; en Finistère sorprende por su rapidez, pese a los temores tras el precedente de Ciaran.\n- **Sucesos de Nochevieja:** una mujer muerta en Alta Saboya, con su pareja bajo custodia policial, y una explosión en Montataire vinculada a una tradición no oficial.\n- **Servicios y política:** vuelve a circular toda la línea RER B tras dos semanas de obras, la web de impuestos sigue inaccesible y se plantea el riesgo de ciberataques al voto electrónico en las presidenciales de 2027.\n- **Deportes y famosos:** Pochettino agradece el apoyo de Pogba al Manchester United, Lamine Yamal recibe buenas noticias antes del derbi y la actriz Camille Lou está embarazada.\n- **Año Nuevo:** imágenes de las celebraciones en el mundo y una reflexión inspirada en Séneca.",
+        "resumen": "- **Política francesa e internacional:** Emmanuel Macron afronta sus últimos 100 días para intentar mejorar su balance (redes sociales, presupuesto). El presidente iraní acusa a Washington de querer «someter» a Irán, y se plantea si el nuevo Congreso demócrata podrá frenar los bombardeos de Trump (Cuba, Irán).\n- **Temporal y sucesos:** la tormenta Éric deja cinco heridos y se levanta la alerta roja en Gironda y Las Landas. En Nanterre, un pirómano atemoriza un bloque de viviendas, y un cirujano franco-malgache está encarcelado en Madagascar, acusado de complot contra el Estado.\n- **Economía práctica:** clasificación de ciudades de Île-de-France donde conviene más comprar que alquilar, y gasolineras más baratas en Hauts-de-Seine.\n- **Vida local y sociedad:** el regreso de Quick desata pasiones en una ciudad del Oise, y un refugio de Groslay acoge animales insólitos.\n- **Ocio y deporte:** pronósticos sobre la repesca para la gira de «Star Academy», y el Red Star busca reaccionar en Rodez tras una dura derrota.",
         "populismo": 12,
-        "motivo_populismo": "El tono es mayormente informativo, con algunos recursos emotivos o de gancho («Fin de galère», «leurs galères», «vire au drame», «C'est déjà fini ?» o la pregunta sobre ciberataques), pero sin enfrentamiento entre pueblo y élites ni descalificaciones.",
-        "sesgo": "No se aprecia un sesgo político en estos titulares. El enfoque es generalista y de interés práctico y humano (sucesos, transporte, temporal, deporte y famosos), con citas y preguntas que buscan atraer la atención del lector."
+        "motivo_populismo": "Predomina un tono informativo y de servicio, con algunos ganchos emocionales o sensacionalistas («déchaîne les passions», «on a peur», «terrorise», «le cauchemar», «bombarder à sa guise»), pero sin apelaciones al pueblo contra las élites ni descalificaciones propias.",
+        "sesgo": "No se aprecia un sesgo político claro; el enfoque prioriza la proximidad (Île-de-France y alrededores), la utilidad práctica y el interés humano. La formulación «bombarder à sa guise» sugiere cierta mirada crítica o dramatizada sobre el poder de Trump, aunque es un caso aislado."
       }
     },
     {
@@ -330,61 +330,61 @@
       "web": "https://www.ouest-france.fr",
       "noticias": [
         {
-          "titulo": "REPORTAGE. « Ils ne lâcheront le pouvoir que par la force » : à Cuba, les opposants au régime divisés sur l’intervention des États-Unis",
-          "entradilla": "Trois jours après les bombardements américains sur La Havane, certains adversaires du régime communiste espèrent que Washington ira jusqu’à provoquer sa chute. D’autres, victimes de la répression, refusent de voir le sort de leur pays se décider à la Maison-Blanche.",
-          "enlace": "https://www.ouest-france.fr/monde/cuba/reportage-ils-ne-lacheront-le-pouvoir-que-par-la-force-a-cuba-les-opposants-au-regime-divises-sur-lintervention-des-etats-unis-650e1284-05bb-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "NBA. Victor Wembanyama surpris du niveau de certaines franchises de la ligue nord-américaine, qu’il juge en progrès",
+          "entradilla": "Une nouvelle fois vainqueur en NBA avec les Spurs de San Antonio contre les Wizards, dans la nuit du 1er au 2 janvier 2027, Victor Wembanyama a profité de la conférence de presse d’après match pour donner son avis sur le niveau de la ligue nord-américaine.",
+          "enlace": "https://www.ouest-france.fr/sport/basket/nba/nba-victor-wembanyama-surpris-du-niveau-de-certaines-franchises-de-la-ligue-nord-americaine-quil-juge-en-progres-4cd0de52-067b-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Ronaldo, De Bruyne, Ajorque, Avom… Ces joueurs libres le 30 juin 2027 qui peuvent s’engager avec un club dès ce 1er janvier",
-          "entradilla": "Depuis ce 1er janvier 2027, les joueurs en fin de contrat au 30 juin prochain sont libres de s’engager dès maintenant avec leurs futurs clubs. On a recensé 27 noms qui pourraient chambouler le marché des transferts ces prochains mois.",
-          "enlace": "https://www.ouest-france.fr/sport/football/transferts/ronaldo-de-bruyne-ajorque-avom-ces-joueurs-libres-le-30-juin-2027-qui-peuvent-sengager-avec-un-club-des-ce-1er-janvier-ffc5145e-05ec-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Biathlon. À quelle heure et sur quelle chaîne suivre le relais féminin de la Coupe du monde à Pokljuka ?",
+          "entradilla": "La quatrième étape de la Coupe du monde de biathlon se poursuit à Pokljuka, en Slovénie. Le relais féminin est programmé ce samedi 2 janvier, à 14 h 10. Les Françaises Julia Simon, Océane Michelon, Justine Braisaz-Bouchet et Lou Jeanmonnot seront au départ.",
+          "enlace": "https://www.ouest-france.fr/sport/biathlon/biathlon-a-quelle-heure-et-sur-quelle-chaine-suivre-le-relais-feminin-de-la-coupe-du-monde-a-pokljuka-ec7fc150-061e-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Les systèmes informatiques de Michelin victimes d’une cyberattaque",
-          "entradilla": "Le groupe Michelin a annoncé ce vendredi 1er janvier qu’une cyberattaque touche depuis plusieurs jours ses systèmes informatiques.",
-          "enlace": "https://www.ouest-france.fr/societe/cyberattaque/les-systemes-informatiques-de-michelin-victimes-dune-cyberattaque-8db3988c-0604-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« Ma famille a reçu des menaces de mort… » : ce buteur anglais savoure son but contre son ancien club et fait cartonner sa nouvelle équipe",
+          "entradilla": "Une petite revanche pour Dominic Calvert-Lewin. L’Anglais, buteur pour Leeds lors du match de Premier Leage face à son ancienne équipe, Everton, n’a pas caché sa satisfaction à la fin de la rencontre. Parti libre d’Everton l’été dernier, sa femme, notamment, avait reçu des menaces de mort.",
+          "enlace": "https://www.ouest-france.fr/sport/football/angleterre/ma-famille-a-recu-des-menaces-de-mort-ce-buteur-anglais-savoure-son-but-contre-son-ancien-club-et-fait-cartonner-sa-nouvelle-equipe-2cf12806-067d-11f2-8f3f-4b9fb244b22a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Football. « C’est toujours agréable » : Mauricio Pochettino remercie Paul Pogba pour son soutien apporté à Manchester United",
-          "entradilla": "Alors que Manchester United traverse une saison difficile en Premier League, Paul Pogba a appelé les anciennes gloires du club à se montrer plus indulgentes envers les joueurs actuels. Un message salué par Mauricio Pochettino, qui a tenu à remercier le champion du monde français.",
-          "enlace": "https://www.ouest-france.fr/sport/football/angleterre/manchester-united/football-cest-toujours-agreable-mauricio-pochettino-remercie-paul-pogba-pour-son-soutien-apporte-a-manchester-united-55ed2eba-0602-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Tennis. En quête d’un dernier carré en Grand Chelem, Alex de Minaur intègre l’ancien numéro un mondial Lleyton Hewitt dans son staff",
+          "entradilla": "Alex de Minaur, qui ne s’est jamais hissé dans le dernier carré d’un Grand Chelem, comptera dans son staff pour la saison à venir un certain Lleyton Hewitt, son capitaine en équipe d’Australie de Coupe Davis, ancien numéro un mondial et vainqueur de deux Majeurs dans sa carrière. C’est De Minaur lui",
+          "enlace": "https://www.ouest-france.fr/sport/tennis/tennis-en-quete-dun-dernier-carre-en-grand-chelem-alex-de-minaur-integre-lancien-numero-un-mondial-lleyton-hewitt-dans-son-staff-e88bfb8c-067c-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Ces chercheurs japonais utilisent le dioxyde de carbone qui pollue l’air et en font du plastique recyclable",
-          "entradilla": "Transformer le CO2 en plastique recyclable sans pression importante ni températures élevées, c’est ce qu’ont récemment réussi à faire des scientifiques japonais. Ce nouveau procédé ouvre de nouvelles perspectives mais présente encore une limite économique majeure.",
-          "enlace": "https://www.ouest-france.fr/sciences/ces-chercheurs-japonais-utilisent-le-dioxyde-de-carbone-qui-pollue-lair-et-en-font-du-plastique-recyclable-0087449a-046a-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "NBA. Wembanyama et les Spurs tranquilles contre les Wizards, triple-double à 42 ans pour LeBron James… Que retenir de la nuit ?",
+          "entradilla": "Les San Antonio Spurs ont dominé sans mal les Washington Wizards (120-101), dans la nuit du vendredi 1er au samedi 2 janvier 2027. Fin de série pour Victor Wembanyama (24 points), qui restait sur 19 matches à 25 points ou plus, un record dans la franchise texane. Portés par la légende LeBron James (",
+          "enlace": "https://www.ouest-france.fr/sport/basket/nba/nba-wembanyama-et-les-spurs-tranquilles-contre-les-wizards-triple-double-a-42-ans-pour-lebron-james-que-retenir-de-la-nuit-fc923f6c-067a-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "À seulement 19 ans, elle est condamnée à mort : on vous raconte l’affaire Violette Nozière, qui a bouleversé la France des années 1930",
-          "entradilla": "Violette Nozière a été condamnée en 1934, à seulement 19 ans, pour avoir empoisonné ses parents. Seule sa mère a survécu. Sur fond d’accusation d’inceste et de mœurs libérées pour l’époque, ce parricide a défrayé la chronique dans l’entre-deux-guerres.",
-          "enlace": "https://www.ouest-france.fr/leditiondusoir/2026-12-31/a-seulement-19-ans-elle-est-condamnee-a-mort-on-vous-raconte-l-affaire-violette-noziere-qui-a-bouleverse-la-france-des-annees-1930-3b87a7fe-f2be-40ed-8a71-c7f55ededdae?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Au Maroc, le gouvernement veut lutter contre le mariage des mineurs sans pour autant l’interdire",
+          "entradilla": "Malgré l’âge légal fixé à 18 ans pour les hommes comme pour les femmes, près de 10 000 mineurs ont été mariés en 2025. Les jeunes filles sont particulièrement concernées.",
+          "enlace": "https://www.ouest-france.fr/monde/maroc/au-maroc-le-gouvernement-veut-lutter-contre-le-mariage-des-mineurs-sans-pour-autant-linterdire-e1decfd0-047e-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "« On avait anticipé depuis trois ans » : avec 90 % des passages piétons sécurisés, cette ville de Maine-et-Loire se la joue plutôt bon élève",
-          "entradilla": "Depuis ce vendredi 1er janvier 2027, la Ville de Saumur (Maine-et-Loire), comme l’ensemble des communes de France, a dû supprimer les places de stationnement motorisées situées à moins de 5 mètres en amont d’un passage piéton. Une législation désormais en vigueur, proche d’être complétée à Saumur pa",
-          "enlace": "https://www.ouest-france.fr/societe/securite-routiere/on-avait-anticipe-depuis-trois-ans-avec-90-pourcent-des-passages-pietons-securises-cette-ville-de-maine-et-loire-se-la-joue-plutot-bon-eleve-2e0c6a68-0473-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "« Sous son air cool, il y a du travail » : l’Américain Wright est-il en capacité d’aller chercher le gros Globe de cristal de biathlon ?",
+          "entradilla": "Alors que la quatrième étape de la Coupe du monde de biathlon débute ce samedi à Pokljuka, en Slovénie, Campbell Wright est toujours leader du classement général. En tête depuis la première course de la saison, le 26 novembre dernier, l’Américain s’affirme comme un candidat de plus en plus sérieux a",
+          "enlace": "https://www.ouest-france.fr/sport/biathlon/sous-son-air-cool-il-y-a-du-travail-lamericain-wright-est-il-en-capacite-daller-chercher-le-gros-globe-de-cristal-de-biathlon-c84f0758-0530-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Cyclo-cross. « Journée pourrie », « faux pas » : la frustration de Wout van Aert après une course du Nouvel An cauchemardesque",
-          "entradilla": "Cinquième du Grand Prix Sven Nys de Baal, Wout van Aert a mal débuté l’année 2027, ce vendredi 1er janvier en cyclo-cross. À l’arrivée, après une « journée pourrie » de son propre aveu, le Belge, qui a crevé et est tombé en début d’épreuve, a donné rendez-vous dimanche, à Zonhoven.",
-          "enlace": "https://www.ouest-france.fr/sport/cyclisme/wout-van-aert/cyclo-cross-journee-pourrie-faux-pas-la-frustration-de-wout-van-aert-apres-une-course-du-nouvel-an-cauchemardesque-07455ee2-0600-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Le sol de ce département est traversé par des centaines de kilomètres de souterrains oubliés qui témoignent de l’histoire de France",
+          "entradilla": "L’édition du soir vous emmène dans la Somme, où des centaines de kilomètres de galeries souterraines parcourent les sous-sols crayeux. Ces muches, comme on les appelle ici, ont servi d’abris à la population locale entre les XVIe et XVIIIe siècles.",
+          "enlace": "https://www.ouest-france.fr/leditiondusoir/2026-12-31/le-sol-de-ce-departement-est-traverse-par-des-centaines-de-kilometres-de-souterrains-oublies-qui-temoignent-de-l-histoire-de-france-cc1d63fd-28ee-4caa-afe5-1c19184f35e0?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "L’attaquant des Mamelodi Sundowns, Arthur Sales, est mort à 24 ans des suites d’un choc à la tête trois jours après avoir joué face au PSG",
-          "entradilla": "Attaquant brésilien des Mamelodi Sundowns, Arthur Sales est mort à 24 ans, vendredi 1er janvier 2027. Le Brésilien s’était gravement blessé à la tête lors d’un entraînement avec son club sud-africain, trois jours après avoir affronté le Paris SG en finale de la Coupe intercontinentale.",
-          "enlace": "https://www.ouest-france.fr/sport/football/lattaquant-des-mamelodi-sundowns-arthur-sales-est-mort-a-24-ans-des-suites-dun-choc-a-la-tete-trois-jours-apres-avoir-joue-face-au-psg-31a7befa-0600-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Football. À quelle heure et sur quelle chaîne suivre le match entre Dijon et le FC Nantes en Ligue 2 ?",
+          "entradilla": "Le FC Nantes se déplace à Dijon, ce samedi 2 janvier 2027, pour son premier match de l’année. Après trois semaines sans championnat et une élimination en Coupe de France, les Canaris vont tenter de renouer avec la victoire, eux qui n’ont plus gagné en Ligue 2 depuis le 23 novembre dernier.",
+          "enlace": "https://www.ouest-france.fr/sport/football/fc-nantes/football-a-quelle-heure-et-sur-quelle-chaine-suivre-le-match-entre-dijon-et-le-fc-nantes-en-ligue-2-fa54e476-0520-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         {
-          "titulo": "Trois enfants sautent d’un immeuble pour échapper à un incendie à Nanterre, ils ont été récupérés sains et saufs",
-          "entradilla": "Pour échapper à un incendie qui s’est déclaré dans un immeuble de Nanterre, trois enfants ont sauté du quatrième étage, jeudi 31 décembre. Ils ont été récupérés sains et saufs par des agents municipaux.",
-          "enlace": "https://www.ouest-france.fr/societe/faits-divers/trois-enfants-sautent-dun-immeuble-pour-echapper-a-un-incendie-a-nanterre-ils-ont-ete-recuperes-sains-et-saufs-39c43e2e-0600-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "titulo": "Une fuite a fait exploser votre facture d’eau : êtes-vous contraint de payer le surplus de consommation ?",
+          "entradilla": "Vous avez été victime d’une fuite d’eau ? En fonction de la situation, vous pouvez bénéficier d’un plafonnement lorsqu’après cette fuite, votre consommation dépasse le double de la consommation moyenne habituelle.",
+          "enlace": "https://www.ouest-france.fr/economie/budget/une-fuite-a-fait-exploser-votre-facture-deau-etes-vous-contraint-de-payer-le-surplus-de-consommation-afbf5d00-0459-11f2-afe2-cc6bee96f170?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         }
       ],
       "analisis": {
-        "resumen": "- **Cuba:** reportaje sobre la división entre los opositores al régimen respecto a la intervención de Estados Unidos, tres días después de los bombardeos estadounidenses sobre La Habana.\n- **Actualidad en Francia:** Michelin sufre un ciberataque desde hace varios días; en Nanterre, tres niños saltaron desde un cuarto piso para escapar de un incendio y están a salvo.\n- **Deporte:** muere a los 24 años el delantero Arthur Sales tras un golpe en la cabeza sufrido en un entrenamiento. Además, jugadores que pueden negociar como libres, Pochettino y Pogba, y el mal día de Van Aert en ciclocrós.\n- **Normativa local:** Saumur tiene asegurado el 90 % de sus pasos de peatones ante la supresión obligatoria de aparcamientos a menos de 5 metros antes de ellos.\n- **Ciencia e historia:** investigadores japoneses convierten CO2 en plástico reciclable, aún con una limitación económica, y se repasa el caso de Violette Nozière en los años treinta.",
-        "populismo": 8,
-        "motivo_populismo": "El tono es mayoritariamente informativo, sin oposición entre pueblo y élites ni descalificaciones propias, y solo hay ganchos emotivos o de suceso como «condamnée à mort», «on vous raconte», «cauchemardesque» o la cita «Ils ne lâcheront le pouvoir que par la force».",
-        "sesgo": "No se aprecia un sesgo político claro: el reportaje sobre Cuba recoge posturas enfrentadas entre los opositores, aunque usa el término «régime» para referirse al gobierno cubano. La selección mezcla información general con mucho deporte, sucesos y algunos ganchos de curiosidad."
+        "resumen": "- **NBA:** Los Spurs vencen a los Wizards (120-101), Wembanyama ve progresos en el nivel de algunas franquicias y LeBron James firma un triple-doble a los 42 años.\n- **Biatlón:** Cuarta etapa de la Copa del Mundo en Pokljuka, con horario del relevo femenino y el liderato del estadounidense Campbell Wright.\n- **Fútbol y tenis:** Gol de Calvert-Lewin contra su exequipo, previa del Dijon-Nantes de Ligue 2 e incorporación de Lleyton Hewitt al equipo técnico de Alex de Minaur.\n- **Sociedad internacional:** El gobierno de Marruecos quiere combatir el matrimonio de menores sin prohibirlo; se registraron cerca de 10 000 en 2025.\n- **Patrimonio y vida práctica:** Los subterráneos olvidados del Somme y los derechos ante una factura de agua disparada por una fuga.",
+        "populismo": 6,
+        "motivo_populismo": "El tono es mayoritariamente informativo y de servicio, con solo algunos ganchos emocionales como «Ma famille a reçu des menaces de mort…» o «Une fuite a fait exploser votre facture d’eau», sin apelaciones al pueblo contra las élites, descalificaciones ni enfrentamiento político.",
+        "sesgo": "No se aprecia un sesgo político claro. La selección da un claro predominio al deporte, con atención a figuras y equipos franceses, y algunos titulares usan preguntas o citas llamativas para atraer la lectura."
       }
     }
   ]
